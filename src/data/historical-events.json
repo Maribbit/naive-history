@@ -2,14 +2,14 @@
   "events": [
     {
       "id": "event-1",
-      "date": "1949-10-01",
+      "date": "-0221",
       "title": {
-        "zhCN": "中华人民共和国成立",
-        "enUS": "Founding of the People's Republic of China"
+        "zhCN": "秦始皇统一中国",
+        "enUS": "Qin Shi Huang Unifies China"
       },
       "description": {
-        "zhCN": "毛泽东主席在天安门城楼上宣告中华人民共和国中央人民政府成立，标志着新中国的诞生。",
-        "enUS": "Chairman Mao Zedong proclaimed the founding of the People's Republic of China from the Tiananmen Rostrum, marking the birth of New China."
+        "zhCN": "秦始皇完成统一六国，建立中国历史上第一个中央集权的封建王朝。",
+        "enUS": "Qin Shi Huang completed the unification of the six states and established the first centralized feudal dynasty in Chinese history."
       },
       "participants": ["participant-1"],
       "location": ["location-1"],
@@ -17,14 +17,14 @@
     },
     {
       "id": "event-2",
-      "date": "1969-07",
+      "date": "0476",
       "title": {
-        "zhCN": "阿波罗11号登月",
-        "enUS": "Apollo 11 Moon Landing"
+        "zhCN": "西罗马帝国灭亡",
+        "enUS": "Fall of the Western Roman Empire"
       },
       "description": {
-        "zhCN": "美国宇航员尼尔·阿姆斯特朗成为第一个踏上月球表面的人类，并说出了著名的'这是一个人的一小步，却是人类的一大步'。",
-        "enUS": "American astronaut Neil Armstrong became the first human to set foot on the Moon, famously saying 'That's one small step for man, one giant leap for mankind.'"
+        "zhCN": "西罗马帝国最后一位皇帝被废黜，标志着欧洲古代史的结束和中世纪的开始。",
+        "enUS": "The last emperor of the Western Roman Empire was deposed, marking the end of ancient European history and the beginning of the Middle Ages."
       },
       "participants": ["participant-2"],
       "location": ["location-2"],
@@ -32,61 +32,230 @@
     },
     {
       "id": "event-3",
-      "date": "1989",
+      "date": "0618",
       "title": {
-        "zhCN": "柏林墙倒塌",
-        "enUS": "Fall of the Berlin Wall"
+        "zhCN": "唐朝建立",
+        "enUS": "Establishment of the Tang Dynasty"
       },
       "description": {
-        "zhCN": "柏林墙的倒塌标志着冷战的结束和德国统一的开始，是20世纪最重要的历史事件之一。",
-        "enUS": "The fall of the Berlin Wall marked the end of the Cold War and the beginning of German reunification, one of the most significant events of the 20th century."
+        "zhCN": "李渊建立唐朝，开启了中国历史上最辉煌的时期之一。",
+        "enUS": "Li Yuan established the Tang Dynasty, ushering in one of the most glorious periods in Chinese history."
       },
       "participants": ["participant-3"],
+      "location": ["location-1"],
+      "tags": ["tag-1", "tag-2"]
+    },
+    {
+      "id": "event-4",
+      "date": "1492",
+      "title": {
+        "zhCN": "哥伦布发现新大陆",
+        "enUS": "Columbus Discovers the New World"
+      },
+      "description": {
+        "zhCN": "克里斯托弗·哥伦布率领船队抵达美洲，开启了欧洲殖民时代。",
+        "enUS": "Christopher Columbus led his fleet to the Americas, initiating the European colonial era."
+      },
+      "participants": ["participant-4"],
       "location": ["location-3"],
       "tags": ["tag-5", "tag-6"]
     },
     {
-      "id": "event-4",
+      "id": "event-5",
+      "date": "1776-07-04",
+      "title": {
+        "zhCN": "美国独立宣言",
+        "enUS": "Declaration of Independence"
+      },
+      "description": {
+        "zhCN": "北美十三个殖民地宣布独立，成立美利坚合众国。",
+        "enUS": "The thirteen colonies in North America declared independence and established the United States of America."
+      },
+      "participants": ["participant-5"],
+      "location": ["location-4"],
+      "tags": ["tag-7", "tag-8"]
+    },
+    {
+      "id": "event-6",
+      "date": "1789-07-14",
+      "title": {
+        "zhCN": "法国大革命",
+        "enUS": "French Revolution"
+      },
+      "description": {
+        "zhCN": "巴黎人民攻占巴士底狱，标志着法国大革命的开始。",
+        "enUS": "The people of Paris stormed the Bastille, marking the beginning of the French Revolution."
+      },
+      "participants": ["participant-6"],
+      "location": ["location-5"],
+      "tags": ["tag-7", "tag-9"]
+    },
+    {
+      "id": "event-7",
+      "date": "1840",
+      "title": {
+        "zhCN": "鸦片战争",
+        "enUS": "First Opium War"
+      },
+      "description": {
+        "zhCN": "中英鸦片战争爆发，中国开始沦为半殖民地半封建社会。",
+        "enUS": "The First Opium War broke out between China and Britain, marking the beginning of China's semi-colonial and semi-feudal society."
+      },
+      "participants": ["participant-7"],
+      "location": ["location-1"],
+      "tags": ["tag-10", "tag-11"]
+    },
+    {
+      "id": "event-8",
+      "date": "1914-07-28",
+      "title": {
+        "zhCN": "第一次世界大战爆发",
+        "enUS": "World War I Begins"
+      },
+      "description": {
+        "zhCN": "奥匈帝国向塞尔维亚宣战，引发第一次世界大战。",
+        "enUS": "Austria-Hungary declared war on Serbia, triggering World War I."
+      },
+      "participants": ["participant-8"],
+      "location": ["location-6"],
+      "tags": ["tag-12", "tag-13"]
+    },
+    {
+      "id": "event-9",
+      "date": "1945-08-15",
+      "title": {
+        "zhCN": "日本无条件投降",
+        "enUS": "Japan's Unconditional Surrender"
+      },
+      "description": {
+        "zhCN": "日本宣布无条件投降，第二次世界大战结束。",
+        "enUS": "Japan announced unconditional surrender, marking the end of World War II."
+      },
+      "participants": ["participant-9"],
+      "location": ["location-7"],
+      "tags": ["tag-12", "tag-14"]
+    },
+    {
+      "id": "event-10",
+      "date": "1969-07-20",
+      "title": {
+        "zhCN": "人类首次登月",
+        "enUS": "First Moon Landing"
+      },
+      "description": {
+        "zhCN": "阿波罗11号成功登月，尼尔·阿姆斯特朗成为第一个踏上月球的人类。",
+        "enUS": "Apollo 11 successfully landed on the Moon, making Neil Armstrong the first human to set foot on the lunar surface."
+      },
+      "participants": ["participant-10"],
+      "location": ["location-8"],
+      "tags": ["tag-15", "tag-16"]
+    },
+    {
+      "id": "event-11",
+      "date": "1991-12-25",
+      "title": {
+        "zhCN": "苏联解体",
+        "enUS": "Dissolution of the Soviet Union"
+      },
+      "description": {
+        "zhCN": "苏联正式解体，冷战结束，世界格局发生重大变化。",
+        "enUS": "The Soviet Union officially dissolved, ending the Cold War and significantly changing the world order."
+      },
+      "participants": ["participant-11"],
+      "location": ["location-9"],
+      "tags": ["tag-17", "tag-18"]
+    },
+    {
+      "id": "event-12",
       "date": "2001-09-11",
       "title": {
         "zhCN": "9·11恐怖袭击",
         "enUS": "9/11 Terrorist Attacks"
       },
       "description": {
-        "zhCN": "基地组织对美国发动的恐怖袭击，导致世贸中心双子塔倒塌，五角大楼受损，近3000人丧生。",
-        "enUS": "Terrorist attacks by al-Qaeda on the United States resulted in the collapse of the World Trade Center Twin Towers, damage to the Pentagon, and nearly 3,000 deaths."
+        "zhCN": "基地组织对美国发动恐怖袭击，导致世贸中心双子塔倒塌。",
+        "enUS": "Al-Qaeda launched terrorist attacks on the United States, resulting in the collapse of the World Trade Center Twin Towers."
       },
-      "participants": ["participant-4"],
-      "location": ["location-4"],
-      "tags": ["tag-7", "tag-8"]
-    },
-    {
-      "id": "event-5",
-      "date": "2020",
-      "title": {
-        "zhCN": "COVID-19全球大流行",
-        "enUS": "COVID-19 Global Pandemic"
-      },
-      "description": {
-        "zhCN": "新型冠状病毒引发的全球性疫情，对世界经济、社会和生活产生了深远影响。",
-        "enUS": "The global pandemic caused by the novel coronavirus has had profound impacts on the world economy, society, and daily life."
-      },
-      "participants": [],
-      "location": ["location-5"],
-      "tags": ["tag-9", "tag-10"]
+      "participants": ["participant-12"],
+      "location": ["location-10"],
+      "tags": ["tag-19", "tag-20"]
     }
   ],
   "participants": [
     {
       "id": "participant-1",
       "name": {
-        "zhCN": "毛泽东",
-        "enUS": "Mao Zedong"
+        "zhCN": "秦始皇",
+        "enUS": "Qin Shi Huang"
       },
       "color": "#FF0000"
     },
     {
       "id": "participant-2",
+      "name": {
+        "zhCN": "罗慕路斯·奥古斯都",
+        "enUS": "Romulus Augustulus"
+      },
+      "color": "#800000"
+    },
+    {
+      "id": "participant-3",
+      "name": {
+        "zhCN": "李渊",
+        "enUS": "Li Yuan"
+      },
+      "color": "#FFA500"
+    },
+    {
+      "id": "participant-4",
+      "name": {
+        "zhCN": "克里斯托弗·哥伦布",
+        "enUS": "Christopher Columbus"
+      },
+      "color": "#0000FF"
+    },
+    {
+      "id": "participant-5",
+      "name": {
+        "zhCN": "托马斯·杰斐逊",
+        "enUS": "Thomas Jefferson"
+      },
+      "color": "#000080"
+    },
+    {
+      "id": "participant-6",
+      "name": {
+        "zhCN": "拿破仑·波拿巴",
+        "enUS": "Napoleon Bonaparte"
+      },
+      "color": "#008000"
+    },
+    {
+      "id": "participant-7",
+      "name": {
+        "zhCN": "林则徐",
+        "enUS": "Lin Zexu"
+      },
+      "color": "#800080"
+    },
+    {
+      "id": "participant-8",
+      "name": {
+        "zhCN": "弗朗茨·斐迪南大公",
+        "enUS": "Archduke Franz Ferdinand"
+      },
+      "color": "#808080"
+    },
+    {
+      "id": "participant-9",
+      "name": {
+        "zhCN": "裕仁天皇",
+        "enUS": "Emperor Hirohito"
+      },
+      "color": "#FF0000"
+    },
+    {
+      "id": "participant-10",
       "name": {
         "zhCN": "尼尔·阿姆斯特朗",
         "enUS": "Neil Armstrong"
@@ -94,7 +263,7 @@
       "color": "#0000FF"
     },
     {
-      "id": "participant-3",
+      "id": "participant-11",
       "name": {
         "zhCN": "米哈伊尔·戈尔巴乔夫",
         "enUS": "Mikhail Gorbachev"
@@ -102,7 +271,7 @@
       "color": "#FFA500"
     },
     {
-      "id": "participant-4",
+      "id": "participant-12",
       "name": {
         "zhCN": "奥萨马·本·拉登",
         "enUS": "Osama bin Laden"
@@ -114,13 +283,61 @@
     {
       "id": "location-1",
       "name": {
-        "zhCN": "北京天安门广场",
-        "enUS": "Tiananmen Square, Beijing"
+        "zhCN": "中国",
+        "enUS": "China"
       },
       "color": "#FF0000"
     },
     {
       "id": "location-2",
+      "name": {
+        "zhCN": "罗马",
+        "enUS": "Rome"
+      },
+      "color": "#800000"
+    },
+    {
+      "id": "location-3",
+      "name": {
+        "zhCN": "美洲",
+        "enUS": "America"
+      },
+      "color": "#0000FF"
+    },
+    {
+      "id": "location-4",
+      "name": {
+        "zhCN": "费城",
+        "enUS": "Philadelphia"
+      },
+      "color": "#000080"
+    },
+    {
+      "id": "location-5",
+      "name": {
+        "zhCN": "巴黎",
+        "enUS": "Paris"
+      },
+      "color": "#008000"
+    },
+    {
+      "id": "location-6",
+      "name": {
+        "zhCN": "欧洲",
+        "enUS": "Europe"
+      },
+      "color": "#800080"
+    },
+    {
+      "id": "location-7",
+      "name": {
+        "zhCN": "东京",
+        "enUS": "Tokyo"
+      },
+      "color": "#808080"
+    },
+    {
+      "id": "location-8",
       "name": {
         "zhCN": "月球",
         "enUS": "The Moon"
@@ -128,28 +345,20 @@
       "color": "#C0C0C0"
     },
     {
-      "id": "location-3",
+      "id": "location-9",
       "name": {
-        "zhCN": "柏林",
-        "enUS": "Berlin"
+        "zhCN": "莫斯科",
+        "enUS": "Moscow"
       },
-      "color": "#000000"
+      "color": "#FF0000"
     },
     {
-      "id": "location-4",
+      "id": "location-10",
       "name": {
-        "zhCN": "纽约世贸中心",
-        "enUS": "World Trade Center, New York"
+        "zhCN": "纽约",
+        "enUS": "New York"
       },
-      "color": "#808080"
-    },
-    {
-      "id": "location-5",
-      "name": {
-        "zhCN": "全球",
-        "enUS": "Global"
-      },
-      "color": "#008000"
+      "color": "#0000FF"
     }
   ],
   "tags": [
@@ -172,42 +381,42 @@
     {
       "id": "tag-3",
       "name": {
-        "zhCN": "科技",
-        "enUS": "Technology"
+        "zhCN": "欧洲历史",
+        "enUS": "European History"
       },
       "color": "#0000FF"
     },
     {
       "id": "tag-4",
       "name": {
-        "zhCN": "太空探索",
-        "enUS": "Space Exploration"
+        "zhCN": "古代史",
+        "enUS": "Ancient History"
       },
-      "color": "#000080"
+      "color": "#800000"
     },
     {
       "id": "tag-5",
       "name": {
-        "zhCN": "国际关系",
-        "enUS": "International Relations"
+        "zhCN": "地理大发现",
+        "enUS": "Age of Discovery"
       },
       "color": "#008000"
     },
     {
       "id": "tag-6",
       "name": {
-        "zhCN": "欧洲历史",
-        "enUS": "European History"
+        "zhCN": "航海",
+        "enUS": "Navigation"
       },
-      "color": "#800080"
+      "color": "#000080"
     },
     {
       "id": "tag-7",
       "name": {
-        "zhCN": "恐怖主义",
-        "enUS": "Terrorism"
+        "zhCN": "革命",
+        "enUS": "Revolution"
       },
-      "color": "#808080"
+      "color": "#FF0000"
     },
     {
       "id": "tag-8",
@@ -220,18 +429,98 @@
     {
       "id": "tag-9",
       "name": {
-        "zhCN": "公共卫生",
-        "enUS": "Public Health"
+        "zhCN": "法国历史",
+        "enUS": "French History"
       },
-      "color": "#FF0000"
+      "color": "#008000"
     },
     {
       "id": "tag-10",
       "name": {
-        "zhCN": "全球危机",
-        "enUS": "Global Crisis"
+        "zhCN": "战争",
+        "enUS": "War"
       },
       "color": "#800000"
+    },
+    {
+      "id": "tag-11",
+      "name": {
+        "zhCN": "近代史",
+        "enUS": "Modern History"
+      },
+      "color": "#808080"
+    },
+    {
+      "id": "tag-12",
+      "name": {
+        "zhCN": "世界大战",
+        "enUS": "World War"
+      },
+      "color": "#800000"
+    },
+    {
+      "id": "tag-13",
+      "name": {
+        "zhCN": "欧洲",
+        "enUS": "Europe"
+      },
+      "color": "#0000FF"
+    },
+    {
+      "id": "tag-14",
+      "name": {
+        "zhCN": "亚洲",
+        "enUS": "Asia"
+      },
+      "color": "#FFA500"
+    },
+    {
+      "id": "tag-15",
+      "name": {
+        "zhCN": "科技",
+        "enUS": "Technology"
+      },
+      "color": "#0000FF"
+    },
+    {
+      "id": "tag-16",
+      "name": {
+        "zhCN": "太空探索",
+        "enUS": "Space Exploration"
+      },
+      "color": "#000080"
+    },
+    {
+      "id": "tag-17",
+      "name": {
+        "zhCN": "冷战",
+        "enUS": "Cold War"
+      },
+      "color": "#808080"
+    },
+    {
+      "id": "tag-18",
+      "name": {
+        "zhCN": "国际关系",
+        "enUS": "International Relations"
+      },
+      "color": "#008000"
+    },
+    {
+      "id": "tag-19",
+      "name": {
+        "zhCN": "恐怖主义",
+        "enUS": "Terrorism"
+      },
+      "color": "#800000"
+    },
+    {
+      "id": "tag-20",
+      "name": {
+        "zhCN": "21世纪",
+        "enUS": "21st Century"
+      },
+      "color": "#0000FF"
     }
   ],
   "createdAt": 1712908800000
