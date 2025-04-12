@@ -1,0 +1,238 @@
+{
+  "events": [
+    {
+      "id": "event-1",
+      "date": "1949-10-01",
+      "title": {
+        "zhCN": "中华人民共和国成立",
+        "enUS": "Founding of the People's Republic of China"
+      },
+      "description": {
+        "zhCN": "毛泽东主席在天安门城楼上宣告中华人民共和国中央人民政府成立，标志着新中国的诞生。",
+        "enUS": "Chairman Mao Zedong proclaimed the founding of the People's Republic of China from the Tiananmen Rostrum, marking the birth of New China."
+      },
+      "participants": ["participant-1"],
+      "location": ["location-1"],
+      "tags": ["tag-1", "tag-2"]
+    },
+    {
+      "id": "event-2",
+      "date": "1969-07",
+      "title": {
+        "zhCN": "阿波罗11号登月",
+        "enUS": "Apollo 11 Moon Landing"
+      },
+      "description": {
+        "zhCN": "美国宇航员尼尔·阿姆斯特朗成为第一个踏上月球表面的人类，并说出了著名的'这是一个人的一小步，却是人类的一大步'。",
+        "enUS": "American astronaut Neil Armstrong became the first human to set foot on the Moon, famously saying 'That's one small step for man, one giant leap for mankind.'"
+      },
+      "participants": ["participant-2"],
+      "location": ["location-2"],
+      "tags": ["tag-3", "tag-4"]
+    },
+    {
+      "id": "event-3",
+      "date": "1989",
+      "title": {
+        "zhCN": "柏林墙倒塌",
+        "enUS": "Fall of the Berlin Wall"
+      },
+      "description": {
+        "zhCN": "柏林墙的倒塌标志着冷战的结束和德国统一的开始，是20世纪最重要的历史事件之一。",
+        "enUS": "The fall of the Berlin Wall marked the end of the Cold War and the beginning of German reunification, one of the most significant events of the 20th century."
+      },
+      "participants": ["participant-3"],
+      "location": ["location-3"],
+      "tags": ["tag-5", "tag-6"]
+    },
+    {
+      "id": "event-4",
+      "date": "2001-09-11",
+      "title": {
+        "zhCN": "9·11恐怖袭击",
+        "enUS": "9/11 Terrorist Attacks"
+      },
+      "description": {
+        "zhCN": "基地组织对美国发动的恐怖袭击，导致世贸中心双子塔倒塌，五角大楼受损，近3000人丧生。",
+        "enUS": "Terrorist attacks by al-Qaeda on the United States resulted in the collapse of the World Trade Center Twin Towers, damage to the Pentagon, and nearly 3,000 deaths."
+      },
+      "participants": ["participant-4"],
+      "location": ["location-4"],
+      "tags": ["tag-7", "tag-8"]
+    },
+    {
+      "id": "event-5",
+      "date": "2020",
+      "title": {
+        "zhCN": "COVID-19全球大流行",
+        "enUS": "COVID-19 Global Pandemic"
+      },
+      "description": {
+        "zhCN": "新型冠状病毒引发的全球性疫情，对世界经济、社会和生活产生了深远影响。",
+        "enUS": "The global pandemic caused by the novel coronavirus has had profound impacts on the world economy, society, and daily life."
+      },
+      "participants": [],
+      "location": ["location-5"],
+      "tags": ["tag-9", "tag-10"]
+    }
+  ],
+  "participants": [
+    {
+      "id": "participant-1",
+      "name": {
+        "zhCN": "毛泽东",
+        "enUS": "Mao Zedong"
+      },
+      "color": "#FF0000"
+    },
+    {
+      "id": "participant-2",
+      "name": {
+        "zhCN": "尼尔·阿姆斯特朗",
+        "enUS": "Neil Armstrong"
+      },
+      "color": "#0000FF"
+    },
+    {
+      "id": "participant-3",
+      "name": {
+        "zhCN": "米哈伊尔·戈尔巴乔夫",
+        "enUS": "Mikhail Gorbachev"
+      },
+      "color": "#FFA500"
+    },
+    {
+      "id": "participant-4",
+      "name": {
+        "zhCN": "奥萨马·本·拉登",
+        "enUS": "Osama bin Laden"
+      },
+      "color": "#808080"
+    }
+  ],
+  "locations": [
+    {
+      "id": "location-1",
+      "name": {
+        "zhCN": "北京天安门广场",
+        "enUS": "Tiananmen Square, Beijing"
+      },
+      "color": "#FF0000"
+    },
+    {
+      "id": "location-2",
+      "name": {
+        "zhCN": "月球",
+        "enUS": "The Moon"
+      },
+      "color": "#C0C0C0"
+    },
+    {
+      "id": "location-3",
+      "name": {
+        "zhCN": "柏林",
+        "enUS": "Berlin"
+      },
+      "color": "#000000"
+    },
+    {
+      "id": "location-4",
+      "name": {
+        "zhCN": "纽约世贸中心",
+        "enUS": "World Trade Center, New York"
+      },
+      "color": "#808080"
+    },
+    {
+      "id": "location-5",
+      "name": {
+        "zhCN": "全球",
+        "enUS": "Global"
+      },
+      "color": "#008000"
+    }
+  ],
+  "tags": [
+    {
+      "id": "tag-1",
+      "name": {
+        "zhCN": "政治",
+        "enUS": "Politics"
+      },
+      "color": "#FF0000"
+    },
+    {
+      "id": "tag-2",
+      "name": {
+        "zhCN": "中国历史",
+        "enUS": "Chinese History"
+      },
+      "color": "#FFA500"
+    },
+    {
+      "id": "tag-3",
+      "name": {
+        "zhCN": "科技",
+        "enUS": "Technology"
+      },
+      "color": "#0000FF"
+    },
+    {
+      "id": "tag-4",
+      "name": {
+        "zhCN": "太空探索",
+        "enUS": "Space Exploration"
+      },
+      "color": "#000080"
+    },
+    {
+      "id": "tag-5",
+      "name": {
+        "zhCN": "国际关系",
+        "enUS": "International Relations"
+      },
+      "color": "#008000"
+    },
+    {
+      "id": "tag-6",
+      "name": {
+        "zhCN": "欧洲历史",
+        "enUS": "European History"
+      },
+      "color": "#800080"
+    },
+    {
+      "id": "tag-7",
+      "name": {
+        "zhCN": "恐怖主义",
+        "enUS": "Terrorism"
+      },
+      "color": "#808080"
+    },
+    {
+      "id": "tag-8",
+      "name": {
+        "zhCN": "美国历史",
+        "enUS": "American History"
+      },
+      "color": "#0000FF"
+    },
+    {
+      "id": "tag-9",
+      "name": {
+        "zhCN": "公共卫生",
+        "enUS": "Public Health"
+      },
+      "color": "#FF0000"
+    },
+    {
+      "id": "tag-10",
+      "name": {
+        "zhCN": "全球危机",
+        "enUS": "Global Crisis"
+      },
+      "color": "#800000"
+    }
+  ],
+  "createdAt": 1712908800000
+}
