@@ -2,11 +2,11 @@ import type { Event, Participant, Location, Tag } from './core'
 
 export interface SerializedEvent extends Event<string> {
   // 参与者ID列表
-  participants: string[]
+  participants?: string[]
   // 地点ID列表
-  location: string[]
+  location?: string[]
   // 标签ID列表
-  tags: string[]
+  tags?: string[]
 }
 
 export type SerializedParticipant = Participant
@@ -20,6 +20,6 @@ export interface SerializedStore {
   participants: SerializedParticipant[]
   locations: SerializedLocation[]
   tags: SerializedTag[]
-  // 创建时间（ISO 8601）
-  createdAt: string
+  // 创建时间（时间戳）
+  createdAt: number
 }
