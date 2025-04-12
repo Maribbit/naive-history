@@ -1,8 +1,14 @@
+export type Language = 'zhCN' | 'enUS'
+
+export type LocalizedString = {
+  [key in Language]?: string
+}
+
 export interface Tag {
   // 全局唯一ID
   id: string
   // 标签名称
-  name: string
+  name: LocalizedString
   // 标签颜色
   color: string
 }
@@ -17,7 +23,7 @@ export interface Event<TDate> {
   // 事件日期
   date: TDate
   // 事件标题
-  title: string
+  title: LocalizedString
   // 事件描述
-  description: string
+  description: LocalizedString
 }
