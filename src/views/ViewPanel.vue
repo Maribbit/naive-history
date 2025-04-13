@@ -1,59 +1,69 @@
 <template>
-  <n-config-provider>
-    <n-space vertical>
-      <n-card title="历史事件列表">
-        <n-scrollbar style="max-height: 600px">
-          <n-collapse>
-            <n-collapse-item
-              v-for="event in events"
-              :key="event.id"
-              :title="getLocalizedText(event.title)"
-            >
-              <template #header-extra>
-                <n-tag :color="getTagColorObject(event.tags[0])" size="small">
-                  {{ getLocalizedText(event.tags[0]?.name) }}
-                </n-tag>
-              </template>
-              <n-space vertical>
-                <n-text>日期：{{ event.date.toString() }}</n-text>
-                <n-text>描述：{{ getLocalizedText(event.description) }}</n-text>
-                <n-space>
-                  <n-tag
-                    v-for="participant in event.participants"
-                    :key="participant.id"
-                    :color="getTagColorObject(participant)"
-                    size="small"
-                  >
-                    {{ getLocalizedText(participant.name) }}
+  <div class="container">
+    <div class="content">
+      <div
+        class="event-list"
+        :style="{
+          borderColor: themeVars.borderColor,
+          backgroundColor: themeVars.cardColor,
+        }"
+      >
+        <div class="event-list-header">
+          <n-h4>所有事件</n-h4>
+        </div>
+        <n-scrollbar>
+          <div class="event-list-content">
+            <n-collapse arrow-placement="right">
+              <n-collapse-item
+                v-for="event in events"
+                :key="event.id"
+                :title="getLocalizedText(event.title)"
+              >
+                <template #header-extra>
+                  <n-tag :color="getTagColorObject(event.tags[0])" size="small">
+                    {{ event.date.toString() }}
                   </n-tag>
-                </n-space>
-                <n-space>
-                  <n-tag
-                    v-for="location in event.location"
-                    :key="location.id"
-                    :color="getTagColorObject(location)"
-                    size="small"
-                  >
-                    {{ getLocalizedText(location.name) }}
-                  </n-tag>
-                </n-space>
-                <n-space>
-                  <n-tag
-                    v-for="tag in event.tags"
-                    :key="tag.id"
-                    :color="getTagColorObject(tag)"
-                    size="small"
-                  >
-                    {{ getLocalizedText(tag.name) }}
-                  </n-tag>
-                </n-space>
-              </n-space>
-            </n-collapse-item>
-          </n-collapse>
+                </template>
+                <n-flex vertical>
+                  <n-text>{{ getLocalizedText(event.description) }}</n-text>
+                  <n-flex>
+                    <n-tag
+                      v-for="participant in event.participants"
+                      :key="participant.id"
+                      :color="getTagColorObject(participant)"
+                      size="small"
+                    >
+                      {{ getLocalizedText(participant.name) }}
+                    </n-tag>
+                  </n-flex>
+                  <n-flex>
+                    <n-tag
+                      v-for="location in event.location"
+                      :key="location.id"
+                      :color="getTagColorObject(location)"
+                      size="small"
+                    >
+                      {{ getLocalizedText(location.name) }}
+                    </n-tag>
+                  </n-flex>
+                  <n-flex>
+                    <n-tag
+                      v-for="tag in event.tags"
+                      :key="tag.id"
+                      :color="getTagColorObject(tag)"
+                      size="small"
+                    >
+                      {{ getLocalizedText(tag.name) }}
+                    </n-tag>
+                  </n-flex>
+                </n-flex>
+              </n-collapse-item>
+            </n-collapse>
+          </div>
         </n-scrollbar>
-      </n-card>
-    </n-space>
-  </n-config-provider>
+      </div>
+    </div>
+  </div>
 </template>
 
 <script setup lang="ts">
@@ -62,18 +72,11 @@ import { loadHistoricalEvents, convertToRuntimeData } from '@/utils/data-loader'
 import type { RuntimeEvent } from '@/types/runtime'
 import { getLocalizedText } from '@/utils/localization'
 import { generateTagColorObject } from '@/utils/color'
-import {
-  NConfigProvider,
-  NSpace,
-  NCard,
-  NScrollbar,
-  NCollapse,
-  NCollapseItem,
-  NTag,
-  NText,
-} from 'naive-ui'
+import { NFlex, NScrollbar, NCollapse, NCollapseItem, NTag, NText, NH4 } from 'naive-ui'
+import { useTheme } from '@/composables/useTheme'
 
 const events = ref<RuntimeEvent[]>([])
+const { themeVars } = useTheme()
 
 // 获取标签颜色对象
 const getTagColorObject = (item: { color: string } | undefined) => {
@@ -92,7 +95,39 @@ onMounted(async () => {
 </script>
 
 <style scoped>
-.n-card {
-  margin: 20px;
+.container {
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.content {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.event-list {
+  width: 300px;
+  height: 100%;
+  margin: 0;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  border-width: 1px;
+  border-style: solid;
+}
+
+.event-list-header {
+  text-align: center;
+}
+
+.event-list-content {
+  flex: 1;
+  overflow: hidden;
+  padding: 16px;
 }
 </style>
