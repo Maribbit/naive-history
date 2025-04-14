@@ -1,10 +1,9 @@
 <script setup lang="ts">
 import { darkTheme } from 'naive-ui'
-import { NConfigProvider, NGlobalStyle, NButton, NIcon } from 'naive-ui'
+import { NConfigProvider, NGlobalStyle, NButton, NIcon, NThemeEditor } from 'naive-ui'
 import { ref } from 'vue'
 import { MoonOutline, SunnyOutline } from '@vicons/ionicons5'
 import RouteLayout from './RouteLayout.vue'
-import { NThemeEditor } from 'naive-ui'
 
 const isDark = ref(false)
 const themeOverrides = {
@@ -21,9 +20,9 @@ const themeOverrides = {
       <n-global-style />
       <RouteLayout>
         <template #sidebar-content>
-          <n-button circle size="small" @click="isDark = !isDark" class="theme-toggle">
+          <n-button circle size="tiny" @click="isDark = !isDark" class="theme-toggle">
             <template #icon>
-              <n-icon>
+              <n-icon size="16">
                 <component :is="isDark ? SunnyOutline : MoonOutline" />
               </n-icon>
             </template>
@@ -37,14 +36,6 @@ const themeOverrides = {
 <style>
 .theme-toggle {
   margin-top: auto;
-  margin-bottom: 12px;
-}
-
-@media (max-width: 768px) {
-  .theme-toggle {
-    margin: 0;
-    margin-left: auto;
-    margin-right: 12px;
-  }
+  margin-bottom: 8px;
 }
 </style>

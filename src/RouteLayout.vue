@@ -37,33 +37,17 @@ body {
 }
 
 .sidebar {
-  width: 40px;
+  width: 32px;
   flex-shrink: 0;
   border-right: 1px solid;
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding-top: 12px;
+  padding-top: 8px;
 }
 
 .main-content {
   flex: 1;
   overflow: hidden;
-}
-
-@media (max-width: 768px) {
-  .app-container {
-    flex-direction: column;
-  }
-
-  .sidebar {
-    width: 100%;
-    height: 40px;
-    flex-direction: row;
-    padding-top: 0;
-    padding-left: 12px;
-    border-right: none;
-    border-bottom: 1px solid;
-  }
 }
 </style>
