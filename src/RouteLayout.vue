@@ -38,10 +38,8 @@
         </div>
       </template>
       <template #2>
-        <div class="main-content-wrapper">
-          <div class="main-content">
-            <RouterView />
-          </div>
+        <div class="main-content">
+          <RouterView />
         </div>
       </template>
     </n-split>
@@ -171,21 +169,11 @@ body {
 
 .app-container {
   height: 100vh;
-  width: 100vw;
-  overflow: hidden;
 }
 
 .main-layout {
-  height: 100vh;
-  width: 100%;
+  height: 100%;
   display: flex;
-  overflow: hidden;
-}
-
-.main-content-wrapper {
-  height: 100vh;
-  width: 100%;
-  overflow: hidden;
 }
 
 .sidebar {
@@ -194,7 +182,6 @@ body {
   border-right: 1px solid;
   display: flex;
   flex-direction: column;
-  height: 100%;
 }
 
 .sidebar-content {
@@ -216,7 +203,6 @@ body {
   border-right: 1px solid;
   display: flex;
   flex-direction: column;
-  overflow: hidden;
 }
 
 .panel.fullscreen {
@@ -248,9 +234,9 @@ body {
 }
 
 .main-content {
+  height: 100%;
   flex: 1;
-  height: 100vh;
-  overflow: auto;
+  overflow: hidden;
 }
 
 :deep(.n-split-pane-1) {
@@ -259,8 +245,6 @@ body {
 
 :deep(.n-split-pane-2) {
   overflow: hidden;
-  display: flex;
-  flex-direction: column;
 }
 
 :deep(.n-split-trigger) {
