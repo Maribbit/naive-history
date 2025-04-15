@@ -2,12 +2,17 @@ import { defineStore } from 'pinia'
 import { ref } from 'vue'
 import { loadHistoricalEvents, convertToRuntimeData } from '@/utils/data-loader'
 import type { RuntimeEvent } from '@/types/runtime'
+import { useTagStore } from './tagStore'
 
 export const useEventStore = defineStore('events', () => {
+  // 获取标签存储
+  const tagStore = useTagStore()
+
   // 状态
   const events = ref<RuntimeEvent[]>([])
   const isLoading = ref(false)
   const error = ref<Error | null>(null)
+  const createdAt = ref<Date | null>(null)
 
   // 加载事件数据
   const loadEvents = async () => {
@@ -18,7 +23,16 @@ export const useEventStore = defineStore('events', () => {
 
     try {
       const store = await loadHistoricalEvents()
-      events.value = convertToRuntimeData(store)
+      const runtimeData = convertToRuntimeData(store)
+
+      // 设置标签数据
+      tagStore.setParticipants(runtimeData.participants)
+      tagStore.setLocations(runtimeData.locations)
+      tagStore.setTags(runtimeData.tags)
+
+      // 设置事件数据
+      events.value = runtimeData.events
+      createdAt.value = runtimeData.createdAt
     } catch (err) {
       error.value = err instanceof Error ? err : new Error('加载事件数据失败')
       console.error('Failed to load events:', err)
@@ -60,6 +74,7 @@ export const useEventStore = defineStore('events', () => {
     events,
     isLoading,
     error,
+    createdAt,
     loadEvents,
     getEventById,
     filterEvents,

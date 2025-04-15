@@ -1,6 +1,6 @@
 import { FuzzyDate } from 'fuzzy-date-ts'
 import type { SerializedStore } from '@/types/serialize'
-import type { RuntimeEvent } from '@/types/runtime'
+import type { RuntimeEvent, RuntimeParticipant, RuntimeLocation, RuntimeTag } from '@/types/runtime'
 import { serializedToRuntime } from './converter'
 
 interface ValidationErrorDetails {
@@ -21,6 +21,15 @@ export class DataValidationError extends Error {
   }
 }
 
+// 存储数据转换结果
+export interface RuntimeData {
+  events: RuntimeEvent[]
+  participants: RuntimeParticipant[]
+  locations: RuntimeLocation[]
+  tags: RuntimeTag[]
+  createdAt: Date
+}
+
 /**
  * 加载历史事件数据
  */
@@ -28,28 +37,36 @@ export async function loadHistoricalEvents(): Promise<SerializedStore> {
   try {
     const response = await fetch('/src/data/historical-events.json')
     if (!response.ok) {
-      throw new Error(`Failed to load historical events: ${response.statusText}`)
+      throw new Error(`加载历史事件失败: ${response.status} ${response.statusText}`)
     }
-    const store = await response.json()
-    validateStore(store)
-    return store
+    return await response.json()
   } catch (error) {
-    if (error instanceof DataValidationError) {
-      console.error('Data validation error:', error.message, error.details)
-    } else {
-      console.error('Error loading historical events:', error)
-    }
+    console.error('加载历史事件失败:', error)
     throw error
   }
 }
 
 /**
- * 将序列化数据转换为运行时数据
+ * 将序列化的数据转换为运行时数据
  */
-export function convertToRuntimeData(store: SerializedStore): RuntimeEvent[] {
-  return store.events.map((event) =>
-    serializedToRuntime(event, store.participants, store.locations, store.tags),
+export function convertToRuntimeData(store: SerializedStore): RuntimeData {
+  // 先将基础数据转换为运行时格式
+  const participants = store.participants as RuntimeParticipant[]
+  const locations = store.locations as RuntimeLocation[]
+  const tags = store.tags as RuntimeTag[]
+
+  // 然后转换事件，建立所有引用关系
+  const events = store.events.map((event) =>
+    serializedToRuntime(event, participants, locations, tags),
   )
+
+  return {
+    events,
+    participants,
+    locations,
+    tags,
+    createdAt: new Date(store.createdAt),
+  }
 }
 
 /**
