@@ -14,52 +14,9 @@
         <n-scrollbar>
           <div class="event-list-content">
             <n-spin :show="eventStore.isLoading">
-              <n-collapse arrow-placement="right">
-                <n-collapse-item
-                  v-for="event in eventStore.events"
-                  :key="event.id"
-                  :title="getLocalizedText(event.title)"
-                >
-                  <template #header-extra>
-                    <n-tag :color="getTagColorObject(event.tags[0])" size="small">
-                      {{ event.date.toString() }}
-                    </n-tag>
-                  </template>
-                  <n-flex vertical>
-                    <n-text>{{ getLocalizedText(event.description) }}</n-text>
-                    <n-flex>
-                      <n-tag
-                        v-for="participant in event.participants"
-                        :key="participant.id"
-                        :color="getTagColorObject(participant)"
-                        size="small"
-                      >
-                        {{ getLocalizedText(participant.name) }}
-                      </n-tag>
-                    </n-flex>
-                    <n-flex>
-                      <n-tag
-                        v-for="location in event.location"
-                        :key="location.id"
-                        :color="getTagColorObject(location)"
-                        size="small"
-                      >
-                        {{ getLocalizedText(location.name) }}
-                      </n-tag>
-                    </n-flex>
-                    <n-flex>
-                      <n-tag
-                        v-for="tag in event.tags"
-                        :key="tag.id"
-                        :color="getTagColorObject(tag)"
-                        size="small"
-                      >
-                        {{ getLocalizedText(tag.name) }}
-                      </n-tag>
-                    </n-flex>
-                  </n-flex>
-                </n-collapse-item>
-              </n-collapse>
+              <div class="events-container">
+                <event-card v-for="event in eventStore.events" :key="event.id" :event="event" />
+              </div>
               <n-empty
                 v-if="eventStore.events.length === 0 && !eventStore.isLoading"
                 description="暂无事件数据"
@@ -80,30 +37,13 @@
 
 <script setup lang="ts">
 import { onMounted } from 'vue'
-import { getLocalizedText } from '@/utils/localization'
-import { generateTagColorObject } from '@/utils/color'
-import {
-  NFlex,
-  NScrollbar,
-  NCollapse,
-  NCollapseItem,
-  NTag,
-  NText,
-  NH4,
-  NSpin,
-  NEmpty,
-  NResult,
-} from 'naive-ui'
+import { NScrollbar, NH4, NSpin, NEmpty, NResult } from 'naive-ui'
 import { useTheme } from '@/composables/useTheme'
 import { useEventStore } from '@/stores/eventStore'
+import EventCard from '@/components/EventCard.vue'
 
 const eventStore = useEventStore()
 const { themeVars } = useTheme()
-
-// 获取标签颜色对象
-const getTagColorObject = (item: { color: string } | undefined) => {
-  return generateTagColorObject(item?.color)
-}
 
 // 加载数据
 onMounted(async () => {
@@ -128,7 +68,7 @@ onMounted(async () => {
 }
 
 .event-list {
-  width: 300px;
+  width: 400px;
   height: 100%;
   margin: 0;
   border-radius: 4px;
@@ -140,11 +80,18 @@ onMounted(async () => {
 
 .event-list-header {
   text-align: center;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--n-border-color);
 }
 
 .event-list-content {
   flex: 1;
   overflow: hidden;
   padding: 16px;
+}
+
+.events-container {
+  display: flex;
+  flex-direction: column;
 }
 </style>
