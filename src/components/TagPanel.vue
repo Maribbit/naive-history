@@ -43,22 +43,37 @@
       </n-scrollbar>
 
       <!-- 标签详细信息 -->
-      <div
-        class="tag-details"
-        v-if="selectedTag"
-        :style="{
-          borderTop: `3px solid ${selectedTag.color}`,
-        }"
-      >
+      <div class="tag-details" v-if="selectedTag">
         <div class="tag-details-content">
-          <n-h5 class="tag-name">{{ getLocalizedText(selectedTag.name) }}</n-h5>
+          <div
+            class="tag-description"
+            :style="{
+              borderLeft: `4px solid ${selectedTag.color}`,
+              borderRight: `4px solid ${selectedTag.color}`,
+            }"
+          >
+            <template v-if="selectedTag.description">
+              <p>{{ getLocalizedText(selectedTag.description) }}</p>
+            </template>
+            <template v-else>
+              <p class="no-description">{{ t('tag.no_description') }}</p>
+            </template>
+          </div>
+        </div>
 
-          <div class="tag-description" v-if="selectedTag.description">
-            <p>{{ getLocalizedText(selectedTag.description) }}</p>
-          </div>
-          <div class="tag-description" v-else>
-            <p class="no-description">{{ t('tag.no_description') }}</p>
-          </div>
+        <div
+          class="tag-header"
+          :style="{
+            backgroundColor: selectedTag.color,
+          }"
+        >
+          <n-h5
+            class="tag-name"
+            :style="{
+              color: getOptimalTextColor(selectedTag.color),
+            }"
+            >{{ getLocalizedText(selectedTag.name) }}</n-h5
+          >
         </div>
       </div>
     </div>
@@ -70,7 +85,7 @@ import { ref, computed } from 'vue'
 import { useTagStore, type TagType } from '@/stores/tagStore'
 import { useEventStore } from '@/stores/eventStore'
 import { getLocalizedText } from '@/utils/localization'
-import { generateTagColorObject } from '@/utils/color'
+import { generateTagColorObject, getOptimalTextColor } from '@/utils/color'
 import { NTag, NEmpty, NScrollbar, NInput, NIcon, NH5 } from 'naive-ui'
 import { Person20Regular, Location20Regular, Tag20Regular, Search20Regular } from '@vicons/fluent'
 import { useI18n } from 'vue-i18n'
@@ -193,28 +208,31 @@ const hasAnyTags = computed(() => {
 /* 标签详细信息样式 */
 .tag-details {
   margin-top: auto;
-  padding: 12px 16px;
-  border-top-width: 3px;
-  border-top-style: solid;
   background-color: var(--n-color);
   flex-shrink: 0;
   box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.05);
-}
-
-.tag-details-content {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+}
+
+.tag-header {
+  text-align: center;
+  order: 2;
 }
 
 .tag-name {
-  margin: 0 0 4px 0;
-  font-size: 15px;
+  margin: 0;
   font-weight: bold;
 }
 
+.tag-details-content {
+  padding: 12px 16px;
+  order: 1;
+}
+
 .tag-description {
-  margin-top: 4px;
+  padding: 8px 12px;
+  border-radius: 4px;
 }
 
 .tag-description p {
@@ -224,6 +242,5 @@ const hasAnyTags = computed(() => {
 
 .no-description {
   font-style: italic;
-  color: var(--n-text-color-disabled);
 }
 </style>
