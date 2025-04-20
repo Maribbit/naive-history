@@ -9,7 +9,7 @@
         }"
       >
         <div class="event-list-header">
-          <n-h4>所有事件</n-h4>
+          <n-h4>{{ t('panel.all_events') }}</n-h4>
         </div>
         <n-scrollbar>
           <div class="event-list-content">
@@ -19,12 +19,12 @@
               </div>
               <n-empty
                 v-if="eventStore.events.length === 0 && !eventStore.isLoading"
-                description="暂无事件数据"
+                :description="t('panel.no_events')"
               />
               <n-result
                 v-if="eventStore.error"
                 status="error"
-                title="加载失败"
+                :title="t('panel.loading_failed')"
                 :description="eventStore.error.message"
               />
             </n-spin>
@@ -41,9 +41,11 @@ import { NScrollbar, NH4, NSpin, NEmpty, NResult } from 'naive-ui'
 import { useTheme } from '@/composables/useTheme'
 import { useEventStore } from '@/stores/eventStore'
 import EventCard from '@/components/EventCard.vue'
+import { useI18n } from 'vue-i18n'
 
 const eventStore = useEventStore()
 const { themeVars } = useTheme()
+const { t } = useI18n()
 
 // 加载数据
 onMounted(async () => {

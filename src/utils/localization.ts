@@ -3,7 +3,7 @@
  * 提供多语言文本处理和空值处理的功能
  */
 
-import { getFirstAvailableLanguage } from './converter'
+import { getLanguagePreference } from '@/i18n'
 import type { Language, LocalizedString } from '@/types/core'
 
 /**
@@ -19,7 +19,18 @@ export function getLocalizedText(
   defaultValue: string = '',
 ): string {
   if (!text) return defaultValue
-  return getFirstAvailableLanguage(text) || defaultValue
+
+  // 获取当前语言偏好顺序
+  const languages = getLanguagePreference()
+
+  // 按照偏好顺序查找第一个可用的语言
+  for (const lang of languages) {
+    if (text[lang]) {
+      return text[lang]
+    }
+  }
+
+  return defaultValue
 }
 
 /**

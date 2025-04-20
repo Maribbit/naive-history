@@ -1,7 +1,12 @@
 <template>
   <div class="tag-panel">
     <div class="search-container">
-      <n-input v-model:value="searchText" placeholder="搜索标签..." clearable class="search-input">
+      <n-input
+        v-model:value="searchText"
+        :placeholder="t('tag.search_placeholder')"
+        clearable
+        class="search-input"
+      >
         <template #prefix>
           <n-icon :component="Search20Regular" />
         </template>
@@ -9,7 +14,7 @@
     </div>
     <n-scrollbar class="tag-scrollbar">
       <div class="tag-list">
-        <n-empty v-if="!hasAnyTags" description="暂无标签" />
+        <n-empty v-if="!hasAnyTags" :description="t('tag.no_tags')" />
         <div v-else class="tag-grid">
           <n-tag
             v-for="tag in sortedTags"
@@ -39,9 +44,11 @@ import { getLocalizedText } from '@/utils/localization'
 import { generateTagColorObject } from '@/utils/color'
 import { NTag, NEmpty, NScrollbar, NInput, NIcon } from 'naive-ui'
 import { Person20Regular, Location20Regular, Tag20Regular, Search20Regular } from '@vicons/fluent'
+import { useI18n } from 'vue-i18n'
 
 const tagStore = useTagStore()
 const eventStore = useEventStore()
+const { t } = useI18n()
 
 // 加载所有数据
 eventStore.loadEvents()

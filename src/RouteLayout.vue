@@ -23,6 +23,14 @@
               </n-icon>
             </template>
           </n-button>
+          <!-- 语言切换按钮 -->
+          <n-button circle size="tiny" @click="toggleLanguage" class="sidebar-btn">
+            <template #icon>
+              <n-icon size="16">
+                <component :is="TextGrammarWand16Regular" />
+              </n-icon>
+            </template>
+          </n-button>
           <!-- 主题切换按钮 -->
           <n-button circle size="tiny" @click="toggleTheme" class="sidebar-btn">
             <template #icon>
@@ -97,8 +105,10 @@ import {
   PanelLeftExpand20Regular,
   WeatherMoon16Regular,
   WeatherSunny16Regular,
+  TextGrammarWand16Regular,
 } from '@vicons/fluent'
 import { ref, onMounted, onUnmounted } from 'vue'
+import { toggleLanguage as toggleI18nLanguage } from '@/i18n'
 
 const props = defineProps<{
   isDark: boolean
@@ -122,6 +132,10 @@ const togglePanelMode = () => {
 
 const toggleTheme = () => {
   emit('update:isDark', !props.isDark)
+}
+
+const toggleLanguage = () => {
+  toggleI18nLanguage()
 }
 
 const checkScreenWidth = () => {

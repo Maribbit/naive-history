@@ -7,7 +7,7 @@ import type {
   SerializedLocation,
   SerializedTag,
 } from '@/types/serialize'
-import type { Language, LocalizedString } from '@/types/core'
+import type { Language } from '@/types/core'
 
 /**
  * 将运行时事件转换为序列化事件
@@ -106,27 +106,6 @@ export function fuzzyDateToDate(fuzzyDate: FuzzyDate): Date {
     earliest.second,
     earliest.millisecond,
   )
-}
-
-/**
- * 获取第一个可用的语言文本
- * 根据当前语言偏好顺序查找第一个可用的语言
- *
- * @param text 本地化文本对象
- * @returns 第一个可用的语言文本，如果没有则返回 undefined
- */
-export function getFirstAvailableLanguage(text: LocalizedString): string | undefined {
-  // 获取当前语言偏好顺序
-  const languages: Language[] = ['zhCN', 'enUS'] // TODO: 从配置或用户设置中获取
-
-  // 按顺序查找第一个可用的语言
-  for (const lang of languages) {
-    if (text[lang]) {
-      return text[lang]
-    }
-  }
-
-  return undefined
 }
 
 /**
