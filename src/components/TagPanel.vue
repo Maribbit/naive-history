@@ -17,7 +17,6 @@
             :color="tagColorObject(tag)"
             class="tag-item"
             size="small"
-            @click="handleTagClick(tag)"
           >
             <template #icon>
               <n-icon>
@@ -29,48 +28,6 @@
         </div>
       </div>
     </n-scrollbar>
-
-    <n-modal
-      v-model:show="showTagDetail"
-      preset="card"
-      :title="selectedTag ? getLocalizedText(selectedTag.name) : ''"
-      style="max-width: 80%"
-    >
-      <div v-if="selectedTag">
-        <n-descriptions bordered>
-          <n-descriptions-item label="ID">
-            {{ selectedTag.id }}
-          </n-descriptions-item>
-          <n-descriptions-item label="中文名称">
-            {{ selectedTag.name.zhCN || '未设置' }}
-          </n-descriptions-item>
-          <n-descriptions-item label="英文名称">
-            {{ selectedTag.name.enUS || '未设置' }}
-          </n-descriptions-item>
-          <n-descriptions-item label="颜色">
-            <div class="color-block" :style="{ backgroundColor: selectedTag.color }"></div>
-            {{ selectedTag.color }}
-          </n-descriptions-item>
-          <n-descriptions-item label="类型">
-            {{ getTagTypeName(selectedTag.type) }}
-          </n-descriptions-item>
-        </n-descriptions>
-
-        <n-divider />
-
-        <n-h3>相关事件</n-h3>
-        <n-scrollbar style="max-height: 200px">
-          <n-empty v-if="!relatedEvents.length" description="暂无相关事件" />
-          <n-list v-else>
-            <n-list-item v-for="event in relatedEvents" :key="event.id">
-              <n-thing :title="getLocalizedText(event.title)" :description="event.date.toString()">
-                {{ getLocalizedText(event.description) }}
-              </n-thing>
-            </n-list-item>
-          </n-list>
-        </n-scrollbar>
-      </div>
-    </n-modal>
   </div>
 </template>
 
@@ -80,23 +37,8 @@ import { useTagStore, type TagType } from '@/stores/tagStore'
 import { useEventStore } from '@/stores/eventStore'
 import { getLocalizedText } from '@/utils/localization'
 import { generateTagColorObject } from '@/utils/color'
-import {
-  NTag,
-  NEmpty,
-  NScrollbar,
-  NInput,
-  NIcon,
-  NModal,
-  NDescriptions,
-  NDescriptionsItem,
-  NDivider,
-  NH3,
-  NList,
-  NListItem,
-  NThing,
-} from 'naive-ui'
+import { NTag, NEmpty, NScrollbar, NInput, NIcon } from 'naive-ui'
 import { Person20Regular, Location20Regular, Tag20Regular, Search20Regular } from '@vicons/fluent'
-import type { RuntimeTag } from '@/types/runtime'
 
 const tagStore = useTagStore()
 const eventStore = useEventStore()
@@ -126,32 +68,6 @@ const sortedTags = computed(() => {
   })
 })
 
-// 标签详情
-const showTagDetail = ref(false)
-const selectedTag = ref<(RuntimeTag & { type: TagType }) | null>(null)
-const relatedEvents = computed(() => {
-  if (!selectedTag.value) return []
-
-  return eventStore.events.filter((event) => {
-    const tagId = selectedTag.value?.id
-    const type = selectedTag.value?.type
-
-    if (type === 'participant') {
-      return event.participants.some((p) => p.id === tagId)
-    } else if (type === 'location') {
-      return event.location.some((l) => l.id === tagId)
-    } else {
-      return event.tags.some((t) => t.id === tagId)
-    }
-  })
-})
-
-// 标签点击事件
-const handleTagClick = (tag: RuntimeTag & { type: TagType }) => {
-  selectedTag.value = tag
-  showTagDetail.value = true
-}
-
 // 标签颜色
 const tagColorObject = (tag: { color: string }) => {
   return generateTagColorObject(tag.color)
@@ -162,16 +78,6 @@ const getTagIcon = (type: TagType) => {
   if (type === 'participant') return Person20Regular
   if (type === 'location') return Location20Regular
   return Tag20Regular
-}
-
-// 获取标签类型名称
-const getTagTypeName = (type: TagType) => {
-  const typeMap: Record<TagType, string> = {
-    participant: '人物',
-    location: '地点',
-    tag: '标签',
-  }
-  return typeMap[type] || '未知'
 }
 
 // 是否有任何标签
@@ -217,14 +123,5 @@ const hasAnyTags = computed(() => {
 
 .search-input {
   width: 100%;
-}
-
-.color-block {
-  display: inline-block;
-  width: 20px;
-  height: 20px;
-  margin-right: 8px;
-  border-radius: 4px;
-  vertical-align: middle;
 }
 </style>
