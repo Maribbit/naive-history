@@ -188,7 +188,11 @@
         "zhCN": "秦始皇",
         "enUS": "Qin Shi Huang"
       },
-      "color": "#FF0000"
+      "color": "#FF0000",
+      "description": {
+        "zhCN": "中国历史上第一个皇帝，统一六国，建立秦朝（前221年-前207年）。",
+        "enUS": "The first emperor of China who unified the six states and established the Qin Dynasty (221-207 BC)."
+      }
     },
     {
       "id": "participant-2",
@@ -196,7 +200,11 @@
         "zhCN": "罗慕路斯·奥古斯都",
         "enUS": "Romulus Augustulus"
       },
-      "color": "#800000"
+      "color": "#800000",
+      "description": {
+        "zhCN": "西罗马帝国的最后一位皇帝，在位不到一年便被日耳曼人奥多亚塞废黜。",
+        "enUS": "The last Roman emperor of the Western Roman Empire who ruled less than a year before being deposed by the Germanic leader Odoacer."
+      }
     },
     {
       "id": "participant-3",
@@ -204,7 +212,11 @@
         "zhCN": "李渊",
         "enUS": "Li Yuan"
       },
-      "color": "#FFA500"
+      "color": "#FFA500",
+      "description": {
+        "zhCN": "唐朝的创建者和第一位皇帝，史称唐高祖。在位期间（618年-626年）开创了盛唐基业。",
+        "enUS": "The founder and first emperor of the Tang Dynasty, historically known as Emperor Gaozu. His reign (618-626) laid the foundation for the prosperous Tang period."
+      }
     },
     {
       "id": "participant-4",
@@ -212,7 +224,11 @@
         "zhCN": "克里斯托弗·哥伦布",
         "enUS": "Christopher Columbus"
       },
-      "color": "#0000FF"
+      "color": "#0000FF",
+      "description": {
+        "zhCN": "意大利航海家和探险家，于1492年率领探险队首次到达美洲，开启了欧洲对美洲的殖民。",
+        "enUS": "Italian navigator and explorer who led expeditions that first reached the Americas in 1492, initiating European colonization of the Americas."
+      }
     },
     {
       "id": "participant-5",
@@ -260,7 +276,11 @@
         "zhCN": "尼尔·阿姆斯特朗",
         "enUS": "Neil Armstrong"
       },
-      "color": "#0000FF"
+      "color": "#0000FF",
+      "description": {
+        "zhCN": "美国宇航员，第一个踏上月球表面的人类。于1969年7月20日通过阿波罗11号任务登月。",
+        "enUS": "American astronaut and the first person to walk on the Moon. He set foot on the lunar surface on July 20, 1969, as part of the Apollo 11 mission."
+      }
     },
     {
       "id": "participant-11",
@@ -286,7 +306,11 @@
         "zhCN": "中国",
         "enUS": "China"
       },
-      "color": "#FF0000"
+      "color": "#FF0000",
+      "description": {
+        "zhCN": "世界上历史最悠久的文明古国之一，拥有超过五千年的文明历史。",
+        "enUS": "One of the world's oldest civilizations with over 5,000 years of history."
+      }
     },
     {
       "id": "location-2",
@@ -294,7 +318,11 @@
         "zhCN": "罗马",
         "enUS": "Rome"
       },
-      "color": "#800000"
+      "color": "#800000",
+      "description": {
+        "zhCN": "意大利首都，曾是古罗马帝国的核心，拥有丰富的历史遗迹。",
+        "enUS": "The capital of Italy, once the heart of the ancient Roman Empire, with a rich collection of historical monuments."
+      }
     },
     {
       "id": "location-3",
@@ -342,7 +370,11 @@
         "zhCN": "月球",
         "enUS": "The Moon"
       },
-      "color": "#C0C0C0"
+      "color": "#C0C0C0",
+      "description": {
+        "zhCN": "地球唯一的天然卫星，是人类首个踏足的地外天体。",
+        "enUS": "Earth's only natural satellite and the first celestial body beyond Earth that humans set foot on."
+      }
     },
     {
       "id": "location-9",
@@ -368,7 +400,11 @@
         "zhCN": "政治",
         "enUS": "Politics"
       },
-      "color": "#FF0000"
+      "color": "#FF0000",
+      "description": {
+        "zhCN": "与国家管理、权力分配及公共事务相关的活动和事件。",
+        "enUS": "Activities and events related to governance, power distribution, and public affairs."
+      }
     },
     {
       "id": "tag-2",
@@ -376,7 +412,11 @@
         "zhCN": "中国历史",
         "enUS": "Chinese History"
       },
-      "color": "#FFA500"
+      "color": "#FFA500",
+      "description": {
+        "zhCN": "关于中国五千多年来的历史事件、朝代变迁和文明发展。",
+        "enUS": "Historical events, dynastic changes, and civilization development in China over its 5,000-year history."
+      }
     },
     {
       "id": "tag-3",
@@ -456,7 +496,11 @@
         "zhCN": "世界大战",
         "enUS": "World War"
       },
-      "color": "#800000"
+      "color": "#800000",
+      "description": {
+        "zhCN": "指20世纪发生的两次全球性军事冲突，分别是1914-1918年的第一次世界大战和1939-1945年的第二次世界大战。",
+        "enUS": "Refers to the two global military conflicts that occurred in the 20th century: World War I (1914-1918) and World War II (1939-1945)."
+      }
     },
     {
       "id": "tag-13",
@@ -488,7 +532,11 @@
         "zhCN": "太空探索",
         "enUS": "Space Exploration"
       },
-      "color": "#000080"
+      "color": "#000080",
+      "description": {
+        "zhCN": "人类对太阳系及更远宇宙空间的探索，包括载人和无人飞行任务。",
+        "enUS": "Human exploration of the solar system and beyond, including both manned and unmanned missions."
+      }
     },
     {
       "id": "tag-17",
@@ -512,7 +560,11 @@
         "zhCN": "恐怖主义",
         "enUS": "Terrorism"
       },
-      "color": "#800000"
+      "color": "#800000",
+      "description": {
+        "zhCN": "为达到政治、宗教或意识形态目的，针对非战斗人员使用暴力或恐吓的行为。",
+        "enUS": "The use of violence or intimidation against non-combatants for political, religious, or ideological purposes."
+      }
     },
     {
       "id": "tag-20",

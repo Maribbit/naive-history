@@ -3,6 +3,7 @@ export default {
     toggle_theme: 'Toggle Theme',
     toggle_language: 'Toggle Language',
     toggle_panel: 'Toggle Panel',
+    close: 'Close',
   },
   panel: {
     all_events: 'All Events',
@@ -15,6 +16,9 @@ export default {
     participant: 'Participant',
     location: 'Location',
     tag: 'Tag',
+    color: 'Color',
+    description: 'Description',
+    no_description: 'No description available',
   },
   event: {
     date: 'Date',

@@ -11,6 +11,8 @@ export interface Tag {
   name: LocalizedString
   // 标签颜色
   color: string
+  // 标签描述
+  description?: LocalizedString
 }
 
 export type Participant = Tag

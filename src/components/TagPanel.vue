@@ -12,27 +12,56 @@
         </template>
       </n-input>
     </div>
-    <n-scrollbar class="tag-scrollbar">
-      <div class="tag-list">
-        <n-empty v-if="!hasAnyTags" :description="t('tag.no_tags')" />
-        <div v-else class="tag-grid">
-          <n-tag
-            v-for="tag in sortedTags"
-            :key="tag.id"
-            :color="tagColorObject(tag)"
-            class="tag-item"
-            size="small"
-          >
-            <template #icon>
-              <n-icon>
-                <component :is="getTagIcon(tag.type)" />
-              </n-icon>
-            </template>
-            {{ getLocalizedText(tag.name) }}
-          </n-tag>
+    <div class="content-container">
+      <n-scrollbar class="tag-scrollbar">
+        <div class="tag-list">
+          <n-empty v-if="!hasAnyTags" :description="t('tag.no_tags')" />
+          <div v-else class="tag-grid">
+            <n-tag
+              v-for="tag in sortedTags"
+              :key="tag.id"
+              :color="tagColorObject(tag)"
+              class="tag-item"
+              size="small"
+              :bordered="selectedTag?.id === tag.id"
+              @click="selectTag(tag)"
+              :style="
+                selectedTag?.id === tag.id
+                  ? { border: '2px solid var(--n-border-color)', fontWeight: 'bold' }
+                  : {}
+              "
+            >
+              <template #icon>
+                <n-icon>
+                  <component :is="getTagIcon(tag.type)" />
+                </n-icon>
+              </template>
+              {{ getLocalizedText(tag.name) }}
+            </n-tag>
+          </div>
+        </div>
+      </n-scrollbar>
+
+      <!-- 标签详细信息 -->
+      <div
+        class="tag-details"
+        v-if="selectedTag"
+        :style="{
+          borderTop: `3px solid ${selectedTag.color}`,
+        }"
+      >
+        <div class="tag-details-content">
+          <n-h5 class="tag-name">{{ getLocalizedText(selectedTag.name) }}</n-h5>
+
+          <div class="tag-description" v-if="selectedTag.description">
+            <p>{{ getLocalizedText(selectedTag.description) }}</p>
+          </div>
+          <div class="tag-description" v-else>
+            <p class="no-description">{{ t('tag.no_description') }}</p>
+          </div>
         </div>
       </div>
-    </n-scrollbar>
+    </div>
   </div>
 </template>
 
@@ -42,13 +71,28 @@ import { useTagStore, type TagType } from '@/stores/tagStore'
 import { useEventStore } from '@/stores/eventStore'
 import { getLocalizedText } from '@/utils/localization'
 import { generateTagColorObject } from '@/utils/color'
-import { NTag, NEmpty, NScrollbar, NInput, NIcon } from 'naive-ui'
+import { NTag, NEmpty, NScrollbar, NInput, NIcon, NH5 } from 'naive-ui'
 import { Person20Regular, Location20Regular, Tag20Regular, Search20Regular } from '@vicons/fluent'
 import { useI18n } from 'vue-i18n'
+import type { Tag } from '@/types/core'
 
 const tagStore = useTagStore()
 const eventStore = useEventStore()
 const { t } = useI18n()
+
+// 选中的标签
+const selectedTag = ref<Tag | null>(null)
+
+// 选择标签
+const selectTag = (tag: Tag) => {
+  if (selectedTag.value?.id === tag.id) {
+    // 如果点击的是已选中的标签，取消选择
+    selectedTag.value = null
+  } else {
+    // 否则，选择新标签
+    selectedTag.value = tag
+  }
+}
 
 // 加载所有数据
 eventStore.loadEvents()
@@ -105,11 +149,19 @@ const hasAnyTags = computed(() => {
 
 .search-container {
   padding: 12px 12px 8px 12px;
+  flex-shrink: 0;
+}
+
+.content-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
 }
 
 .tag-scrollbar {
   flex: 1;
-  height: calc(100% - 60px);
+  overflow: auto;
 }
 
 .tag-list {
@@ -126,9 +178,52 @@ const hasAnyTags = computed(() => {
 .tag-item {
   cursor: pointer;
   margin-right: 0;
+  transition: all 0.2s ease;
+}
+
+.tag-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
 }
 
 .search-input {
   width: 100%;
+}
+
+/* 标签详细信息样式 */
+.tag-details {
+  margin-top: auto;
+  padding: 12px 16px;
+  border-top-width: 3px;
+  border-top-style: solid;
+  background-color: var(--n-color);
+  flex-shrink: 0;
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.tag-details-content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tag-name {
+  margin: 0 0 4px 0;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.tag-description {
+  margin-top: 4px;
+}
+
+.tag-description p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.no-description {
+  font-style: italic;
+  color: var(--n-text-color-disabled);
 }
 </style>
