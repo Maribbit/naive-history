@@ -27,7 +27,7 @@
           <n-button circle size="tiny" @click="toggleLanguage" class="sidebar-btn">
             <template #icon>
               <n-icon size="16">
-                <component :is="TextGrammarWand16Regular" />
+                <component :is="LanguageOutline" />
               </n-icon>
             </template>
           </n-button>
@@ -104,8 +104,8 @@ import {
   PanelLeftExpand20Regular,
   WeatherMoon16Regular,
   WeatherSunny16Regular,
-  TextGrammarWand16Regular,
 } from '@vicons/fluent'
+import { LanguageOutline } from '@vicons/ionicons5'
 import { ref, watch, onMounted, onUnmounted } from 'vue'
 import { toggleLanguage as toggleI18nLanguage } from '@/i18n'
 
