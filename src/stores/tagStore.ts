@@ -25,6 +25,19 @@ export const useTagStore = defineStore('tags', () => {
     tags.value = data
   }
 
+  // 添加新标签
+  const addParticipant = (participant: RuntimeParticipant) => {
+    participants.value.push(participant)
+  }
+
+  const addLocation = (location: RuntimeLocation) => {
+    locations.value.push(location)
+  }
+
+  const addTag = (tag: RuntimeTag) => {
+    tags.value.push(tag)
+  }
+
   // 根据ID查找
   const findParticipantById = (id: string) => {
     return participants.value.find((p) => p.id === id)
@@ -70,6 +83,9 @@ export const useTagStore = defineStore('tags', () => {
     setParticipants,
     setLocations,
     setTags,
+    addParticipant,
+    addLocation,
+    addTag,
     findParticipantById,
     findLocationById,
     findTagById,

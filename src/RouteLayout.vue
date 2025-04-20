@@ -236,6 +236,9 @@ body {
   right: 0;
   bottom: 0;
   z-index: 1000;
+  width: calc(100% - 32px); /* 确保不会超出屏幕 */
+  max-width: 100%;
+  overflow: hidden;
 }
 
 .panel-content {

@@ -1,16 +1,26 @@
 <template>
   <div class="tag-panel">
     <div class="search-container">
-      <n-input
-        v-model:value="searchText"
-        :placeholder="t('tag.search_placeholder')"
-        clearable
-        class="search-input"
-      >
-        <template #prefix>
-          <n-icon :component="Search20Regular" />
-        </template>
-      </n-input>
+      <div class="search-wrapper">
+        <n-input
+          v-model:value="searchText"
+          :placeholder="t('tag.search_placeholder')"
+          clearable
+          class="search-input"
+        >
+          <template #prefix>
+            <n-icon :component="Search20Regular" />
+          </template>
+        </n-input>
+
+        <n-button circle class="add-tag-btn" @click="openAddTagModal">
+          <template #icon>
+            <n-icon>
+              <BookmarkAdd20Regular />
+            </n-icon>
+          </template>
+        </n-button>
+      </div>
     </div>
     <div class="content-container">
       <n-scrollbar class="tag-scrollbar">
@@ -77,26 +87,300 @@
         </div>
       </div>
     </div>
+
+    <!-- 添加标签模态框 -->
+    <n-modal v-model:show="showAddTagModal" :mask-closable="false">
+      <n-card
+        style="width: 400px"
+        :title="t('tag.add_new_tag')"
+        :bordered="false"
+        size="huge"
+        role="dialog"
+        aria-modal="true"
+      >
+        <n-form
+          ref="formRef"
+          :model="formModel"
+          :rules="rules"
+          label-placement="top"
+          label-width="auto"
+          require-mark-placement="right-hanging"
+        >
+          <!-- 类型和颜色选择（同一行） -->
+          <n-space :size="12" item-style="flex: 1">
+            <n-form-item :label="t('tag.type')" path="type">
+              <n-select v-model:value="formModel.type" :options="tagTypeOptions" />
+            </n-form-item>
+
+            <n-form-item :label="t('tag.color')" path="color">
+              <n-color-picker v-model:value="formModel.color" :swatches="presetColors" />
+            </n-form-item>
+          </n-space>
+
+          <!-- 语言选择（无标签） -->
+          <div class="language-selector">
+            <n-checkbox-group v-model:value="selectedLanguages">
+              <n-space>
+                <n-checkbox value="zh" :label="t('tag.chinese')" />
+                <n-checkbox value="en" :label="t('tag.english')" />
+              </n-space>
+            </n-checkbox-group>
+          </div>
+
+          <!-- 中文部分 -->
+          <div v-if="selectedLanguages.includes('zh')" class="form-section">
+            <div class="lang-header">
+              <n-text strong>{{ t('tag.chinese') }}</n-text>
+            </div>
+
+            <n-form-item :label="t('tag.name')" path="nameZh">
+              <n-input v-model:value="formModel.nameZh" :placeholder="t('tag.name_placeholder')" />
+            </n-form-item>
+
+            <n-form-item :label="t('tag.description')" path="descriptionZh">
+              <n-input
+                v-model:value="formModel.descriptionZh"
+                type="textarea"
+                :placeholder="t('tag.description_placeholder')"
+                :autosize="{
+                  minRows: 2,
+                  maxRows: 3,
+                }"
+              />
+            </n-form-item>
+          </div>
+
+          <!-- 英文部分 -->
+          <div v-if="selectedLanguages.includes('en')" class="form-section">
+            <div class="lang-header">
+              <n-text strong>{{ t('tag.english') }}</n-text>
+            </div>
+
+            <n-form-item :label="t('tag.name')" path="nameEn">
+              <n-input v-model:value="formModel.nameEn" :placeholder="t('tag.name_placeholder')" />
+            </n-form-item>
+
+            <n-form-item :label="t('tag.description')" path="descriptionEn">
+              <n-input
+                v-model:value="formModel.descriptionEn"
+                type="textarea"
+                :placeholder="t('tag.description_placeholder')"
+                :autosize="{
+                  minRows: 2,
+                  maxRows: 3,
+                }"
+              />
+            </n-form-item>
+          </div>
+        </n-form>
+
+        <template #footer>
+          <div style="display: flex; justify-content: flex-end; gap: 12px">
+            <n-button @click="showAddTagModal = false">{{ t('common.cancel') }}</n-button>
+            <n-button type="primary" :disabled="!isFormValid" @click="handleAddTag">
+              {{ t('common.confirm') }}
+            </n-button>
+          </div>
+        </template>
+      </n-card>
+    </n-modal>
   </div>
 </template>
 
 <script setup lang="ts">
-import { ref, computed } from 'vue'
+import { ref, computed, reactive, watch } from 'vue'
 import { useTagStore, type TagType } from '@/stores/tagStore'
 import { useEventStore } from '@/stores/eventStore'
 import { getLocalizedText } from '@/utils/localization'
 import { generateTagColorObject, getOptimalTextColor } from '@/utils/color'
-import { NTag, NEmpty, NScrollbar, NInput, NIcon, NH5 } from 'naive-ui'
-import { Person20Regular, Location20Regular, Tag20Regular, Search20Regular } from '@vicons/fluent'
+import { currentLanguage } from '@/i18n'
+import {
+  NTag,
+  NEmpty,
+  NScrollbar,
+  NInput,
+  NIcon,
+  NH5,
+  NButton,
+  NModal,
+  NCard,
+  NForm,
+  NFormItem,
+  NSelect,
+  NColorPicker,
+  NText,
+  NCheckboxGroup,
+  NCheckbox,
+  NSpace,
+} from 'naive-ui'
+import {
+  Person20Regular,
+  Location20Regular,
+  Tag20Regular,
+  Search20Regular,
+  BookmarkAdd20Regular,
+} from '@vicons/fluent'
 import { useI18n } from 'vue-i18n'
 import type { Tag } from '@/types/core'
+import { v4 as uuidv4 } from 'uuid'
+import type { FormInst, FormRules, SelectOption } from 'naive-ui'
 
 const tagStore = useTagStore()
 const eventStore = useEventStore()
 const { t } = useI18n()
 
+// 根据当前语言设置默认选择的语言
+const getDefaultLanguages = () => {
+  // 如果当前是中文，则默认选中中文，并将英文作为可选
+  // 如果当前是英文，则默认选中英文，并将中文作为可选
+  return currentLanguage.value === 'zhCN' ? ['zh'] : ['en']
+}
+
 // 选中的标签
 const selectedTag = ref<Tag | null>(null)
+
+// 标签模态框
+const showAddTagModal = ref(false)
+const formRef = ref<FormInst | null>(null)
+
+// 语言选择，根据当前系统语言默认选择相应语言
+const selectedLanguages = ref<string[]>(getDefaultLanguages())
+
+// 表单模型
+const formModel = reactive({
+  type: 'tag' as TagType,
+  nameZh: '',
+  nameEn: '',
+  color: '#2080f0',
+  descriptionZh: '',
+  descriptionEn: '',
+})
+
+// 打开模态框时重置语言选择
+const openAddTagModal = () => {
+  showAddTagModal.value = true
+  selectedLanguages.value = getDefaultLanguages()
+}
+
+// 表单验证规则
+const rules: FormRules = {
+  type: {
+    required: true,
+    message: t('tag.type_required'),
+  },
+  nameZh: [
+    {
+      required: true,
+      validator: (rule, value) => {
+        if (!selectedLanguages.value.includes('zh')) return true
+        return value.trim() !== '' || new Error(t('tag.name_required'))
+      },
+      trigger: ['input', 'blur'],
+    },
+  ],
+  nameEn: [
+    {
+      required: true,
+      validator: (rule, value) => {
+        if (!selectedLanguages.value.includes('en')) return true
+        return value.trim() !== '' || new Error(t('tag.name_required'))
+      },
+      trigger: ['input', 'blur'],
+    },
+  ],
+  color: {
+    required: true,
+    message: t('tag.color_required'),
+  },
+}
+
+// 监听语言选择变化
+watch(selectedLanguages, () => {
+  formRef.value?.validate()
+})
+
+// 预设颜色 - 减少到7个典型颜色
+const presetColors = [
+  '#FF0000', // 红色
+  '#FF8C00', // 橙色
+  '#FFD700', // 金色
+  '#008000', // 绿色
+  '#0000FF', // 蓝色
+  '#800080', // 紫色
+  '#000000', // 黑色
+]
+
+// 标签类型选项
+const tagTypeOptions = computed<SelectOption[]>(() => [
+  { label: t('tag.participant'), value: 'participant' },
+  { label: t('tag.location'), value: 'location' },
+  { label: t('tag.tag'), value: 'tag' },
+])
+
+// 判断表单是否有效
+const isFormValid = computed(() => {
+  // 至少选择一种语言
+  if (selectedLanguages.value.length === 0) return false
+
+  // 根据选择的语言验证名称
+  if (selectedLanguages.value.includes('zh') && formModel.nameZh.trim() === '') return false
+  if (selectedLanguages.value.includes('en') && formModel.nameEn.trim() === '') return false
+
+  // 颜色必填
+  return formModel.color !== ''
+})
+
+// 添加标签
+const handleAddTag = () => {
+  formRef.value?.validate((errors) => {
+    if (!errors) {
+      // 创建新标签对象
+      const newTag = {
+        id: `${formModel.type}-${uuidv4().substring(0, 8)}`,
+        name: {
+          zhCN: selectedLanguages.value.includes('zh') ? formModel.nameZh : undefined,
+          enUS: selectedLanguages.value.includes('en') ? formModel.nameEn : undefined,
+        },
+        color: formModel.color,
+        description: {
+          zhCN:
+            selectedLanguages.value.includes('zh') && formModel.descriptionZh
+              ? formModel.descriptionZh
+              : undefined,
+          enUS:
+            selectedLanguages.value.includes('en') && formModel.descriptionEn
+              ? formModel.descriptionEn
+              : undefined,
+        },
+      }
+
+      // 根据类型保存到不同的数组
+      if (formModel.type === 'participant') {
+        tagStore.addParticipant(newTag)
+      } else if (formModel.type === 'location') {
+        tagStore.addLocation(newTag)
+      } else {
+        tagStore.addTag(newTag)
+      }
+
+      // 重置表单并关闭模态框
+      resetForm()
+      showAddTagModal.value = false
+    }
+  })
+}
+
+// 重置表单
+const resetForm = () => {
+  formModel.type = 'tag'
+  formModel.nameZh = ''
+  formModel.nameEn = ''
+  formModel.color = '#2080f0'
+  formModel.descriptionZh = ''
+  formModel.descriptionEn = ''
+  selectedLanguages.value = getDefaultLanguages()
+  formRef.value?.restoreValidation()
+}
 
 // 选择标签
 const selectTag = (tag: Tag) => {
@@ -167,6 +451,20 @@ const hasAnyTags = computed(() => {
   flex-shrink: 0;
 }
 
+.search-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.search-input {
+  flex: 1;
+}
+
+.add-tag-btn {
+  flex-shrink: 0;
+}
+
 .content-container {
   flex: 1;
   display: flex;
@@ -199,10 +497,6 @@ const hasAnyTags = computed(() => {
 .tag-item:hover {
   transform: translateY(-2px);
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-}
-
-.search-input {
-  width: 100%;
 }
 
 /* 标签详细信息样式 */
@@ -242,5 +536,28 @@ const hasAnyTags = computed(() => {
 
 .no-description {
   font-style: italic;
+}
+
+/* 表单样式 */
+.form-section {
+  border: 1px solid var(--n-border-color);
+  border-radius: 4px;
+  padding: 12px;
+  margin-bottom: 16px;
+}
+
+.lang-header {
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px dashed var(--n-border-color);
+  text-align: center;
+}
+
+.language-selector {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 16px;
+  padding: 4px 0;
+  border-bottom: 1px solid var(--n-border-color);
 }
 </style>
