@@ -44,53 +44,52 @@
 
       <!-- 主要内容区 -->
       <div class="content-wrapper">
-        <!-- 面板模式 -->
-        <n-split
-          v-if="isPanelMode && !isNarrowScreen"
-          direction="horizontal"
-          :max="`300px`"
-          :min="`200px`"
-          :default-size="`250px`"
-          :on-update-size="handleResize"
-        >
-          <template #1>
-            <div
-              class="panel"
-              :style="{
-                borderColor: themeVars.borderColor,
-                backgroundColor: themeVars.cardColor,
-              }"
-            >
-              <div class="panel-content">
-                <slot name="panel-content"></slot>
-              </div>
+        <template v-if="isNarrowScreen && isPanelMode">
+          <!-- 移动设备全屏面板 -->
+          <div
+            class="panel fullscreen"
+            :style="{
+              borderColor: themeVars.borderColor,
+              backgroundColor: themeVars.cardColor,
+            }"
+          >
+            <div class="panel-content">
+              <slot name="panel-content"></slot>
             </div>
-          </template>
-          <template #2>
-            <div class="main-content">
-              <RouterView />
-            </div>
-          </template>
-        </n-split>
-
-        <!-- 移动设备全屏面板 -->
-        <div
-          v-else-if="isPanelMode && isNarrowScreen"
-          class="panel fullscreen"
-          :style="{
-            borderColor: themeVars.borderColor,
-            backgroundColor: themeVars.cardColor,
-          }"
-        >
-          <div class="panel-content">
-            <slot name="panel-content"></slot>
           </div>
-        </div>
-
-        <!-- 默认视图 -->
-        <div v-else class="main-content">
-          <RouterView />
-        </div>
+        </template>
+        <template v-else>
+          <!-- 使用NSplit控制宽度，避免RouterView重新渲染 -->
+          <n-split
+            v-model:size="panelSize"
+            direction="horizontal"
+            :max="0.4"
+            :min="0"
+            :disabled="!isPanelMode"
+            :on-update-size="handleResize"
+          >
+            <template #1>
+              <div
+                v-show="isPanelMode"
+                class="panel"
+                :style="{
+                  borderColor: themeVars.borderColor,
+                  backgroundColor: themeVars.cardColor,
+                  display: isPanelMode ? 'flex' : 'none',
+                }"
+              >
+                <div class="panel-content">
+                  <slot name="panel-content"></slot>
+                </div>
+              </div>
+            </template>
+            <template #2>
+              <div class="main-content">
+                <RouterView />
+              </div>
+            </template>
+          </n-split>
+        </template>
       </div>
     </div>
   </div>
@@ -107,7 +106,7 @@ import {
   WeatherSunny16Regular,
   TextGrammarWand16Regular,
 } from '@vicons/fluent'
-import { ref, onMounted, onUnmounted } from 'vue'
+import { ref, watch, onMounted, onUnmounted } from 'vue'
 import { toggleLanguage as toggleI18nLanguage } from '@/i18n'
 
 const props = defineProps<{
@@ -121,9 +120,22 @@ const emit = defineEmits<{
 const themeVars = useThemeVars()
 const isPanelMode = ref(false)
 const isNarrowScreen = ref(false)
+// 面板尺寸比例，当面板关闭时为0，打开时为0.3（约对应250px/屏幕宽度）
+const panelSize = ref<number>(0)
+
+// 监听面板模式变化，更新面板尺寸
+watch(isPanelMode, (newValue) => {
+  panelSize.value = newValue ? 0.3 : 0
+})
 
 const handleResize = (size: number) => {
   console.log('Panel width:', size)
+  // 如果用户手动拖动调整了面板大小，更新panelSize
+  if (size > 0 && !isPanelMode.value) {
+    isPanelMode.value = true
+  } else if (size === 0 && isPanelMode.value) {
+    isPanelMode.value = false
+  }
 }
 
 const togglePanelMode = () => {
@@ -214,6 +226,7 @@ body {
   border-right: 1px solid;
   display: flex;
   flex-direction: column;
+  width: 100%;
 }
 
 .panel.fullscreen {
