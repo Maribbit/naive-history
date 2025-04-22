@@ -38,6 +38,7 @@ export default {
     chinese: 'Chinese',
     english: 'English',
     language_selection: 'Select Languages',
+    language_required: 'Please select at least one language',
   },
   event: {
     date: 'Date',

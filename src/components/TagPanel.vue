@@ -117,61 +117,76 @@
             </n-form-item>
           </n-space>
 
-          <!-- 语言选择（无标签） -->
-          <div class="language-selector">
-            <n-checkbox-group v-model:value="selectedLanguages">
-              <n-space>
-                <n-checkbox value="zh" :label="t('tag.chinese')" />
-                <n-checkbox value="en" :label="t('tag.english')" />
-              </n-space>
-            </n-checkbox-group>
-          </div>
-
           <!-- 中文部分 -->
-          <div v-if="selectedLanguages.includes('zh')" class="form-section">
-            <div class="lang-header">
+          <div class="form-section">
+            <div
+              class="lang-header"
+              :class="{ 'lang-header-selected': selectedLanguages.includes('zh') }"
+              @click="toggleLanguage('zh')"
+            >
+              <n-checkbox :checked="selectedLanguages.includes('zh')" />
               <n-text strong>{{ t('tag.chinese') }}</n-text>
             </div>
 
-            <n-form-item :label="t('tag.name')" path="nameZh">
-              <n-input v-model:value="formModel.nameZh" :placeholder="t('tag.name_placeholder')" />
-            </n-form-item>
+            <div v-if="selectedLanguages.includes('zh')" class="form-content">
+              <n-form-item :label="t('tag.name')" path="nameZh">
+                <n-input
+                  v-model:value="formModel.nameZh"
+                  :placeholder="t('tag.name_placeholder')"
+                />
+              </n-form-item>
 
-            <n-form-item :label="t('tag.description')" path="descriptionZh">
-              <n-input
-                v-model:value="formModel.descriptionZh"
-                type="textarea"
-                :placeholder="t('tag.description_placeholder')"
-                :autosize="{
-                  minRows: 2,
-                  maxRows: 3,
-                }"
-              />
-            </n-form-item>
+              <n-form-item :label="t('tag.description')" path="descriptionZh">
+                <n-input
+                  v-model:value="formModel.descriptionZh"
+                  type="textarea"
+                  :placeholder="t('tag.description_placeholder')"
+                  :autosize="{
+                    minRows: 2,
+                    maxRows: 3,
+                  }"
+                />
+              </n-form-item>
+            </div>
           </div>
 
           <!-- 英文部分 -->
-          <div v-if="selectedLanguages.includes('en')" class="form-section">
-            <div class="lang-header">
+          <div class="form-section">
+            <div
+              class="lang-header"
+              :class="{ 'lang-header-selected': selectedLanguages.includes('en') }"
+              @click="toggleLanguage('en')"
+            >
+              <n-checkbox :checked="selectedLanguages.includes('en')" />
               <n-text strong>{{ t('tag.english') }}</n-text>
             </div>
 
-            <n-form-item :label="t('tag.name')" path="nameEn">
-              <n-input v-model:value="formModel.nameEn" :placeholder="t('tag.name_placeholder')" />
-            </n-form-item>
+            <div v-if="selectedLanguages.includes('en')" class="form-content">
+              <n-form-item :label="t('tag.name')" path="nameEn">
+                <n-input
+                  v-model:value="formModel.nameEn"
+                  :placeholder="t('tag.name_placeholder')"
+                />
+              </n-form-item>
 
-            <n-form-item :label="t('tag.description')" path="descriptionEn">
-              <n-input
-                v-model:value="formModel.descriptionEn"
-                type="textarea"
-                :placeholder="t('tag.description_placeholder')"
-                :autosize="{
-                  minRows: 2,
-                  maxRows: 3,
-                }"
-              />
-            </n-form-item>
+              <n-form-item :label="t('tag.description')" path="descriptionEn">
+                <n-input
+                  v-model:value="formModel.descriptionEn"
+                  type="textarea"
+                  :placeholder="t('tag.description_placeholder')"
+                  :autosize="{
+                    minRows: 2,
+                    maxRows: 3,
+                  }"
+                />
+              </n-form-item>
+            </div>
           </div>
+
+          <!-- 语言选择提示 -->
+          <n-alert v-if="selectedLanguages.length === 0" type="warning" class="language-alert">
+            {{ t('tag.language_required') }}
+          </n-alert>
         </n-form>
 
         <template #footer>
@@ -209,9 +224,9 @@ import {
   NSelect,
   NColorPicker,
   NText,
-  NCheckboxGroup,
   NCheckbox,
   NSpace,
+  NAlert,
 } from 'naive-ui'
 import {
   Person20Regular,
@@ -245,6 +260,17 @@ const formRef = ref<FormInst | null>(null)
 
 // 语言选择，根据当前系统语言默认选择相应语言
 const selectedLanguages = ref<string[]>(getDefaultLanguages())
+
+// 切换语言选择
+const toggleLanguage = (lang: string) => {
+  if (selectedLanguages.value.includes(lang)) {
+    // 允许取消选择任何语言，不再有限制
+    selectedLanguages.value = selectedLanguages.value.filter((l) => l !== lang)
+  } else {
+    // 如果未选中，则添加
+    selectedLanguages.value.push(lang)
+  }
+}
 
 // 表单模型
 const formModel = reactive({
@@ -542,15 +568,29 @@ const hasAnyTags = computed(() => {
 .form-section {
   border: 1px solid var(--n-border-color);
   border-radius: 4px;
-  padding: 12px;
   margin-bottom: 16px;
 }
 
 .lang-header {
-  margin-bottom: 12px;
-  padding-bottom: 8px;
+  padding: 10px 12px;
   border-bottom: 1px dashed var(--n-border-color);
-  text-align: center;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.lang-header:hover {
+  background-color: var(--n-hover-color);
+}
+
+.lang-header-selected {
+  background-color: var(--n-item-color-active);
+}
+
+.form-content {
+  padding: 12px;
 }
 
 .language-selector {
@@ -559,5 +599,10 @@ const hasAnyTags = computed(() => {
   margin-bottom: 16px;
   padding: 4px 0;
   border-bottom: 1px solid var(--n-border-color);
+}
+
+.language-alert {
+  margin-top: 16px;
+  margin-bottom: 16px;
 }
 </style>
