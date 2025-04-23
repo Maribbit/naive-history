@@ -12,14 +12,6 @@
             <n-icon :component="Search20Regular" />
           </template>
         </n-input>
-
-        <n-button circle class="add-tag-btn" @click="openAddTagModal">
-          <template #icon>
-            <n-icon>
-              <BookmarkAdd20Regular />
-            </n-icon>
-          </template>
-        </n-button>
       </div>
     </div>
     <div class="content-container">
@@ -85,6 +77,29 @@
             >{{ getLocalizedText(selectedTag.name) }}</n-h5
           >
         </div>
+      </div>
+    </div>
+
+    <!-- 底部栏，包含收起按钮和添加标签按钮 -->
+    <div class="panel-footer" :style="{ borderColor: themeVars.borderColor }">
+      <div class="panel-footer-content">
+        <!-- 收起面板按钮 -->
+        <n-button circle size="small" @click="closePanel" class="panel-control-btn">
+          <template #icon>
+            <n-icon size="16">
+              <PanelLeftContract20Filled />
+            </n-icon>
+          </template>
+        </n-button>
+
+        <!-- 添加标签按钮 -->
+        <n-button circle size="small" @click="openAddTagModal" class="panel-control-btn">
+          <template #icon>
+            <n-icon size="16">
+              <BookmarkAdd20Regular />
+            </n-icon>
+          </template>
+        </n-button>
       </div>
     </div>
 
@@ -203,7 +218,7 @@
 </template>
 
 <script setup lang="ts">
-import { ref, computed, reactive, watch } from 'vue'
+import { ref, computed, reactive, watch, inject } from 'vue'
 import { useTagStore, type TagType } from '@/stores/tagStore'
 import { useEventStore } from '@/stores/eventStore'
 import { getLocalizedText } from '@/utils/localization'
@@ -234,15 +249,41 @@ import {
   Tag20Regular,
   Search20Regular,
   BookmarkAdd20Regular,
+  PanelLeftContract20Filled,
 } from '@vicons/fluent'
 import { useI18n } from 'vue-i18n'
 import type { Tag } from '@/types/core'
 import { v4 as uuidv4 } from 'uuid'
 import type { FormInst, FormRules, SelectOption } from 'naive-ui'
+import { useThemeVars } from 'naive-ui'
 
+const themeVars = useThemeVars()
 const tagStore = useTagStore()
 const eventStore = useEventStore()
 const { t } = useI18n()
+
+// 注入面板控制函数
+const panelControls = inject('panelControls') as
+  | {
+      closePanel: () => void
+      isPanelMode: { value: boolean }
+    }
+  | undefined
+
+// 关闭面板的方法
+const closePanel = () => {
+  if (panelControls) {
+    panelControls.closePanel()
+  } else {
+    // 如果未注入面板控制，则通过事件通知父组件
+    emit('close-panel')
+  }
+}
+
+// 定义事件
+const emit = defineEmits<{
+  'close-panel': []
+}>()
 
 // 根据当前语言设置默认选择的语言
 const getDefaultLanguages = () => {
@@ -470,6 +511,7 @@ const hasAnyTags = computed(() => {
   display: flex;
   flex-direction: column;
   overflow: hidden;
+  position: relative;
 }
 
 .search-container {
@@ -487,15 +529,12 @@ const hasAnyTags = computed(() => {
   flex: 1;
 }
 
-.add-tag-btn {
-  flex-shrink: 0;
-}
-
 .content-container {
   flex: 1;
   display: flex;
   flex-direction: column;
   overflow: hidden;
+  padding-bottom: 32px; /* 与底部栏高度一致 */
 }
 
 .tag-scrollbar {
@@ -604,5 +643,33 @@ const hasAnyTags = computed(() => {
 .language-alert {
   margin-top: 16px;
   margin-bottom: 16px;
+}
+
+/* 底部栏样式 */
+.panel-footer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 32px;
+  background-color: var(--n-color);
+  border-top: 1px solid;
+  z-index: 10;
+}
+
+.panel-footer-content {
+  height: 100%;
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 0 8px;
+  align-items: center;
+}
+
+.panel-control-btn {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 </style>

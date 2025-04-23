@@ -9,10 +9,30 @@
           backgroundColor: themeVars.cardColor,
         }"
       >
-        <!-- 顶部导航区域 -->
+        <!-- 底部工具区域移到顶部 -->
+        <div class="sidebar-utils">
+          <!-- 语言切换按钮 -->
+          <n-button circle size="small" @click="toggleLanguage" class="sidebar-btn">
+            <template #icon>
+              <n-icon size="16">
+                <component :is="LanguageOutline" />
+              </n-icon>
+            </template>
+          </n-button>
+          <!-- 主题切换按钮 -->
+          <n-button circle size="small" @click="toggleTheme" class="sidebar-btn">
+            <template #icon>
+              <n-icon size="16">
+                <component :is="isDark ? WeatherSunny16Regular : WeatherMoon16Regular" />
+              </n-icon>
+            </template>
+          </n-button>
+        </div>
+
+        <!-- 顶部导航区域移到底部 -->
         <div class="sidebar-nav">
           <!-- 标签查询按钮 -->
-          <n-button circle size="tiny" @click="openTagPanel" class="sidebar-btn">
+          <n-button circle size="small" @click="openTagPanel" class="sidebar-btn">
             <template #icon>
               <n-icon size="16">
                 <BookmarkSearch20Regular />
@@ -22,87 +42,41 @@
 
           <!-- 这里可以扩展更多的导航按钮 -->
         </div>
-
-        <!-- 面板收起按钮区域（仅在面板打开时显示） -->
-        <div v-if="isPanelMode && activePanelType" class="sidebar-panel-controls">
-          <n-button circle size="tiny" @click="closePanel" class="sidebar-btn">
-            <template #icon>
-              <n-icon size="16">
-                <PanelLeftContract20Filled />
-              </n-icon>
-            </template>
-          </n-button>
-        </div>
-
-        <!-- 底部工具区域 -->
-        <div class="sidebar-footer">
-          <!-- 语言切换按钮 -->
-          <n-button circle size="tiny" @click="toggleLanguage" class="sidebar-btn">
-            <template #icon>
-              <n-icon size="16">
-                <component :is="LanguageOutline" />
-              </n-icon>
-            </template>
-          </n-button>
-          <!-- 主题切换按钮 -->
-          <n-button circle size="tiny" @click="toggleTheme" class="sidebar-btn">
-            <template #icon>
-              <n-icon size="16">
-                <component :is="isDark ? WeatherSunny16Regular : WeatherMoon16Regular" />
-              </n-icon>
-            </template>
-          </n-button>
-        </div>
       </div>
 
       <!-- 主要内容区 -->
       <div class="content-wrapper">
-        <template v-if="isNarrowScreen && isPanelMode">
-          <!-- 移动设备全屏面板 -->
-          <div
-            class="panel fullscreen"
-            :style="{
-              borderColor: themeVars.borderColor,
-              backgroundColor: themeVars.cardColor,
-            }"
-          >
-            <div class="panel-content">
-              <component :is="currentPanelComponent" />
+        <!-- 使用NSplit控制宽度，避免RouterView重新渲染 -->
+        <n-split
+          v-model:size="panelSize"
+          direction="horizontal"
+          :max="isNarrowScreen ? 1 : 0.4"
+          :min="0"
+          :disabled="!isPanelMode"
+          :on-update-size="handleResize"
+        >
+          <template #1>
+            <div
+              v-show="isPanelMode"
+              class="panel"
+              :class="{ fullscreen: isNarrowScreen && isPanelMode }"
+              :style="{
+                borderColor: themeVars.borderColor,
+                backgroundColor: themeVars.cardColor,
+                display: isPanelMode ? 'flex' : 'none',
+              }"
+            >
+              <div class="panel-content">
+                <component :is="currentPanelComponent" @close-panel="closePanel" />
+              </div>
             </div>
-          </div>
-        </template>
-        <template v-else>
-          <!-- 使用NSplit控制宽度，避免RouterView重新渲染 -->
-          <n-split
-            v-model:size="panelSize"
-            direction="horizontal"
-            :max="0.4"
-            :min="0"
-            :disabled="!isPanelMode"
-            :on-update-size="handleResize"
-          >
-            <template #1>
-              <div
-                v-show="isPanelMode"
-                class="panel"
-                :style="{
-                  borderColor: themeVars.borderColor,
-                  backgroundColor: themeVars.cardColor,
-                  display: isPanelMode ? 'flex' : 'none',
-                }"
-              >
-                <div class="panel-content">
-                  <component :is="currentPanelComponent" />
-                </div>
-              </div>
-            </template>
-            <template #2>
-              <div class="main-content">
-                <RouterView />
-              </div>
-            </template>
-          </n-split>
-        </template>
+          </template>
+          <template #2>
+            <div class="main-content">
+              <RouterView />
+            </div>
+          </template>
+        </n-split>
       </div>
     </div>
   </div>
@@ -113,13 +87,12 @@ import { RouterView } from 'vue-router'
 import { useThemeVars } from 'naive-ui'
 import { NSplit, NButton, NIcon } from 'naive-ui'
 import {
-  PanelLeftContract20Filled,
   WeatherMoon16Regular,
   WeatherSunny16Regular,
   BookmarkSearch20Regular,
 } from '@vicons/fluent'
 import { LanguageOutline } from '@vicons/ionicons5'
-import { ref, watch, onMounted, onUnmounted, computed } from 'vue'
+import { ref, watch, onMounted, onUnmounted, computed, provide } from 'vue'
 import { toggleLanguage as toggleI18nLanguage } from '@/i18n'
 
 // 注册所有可能的面板组件
@@ -136,7 +109,7 @@ const emit = defineEmits<{
 const themeVars = useThemeVars()
 const isPanelMode = ref(false)
 const isNarrowScreen = ref(false)
-// 面板尺寸比例，当面板关闭时为0，打开时为0.3（约对应250px/屏幕宽度）
+// 面板尺寸比例，当面板关闭时为0，打开时根据屏幕宽度设置
 const panelSize = ref<number>(0)
 // 当前激活的面板类型
 const activePanelType = ref<string | null>(null)
@@ -154,10 +127,21 @@ const currentPanelComponent = computed(() => {
 
 // 监听面板模式变化，更新面板尺寸
 watch(isPanelMode, (newValue) => {
-  panelSize.value = newValue ? 0.3 : 0
-  // 如果关闭面板，清除当前激活的面板类型
-  if (!newValue) {
+  if (newValue) {
+    // 在窄屏模式下，面板占据全屏
+    panelSize.value = isNarrowScreen.value ? 1 : 0.3
+  } else {
+    panelSize.value = 0
+    // 如果关闭面板，清除当前激活的面板类型
     activePanelType.value = null
+  }
+})
+
+// 监听屏幕宽度变化，更新panelSize
+watch(isNarrowScreen, (newValue) => {
+  if (isPanelMode.value) {
+    // 如果面板已打开，则根据屏幕宽度调整面板大小
+    panelSize.value = newValue ? 1 : 0.3
   }
 })
 
@@ -190,8 +174,14 @@ const toggleLanguage = () => {
 }
 
 const checkScreenWidth = () => {
-  isNarrowScreen.value = window.innerWidth < 768
+  isNarrowScreen.value = window.innerHeight / window.innerWidth > 1.5
 }
+
+// 提供面板控制函数给子组件使用
+provide('panelControls', {
+  closePanel,
+  isPanelMode,
+})
 
 onMounted(() => {
   checkScreenWidth()
@@ -230,7 +220,7 @@ body {
   z-index: 10;
 }
 
-.sidebar-nav {
+.sidebar-utils {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -239,19 +229,15 @@ body {
 }
 
 .sidebar-panel-controls {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 4px 0;
-  gap: 8px;
+  display: none; /* 隐藏原有的面板控制区域 */
 }
 
-.sidebar-footer {
+.sidebar-nav {
   margin-top: auto;
-  padding: 8px 0;
   display: flex;
   flex-direction: column;
   align-items: center;
+  padding: 8px 0;
   gap: 8px;
 }
 
@@ -278,15 +264,7 @@ body {
 }
 
 .panel.fullscreen {
-  position: fixed;
-  top: 0;
-  left: 32px; /* 侧边栏宽度 */
-  right: 0;
-  bottom: 0;
-  z-index: 1000;
-  width: calc(100% - 32px); /* 确保不会超出屏幕 */
-  max-width: 100%;
-  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 }
 
 .panel-content {
@@ -311,5 +289,12 @@ body {
 :deep(.n-split-trigger) {
   background-color: var(--n-color);
   border-color: var(--n-border-color);
+}
+
+/* 在窄屏模式下隐藏分割线 */
+@media (max-width: 768px) {
+  :deep(.n-split-trigger) {
+    display: none;
+  }
 }
 </style>
