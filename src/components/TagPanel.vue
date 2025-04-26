@@ -1,6 +1,6 @@
 <template>
   <div class="tag-panel">
-    <div class="search-container">
+    <div class="search-container" :style="{ borderColor: themeVars.borderColor }">
       <div class="search-wrapper">
         <n-input
           v-model:value="searchText"
@@ -12,6 +12,60 @@
             <n-icon :component="Search20Regular" />
           </template>
         </n-input>
+
+        <!-- 过滤按钮组 -->
+        <div class="filter-buttons-container">
+          <n-tooltip placement="bottom" trigger="hover">
+            <template #trigger>
+              <n-button
+                circle
+                size="small"
+                :type="tagTypeFilters.includes('participant') ? 'primary' : 'default'"
+                @click="toggleTagTypeFilter('participant')"
+                class="filter-button"
+              >
+                <template #icon>
+                  <n-icon :component="Person20Regular" />
+                </template>
+              </n-button>
+            </template>
+            {{ t('tag.participant') }}
+          </n-tooltip>
+
+          <n-tooltip placement="bottom" trigger="hover">
+            <template #trigger>
+              <n-button
+                circle
+                size="small"
+                :type="tagTypeFilters.includes('location') ? 'primary' : 'default'"
+                @click="toggleTagTypeFilter('location')"
+                class="filter-button"
+              >
+                <template #icon>
+                  <n-icon :component="Location20Regular" />
+                </template>
+              </n-button>
+            </template>
+            {{ t('tag.location') }}
+          </n-tooltip>
+
+          <n-tooltip placement="bottom" trigger="hover">
+            <template #trigger>
+              <n-button
+                circle
+                size="small"
+                :type="tagTypeFilters.includes('tag') ? 'primary' : 'default'"
+                @click="toggleTagTypeFilter('tag')"
+                class="filter-button"
+              >
+                <template #icon>
+                  <n-icon :component="Tag20Regular" />
+                </template>
+              </n-button>
+            </template>
+            {{ t('tag.tag') }}
+          </n-tooltip>
+        </div>
       </div>
     </div>
     <div class="content-container">
@@ -242,6 +296,7 @@ import {
   NCheckbox,
   NSpace,
   NAlert,
+  NTooltip,
 } from 'naive-ui'
 import {
   Person20Regular,
@@ -463,16 +518,41 @@ const selectTag = (tag: Tag) => {
 // 加载所有数据
 eventStore.loadEvents()
 
+// 标签类型过滤器(多选)
+const tagTypeFilters = ref<TagType[]>([])
+
+// 切换标签类型过滤
+const toggleTagTypeFilter = (type: TagType) => {
+  if (tagTypeFilters.value.includes(type)) {
+    // 如果已选中，则移除
+    tagTypeFilters.value = tagTypeFilters.value.filter((t) => t !== type)
+  } else {
+    // 否则，添加到选中列表
+    tagTypeFilters.value.push(type)
+  }
+}
+
 // 标签搜索
 const searchText = ref('')
 const filteredTags = computed(() => {
-  if (!searchText.value) return tagStore.getAllTags()
+  // 先获取所有带类型的标签
+  let tags = tagStore.getAllTags()
 
-  const search = searchText.value.toLowerCase()
-  return tagStore.getAllTags().filter((tag) => {
-    const name = getLocalizedText(tag.name)?.toLowerCase() || ''
-    return name.includes(search)
-  })
+  // 按类型过滤(支持多选)
+  if (tagTypeFilters.value.length > 0) {
+    tags = tags.filter((tag) => tagTypeFilters.value.includes(tag.type))
+  }
+
+  // 然后按搜索文本过滤
+  if (searchText.value) {
+    const search = searchText.value.toLowerCase()
+    return tags.filter((tag) => {
+      const name = getLocalizedText(tag.name)?.toLowerCase() || ''
+      return name.includes(search)
+    })
+  }
+
+  return tags
 })
 
 // 按颜色排序标签
@@ -515,18 +595,36 @@ const hasAnyTags = computed(() => {
 }
 
 .search-container {
-  padding: 12px 12px 8px 12px;
+  padding: 0;
   flex-shrink: 0;
+  border-bottom: 1px solid;
+  height: 34px;
+  display: flex;
+  align-items: center;
 }
 
 .search-wrapper {
   display: flex;
   align-items: center;
+  width: 100%;
+  padding: 0;
   gap: 8px;
 }
 
 .search-input {
   flex: 1;
+}
+
+.filter-buttons-container {
+  display: flex;
+  gap: 4px;
+  margin-left: auto;
+}
+
+.filter-button {
+  margin: 0;
+  position: relative;
+  transition: all 0.2s ease;
 }
 
 .content-container {
