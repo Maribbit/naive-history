@@ -21,16 +21,6 @@
       <n-text>{{ getLocalizedText(event.description) }}</n-text>
 
       <div class="tags-container">
-        <!-- 人物标签 -->
-        <div v-if="event.participants.length > 0" class="tag-group">
-          <icon-tag
-            v-for="person in event.participants"
-            :key="person.id"
-            :tag="person"
-            type="participant"
-          />
-        </div>
-
         <!-- 地点标签 -->
         <div v-if="event.location.length > 0" class="tag-group">
           <icon-tag
@@ -40,7 +30,15 @@
             type="location"
           />
         </div>
-
+        <!-- 人物标签 -->
+        <div v-if="event.participants.length > 0" class="tag-group">
+          <icon-tag
+            v-for="person in event.participants"
+            :key="person.id"
+            :tag="person"
+            type="participant"
+          />
+        </div>
         <!-- 普通标签 -->
         <div v-if="event.tags.length > 0" class="tag-group">
           <icon-tag v-for="tag in event.tags" :key="tag.id" :tag="tag" type="tag" />

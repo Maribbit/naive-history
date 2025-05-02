@@ -9,7 +9,11 @@
     <n-icon-wrapper
       :size="12"
       v-if="selected"
-      :style="{ position: 'absolute', transform: 'translate(0, 70%)' }"
+      :style="{
+        position: 'absolute',
+        transform: 'translate(0, 60%)',
+        border: `1px solid ${tagColorObject.color}`,
+      }"
       :color="themeVars.cardColor"
     >
       <n-icon :color="tagColorObject.color"><Checkmark12Filled /></n-icon>

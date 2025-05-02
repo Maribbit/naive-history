@@ -1,5 +1,16 @@
 <template>
   <div class="container">
+    <div
+      class="topbar"
+      :style="{
+        borderColor: themeVars.borderColor,
+        backgroundColor: themeVars.cardColor,
+      }"
+    >
+      <svg width="8" height="12" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="4" cy="6" r="3" :fill="themeVars.textColorBase" />
+      </svg>
+    </div>
     <div class="content">
       <div
         class="event-list"
@@ -8,7 +19,12 @@
           backgroundColor: themeVars.cardColor,
         }"
       >
-        <div class="event-list-header">
+        <div
+          class="event-list-header"
+          :style="{
+            borderColor: themeVars.borderColor,
+          }"
+        >
           <n-h4>{{ t('panel.all_events') }}</n-h4>
         </div>
         <n-scrollbar>
@@ -57,33 +73,43 @@ onMounted(async () => {
 .container {
   height: 100%;
   display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.topbar {
+  width: 100%;
+  flex: 0 0 auto;
+  display: flex;
   justify-content: center;
-  align-items: center;
+  border-bottom: 1px solid;
 }
 
 .content {
   width: 100%;
-  height: 100%;
+  flex: 1 1 auto;
+  min-height: 0;
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
 .event-list {
-  width: 400px;
+  width: 350px;
   height: 100%;
   margin: 0;
-  border-radius: 4px;
   display: flex;
   flex-direction: column;
-  border-width: 1px;
+  border-width: 0;
   border-style: solid;
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 0px 15px;
 }
 
 .event-list-header {
   text-align: center;
-  padding: 8px 0;
-  border-bottom: 1px solid var(--n-border-color);
+  padding: 4px 0;
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 10px;
+  z-index: 100;
 }
 
 .event-list-content {
