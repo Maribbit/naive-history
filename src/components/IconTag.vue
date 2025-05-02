@@ -25,6 +25,7 @@ import { generateTagColorObject } from '@/utils/color'
 import { getLocalizedText } from '@/utils/localization'
 import { Location20Regular, Person20Regular, Tag20Regular, Checkmark12Filled } from '@vicons/fluent'
 import { useThemeVars } from 'naive-ui'
+import { computed } from 'vue'
 const themeVars = useThemeVars()
 
 interface Props {
@@ -36,7 +37,7 @@ interface Props {
 const props = defineProps<Props>()
 
 // 标签颜色
-const tagColorObject = generateTagColorObject(props.tag.color)
+const tagColorObject = computed(() => generateTagColorObject(props.tag.color))
 
 // 获取标签图标
 const getTagIcon = (type: TagType | null) => {
