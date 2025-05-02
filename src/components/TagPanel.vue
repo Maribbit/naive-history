@@ -78,22 +78,25 @@
               class="tag-item"
               :type="tag.type"
               :selected="selectedTag?.id === tag.id"
-              @click="selectTag(tag)"
+              @click="selectTag(tag, tag.type)"
             />
           </div>
         </div>
       </n-scrollbar>
 
       <!-- 标签详细信息 -->
-      <div class="tag-details" v-if="selectedTag">
+      <div
+        class="tag-details"
+        v-if="selectedTag"
+        :style="{
+          border: `1px solid ${selectedTag.color}`,
+        }"
+      >
+        <div class="tag-header">
+          <icon-tag :tag="selectedTag" :type="selectedTagType" />
+        </div>
         <div class="tag-details-content">
-          <div
-            class="tag-description"
-            :style="{
-              borderLeft: `4px solid ${selectedTag.color}`,
-              borderRight: `4px solid ${selectedTag.color}`,
-            }"
-          >
+          <div class="tag-description">
             <template v-if="selectedTag.description">
               <p>{{ getLocalizedText(selectedTag.description) }}</p>
             </template>
@@ -101,21 +104,6 @@
               <p class="no-description">{{ t('tag.no_description') }}</p>
             </template>
           </div>
-        </div>
-
-        <div
-          class="tag-header"
-          :style="{
-            backgroundColor: selectedTag.color,
-          }"
-        >
-          <n-h5
-            class="tag-name"
-            :style="{
-              color: getOptimalTextColor(selectedTag.color),
-            }"
-            >{{ getLocalizedText(selectedTag.name) }}</n-h5
-          >
         </div>
       </div>
     </div>
@@ -127,13 +115,12 @@ import { ref, computed } from 'vue'
 import { useTagStore, type TagType } from '@/stores/tagStore'
 import { useEventStore } from '@/stores/eventStore'
 import { getLocalizedText } from '@/utils/localization'
-import { getOptimalTextColor } from '@/utils/color'
-import { NEmpty, NScrollbar, NInput, NIcon, NH5, NButton, NTooltip } from 'naive-ui'
+import { NEmpty, NScrollbar, NInput, NIcon, NButton, NTooltip } from 'naive-ui'
 import IconTag from './IconTag.vue'
 import { Person20Regular, Location20Regular, Tag20Regular, Search20Regular } from '@vicons/fluent'
 import { useI18n } from 'vue-i18n'
-import type { Tag } from '@/types/core'
 import { useThemeVars } from 'naive-ui'
+import type { RuntimeTagUnion } from '@/types/runtime'
 
 const themeVars = useThemeVars()
 const tagStore = useTagStore()
@@ -141,16 +128,19 @@ const eventStore = useEventStore()
 const { t } = useI18n()
 
 // 选中的标签
-const selectedTag = ref<Tag | null>(null)
+const selectedTag = ref<RuntimeTagUnion | null>(null)
+const selectedTagType = ref<TagType | null>(null)
 
 // 选择标签
-const selectTag = (tag: Tag) => {
+const selectTag = (tag: RuntimeTagUnion, type: TagType) => {
   if (selectedTag.value?.id === tag.id) {
     // 如果点击的是已选中的标签，取消选择
     selectedTag.value = null
+    selectedTagType.value = null
   } else {
     // 否则，选择新标签
     selectedTag.value = tag
+    selectedTagType.value = type
   }
 }
 
@@ -292,11 +282,6 @@ const hasAnyTags = computed(() => {
   flex-direction: column;
 }
 
-.tag-header {
-  text-align: center;
-  order: 2;
-}
-
 .tag-name {
   margin: 0;
   font-weight: bold;
@@ -304,12 +289,10 @@ const hasAnyTags = computed(() => {
 
 .tag-details-content {
   padding: 12px 16px;
-  order: 1;
 }
 
 .tag-description {
   padding: 8px 12px;
-  border-radius: 4px;
 }
 
 .tag-description p {

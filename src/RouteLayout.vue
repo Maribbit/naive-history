@@ -92,7 +92,9 @@
               }"
             >
               <div class="panel-content">
-                <component :is="currentPanelComponent" @close-panel="closePanel" />
+                <KeepAlive>
+                  <component :is="currentPanelComponent" @close-panel="closePanel" />
+                </KeepAlive>
               </div>
             </div>
           </template>

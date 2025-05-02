@@ -19,7 +19,7 @@ import { Location20Regular, Person20Regular, Tag20Regular } from '@vicons/fluent
 
 interface Props {
   tag: RuntimeTagUnion
-  type: TagType
+  type: TagType | null
   selected?: boolean
 }
 
@@ -31,7 +31,7 @@ const tagColorObject = (tag: { color: string }) => {
 }
 
 // 获取标签图标
-const getTagIcon = (type: TagType) => {
+const getTagIcon = (type: TagType | null) => {
   if (type === 'participant') return Person20Regular
   if (type === 'location') return Location20Regular
   return Tag20Regular

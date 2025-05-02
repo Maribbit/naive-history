@@ -12,7 +12,7 @@
       <div class="event-title" :style="{ color: themeVars.textColor1 }">
         {{ getLocalizedText(event.title) }}
       </div>
-      <n-tag :color="getTagColorObject(event.tags[0])" size="small">
+      <n-tag size="small">
         {{ event.date.toString() }}
       </n-tag>
     </div>
@@ -53,7 +53,6 @@
 <script setup lang="ts">
 import { ref } from 'vue'
 import { getLocalizedText } from '@/utils/localization'
-import { generateTagColorObject } from '@/utils/color'
 import type { RuntimeEvent } from '@/types/runtime'
 import { NTag, NText } from 'naive-ui'
 import { useTheme } from '@/composables/useTheme'
@@ -65,11 +64,6 @@ const { event } = defineProps<{
 
 const { themeVars } = useTheme()
 const isExpanded = ref(false)
-
-// 获取标签颜色对象
-const getTagColorObject = (item: { color: string } | undefined) => {
-  return generateTagColorObject(item?.color)
-}
 
 // 切换展开状态
 const toggleExpand = () => {

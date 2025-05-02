@@ -10,6 +10,9 @@ const themeOverrides = {
     headerMargin3: '0',
     headerMargin4: '0',
   },
+  Tag: {
+    borderRadius: '0',
+  },
 }
 </script>
 
