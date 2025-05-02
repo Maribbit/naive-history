@@ -1,4 +1,4 @@
-import type { Event, Participant, Location, Tag } from './core'
+import type { Event, Person, Location, Tag } from './core'
 
 export interface SerializedEvent extends Event<string> {
   // 参与者ID列表
@@ -9,7 +9,7 @@ export interface SerializedEvent extends Event<string> {
   tags?: string[]
 }
 
-export type SerializedParticipant = Participant
+export type SerializedParticipant = Person
 
 export type SerializedLocation = Location
 

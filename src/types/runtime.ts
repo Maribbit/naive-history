@@ -1,14 +1,16 @@
 import type { FuzzyDate } from 'fuzzy-date-ts'
-import type { Event, Participant, Location, Tag } from './core'
+import type { Event, Person, Location, Tag } from './core'
 
-export type RuntimeParticipant = Participant
+export type RuntimePerson = Person
 
 export type RuntimeLocation = Location
 
 export type RuntimeTag = Tag
 
+export type RuntimeTagUnion = RuntimePerson | RuntimeLocation | RuntimeTag
+
 export interface RuntimeEvent extends Event<FuzzyDate> {
-  participants: RuntimeParticipant[]
+  participants: RuntimePerson[]
   location: RuntimeLocation[]
   tags: RuntimeTag[]
 }

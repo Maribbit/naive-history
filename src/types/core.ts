@@ -15,7 +15,7 @@ export interface Tag {
   description?: LocalizedString
 }
 
-export type Participant = Tag
+export type Person = Tag
 
 export type Location = Tag
 

@@ -1,6 +1,6 @@
 import { FuzzyDate } from 'fuzzy-date-ts'
 import type { SerializedStore } from '@/types/serialize'
-import type { RuntimeEvent, RuntimeParticipant, RuntimeLocation, RuntimeTag } from '@/types/runtime'
+import type { RuntimeEvent, RuntimePerson, RuntimeLocation, RuntimeTag } from '@/types/runtime'
 import { serializedToRuntime } from './converter'
 
 interface ValidationErrorDetails {
@@ -24,7 +24,7 @@ export class DataValidationError extends Error {
 // 存储数据转换结果
 export interface RuntimeData {
   events: RuntimeEvent[]
-  participants: RuntimeParticipant[]
+  participants: RuntimePerson[]
   locations: RuntimeLocation[]
   tags: RuntimeTag[]
   createdAt: Date
@@ -51,7 +51,7 @@ export async function loadHistoricalEvents(): Promise<SerializedStore> {
  */
 export function convertToRuntimeData(store: SerializedStore): RuntimeData {
   // 先将基础数据转换为运行时格式
-  const participants = store.participants as RuntimeParticipant[]
+  const participants = store.participants as RuntimePerson[]
   const locations = store.locations as RuntimeLocation[]
   const tags = store.tags as RuntimeTag[]
 

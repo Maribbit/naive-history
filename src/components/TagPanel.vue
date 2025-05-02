@@ -71,27 +71,15 @@
         <div class="tag-list">
           <n-empty v-if="!hasAnyTags" :description="t('tag.no_tags')" />
           <div v-else class="tag-grid">
-            <n-tag
+            <icon-tag
               v-for="tag in sortedTags"
               :key="tag.id"
-              :color="tagColorObject(tag)"
+              :tag="tag"
               class="tag-item"
-              size="small"
-              :bordered="selectedTag?.id === tag.id"
+              :type="tag.type"
+              :selected="selectedTag?.id === tag.id"
               @click="selectTag(tag)"
-              :style="
-                selectedTag?.id === tag.id
-                  ? { border: '2px solid var(--n-border-color)', fontWeight: 'bold' }
-                  : {}
-              "
-            >
-              <template #icon>
-                <n-icon>
-                  <component :is="getTagIcon(tag.type)" />
-                </n-icon>
-              </template>
-              {{ getLocalizedText(tag.name) }}
-            </n-tag>
+            />
           </div>
         </div>
       </n-scrollbar>
@@ -139,8 +127,9 @@ import { ref, computed } from 'vue'
 import { useTagStore, type TagType } from '@/stores/tagStore'
 import { useEventStore } from '@/stores/eventStore'
 import { getLocalizedText } from '@/utils/localization'
-import { generateTagColorObject, getOptimalTextColor } from '@/utils/color'
-import { NTag, NEmpty, NScrollbar, NInput, NIcon, NH5, NButton, NTooltip } from 'naive-ui'
+import { getOptimalTextColor } from '@/utils/color'
+import { NEmpty, NScrollbar, NInput, NIcon, NH5, NButton, NTooltip } from 'naive-ui'
+import IconTag from './IconTag.vue'
 import { Person20Regular, Location20Regular, Tag20Regular, Search20Regular } from '@vicons/fluent'
 import { useI18n } from 'vue-i18n'
 import type { Tag } from '@/types/core'
@@ -214,18 +203,6 @@ const sortedTags = computed(() => {
     return colorA.localeCompare(colorB)
   })
 })
-
-// 标签颜色
-const tagColorObject = (tag: { color: string }) => {
-  return generateTagColorObject(tag.color)
-}
-
-// 获取标签图标
-const getTagIcon = (type: TagType) => {
-  if (type === 'participant') return Person20Regular
-  if (type === 'location') return Location20Regular
-  return Tag20Regular
-}
 
 // 是否有任何标签
 const hasAnyTags = computed(() => {

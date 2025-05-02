@@ -23,56 +23,27 @@
       <div class="tags-container">
         <!-- 人物标签 -->
         <div v-if="event.participants.length > 0" class="tag-group">
-          <n-tag
-            v-for="participant in event.participants"
-            :key="participant.id"
-            :color="getTagColorObject(participant)"
-            size="small"
-            class="event-tag"
-          >
-            <template #icon>
-              <n-icon>
-                <Person20Regular />
-              </n-icon>
-            </template>
-            {{ getLocalizedText(participant.name) }}
-          </n-tag>
+          <icon-tag
+            v-for="person in event.participants"
+            :key="person.id"
+            :tag="person"
+            type="participant"
+          />
         </div>
 
         <!-- 地点标签 -->
         <div v-if="event.location.length > 0" class="tag-group">
-          <n-tag
+          <icon-tag
             v-for="location in event.location"
             :key="location.id"
-            :color="getTagColorObject(location)"
-            size="small"
-            class="event-tag"
-          >
-            <template #icon>
-              <n-icon>
-                <Location20Regular />
-              </n-icon>
-            </template>
-            {{ getLocalizedText(location.name) }}
-          </n-tag>
+            :tag="location"
+            type="location"
+          />
         </div>
 
         <!-- 普通标签 -->
         <div v-if="event.tags.length > 0" class="tag-group">
-          <n-tag
-            v-for="tag in event.tags"
-            :key="tag.id"
-            :color="getTagColorObject(tag)"
-            size="small"
-            class="event-tag"
-          >
-            <template #icon>
-              <n-icon>
-                <Tag20Regular />
-              </n-icon>
-            </template>
-            {{ getLocalizedText(tag.name) }}
-          </n-tag>
+          <icon-tag v-for="tag in event.tags" :key="tag.id" :tag="tag" type="tag" />
         </div>
       </div>
     </div>
@@ -84,9 +55,9 @@ import { ref } from 'vue'
 import { getLocalizedText } from '@/utils/localization'
 import { generateTagColorObject } from '@/utils/color'
 import type { RuntimeEvent } from '@/types/runtime'
-import { NTag, NText, NIcon } from 'naive-ui'
-import { Person20Regular, Location20Regular, Tag20Regular } from '@vicons/fluent'
+import { NTag, NText } from 'naive-ui'
 import { useTheme } from '@/composables/useTheme'
+import IconTag from './IconTag.vue'
 
 const { event } = defineProps<{
   event: RuntimeEvent
@@ -147,9 +118,5 @@ const toggleExpand = () => {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-}
-
-.event-tag {
-  margin: 0;
 }
 </style>

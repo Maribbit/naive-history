@@ -1,6 +1,6 @@
 import { defineStore } from 'pinia'
 import { ref } from 'vue'
-import type { RuntimeParticipant, RuntimeLocation, RuntimeTag } from '@/types/runtime'
+import type { RuntimePerson, RuntimeLocation, RuntimeTag } from '@/types/runtime'
 import { getLocalizedText } from '@/utils/localization'
 
 // 标签分类类型
@@ -8,12 +8,12 @@ export type TagType = 'participant' | 'location' | 'tag'
 
 export const useTagStore = defineStore('tags', () => {
   // 状态
-  const participants = ref<RuntimeParticipant[]>([])
+  const participants = ref<RuntimePerson[]>([])
   const locations = ref<RuntimeLocation[]>([])
   const tags = ref<RuntimeTag[]>([])
 
   // 设置基础数据
-  const setParticipants = (data: RuntimeParticipant[]) => {
+  const setParticipants = (data: RuntimePerson[]) => {
     participants.value = data
   }
 
@@ -26,7 +26,7 @@ export const useTagStore = defineStore('tags', () => {
   }
 
   // 添加新标签
-  const addParticipant = (participant: RuntimeParticipant) => {
+  const addParticipant = (participant: RuntimePerson) => {
     participants.value.push(participant)
   }
 
