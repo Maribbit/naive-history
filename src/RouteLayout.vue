@@ -9,7 +9,6 @@
           backgroundColor: themeVars.cardColor,
         }"
       >
-        <!-- 底部工具区域移到顶部 -->
         <div class="sidebar-utils">
           <!-- 语言切换按钮 -->
           <n-button circle size="small" @click="toggleLanguage" class="sidebar-btn">
@@ -28,14 +27,39 @@
             </template>
           </n-button>
         </div>
-
-        <!-- 顶部导航区域移到底部 -->
         <div class="sidebar-nav">
-          <!-- 标签查询按钮 -->
-          <n-button circle size="small" @click="openTagPanel" class="sidebar-btn">
+          <!-- 添加标签按钮 -->
+          <n-button
+            circle
+            size="small"
+            v-if="isTagPanelActive()"
+            @click="openAddTagModal"
+            class="panel-control-btn"
+          >
             <template #icon>
               <n-icon size="16">
-                <BookmarkSearch20Regular />
+                <BookmarkAdd20Regular />
+              </n-icon>
+            </template>
+          </n-button>
+          <!-- 标签查询按钮 -->
+          <n-button
+            v-if="!isPanelMode"
+            circle
+            size="small"
+            @click="openTagPanel"
+            class="sidebar-btn"
+          >
+            <template #icon>
+              <n-icon size="16">
+                <PanelLeft20Regular />
+              </n-icon>
+            </template>
+          </n-button>
+          <n-button v-else circle size="small" @click="closePanel" class="sidebar-btn">
+            <template #icon>
+              <n-icon size="16">
+                <PanelLeftContract20Filled />
               </n-icon>
             </template>
           </n-button>
@@ -45,6 +69,7 @@
       </div>
 
       <!-- 主要内容区 -->
+      <AddTagModal v-model:show="showAddTagModal" />
       <div class="content-wrapper">
         <!-- 使用NSplit控制宽度，避免RouterView重新渲染 -->
         <n-split
@@ -89,7 +114,9 @@ import { NSplit, NButton, NIcon } from 'naive-ui'
 import {
   WeatherMoon16Regular,
   WeatherSunny16Regular,
-  BookmarkSearch20Regular,
+  BookmarkAdd20Regular,
+  PanelLeftContract20Filled,
+  PanelLeft20Regular,
 } from '@vicons/fluent'
 import { LanguageOutline } from '@vicons/ionicons5'
 import { ref, watch, onMounted, onUnmounted, computed, provide } from 'vue'
@@ -97,6 +124,7 @@ import { toggleLanguage as toggleI18nLanguage } from '@/i18n'
 
 // 注册所有可能的面板组件
 import TagPanel from './components/TagPanel.vue'
+import AddTagModal from './components/AddTagModal.vue'
 
 const props = defineProps<{
   isDark: boolean
@@ -160,9 +188,19 @@ const openTagPanel = () => {
   isPanelMode.value = true
 }
 
+const isTagPanelActive = () => {
+  return activePanelType.value === 'tag' && isPanelMode.value === true
+}
+
 // 关闭当前面板
 const closePanel = () => {
   isPanelMode.value = false
+}
+
+const showAddTagModal = ref<boolean>(false)
+
+const openAddTagModal = () => {
+  showAddTagModal.value = true
 }
 
 const toggleTheme = () => {
@@ -174,7 +212,7 @@ const toggleLanguage = () => {
 }
 
 const checkScreenWidth = () => {
-  isNarrowScreen.value = window.innerHeight / window.innerWidth > 1.5
+  isNarrowScreen.value = window.innerWidth < 500
 }
 
 // 提供面板控制函数给子组件使用
@@ -198,12 +236,12 @@ html,
 body {
   margin: 0;
   padding: 0;
-  height: 100vh;
+  height: 100svh;
   overflow: hidden;
 }
 
 .app-container {
-  height: 100vh;
+  height: 100svh;
 }
 
 .main-layout {
@@ -215,6 +253,7 @@ body {
   width: 32px;
   flex-shrink: 0;
   border-right: 1px solid;
+  padding: 3px 1px 3px 2px;
   display: flex;
   flex-direction: column;
   z-index: 10;
@@ -224,8 +263,8 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 8px 0;
-  gap: 8px;
+  padding: 2px 0;
+  gap: 4px;
 }
 
 .sidebar-panel-controls {
@@ -237,8 +276,8 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 8px 0;
-  gap: 8px;
+  padding: 2px 0;
+  gap: 4px;
 }
 
 .sidebar-btn {
@@ -284,17 +323,5 @@ body {
 
 :deep(.n-split-pane-2) {
   overflow: hidden;
-}
-
-:deep(.n-split-trigger) {
-  background-color: var(--n-color);
-  border-color: var(--n-border-color);
-}
-
-/* 在窄屏模式下隐藏分割线 */
-@media (max-width: 768px) {
-  :deep(.n-split-trigger) {
-    display: none;
-  }
 }
 </style>
