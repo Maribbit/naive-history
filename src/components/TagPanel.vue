@@ -89,22 +89,30 @@
         class="tag-details"
         v-if="selectedTag"
         :style="{
-          border: `1px solid ${selectedTag.color}`,
+          borderTop: `1px solid ${selectedTag.color}`,
         }"
       >
         <div class="tag-header">
           <icon-tag :tag="selectedTag" :type="selectedTagType" />
+          <n-button quaternary size="tiny" class="filter-button">
+            <template #icon>
+              <n-icon :component="Edit20Regular" />
+            </template>
+          </n-button>
         </div>
         <div class="tag-details-content">
           <div class="tag-description">
             <template v-if="selectedTag.description">
-              <p>{{ getLocalizedText(selectedTag.description) }}</p>
+              <n-p depth="1">{{ getLocalizedText(selectedTag.description) }}</n-p>
             </template>
             <template v-else>
-              <p class="no-description">{{ t('tag.no_description') }}</p>
+              <n-p depth="2" class="no-description">{{ t('tag.no_description') }}</n-p>
             </template>
           </div>
         </div>
+      </div>
+      <div v-else class="tag-prompt" :style="{ borderColor: themeVars.borderColor }">
+        <n-p depth="3">{{ t('tag.please_select_one_to_see_detail') }}</n-p>
       </div>
     </div>
   </div>
@@ -115,9 +123,15 @@ import { ref, computed } from 'vue'
 import { useTagStore, type TagType } from '@/stores/tagStore'
 import { useEventStore } from '@/stores/eventStore'
 import { getLocalizedText } from '@/utils/localization'
-import { NEmpty, NScrollbar, NInput, NIcon, NButton, NTooltip } from 'naive-ui'
+import { NEmpty, NScrollbar, NInput, NIcon, NButton, NTooltip, NP } from 'naive-ui'
 import IconTag from './IconTag.vue'
-import { Person20Regular, Location20Regular, Tag20Regular, Search20Regular } from '@vicons/fluent'
+import {
+  Person20Regular,
+  Location20Regular,
+  Tag20Regular,
+  Search20Regular,
+  Edit20Regular,
+} from '@vicons/fluent'
 import { useI18n } from 'vue-i18n'
 import { useThemeVars } from 'naive-ui'
 import type { RuntimeTagUnion } from '@/types/runtime'
@@ -282,25 +296,22 @@ const hasAnyTags = computed(() => {
   flex-direction: column;
 }
 
-.tag-name {
-  margin: 0;
-  font-weight: bold;
-}
-
-.tag-details-content {
-  padding: 12px 16px;
+.tag-header {
+  display: flex;
+  justify-content: space-between;
 }
 
 .tag-description {
   padding: 8px 12px;
 }
 
-.tag-description p {
-  margin: 0;
-  line-height: 1.5;
+.no-description {
+  font-style: italic;
 }
 
-.no-description {
+.tag-prompt {
+  border-top: 1px solid;
+  padding: 8px 12px;
   font-style: italic;
 }
 </style>

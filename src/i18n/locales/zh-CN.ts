@@ -21,6 +21,7 @@ export default {
     color: '颜色',
     description: '描述',
     no_description: '暂无描述信息',
+    please_select_one_to_see_detail: '选择一个标签以查看详情',
     add_new_tag: '添加新标签',
     type: '标签类型',
     type_required: '请选择标签类型',

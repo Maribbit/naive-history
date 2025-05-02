@@ -1,21 +1,31 @@
 <template>
-  <n-tag :color="tagColorObject(tag)" size="small" :bordered="selected">
+  <n-tag :color="tagColorObject" size="small" :bordered="false">
     <template #icon>
       <n-icon>
         <component :is="getTagIcon(type)" />
       </n-icon>
     </template>
     {{ getLocalizedText(tag.name) }}
+    <n-icon-wrapper
+      :size="12"
+      v-if="selected"
+      :style="{ position: 'absolute', transform: 'translate(0, 70%)' }"
+      :color="themeVars.cardColor"
+    >
+      <n-icon :color="tagColorObject.color"><Checkmark12Filled /></n-icon>
+    </n-icon-wrapper>
   </n-tag>
 </template>
 
 <script setup lang="ts">
-import { NTag, NIcon } from 'naive-ui'
+import { NTag, NIcon, NIconWrapper } from 'naive-ui'
 import type { TagType } from '@/stores/tagStore'
 import type { RuntimeTagUnion } from '@/types/runtime'
 import { generateTagColorObject } from '@/utils/color'
 import { getLocalizedText } from '@/utils/localization'
-import { Location20Regular, Person20Regular, Tag20Regular } from '@vicons/fluent'
+import { Location20Regular, Person20Regular, Tag20Regular, Checkmark12Filled } from '@vicons/fluent'
+import { useThemeVars } from 'naive-ui'
+const themeVars = useThemeVars()
 
 interface Props {
   tag: RuntimeTagUnion
@@ -23,12 +33,10 @@ interface Props {
   selected?: boolean
 }
 
-defineProps<Props>()
+const props = defineProps<Props>()
 
 // 标签颜色
-const tagColorObject = (tag: { color: string }) => {
-  return generateTagColorObject(tag.color)
-}
+const tagColorObject = generateTagColorObject(props.tag.color)
 
 // 获取标签图标
 const getTagIcon = (type: TagType | null) => {

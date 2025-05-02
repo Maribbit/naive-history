@@ -21,6 +21,7 @@ export default {
     color: 'Color',
     description: 'Description',
     no_description: 'No description',
+    please_select_one_to_see_detail: 'Please select one tag to see its detail.',
     add_new_tag: 'Add New Tag',
     type: 'Tag Type',
     type_required: 'Please select tag type',

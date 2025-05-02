@@ -9,6 +9,7 @@ const themeOverrides = {
   Typography: {
     headerMargin3: '0',
     headerMargin4: '0',
+    pFontSize: '13px',
   },
   Tag: {
     borderRadius: '0',
