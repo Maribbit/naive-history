@@ -11,7 +11,9 @@ const themeOverrides = {
     headerMargin4: '0',
     headerFontSize4: '14px',
     headerFontSize5: '14px',
-    headerFontSize6: '14px',
+    headerFontSize6: '12px',
+    headerMargin5: '0',
+    headerMargin6: '0',
     pFontSize: '13px',
   },
   Tag: {

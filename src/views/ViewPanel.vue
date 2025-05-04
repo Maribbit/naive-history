@@ -4,7 +4,8 @@
       class="topbar"
       :style="{
         borderColor: themeVars.borderColor,
-        backgroundColor: themeVars.cardColor,
+        borderBottomWidth: '1px',
+        borderBottomStyle: 'solid',
       }"
     >
       <svg width="8" height="12" xmlns="http://www.w3.org/2000/svg">
@@ -17,12 +18,17 @@
         :style="{
           borderColor: themeVars.borderColor,
           backgroundColor: themeVars.cardColor,
+          borderLeftWidth: '1px',
+          borderRightWidth: '1px',
         }"
       >
         <div
           class="event-list-header"
           :style="{
             borderColor: themeVars.borderColor,
+            backgroundColor: themeVars.cardColor,
+            borderBottomWidth: '1px',
+            borderBottomStyle: 'solid',
           }"
         >
           <n-h4>{{ t('panel.all_events') }}</n-h4>
@@ -31,7 +37,11 @@
           <div class="event-list-content">
             <n-spin :show="eventStore.isLoading">
               <div class="events-container">
-                <event-card v-for="event in eventStore.events" :key="event.id" :event="event" />
+                <event-rail-card
+                  v-for="event in eventStore.events"
+                  :key="event.id"
+                  :event="event"
+                />
               </div>
               <n-empty
                 v-if="eventStore.events.length === 0 && !eventStore.isLoading"
@@ -56,7 +66,7 @@ import { onMounted } from 'vue'
 import { NScrollbar, NH4, NSpin, NEmpty, NResult } from 'naive-ui'
 import { useTheme } from '@/composables/useTheme'
 import { useEventStore } from '@/stores/eventStore'
-import EventCard from '@/components/EventCard.vue'
+import EventRailCard from '@/components/EventRailCard.vue'
 import { useI18n } from 'vue-i18n'
 
 const eventStore = useEventStore()
@@ -82,7 +92,6 @@ onMounted(async () => {
   flex: 0 0 auto;
   display: flex;
   justify-content: center;
-  border-bottom: 1px solid;
 }
 
 .content {
@@ -102,14 +111,11 @@ onMounted(async () => {
   flex-direction: column;
   border-width: 0;
   border-style: solid;
-  box-shadow: rgba(0, 0, 0, 0.1) 0px 0px 15px;
 }
 
 .event-list-header {
   text-align: center;
-  padding: 4px 0;
-  box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 10px;
-  z-index: 100;
+  padding: 1px 0;
 }
 
 .event-list-content {
@@ -121,5 +127,6 @@ onMounted(async () => {
 .events-container {
   display: flex;
   flex-direction: column;
+  gap: 10px;
 }
 </style>
