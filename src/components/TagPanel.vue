@@ -66,6 +66,13 @@
         </n-tooltip>
       </div>
     </div>
+    <n-button @click="openAddTagModal" secondary size="tiny">
+      <template #icon>
+        <n-icon :component="AddCircle20Regular" />
+      </template>
+      {{ t('tag.add_new_tag') }}
+    </n-button>
+    <AddTagModal v-model:show="showAddTagModal" />
     <div class="content-container">
       <n-scrollbar class="tag-scrollbar">
         <div class="tag-list">
@@ -83,7 +90,6 @@
           </div>
         </div>
       </n-scrollbar>
-
       <!-- 标签详细信息 -->
       <div
         class="tag-details"
@@ -131,15 +137,23 @@ import {
   Tag20Regular,
   Search20Regular,
   Edit20Regular,
+  AddCircle20Regular,
 } from '@vicons/fluent'
 import { useI18n } from 'vue-i18n'
 import { useThemeVars } from 'naive-ui'
 import type { RuntimeTagUnion } from '@/types/runtime'
+import AddTagModal from './AddTagModal.vue'
 
 const themeVars = useThemeVars()
 const tagStore = useTagStore()
 const eventStore = useEventStore()
 const { t } = useI18n()
+
+const showAddTagModal = ref<boolean>(false)
+
+const openAddTagModal = () => {
+  showAddTagModal.value = true
+}
 
 // 选中的标签
 const selectedTag = ref<RuntimeTagUnion | null>(null)
@@ -268,6 +282,7 @@ const hasAnyTags = computed(() => {
 
 .tag-grid {
   display: flex;
+  justify-content: center;
   flex-wrap: wrap;
   gap: 8px;
   padding: 8px 12px;

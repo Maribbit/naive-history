@@ -28,20 +28,6 @@
           </n-button>
         </div>
         <div class="sidebar-nav">
-          <!-- 添加标签按钮 -->
-          <n-button
-            circle
-            size="small"
-            v-if="isTagPanelActive()"
-            @click="openAddTagModal"
-            class="panel-control-btn"
-          >
-            <template #icon>
-              <n-icon size="16">
-                <BookmarkAdd20Regular />
-              </n-icon>
-            </template>
-          </n-button>
           <!-- 标签查询按钮 -->
           <n-button
             v-if="!isPanelMode"
@@ -69,7 +55,6 @@
       </div>
 
       <!-- 主要内容区 -->
-      <AddTagModal v-model:show="showAddTagModal" />
       <div class="content-wrapper">
         <!-- 使用NSplit控制宽度，避免RouterView重新渲染 -->
         <n-split
@@ -116,7 +101,6 @@ import { NSplit, NButton, NIcon } from 'naive-ui'
 import {
   WeatherMoon16Regular,
   WeatherSunny16Regular,
-  BookmarkAdd20Regular,
   PanelLeftContract20Filled,
   PanelLeft20Regular,
 } from '@vicons/fluent'
@@ -126,7 +110,6 @@ import { toggleLanguage as toggleI18nLanguage } from '@/i18n'
 
 // 注册所有可能的面板组件
 import TagPanel from './components/TagPanel.vue'
-import AddTagModal from './components/AddTagModal.vue'
 
 const props = defineProps<{
   isDark: boolean
@@ -190,19 +173,9 @@ const openTagPanel = () => {
   isPanelMode.value = true
 }
 
-const isTagPanelActive = () => {
-  return activePanelType.value === 'tag' && isPanelMode.value === true
-}
-
 // 关闭当前面板
 const closePanel = () => {
   isPanelMode.value = false
-}
-
-const showAddTagModal = ref<boolean>(false)
-
-const openAddTagModal = () => {
-  showAddTagModal.value = true
 }
 
 const toggleTheme = () => {
