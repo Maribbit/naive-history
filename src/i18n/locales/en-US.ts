@@ -64,4 +64,15 @@ export default {
     date_calendar_error: 'Calendar error: The provided date does not exist in the calendar',
     date_invalid: 'Invalid date, please check your input',
   },
+  exportPanel: {
+    title: 'Export Data',
+    dataStatistics: 'Data Statistics',
+    eventCount: 'Events Count',
+    peopleCount: 'People Count',
+    locationCount: 'Locations Count',
+    tagCount: 'Tags Count',
+    exportButton: 'Export Data',
+    exportSuccessMessage: 'Data has been successfully exported to JSON file',
+    exportErrorMessage: 'An error occurred while exporting data, please try again',
+  },
 }

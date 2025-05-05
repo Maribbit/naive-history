@@ -63,4 +63,15 @@ export default {
     date_calendar_error: '日历错误：所提供的日期在日历上不存在',
     date_invalid: '日期无效，请检查输入',
   },
+  exportPanel: {
+    title: '导出数据',
+    dataStatistics: '数据统计',
+    eventCount: '事件数量',
+    peopleCount: '人物数量',
+    locationCount: '地点数量',
+    tagCount: '标签数量',
+    exportButton: '导出数据',
+    exportSuccessMessage: '数据已成功导出为JSON文件',
+    exportErrorMessage: '导出数据时发生错误，请重试',
+  },
 }

@@ -50,6 +50,15 @@
             </template>
           </n-button>
 
+          <!-- 导出数据按钮 -->
+          <n-button circle size="small" @click="showExportModal = true" class="sidebar-btn">
+            <template #icon>
+              <n-icon size="16">
+                <ArrowDownload20Regular />
+              </n-icon>
+            </template>
+          </n-button>
+
           <!-- 这里可以扩展更多的导航按钮 -->
         </div>
       </div>
@@ -91,6 +100,9 @@
         </n-split>
       </div>
     </div>
+
+    <!-- 导出数据模态框 -->
+    <ExportDataModal v-model:show="showExportModal" />
   </div>
 </template>
 
@@ -103,6 +115,7 @@ import {
   WeatherSunny16Regular,
   PanelLeftContract20Filled,
   PanelLeft20Regular,
+  ArrowDownload20Regular,
 } from '@vicons/fluent'
 import { LanguageOutline } from '@vicons/ionicons5'
 import { ref, watch, onMounted, onUnmounted, computed, provide } from 'vue'
@@ -110,6 +123,7 @@ import { toggleLanguage as toggleI18nLanguage } from '@/i18n'
 
 // 注册所有可能的面板组件
 import TagPanel from './components/TagPanel.vue'
+import ExportDataModal from './components/ExportDataModal.vue'
 
 const props = defineProps<{
   isDark: boolean
@@ -126,6 +140,8 @@ const isNarrowScreen = ref(false)
 const panelSize = ref<number>(0)
 // 当前激活的面板类型
 const activePanelType = ref<string | null>(null)
+// 导出模态框显示状态
+const showExportModal = ref(false)
 
 // 根据当前激活的面板类型显示对应的组件
 const currentPanelComponent = computed(() => {

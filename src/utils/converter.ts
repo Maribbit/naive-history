@@ -7,7 +7,6 @@ import type {
   SerializedLocation,
   SerializedTag,
 } from '@/types/serialize'
-import type { Language } from '@/types/core'
 
 /**
  * 将运行时事件转换为序列化事件
@@ -15,7 +14,7 @@ import type { Language } from '@/types/core'
 export function runtimeToSerialized(event: RuntimeEvent): SerializedEvent {
   return {
     id: event.id,
-    date: fuzzyDateToDate(event.date).toISOString(),
+    date: event.date.toString(),
     title: event.title,
     description: event.description,
     participants: event.participants.map((p: SerializedPerson) => p.id),
@@ -106,13 +105,4 @@ export function fuzzyDateToDate(fuzzyDate: FuzzyDate): Date {
     earliest.second,
     earliest.millisecond,
   )
-}
-
-/**
- * 检查本地化字符串是否完整（所有语言都有值）
- */
-export function isLocalizedStringComplete(
-  localizedString: Record<Language, string | undefined>,
-): boolean {
-  return Object.values(localizedString).every((text) => text !== undefined)
 }
