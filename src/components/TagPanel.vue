@@ -73,6 +73,7 @@
       {{ t('tag.add_new_tag') }}
     </n-button>
     <AddTagModal v-model:show="showAddTagModal" />
+    <CreateEventModal v-model:show="showCreateEventModal" :tags="tagPool" />
     <div class="content-container">
       <n-scrollbar class="tag-scrollbar">
         <div class="tag-list">
@@ -116,23 +117,13 @@
           />
         </div>
         <div class="tag-pool-buttons">
-          <n-button
-            v-if="tagPool.length > 0"
-            size="tiny"
-            @click="clearTagPool"
-            class="clear-pool-button"
-          >
+          <n-button v-if="tagPool.length > 0" size="tiny" @click="clearTagPool">
             <template #icon>
               <n-icon :component="Delete20Regular" />
             </template>
             {{ t('tag.clear_selected') }}
           </n-button>
-          <n-button
-            v-if="tagPool.length > 0"
-            size="tiny"
-            @click="clearTagPool"
-            class="clear-pool-button"
-          >
+          <n-button v-if="tagPool.length > 0" size="tiny" @click="createEvent">
             <template #icon>
               <n-icon :component="AddCircle20Regular" />
             </template>
@@ -195,6 +186,7 @@ import { useI18n } from 'vue-i18n'
 import { useThemeVars } from 'naive-ui'
 import type { RuntimeTagUnion } from '@/types/runtime'
 import AddTagModal from './AddTagModal.vue'
+import CreateEventModal from './CreateEventModal.vue'
 
 const themeVars = useThemeVars()
 const tagStore = useTagStore()
@@ -202,9 +194,17 @@ const eventStore = useEventStore()
 const { t } = useI18n()
 
 const showAddTagModal = ref<boolean>(false)
+const showCreateEventModal = ref<boolean>(false)
 
 const openAddTagModal = () => {
   showAddTagModal.value = true
+}
+
+// 创建事件方法
+const createEvent = () => {
+  if (tagPool.value.length > 0) {
+    showCreateEventModal.value = true
+  }
 }
 
 // 选中的标签
@@ -212,7 +212,7 @@ const selectedTag = ref<RuntimeTagUnion | null>(null)
 const selectedTagType = ref<TagType | null>(null)
 
 // 扩展包含类型的标签类型
-type TagWithType = RuntimeTagUnion & { type: TagType }
+export type TagWithType = RuntimeTagUnion & { type: TagType }
 
 // 标签池
 const tagPool = ref<TagWithType[]>([])
