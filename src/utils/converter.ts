@@ -3,7 +3,7 @@ import type { FuzzyDateOptions } from 'fuzzy-date-ts'
 import type { RuntimeEvent } from '@/types/runtime'
 import type {
   SerializedEvent,
-  SerializedParticipant,
+  SerializedPerson,
   SerializedLocation,
   SerializedTag,
 } from '@/types/serialize'
@@ -18,7 +18,7 @@ export function runtimeToSerialized(event: RuntimeEvent): SerializedEvent {
     date: fuzzyDateToDate(event.date).toISOString(),
     title: event.title,
     description: event.description,
-    participants: event.participants.map((p: SerializedParticipant) => p.id),
+    participants: event.participants.map((p: SerializedPerson) => p.id),
     location: event.location.map((l: SerializedLocation) => l.id),
     tags: event.tags.map((t: SerializedTag) => t.id),
   }

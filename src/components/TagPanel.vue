@@ -19,8 +19,8 @@
             <n-button
               circle
               size="small"
-              :type="tagTypeFilters.includes('participant') ? 'primary' : 'default'"
-              @click="toggleTagTypeFilter('participant')"
+              :type="tagTypeFilters.includes('person') ? 'primary' : 'default'"
+              @click="toggleTagTypeFilter('person')"
               class="filter-button"
             >
               <template #icon>
@@ -28,7 +28,7 @@
               </template>
             </n-button>
           </template>
-          {{ t('tag.participant') }}
+          {{ t('tag.person') }}
         </n-tooltip>
 
         <n-tooltip placement="bottom" trigger="hover">
@@ -210,9 +210,7 @@ const sortedTags = computed(() => {
 
 // 是否有任何标签
 const hasAnyTags = computed(() => {
-  return (
-    tagStore.participants.length > 0 || tagStore.locations.length > 0 || tagStore.tags.length > 0
-  )
+  return tagStore.people.length > 0 || tagStore.locations.length > 0 || tagStore.tags.length > 0
 })
 </script>
 

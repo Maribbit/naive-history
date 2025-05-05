@@ -225,7 +225,7 @@ const rules: FormRules = {
 
 // 标签类型选项
 const tagTypeOptions = computed<SelectOption[]>(() => [
-  { label: t('tag.participant'), value: 'participant' },
+  { label: t('tag.person'), value: 'person' },
   { label: t('tag.location'), value: 'location' },
   { label: t('tag.tag'), value: 'tag' },
 ])
@@ -280,8 +280,8 @@ const handleAddTag = () => {
       }
 
       // 根据类型保存到不同的数组
-      if (formModel.type === 'participant') {
-        tagStore.addParticipant(newTag)
+      if (formModel.type === 'person') {
+        tagStore.addPerson(newTag)
       } else if (formModel.type === 'location') {
         tagStore.addLocation(newTag)
       } else {

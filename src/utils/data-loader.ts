@@ -24,7 +24,7 @@ export class DataValidationError extends Error {
 // 存储数据转换结果
 export interface RuntimeData {
   events: RuntimeEvent[]
-  participants: RuntimePerson[]
+  people: RuntimePerson[]
   locations: RuntimeLocation[]
   tags: RuntimeTag[]
   createdAt: Date
@@ -51,18 +51,16 @@ export async function loadHistoricalEvents(): Promise<SerializedStore> {
  */
 export function convertToRuntimeData(store: SerializedStore): RuntimeData {
   // 先将基础数据转换为运行时格式
-  const participants = store.participants as RuntimePerson[]
+  const people = store.people as RuntimePerson[]
   const locations = store.locations as RuntimeLocation[]
   const tags = store.tags as RuntimeTag[]
 
   // 然后转换事件，建立所有引用关系
-  const events = store.events.map((event) =>
-    serializedToRuntime(event, participants, locations, tags),
-  )
+  const events = store.events.map((event) => serializedToRuntime(event, people, locations, tags))
 
   return {
     events,
-    participants,
+    people,
     locations,
     tags,
     createdAt: new Date(store.createdAt),
@@ -78,7 +76,7 @@ export function validateStore(store: SerializedStore): void {
   if (!store.events) {
     throw new DataValidationError('Missing events array')
   }
-  if (!store.participants) {
+  if (!store.people) {
     throw new DataValidationError('Missing participants array')
   }
   if (!store.locations) {
@@ -115,9 +113,9 @@ export function validateStore(store: SerializedStore): void {
 
     // 验证引用关系
     for (const participantId of event.participants || []) {
-      if (!store.participants.find((p) => p.id === participantId)) {
+      if (!store.people.find((p) => p.id === participantId)) {
         throw new DataValidationError(
-          `Event ${event.id} references non-existent participant ${participantId}`,
+          `Event ${event.id} references non-existent person ${participantId}`,
         )
       }
     }
@@ -150,15 +148,15 @@ export function validateStore(store: SerializedStore): void {
   }
 
   // 验证参与者格式
-  for (const [index, participant] of store.participants.entries()) {
-    if (!participant.id) {
-      throw new DataValidationError(`Participant at index ${index} is missing id`)
+  for (const [index, person] of store.people.entries()) {
+    if (!person.id) {
+      throw new DataValidationError(`People at index ${index} is missing id`)
     }
-    if (!participant.name) {
-      throw new DataValidationError(`Participant ${participant.id} is missing name`)
+    if (!person.name) {
+      throw new DataValidationError(`People ${person.id} is missing name`)
     }
-    if (!participant.color) {
-      throw new DataValidationError(`Participant ${participant.id} is missing color`)
+    if (!person.color) {
+      throw new DataValidationError(`People ${person.id} is missing color`)
     }
   }
 

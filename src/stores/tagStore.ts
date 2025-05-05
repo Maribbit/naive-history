@@ -4,17 +4,17 @@ import type { RuntimePerson, RuntimeLocation, RuntimeTag } from '@/types/runtime
 import { getLocalizedText } from '@/utils/localization'
 
 // 标签分类类型
-export type TagType = 'participant' | 'location' | 'tag'
+export type TagType = 'person' | 'location' | 'tag'
 
 export const useTagStore = defineStore('tags', () => {
   // 状态
-  const participants = ref<RuntimePerson[]>([])
+  const people = ref<RuntimePerson[]>([])
   const locations = ref<RuntimeLocation[]>([])
   const tags = ref<RuntimeTag[]>([])
 
   // 设置基础数据
-  const setParticipants = (data: RuntimePerson[]) => {
-    participants.value = data
+  const setPeople = (data: RuntimePerson[]) => {
+    people.value = data
   }
 
   const setLocations = (data: RuntimeLocation[]) => {
@@ -26,8 +26,8 @@ export const useTagStore = defineStore('tags', () => {
   }
 
   // 添加新标签
-  const addParticipant = (participant: RuntimePerson) => {
-    participants.value.push(participant)
+  const addPerson = (person: RuntimePerson) => {
+    people.value.push(person)
   }
 
   const addLocation = (location: RuntimeLocation) => {
@@ -39,8 +39,8 @@ export const useTagStore = defineStore('tags', () => {
   }
 
   // 根据ID查找
-  const findParticipantById = (id: string) => {
-    return participants.value.find((p) => p.id === id)
+  const findPersonById = (id: string) => {
+    return people.value.find((p) => p.id === id)
   }
 
   const findLocationById = (id: string) => {
@@ -54,7 +54,7 @@ export const useTagStore = defineStore('tags', () => {
   // 获取所有标签（包括人物、地点和普通标签）
   const getAllTags = () => {
     return [
-      ...participants.value.map((p) => ({ ...p, type: 'participant' as TagType })),
+      ...people.value.map((p) => ({ ...p, type: 'person' as TagType })),
       ...locations.value.map((l) => ({ ...l, type: 'location' as TagType })),
       ...tags.value.map((t) => ({ ...t, type: 'tag' as TagType })),
     ]
@@ -71,22 +71,22 @@ export const useTagStore = defineStore('tags', () => {
 
   // 按类型获取标签
   const getTagsByType = (type: TagType) => {
-    if (type === 'participant') return participants.value
+    if (type === 'person') return people.value
     if (type === 'location') return locations.value
     return tags.value
   }
 
   return {
-    participants,
+    people,
     locations,
     tags,
-    setParticipants,
+    setPeople,
     setLocations,
     setTags,
-    addParticipant,
+    addPerson,
     addLocation,
     addTag,
-    findParticipantById,
+    findPersonById,
     findLocationById,
     findTagById,
     getAllTags,

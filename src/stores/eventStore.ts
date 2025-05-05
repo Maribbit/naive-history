@@ -26,7 +26,7 @@ export const useEventStore = defineStore('events', () => {
       const runtimeData = convertToRuntimeData(store)
 
       // 设置标签数据
-      tagStore.setParticipants(runtimeData.participants)
+      tagStore.setPeople(runtimeData.people)
       tagStore.setLocations(runtimeData.locations)
       tagStore.setTags(runtimeData.tags)
 

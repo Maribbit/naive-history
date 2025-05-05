@@ -45,7 +45,7 @@ const tagColorObject = computed(() => generateTagColorObject(props.tag.color))
 
 // 获取标签图标
 const getTagIcon = (type: TagType | null) => {
-  if (type === 'participant') return Person20Regular
+  if (type === 'person') return Person20Regular
   if (type === 'location') return Location20Regular
   return Tag20Regular
 }

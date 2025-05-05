@@ -11,7 +11,7 @@
         "zhCN": "秦始皇完成统一六国，建立中国历史上第一个中央集权的封建王朝。",
         "enUS": "Qin Shi Huang completed the unification of the six states and established the first centralized feudal dynasty in Chinese history."
       },
-      "participants": ["participant-1"],
+      "participants": ["person-1"],
       "location": ["location-1"],
       "tags": ["tag-1", "tag-2"]
     },
@@ -26,7 +26,7 @@
         "zhCN": "西罗马帝国最后一位皇帝被废黜，标志着欧洲古代史的结束和中世纪的开始。",
         "enUS": "The last emperor of the Western Roman Empire was deposed, marking the end of ancient European history and the beginning of the Middle Ages."
       },
-      "participants": ["participant-2"],
+      "participants": ["person-2"],
       "location": ["location-2"],
       "tags": ["tag-3", "tag-4"]
     },
@@ -41,7 +41,7 @@
         "zhCN": "李渊建立唐朝，开启了中国历史上最辉煌的时期之一。",
         "enUS": "Li Yuan established the Tang Dynasty, ushering in one of the most glorious periods in Chinese history."
       },
-      "participants": ["participant-3"],
+      "participants": ["person-3"],
       "location": ["location-1"],
       "tags": ["tag-1", "tag-2"]
     },
@@ -56,7 +56,7 @@
         "zhCN": "克里斯托弗·哥伦布率领船队抵达美洲，开启了欧洲殖民时代。",
         "enUS": "Christopher Columbus led his fleet to the Americas, initiating the European colonial era."
       },
-      "participants": ["participant-4"],
+      "participants": ["person-4"],
       "location": ["location-3"],
       "tags": ["tag-5", "tag-6"]
     },
@@ -71,7 +71,7 @@
         "zhCN": "北美十三个殖民地宣布独立，成立美利坚合众国。",
         "enUS": "The thirteen colonies in North America declared independence and established the United States of America."
       },
-      "participants": ["participant-5"],
+      "participants": ["person-5"],
       "location": ["location-4"],
       "tags": ["tag-7", "tag-8"]
     },
@@ -86,7 +86,7 @@
         "zhCN": "巴黎人民攻占巴士底狱，标志着法国大革命的开始。",
         "enUS": "The people of Paris stormed the Bastille, marking the beginning of the French Revolution."
       },
-      "participants": ["participant-6"],
+      "participants": ["person-6"],
       "location": ["location-5"],
       "tags": ["tag-7", "tag-9"]
     },
@@ -101,7 +101,7 @@
         "zhCN": "中英鸦片战争爆发，中国开始沦为半殖民地半封建社会。",
         "enUS": "The First Opium War broke out between China and Britain, marking the beginning of China's semi-colonial and semi-feudal society."
       },
-      "participants": ["participant-7"],
+      "participants": ["person-7"],
       "location": ["location-1"],
       "tags": ["tag-10", "tag-11"]
     },
@@ -116,7 +116,7 @@
         "zhCN": "奥匈帝国向塞尔维亚宣战，引发第一次世界大战。",
         "enUS": "Austria-Hungary declared war on Serbia, triggering World War I."
       },
-      "participants": ["participant-8"],
+      "participants": ["person-8"],
       "location": ["location-6"],
       "tags": ["tag-12", "tag-13"]
     },
@@ -131,7 +131,7 @@
         "zhCN": "日本宣布无条件投降，第二次世界大战结束。",
         "enUS": "Japan announced unconditional surrender, marking the end of World War II."
       },
-      "participants": ["participant-9"],
+      "participants": ["person-9"],
       "location": ["location-7"],
       "tags": ["tag-12", "tag-14"]
     },
@@ -146,7 +146,7 @@
         "zhCN": "阿波罗11号成功登月，尼尔·阿姆斯特朗成为第一个踏上月球的人类。",
         "enUS": "Apollo 11 successfully landed on the Moon, making Neil Armstrong the first human to set foot on the lunar surface."
       },
-      "participants": ["participant-10"],
+      "participants": ["person-10"],
       "location": ["location-8"],
       "tags": ["tag-15", "tag-16"]
     },
@@ -161,7 +161,7 @@
         "zhCN": "苏联正式解体，冷战结束，世界格局发生重大变化。",
         "enUS": "The Soviet Union officially dissolved, ending the Cold War and significantly changing the world order."
       },
-      "participants": ["participant-11"],
+      "participants": ["person-11"],
       "location": ["location-9"],
       "tags": ["tag-17", "tag-18"]
     },
@@ -176,14 +176,14 @@
         "zhCN": "基地组织对美国发动恐怖袭击，导致世贸中心双子塔倒塌。",
         "enUS": "Al-Qaeda launched terrorist attacks on the United States, resulting in the collapse of the World Trade Center Twin Towers."
       },
-      "participants": ["participant-12"],
+      "participants": ["person-12"],
       "location": ["location-10"],
       "tags": ["tag-19", "tag-20"]
     }
   ],
-  "participants": [
+  "people": [
     {
-      "id": "participant-1",
+      "id": "person-1",
       "name": {
         "zhCN": "秦始皇",
         "enUS": "Qin Shi Huang"
@@ -195,7 +195,7 @@
       }
     },
     {
-      "id": "participant-2",
+      "id": "person-2",
       "name": {
         "zhCN": "罗慕路斯·奥古斯都",
         "enUS": "Romulus Augustulus"
@@ -207,7 +207,7 @@
       }
     },
     {
-      "id": "participant-3",
+      "id": "person-3",
       "name": {
         "zhCN": "李渊",
         "enUS": "Li Yuan"
@@ -219,7 +219,7 @@
       }
     },
     {
-      "id": "participant-4",
+      "id": "person-4",
       "name": {
         "zhCN": "克里斯托弗·哥伦布",
         "enUS": "Christopher Columbus"
@@ -231,7 +231,7 @@
       }
     },
     {
-      "id": "participant-5",
+      "id": "person-5",
       "name": {
         "zhCN": "托马斯·杰斐逊",
         "enUS": "Thomas Jefferson"
@@ -239,7 +239,7 @@
       "color": "#000080"
     },
     {
-      "id": "participant-6",
+      "id": "person-6",
       "name": {
         "zhCN": "拿破仑·波拿巴",
         "enUS": "Napoleon Bonaparte"
@@ -247,7 +247,7 @@
       "color": "#008000"
     },
     {
-      "id": "participant-7",
+      "id": "person-7",
       "name": {
         "zhCN": "林则徐",
         "enUS": "Lin Zexu"
@@ -255,7 +255,7 @@
       "color": "#800080"
     },
     {
-      "id": "participant-8",
+      "id": "person-8",
       "name": {
         "zhCN": "弗朗茨·斐迪南大公",
         "enUS": "Archduke Franz Ferdinand"
@@ -263,7 +263,7 @@
       "color": "#808080"
     },
     {
-      "id": "participant-9",
+      "id": "person-9",
       "name": {
         "zhCN": "裕仁天皇",
         "enUS": "Emperor Hirohito"
@@ -271,7 +271,7 @@
       "color": "#FF0000"
     },
     {
-      "id": "participant-10",
+      "id": "person-10",
       "name": {
         "zhCN": "尼尔·阿姆斯特朗",
         "enUS": "Neil Armstrong"
@@ -283,7 +283,7 @@
       }
     },
     {
-      "id": "participant-11",
+      "id": "person-11",
       "name": {
         "zhCN": "米哈伊尔·戈尔巴乔夫",
         "enUS": "Mikhail Gorbachev"
@@ -291,7 +291,7 @@
       "color": "#FFA500"
     },
     {
-      "id": "participant-12",
+      "id": "person-12",
       "name": {
         "zhCN": "奥萨马·本·拉登",
         "enUS": "Osama bin Laden"

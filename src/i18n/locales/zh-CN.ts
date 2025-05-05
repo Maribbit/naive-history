@@ -15,7 +15,7 @@ export default {
   tag: {
     search_placeholder: '搜索标签...',
     no_tags: '暂无标签',
-    participant: '参与者',
+    person: '人物',
     location: '地点',
     tag: '标签',
     color: '颜色',

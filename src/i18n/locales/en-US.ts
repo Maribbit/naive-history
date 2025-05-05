@@ -15,7 +15,7 @@ export default {
   tag: {
     search_placeholder: 'Search tags...',
     no_tags: 'No tags',
-    participant: 'Participant',
+    people: 'People',
     location: 'Location',
     tag: 'Tag',
     color: 'Color',

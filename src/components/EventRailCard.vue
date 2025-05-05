@@ -24,7 +24,7 @@
             v-for="person in event.participants"
             :key="person.id"
             :tag="person"
-            type="participant"
+            type="person"
           />
         </div>
         <!-- 普通标签 -->
