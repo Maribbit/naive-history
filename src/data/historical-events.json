@@ -2,7 +2,7 @@
   "events": [
     {
       "id": "event-1",
-      "date": "-0221",
+      "date": "-221",
       "title": {
         "zhCN": "秦始皇统一中国",
         "enUS": "Qin Shi Huang Unifies China"
@@ -17,7 +17,7 @@
     },
     {
       "id": "event-2",
-      "date": "0476",
+      "date": "476",
       "title": {
         "zhCN": "西罗马帝国灭亡",
         "enUS": "Fall of the Western Roman Empire"
@@ -32,7 +32,7 @@
     },
     {
       "id": "event-3",
-      "date": "0618",
+      "date": "618",
       "title": {
         "zhCN": "唐朝建立",
         "enUS": "Establishment of the Tang Dynasty"
