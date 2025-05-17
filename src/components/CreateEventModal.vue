@@ -390,7 +390,7 @@ const handleCreateEvent = () => {
 
       // 创建事件对象
       const newEvent = {
-        id: `event-${uuidv4().substring(0, 8)}`,
+        id: uuidv4(),
         date,
         title: {
           zhCN: selectedLanguages.value.includes('zh') ? formModel.titleZh : undefined,

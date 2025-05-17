@@ -11,9 +11,34 @@
         "zhCN": "秦始皇完成统一六国，建立中国历史上第一个中央集权的封建王朝。",
         "enUS": "Qin Shi Huang completed the unification of the six states and established the first centralized feudal dynasty in Chinese history."
       },
-      "participants": ["person-1"],
-      "location": ["location-1"],
-      "tags": ["tag-1", "tag-2"]
+      "participants": [
+        "person-1"
+      ],
+      "location": [
+        "location-1"
+      ],
+      "tags": [
+        "tag-1",
+        "tag-2"
+      ]
+    },
+    {
+      "id": "121edda3-da00-4872-91a9-b78331ea33c5",
+      "date": "-221",
+      "title": {
+        "zhCN": "秦始皇统一六国",
+        "enUS": "Qin Shi Huang Unifies China"
+      },
+      "description": {
+        "zhCN": "该年，秦军兵临齐国都城临淄（今山东淄博），齐王建未作抵抗，直接归降，齐国灭亡。至此，韩、赵、魏、楚、燕、齐六国均被秦国兼并，战国时代结束。\n秦王嬴政在咸阳召集群臣，议定新称号，确立“皇帝”尊号，自称“始皇帝”，并废除分封制，推行郡县制。\n嬴政颁布诏令，推行全国统一的文字（小篆）、货币（圆形方孔钱）、度量衡标准及交通规范（车同轨）。",
+        "enUS": "In that year, Qin forces reached Qi's capital, Linzi (now Zibo, Shandong). Qi King Jian surrendered without resistance, and Qi fell. With this, the six states—Han, Zhao, Wei, Chu, Yan, and Qi—were annexed by Qin, ending the Warring States period. In Xianyang, King Ying Zheng convened his court, adopted the title \"Emperor,\" proclaiming himself \"First Emperor\" (Shi Huang). He abolished feudalism, implementing the prefecture-county system. Ying Zheng issued decrees standardizing script (Small Seal), currency (round coins with square holes), weights and measures, and transportation (uniform axle widths)."
+      },
+      "participants": [],
+      "location": [],
+      "tags": [
+        "20e89dd0-aa5d-4dd0-ac85-87cfa95ba411",
+        "cc646fc3-1c5b-4579-91cb-4ac245e8bd6b"
+      ]
     },
     {
       "id": "event-2",
@@ -26,9 +51,16 @@
         "zhCN": "西罗马帝国最后一位皇帝被废黜，标志着欧洲古代史的结束和中世纪的开始。",
         "enUS": "The last emperor of the Western Roman Empire was deposed, marking the end of ancient European history and the beginning of the Middle Ages."
       },
-      "participants": ["person-2"],
-      "location": ["location-2"],
-      "tags": ["tag-3", "tag-4"]
+      "participants": [
+        "person-2"
+      ],
+      "location": [
+        "location-2"
+      ],
+      "tags": [
+        "tag-3",
+        "tag-4"
+      ]
     },
     {
       "id": "event-3",
@@ -41,9 +73,16 @@
         "zhCN": "李渊建立唐朝，开启了中国历史上最辉煌的时期之一。",
         "enUS": "Li Yuan established the Tang Dynasty, ushering in one of the most glorious periods in Chinese history."
       },
-      "participants": ["person-3"],
-      "location": ["location-1"],
-      "tags": ["tag-1", "tag-2"]
+      "participants": [
+        "person-3"
+      ],
+      "location": [
+        "location-1"
+      ],
+      "tags": [
+        "tag-1",
+        "tag-2"
+      ]
     },
     {
       "id": "event-4",
@@ -56,9 +95,16 @@
         "zhCN": "克里斯托弗·哥伦布率领船队抵达美洲，开启了欧洲殖民时代。",
         "enUS": "Christopher Columbus led his fleet to the Americas, initiating the European colonial era."
       },
-      "participants": ["person-4"],
-      "location": ["location-3"],
-      "tags": ["tag-5", "tag-6"]
+      "participants": [
+        "person-4"
+      ],
+      "location": [
+        "location-3"
+      ],
+      "tags": [
+        "tag-5",
+        "tag-6"
+      ]
     },
     {
       "id": "event-5",
@@ -71,9 +117,16 @@
         "zhCN": "北美十三个殖民地宣布独立，成立美利坚合众国。",
         "enUS": "The thirteen colonies in North America declared independence and established the United States of America."
       },
-      "participants": ["person-5"],
-      "location": ["location-4"],
-      "tags": ["tag-7", "tag-8"]
+      "participants": [
+        "person-5"
+      ],
+      "location": [
+        "location-4"
+      ],
+      "tags": [
+        "tag-7",
+        "tag-8"
+      ]
     },
     {
       "id": "event-6",
@@ -86,9 +139,16 @@
         "zhCN": "巴黎人民攻占巴士底狱，标志着法国大革命的开始。",
         "enUS": "The people of Paris stormed the Bastille, marking the beginning of the French Revolution."
       },
-      "participants": ["person-6"],
-      "location": ["location-5"],
-      "tags": ["tag-7", "tag-9"]
+      "participants": [
+        "person-6"
+      ],
+      "location": [
+        "location-5"
+      ],
+      "tags": [
+        "tag-7",
+        "tag-9"
+      ]
     },
     {
       "id": "event-7",
@@ -101,9 +161,16 @@
         "zhCN": "中英鸦片战争爆发，中国开始沦为半殖民地半封建社会。",
         "enUS": "The First Opium War broke out between China and Britain, marking the beginning of China's semi-colonial and semi-feudal society."
       },
-      "participants": ["person-7"],
-      "location": ["location-1"],
-      "tags": ["tag-10", "tag-11"]
+      "participants": [
+        "person-7"
+      ],
+      "location": [
+        "location-1"
+      ],
+      "tags": [
+        "tag-10",
+        "tag-11"
+      ]
     },
     {
       "id": "event-8",
@@ -116,9 +183,16 @@
         "zhCN": "奥匈帝国向塞尔维亚宣战，引发第一次世界大战。",
         "enUS": "Austria-Hungary declared war on Serbia, triggering World War I."
       },
-      "participants": ["person-8"],
-      "location": ["location-6"],
-      "tags": ["tag-12", "tag-13"]
+      "participants": [
+        "person-8"
+      ],
+      "location": [
+        "location-6"
+      ],
+      "tags": [
+        "tag-12",
+        "tag-13"
+      ]
     },
     {
       "id": "event-9",
@@ -131,9 +205,16 @@
         "zhCN": "日本宣布无条件投降，第二次世界大战结束。",
         "enUS": "Japan announced unconditional surrender, marking the end of World War II."
       },
-      "participants": ["person-9"],
-      "location": ["location-7"],
-      "tags": ["tag-12", "tag-14"]
+      "participants": [
+        "person-9"
+      ],
+      "location": [
+        "location-7"
+      ],
+      "tags": [
+        "tag-12",
+        "tag-14"
+      ]
     },
     {
       "id": "event-10",
@@ -146,9 +227,16 @@
         "zhCN": "阿波罗11号成功登月，尼尔·阿姆斯特朗成为第一个踏上月球的人类。",
         "enUS": "Apollo 11 successfully landed on the Moon, making Neil Armstrong the first human to set foot on the lunar surface."
       },
-      "participants": ["person-10"],
-      "location": ["location-8"],
-      "tags": ["tag-15", "tag-16"]
+      "participants": [
+        "person-10"
+      ],
+      "location": [
+        "location-8"
+      ],
+      "tags": [
+        "tag-15",
+        "tag-16"
+      ]
     },
     {
       "id": "event-11",
@@ -161,9 +249,16 @@
         "zhCN": "苏联正式解体，冷战结束，世界格局发生重大变化。",
         "enUS": "The Soviet Union officially dissolved, ending the Cold War and significantly changing the world order."
       },
-      "participants": ["person-11"],
-      "location": ["location-9"],
-      "tags": ["tag-17", "tag-18"]
+      "participants": [
+        "person-11"
+      ],
+      "location": [
+        "location-9"
+      ],
+      "tags": [
+        "tag-17",
+        "tag-18"
+      ]
     },
     {
       "id": "event-12",
@@ -176,9 +271,16 @@
         "zhCN": "基地组织对美国发动恐怖袭击，导致世贸中心双子塔倒塌。",
         "enUS": "Al-Qaeda launched terrorist attacks on the United States, resulting in the collapse of the World Trade Center Twin Towers."
       },
-      "participants": ["person-12"],
-      "location": ["location-10"],
-      "tags": ["tag-19", "tag-20"]
+      "participants": [
+        "person-12"
+      ],
+      "location": [
+        "location-10"
+      ],
+      "tags": [
+        "tag-19",
+        "tag-20"
+      ]
     }
   ],
   "people": [
@@ -573,6 +675,30 @@
         "enUS": "21st Century"
       },
       "color": "#0000FF"
+    },
+    {
+      "id": "cc646fc3-1c5b-4579-91cb-4ac245e8bd6b",
+      "name": {
+        "zhCN": "嬴政",
+        "enUS": "Ying Zheng"
+      },
+      "color": "#9E1B32",
+      "description": {
+        "zhCN": "秦始皇嬴政（公元前259年－公元前210年），战国末期秦国君主，后成为中国历史上首位完成大一统的皇帝。其活动区域主要集中于秦国核心地带（今陕西关中地区），后扩展至统一后的秦帝国全境（涵盖当时已知的中原及周边地区）。他是秦庄襄王之子，生母为赵姬，相国吕不韦曾担任其仲父，长子扶苏、少子胡亥为其直系继承人。",
+        "enUS": "Qin Shi Huang (Ying Zheng) (259 BCE – 210 BCE) was the ruler of the state of Qin during the late Warring States period and later became the first emperor of a unified China. His primary sphere of activity was centered in the Qin heartland (modern-day Shaanxi's Guanzhong region), later expanding across the entire Qin Empire (encompassing the known Central Plains and surrounding territories). He was the son of King Zhuangxiang of Qin, with Zhao Ji as his mother. The chancellor Lü Buwei acted as his regent early in his reign, and his direct heirs included his eldest son, Fusu, and his youngest son, Huhai."
+      }
+    },
+    {
+      "id": "20e89dd0-aa5d-4dd0-ac85-87cfa95ba411",
+      "name": {
+        "zhCN": "古代中国",
+        "enUS": "Ancient China"
+      },
+      "color": "#9A1F1A",
+      "description": {
+        "zhCN": "从中国文明起源至1840年鸦片战争前的历史时期，涵盖夏、商、周、秦、汉、魏晋南北朝、隋、唐、宋、元、明及清前期。",
+        "enUS": "The historical period from the emergence of Chinese civilization (around 2070 BCE with the Xia Dynasty) to the First Opium War (1840 CE), spanning dynasties such as Xia, Shang, Zhou, Qin, Han, Six Dynasties, Sui, Tang, Song, Yuan, Ming, and early Qing."
+      }
     }
   ],
   "createdAt": 1712908800000

@@ -23,7 +23,11 @@
           </n-form-item>
 
           <n-form-item :label="t('tag.color')" path="color">
-            <n-color-picker v-model:value="formModel.color" :swatches="presetColors" />
+            <n-color-picker
+              v-model:value="formModel.color"
+              :swatches="presetColors"
+              :show-alpha="false"
+            />
           </n-form-item>
         </n-space>
 
@@ -261,7 +265,7 @@ const handleAddTag = () => {
     if (!errors) {
       // 创建新标签对象
       const newTag = {
-        id: `${formModel.type}-${uuidv4().substring(0, 8)}`,
+        id: uuidv4(),
         name: {
           zhCN: selectedLanguages.value.includes('zh') ? formModel.nameZh : undefined,
           enUS: selectedLanguages.value.includes('en') ? formModel.nameEn : undefined,
