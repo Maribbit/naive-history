@@ -4,7 +4,7 @@ import { NConfigProvider, NGlobalStyle, NThemeEditor } from 'naive-ui'
 import { ref } from 'vue'
 import RouteLayout from './RouteLayout.vue'
 
-const isDark = ref(false)
+const isDark = ref(true)
 const themeOverrides = {
   Typography: {
     headerMargin3: '0',
@@ -30,10 +30,3 @@ const themeOverrides = {
     </n-theme-editor>
   </n-config-provider>
 </template>
-
-<style>
-.theme-toggle {
-  margin-top: auto;
-  margin-bottom: 8px;
-}
-</style>

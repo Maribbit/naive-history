@@ -64,13 +64,14 @@
 <script setup lang="ts">
 import { onMounted } from 'vue'
 import { NScrollbar, NH4, NSpin, NEmpty, NResult } from 'naive-ui'
-import { useTheme } from '@/composables/useTheme'
+import { useThemeVars } from 'naive-ui'
 import { useEventStore } from '@/stores/eventStore'
 import EventRailCard from '@/components/EventRailCard.vue'
 import { useI18n } from 'vue-i18n'
 
 const eventStore = useEventStore()
-const { themeVars } = useTheme()
+
+const themeVars = useThemeVars()
 const { t } = useI18n()
 
 // 加载数据
