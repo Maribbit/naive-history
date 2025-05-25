@@ -30,10 +30,11 @@
         "zhCN": "该年，秦军兵临齐国都城临淄（今山东淄博），齐王建未作抵抗，直接归降，齐国灭亡。至此，韩、赵、魏、楚、燕、齐六国均被秦国兼并，战国时代结束。\n秦王嬴政在咸阳召集群臣，议定新称号，确立“皇帝”尊号，自称“始皇帝”，并废除分封制，推行郡县制。\n嬴政颁布诏令，推行全国统一的文字（小篆）、货币（圆形方孔钱）、度量衡标准及交通规范（车同轨）。",
         "enUS": "In that year, Qin forces reached Qi's capital, Linzi (now Zibo, Shandong). Qi King Jian surrendered without resistance, and Qi fell. With this, the six states—Han, Zhao, Wei, Chu, Yan, and Qi—were annexed by Qin, ending the Warring States period. In Xianyang, King Ying Zheng convened his court, adopted the title \"Emperor,\" proclaiming himself \"First Emperor\" (Shi Huang). He abolished feudalism, implementing the prefecture-county system. Ying Zheng issued decrees standardizing script (Small Seal), currency (round coins with square holes), weights and measures, and transportation (uniform axle widths)."
       },
-      "participants": [],
-      "tags": [
-        "20e89dd0-aa5d-4dd0-ac85-87cfa95ba411",
+      "participants": [
         "cc646fc3-1c5b-4579-91cb-4ac245e8bd6b"
+      ],
+      "tags": [
+        "20e89dd0-aa5d-4dd0-ac85-87cfa95ba411"
       ]
     },
     {
@@ -362,6 +363,18 @@
         "enUS": "Osama bin Laden"
       },
       "color": "#808080"
+    },
+    {
+      "id": "cc646fc3-1c5b-4579-91cb-4ac245e8bd6b",
+      "name": {
+        "zhCN": "嬴政",
+        "enUS": "Ying Zheng"
+      },
+      "color": "#9E1B32",
+      "description": {
+        "zhCN": "秦始皇嬴政（公元前259年－公元前210年），战国末期秦国君主，后成为中国历史上首位完成大一统的皇帝。其活动区域主要集中于秦国核心地带（今陕西关中地区），后扩展至统一后的秦帝国全境（涵盖当时已知的中原及周边地区）。他是秦庄襄王之子，生母为赵姬，相国吕不韦曾担任其仲父，长子扶苏、少子胡亥为其直系继承人。",
+        "enUS": "Qin Shi Huang (Ying Zheng) (259 BCE – 210 BCE) was the ruler of the state of Qin during the late Warring States period and later became the first emperor of a unified China. His primary sphere of activity was centered in the Qin heartland (modern-day Shaanxi's Guanzhong region), later expanding across the entire Qin Empire (encompassing the known Central Plains and surrounding territories). He was the son of King Zhuangxiang of Qin, with Zhao Ji as his mother. The chancellor Lü Buwei acted as his regent early in his reign, and his direct heirs included his eldest son, Fusu, and his youngest son, Huhai."
+      }
     }
   ],
   "tags": [
@@ -544,18 +557,6 @@
         "enUS": "21st Century"
       },
       "color": "#0000FF"
-    },
-    {
-      "id": "cc646fc3-1c5b-4579-91cb-4ac245e8bd6b",
-      "name": {
-        "zhCN": "嬴政",
-        "enUS": "Ying Zheng"
-      },
-      "color": "#9E1B32",
-      "description": {
-        "zhCN": "秦始皇嬴政（公元前259年－公元前210年），战国末期秦国君主，后成为中国历史上首位完成大一统的皇帝。其活动区域主要集中于秦国核心地带（今陕西关中地区），后扩展至统一后的秦帝国全境（涵盖当时已知的中原及周边地区）。他是秦庄襄王之子，生母为赵姬，相国吕不韦曾担任其仲父，长子扶苏、少子胡亥为其直系继承人。",
-        "enUS": "Qin Shi Huang (Ying Zheng) (259 BCE – 210 BCE) was the ruler of the state of Qin during the late Warring States period and later became the first emperor of a unified China. His primary sphere of activity was centered in the Qin heartland (modern-day Shaanxi's Guanzhong region), later expanding across the entire Qin Empire (encompassing the known Central Plains and surrounding territories). He was the son of King Zhuangxiang of Qin, with Zhao Ji as his mother. The chancellor Lü Buwei acted as his regent early in his reign, and his direct heirs included his eldest son, Fusu, and his youngest son, Huhai."
-      }
     },
     {
       "id": "20e89dd0-aa5d-4dd0-ac85-87cfa95ba411",

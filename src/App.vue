@@ -1,8 +1,15 @@
 <script setup lang="ts">
 import { darkTheme } from 'naive-ui'
 import { NConfigProvider, NGlobalStyle, NThemeEditor } from 'naive-ui'
-import { ref } from 'vue'
+import { onMounted, ref } from 'vue'
 import RouteLayout from './RouteLayout.vue'
+import { useEventStore } from '@/stores/eventStore'
+
+const eventStore = useEventStore()
+
+onMounted(async () => {
+  await eventStore.loadEvents()
+})
 
 const isDark = ref(true)
 const themeOverrides = {

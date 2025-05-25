@@ -34,13 +34,13 @@ export interface RuntimeData {
  */
 export async function loadHistoricalEvents(): Promise<SerializedStore> {
   try {
-    const response = await fetch('/src/data/historical-events.json')
-    if (!response.ok) {
-      throw new Error(`加载历史事件失败: ${response.status} ${response.statusText}`)
+    const data = await import('@/data/historical-events.json')
+    if (!data) {
+      throw new Error(`加载数据集失败`)
     }
-    return await response.json()
+    return data.default
   } catch (error) {
-    console.error('加载历史事件失败:', error)
+    console.error(error)
     throw error
   }
 }

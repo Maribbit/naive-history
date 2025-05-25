@@ -62,22 +62,17 @@
 </template>
 
 <script setup lang="ts">
-import { onMounted } from 'vue'
 import { NScrollbar, NH4, NSpin, NEmpty, NResult } from 'naive-ui'
 import { useThemeVars } from 'naive-ui'
-import { useEventStore } from '@/stores/eventStore'
 import EventRailCard from '@/components/EventRailCard.vue'
 import { useI18n } from 'vue-i18n'
+import { useEventStore } from '@/stores/eventStore'
 
 const eventStore = useEventStore()
 
 const themeVars = useThemeVars()
 const { t } = useI18n()
 
-// 加载数据
-onMounted(async () => {
-  await eventStore.loadEvents()
-})
 </script>
 
 <style scoped>
