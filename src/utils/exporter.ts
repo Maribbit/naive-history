@@ -13,13 +13,12 @@ export function runtimeToSerializedStore(
   events: RuntimeEvent[],
   people: RuntimePerson[],
   tags: RuntimeTag[],
-  createdAt: Date | null,
 ): SerializedStore {
   return {
     events: events.map((event) => runtimeToSerialized(event)),
     people,
     tags,
-    createdAt: createdAt ? createdAt.getTime() : Date.now(),
+    createdAt: Date.now(),
   }
 }
 

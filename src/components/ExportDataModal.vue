@@ -78,7 +78,6 @@ const exportData = async () => {
       eventStore.events,
       tagStore.people,
       tagStore.tags,
-      eventStore.createdAt,
     )
 
     // 导出到文件

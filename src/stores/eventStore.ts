@@ -12,7 +12,6 @@ export const useEventStore = defineStore('events', () => {
   const events = ref<RuntimeEvent[]>([])
   const isLoading = ref(false)
   const error = ref<Error | null>(null)
-  const createdAt = ref<Date | null>(null)
 
   // 加载事件数据
   const loadEvents = async () => {
@@ -31,7 +30,6 @@ export const useEventStore = defineStore('events', () => {
 
       // 设置事件数据
       events.value = runtimeData.events
-      createdAt.value = runtimeData.createdAt
     } catch (err) {
       error.value = err instanceof Error ? err : new Error('加载事件数据失败')
       console.error('Failed to load events:', err)
@@ -88,7 +86,6 @@ export const useEventStore = defineStore('events', () => {
     events,
     isLoading,
     error,
-    createdAt,
     loadEvents,
     addEvent,
     getEventById,
