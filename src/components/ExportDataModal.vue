@@ -18,10 +18,6 @@
           <span class="stats-value">{{ tagStore.people.length }}</span>
         </div>
         <div class="stats-row">
-          <span class="stats-label">{{ t('exportPanel.locationCount') }}:</span>
-          <span class="stats-value">{{ tagStore.locations.length }}</span>
-        </div>
-        <div class="stats-row">
           <span class="stats-label">{{ t('exportPanel.tagCount') }}:</span>
           <span class="stats-value">{{ tagStore.tags.length }}</span>
         </div>
@@ -81,7 +77,6 @@ const exportData = async () => {
     const serializedData = runtimeToSerializedStore(
       eventStore.events,
       tagStore.people,
-      tagStore.locations,
       tagStore.tags,
       eventStore.createdAt,
     )

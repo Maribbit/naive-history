@@ -4,7 +4,6 @@ import type { RuntimeEvent } from '@/types/runtime'
 import type {
   SerializedEvent,
   SerializedPerson,
-  SerializedLocation,
   SerializedTag,
 } from '@/types/serialize'
 
@@ -18,7 +17,6 @@ export function runtimeToSerialized(event: RuntimeEvent): SerializedEvent {
     title: event.title,
     description: event.description,
     participants: event.participants.map((p: SerializedPerson) => p.id),
-    location: event.location.map((l: SerializedLocation) => l.id),
     tags: event.tags.map((t: SerializedTag) => t.id),
   }
 }
@@ -27,13 +25,11 @@ export function runtimeToSerialized(event: RuntimeEvent): SerializedEvent {
  * 将序列化事件转换为运行时事件
  * @param event 序列化事件
  * @param participants 参与者列表
- * @param locations 地点列表
  * @param tags 标签列表
  */
 export function serializedToRuntime(
   event: SerializedEvent,
   participants: RuntimeEvent['participants'],
-  locations: RuntimeEvent['location'],
   tags: RuntimeEvent['tags'],
 ): RuntimeEvent {
   return {
@@ -45,9 +41,6 @@ export function serializedToRuntime(
       event.participants
         ?.map((id: string) => participants.find((p) => p.id === id)!)
         .filter(Boolean) ?? [],
-    location:
-      event.location?.map((id: string) => locations.find((l) => l.id === id)!).filter(Boolean) ??
-      [],
     tags: event.tags?.map((id: string) => tags.find((t) => t.id === id)!).filter(Boolean) ?? [],
   }
 }

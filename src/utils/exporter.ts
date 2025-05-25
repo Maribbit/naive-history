@@ -1,26 +1,23 @@
 import type { SerializedStore } from '@/types/serialize'
 import { runtimeToSerialized } from './converter'
-import type { RuntimeEvent, RuntimePerson, RuntimeLocation, RuntimeTag } from '@/types/runtime'
+import type { RuntimeEvent, RuntimePerson, RuntimeTag } from '@/types/runtime'
 
 /**
  * 将运行时数据转换为可序列化的存储格式
  * @param events 事件列表
  * @param people 人物列表
- * @param locations 地点列表
  * @param tags 标签列表
  * @param createdAt 创建时间
  */
 export function runtimeToSerializedStore(
   events: RuntimeEvent[],
   people: RuntimePerson[],
-  locations: RuntimeLocation[],
   tags: RuntimeTag[],
   createdAt: Date | null,
 ): SerializedStore {
   return {
     events: events.map((event) => runtimeToSerialized(event)),
     people,
-    locations,
     tags,
     createdAt: createdAt ? createdAt.getTime() : Date.now(),
   }

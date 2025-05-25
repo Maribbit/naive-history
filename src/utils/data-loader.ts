@@ -1,6 +1,6 @@
 import { FuzzyDate } from 'fuzzy-date-ts'
 import type { SerializedStore } from '@/types/serialize'
-import type { RuntimeEvent, RuntimePerson, RuntimeLocation, RuntimeTag } from '@/types/runtime'
+import type { RuntimeEvent, RuntimePerson, RuntimeTag } from '@/types/runtime'
 import { serializedToRuntime } from './converter'
 
 interface ValidationErrorDetails {
@@ -25,7 +25,6 @@ export class DataValidationError extends Error {
 export interface RuntimeData {
   events: RuntimeEvent[]
   people: RuntimePerson[]
-  locations: RuntimeLocation[]
   tags: RuntimeTag[]
   createdAt: Date
 }
@@ -52,16 +51,14 @@ export async function loadHistoricalEvents(): Promise<SerializedStore> {
 export function convertToRuntimeData(store: SerializedStore): RuntimeData {
   // 先将基础数据转换为运行时格式
   const people = store.people as RuntimePerson[]
-  const locations = store.locations as RuntimeLocation[]
   const tags = store.tags as RuntimeTag[]
 
   // 然后转换事件，建立所有引用关系
-  const events = store.events.map((event) => serializedToRuntime(event, people, locations, tags))
+  const events = store.events.map((event) => serializedToRuntime(event, people, tags))
 
   return {
     events,
     people,
-    locations,
     tags,
     createdAt: new Date(store.createdAt),
   }
@@ -78,9 +75,6 @@ export function validateStore(store: SerializedStore): void {
   }
   if (!store.people) {
     throw new DataValidationError('Missing participants array')
-  }
-  if (!store.locations) {
-    throw new DataValidationError('Missing locations array')
   }
   if (!store.tags) {
     throw new DataValidationError('Missing tags array')
@@ -120,14 +114,6 @@ export function validateStore(store: SerializedStore): void {
       }
     }
 
-    for (const locationId of event.location || []) {
-      if (!store.locations.find((l) => l.id === locationId)) {
-        throw new DataValidationError(
-          `Event ${event.id} references non-existent location ${locationId}`,
-        )
-      }
-    }
-
     for (const tagId of event.tags || []) {
       if (!store.tags.find((t) => t.id === tagId)) {
         throw new DataValidationError(`Event ${event.id} references non-existent tag ${tagId}`)
@@ -157,19 +143,6 @@ export function validateStore(store: SerializedStore): void {
     }
     if (!person.color) {
       throw new DataValidationError(`People ${person.id} is missing color`)
-    }
-  }
-
-  // 验证地点格式
-  for (const [index, location] of store.locations.entries()) {
-    if (!location.id) {
-      throw new DataValidationError(`Location at index ${index} is missing id`)
-    }
-    if (!location.name) {
-      throw new DataValidationError(`Location ${location.id} is missing name`)
-    }
-    if (!location.color) {
-      throw new DataValidationError(`Location ${location.id} is missing color`)
     }
   }
 

@@ -1,24 +1,19 @@
 import { defineStore } from 'pinia'
 import { ref } from 'vue'
-import type { RuntimePerson, RuntimeLocation, RuntimeTag } from '@/types/runtime'
+import type { RuntimePerson, RuntimeTag } from '@/types/runtime'
 import { getLocalizedText } from '@/utils/localization'
 
 // 标签分类类型
-export type TagType = 'person' | 'location' | 'tag'
+export type TagType = 'person' | 'tag'
 
 export const useTagStore = defineStore('tags', () => {
   // 状态
   const people = ref<RuntimePerson[]>([])
-  const locations = ref<RuntimeLocation[]>([])
   const tags = ref<RuntimeTag[]>([])
 
   // 设置基础数据
   const setPeople = (data: RuntimePerson[]) => {
     people.value = data
-  }
-
-  const setLocations = (data: RuntimeLocation[]) => {
-    locations.value = data
   }
 
   const setTags = (data: RuntimeTag[]) => {
@@ -30,10 +25,6 @@ export const useTagStore = defineStore('tags', () => {
     people.value.push(person)
   }
 
-  const addLocation = (location: RuntimeLocation) => {
-    locations.value.push(location)
-  }
-
   const addTag = (tag: RuntimeTag) => {
     tags.value.push(tag)
   }
@@ -41,10 +32,6 @@ export const useTagStore = defineStore('tags', () => {
   // 根据ID查找
   const findPersonById = (id: string) => {
     return people.value.find((p) => p.id === id)
-  }
-
-  const findLocationById = (id: string) => {
-    return locations.value.find((l) => l.id === id)
   }
 
   const findTagById = (id: string) => {
@@ -55,7 +42,6 @@ export const useTagStore = defineStore('tags', () => {
   const getAllTags = () => {
     return [
       ...people.value.map((p) => ({ ...p, type: 'person' as TagType })),
-      ...locations.value.map((l) => ({ ...l, type: 'location' as TagType })),
       ...tags.value.map((t) => ({ ...t, type: 'tag' as TagType })),
     ]
   }
@@ -72,22 +58,17 @@ export const useTagStore = defineStore('tags', () => {
   // 按类型获取标签
   const getTagsByType = (type: TagType) => {
     if (type === 'person') return people.value
-    if (type === 'location') return locations.value
     return tags.value
   }
 
   return {
     people,
-    locations,
     tags,
     setPeople,
-    setLocations,
     setTags,
     addPerson,
-    addLocation,
     addTag,
     findPersonById,
-    findLocationById,
     findTagById,
     getAllTags,
     getAllTagsSorted,

@@ -14,9 +14,6 @@
       "participants": [
         "person-1"
       ],
-      "location": [
-        "location-1"
-      ],
       "tags": [
         "tag-1",
         "tag-2"
@@ -34,7 +31,6 @@
         "enUS": "In that year, Qin forces reached Qi's capital, Linzi (now Zibo, Shandong). Qi King Jian surrendered without resistance, and Qi fell. With this, the six states—Han, Zhao, Wei, Chu, Yan, and Qi—were annexed by Qin, ending the Warring States period. In Xianyang, King Ying Zheng convened his court, adopted the title \"Emperor,\" proclaiming himself \"First Emperor\" (Shi Huang). He abolished feudalism, implementing the prefecture-county system. Ying Zheng issued decrees standardizing script (Small Seal), currency (round coins with square holes), weights and measures, and transportation (uniform axle widths)."
       },
       "participants": [],
-      "location": [],
       "tags": [
         "20e89dd0-aa5d-4dd0-ac85-87cfa95ba411",
         "cc646fc3-1c5b-4579-91cb-4ac245e8bd6b"
@@ -53,9 +49,6 @@
       },
       "participants": [
         "person-2"
-      ],
-      "location": [
-        "location-2"
       ],
       "tags": [
         "tag-3",
@@ -76,9 +69,6 @@
       "participants": [
         "person-3"
       ],
-      "location": [
-        "location-1"
-      ],
       "tags": [
         "tag-1",
         "tag-2"
@@ -97,9 +87,6 @@
       },
       "participants": [
         "person-4"
-      ],
-      "location": [
-        "location-3"
       ],
       "tags": [
         "tag-5",
@@ -120,9 +107,6 @@
       "participants": [
         "person-5"
       ],
-      "location": [
-        "location-4"
-      ],
       "tags": [
         "tag-7",
         "tag-8"
@@ -141,9 +125,6 @@
       },
       "participants": [
         "person-6"
-      ],
-      "location": [
-        "location-5"
       ],
       "tags": [
         "tag-7",
@@ -164,9 +145,6 @@
       "participants": [
         "person-7"
       ],
-      "location": [
-        "location-1"
-      ],
       "tags": [
         "tag-10",
         "tag-11"
@@ -185,9 +163,6 @@
       },
       "participants": [
         "person-8"
-      ],
-      "location": [
-        "location-6"
       ],
       "tags": [
         "tag-12",
@@ -208,9 +183,6 @@
       "participants": [
         "person-9"
       ],
-      "location": [
-        "location-7"
-      ],
       "tags": [
         "tag-12",
         "tag-14"
@@ -229,9 +201,6 @@
       },
       "participants": [
         "person-10"
-      ],
-      "location": [
-        "location-8"
       ],
       "tags": [
         "tag-15",
@@ -252,9 +221,6 @@
       "participants": [
         "person-11"
       ],
-      "location": [
-        "location-9"
-      ],
       "tags": [
         "tag-17",
         "tag-18"
@@ -273,9 +239,6 @@
       },
       "participants": [
         "person-12"
-      ],
-      "location": [
-        "location-10"
       ],
       "tags": [
         "tag-19",
@@ -399,100 +362,6 @@
         "enUS": "Osama bin Laden"
       },
       "color": "#808080"
-    }
-  ],
-  "locations": [
-    {
-      "id": "location-1",
-      "name": {
-        "zhCN": "中国",
-        "enUS": "China"
-      },
-      "color": "#FF0000",
-      "description": {
-        "zhCN": "世界上历史最悠久的文明古国之一，拥有超过五千年的文明历史。",
-        "enUS": "One of the world's oldest civilizations with over 5,000 years of history."
-      }
-    },
-    {
-      "id": "location-2",
-      "name": {
-        "zhCN": "罗马",
-        "enUS": "Rome"
-      },
-      "color": "#800000",
-      "description": {
-        "zhCN": "意大利首都，曾是古罗马帝国的核心，拥有丰富的历史遗迹。",
-        "enUS": "The capital of Italy, once the heart of the ancient Roman Empire, with a rich collection of historical monuments."
-      }
-    },
-    {
-      "id": "location-3",
-      "name": {
-        "zhCN": "美洲",
-        "enUS": "America"
-      },
-      "color": "#0000FF"
-    },
-    {
-      "id": "location-4",
-      "name": {
-        "zhCN": "费城",
-        "enUS": "Philadelphia"
-      },
-      "color": "#000080"
-    },
-    {
-      "id": "location-5",
-      "name": {
-        "zhCN": "巴黎",
-        "enUS": "Paris"
-      },
-      "color": "#008000"
-    },
-    {
-      "id": "location-6",
-      "name": {
-        "zhCN": "欧洲",
-        "enUS": "Europe"
-      },
-      "color": "#800080"
-    },
-    {
-      "id": "location-7",
-      "name": {
-        "zhCN": "东京",
-        "enUS": "Tokyo"
-      },
-      "color": "#808080"
-    },
-    {
-      "id": "location-8",
-      "name": {
-        "zhCN": "月球",
-        "enUS": "The Moon"
-      },
-      "color": "#C0C0C0",
-      "description": {
-        "zhCN": "地球唯一的天然卫星，是人类首个踏足的地外天体。",
-        "enUS": "Earth's only natural satellite and the first celestial body beyond Earth that humans set foot on."
-      }
-    },
-    {
-      "id": "location-9",
-      "name": {
-        "zhCN": "莫斯科",
-        "enUS": "Moscow"
-      },
-      "color": "#FF0000"
-    },
-    {
-      "id": "location-10",
-      "name": {
-        "zhCN": "纽约",
-        "enUS": "New York"
-      },
-      "color": "#0000FF"
     }
   ],
   "tags": [

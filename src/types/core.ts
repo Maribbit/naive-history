@@ -17,8 +17,6 @@ export interface Tag {
 
 export type Person = Tag
 
-export type Location = Tag
-
 export interface Event<TDate> {
   // 全局唯一ID
   id: string

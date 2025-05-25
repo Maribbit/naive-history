@@ -36,23 +36,6 @@
             <n-button
               circle
               size="small"
-              :type="activeFilterType === 'location' ? 'primary' : 'default'"
-              @click="setTagTypeFilter('location')"
-              class="filter-button"
-            >
-              <template #icon>
-                <n-icon :component="Location20Regular" />
-              </template>
-            </n-button>
-          </template>
-          {{ t('tag.location') }}
-        </n-tooltip>
-
-        <n-tooltip placement="bottom" trigger="hover">
-          <template #trigger>
-            <n-button
-              circle
-              size="small"
               :type="activeFilterType === 'tag' ? 'primary' : 'default'"
               @click="setTagTypeFilter('tag')"
               class="filter-button"
@@ -175,7 +158,6 @@ import { NEmpty, NScrollbar, NInput, NIcon, NButton, NTooltip, NP } from 'naive-
 import IconTag from './IconTag.vue'
 import {
   Person20Regular,
-  Location20Regular,
   Tag20Regular,
   Search20Regular,
   Edit20Regular,
@@ -327,7 +309,7 @@ const sortedTags = computed(() => {
 
 // 是否有任何标签
 const hasAnyTags = computed(() => {
-  return tagStore.people.length > 0 || tagStore.locations.length > 0 || tagStore.tags.length > 0
+  return tagStore.people.length > 0 || tagStore.tags.length > 0
 })
 </script>
 

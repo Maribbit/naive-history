@@ -9,15 +9,6 @@
     <n-p v-if="isExpanded">{{ getLocalizedText(event.description) }}</n-p>
     <template #footer v-if="isExpanded">
       <div class="tags-container">
-        <!-- 地点标签 -->
-        <div v-if="event.location.length > 0" class="tag-group">
-          <icon-tag
-            v-for="location in event.location"
-            :key="location.id"
-            :tag="location"
-            type="location"
-          />
-        </div>
         <!-- 人物标签 -->
         <div v-if="event.participants.length > 0" class="tag-group">
           <icon-tag

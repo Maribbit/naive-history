@@ -43,7 +43,6 @@ import type { RuntimeTagUnion } from '@/types/runtime'
 import { generateTagColorObject } from '@/utils/color'
 import { getLocalizedText } from '@/utils/localization'
 import {
-  Location20Regular,
   Person20Regular,
   Tag20Regular,
   Checkmark12Filled,
@@ -68,7 +67,6 @@ const tagColorObject = computed(() => generateTagColorObject(props.tag.color))
 // 获取标签图标
 const getTagIcon = (type: TagType | null) => {
   if (type === 'person') return Person20Regular
-  if (type === 'location') return Location20Regular
   return Tag20Regular
 }
 

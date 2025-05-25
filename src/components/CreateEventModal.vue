@@ -130,15 +130,6 @@
             <n-text strong>{{ t('event.selected_tags') }}</n-text>
           </div>
           <div class="tags-container">
-            <!-- 地点标签 -->
-            <div v-if="locationTags.length > 0" class="tag-group">
-              <icon-tag
-                v-for="location in locationTags"
-                :key="location.id"
-                :tag="location"
-                type="location"
-              />
-            </div>
             <!-- 人物标签 -->
             <div v-if="personTags.length > 0" class="tag-group">
               <icon-tag v-for="person in personTags" :key="person.id" :tag="person" type="person" />
@@ -308,7 +299,6 @@ watch(showCreateEventModal, (value, oldValue) => {
 
 // 按类型分类标签
 const personTags = computed(() => props.tags.filter((tag) => tag.type === 'person'))
-const locationTags = computed(() => props.tags.filter((tag) => tag.type === 'location'))
 const normalTags = computed(() => props.tags.filter((tag) => tag.type === 'tag'))
 
 // 表单验证规则
@@ -407,7 +397,6 @@ const handleCreateEvent = () => {
               : undefined,
         },
         participants: personTags.value,
-        location: locationTags.value,
         tags: normalTags.value,
       }
 
