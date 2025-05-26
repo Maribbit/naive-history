@@ -3,6 +3,7 @@ import { ref } from 'vue'
 import { loadHistoricalEvents, convertToRuntimeData } from '@/utils/data-loader'
 import type { RuntimeEvent } from '@/types/runtime'
 import { useTagStore } from './tagStore'
+import { compareFuzzyDate } from '@/utils/calculation'
 
 export const useEventStore = defineStore('events', () => {
   // 获取标签存储
@@ -44,29 +45,7 @@ export const useEventStore = defineStore('events', () => {
     events.value.push(event)
 
     // 按日期排序（较早的日期在前）
-    events.value.sort((a, b) => {
-      // 如果日期未指定，将其视为最早的日期
-      if (!a.date.year && !b.date.year) return 0
-      if (!a.date.year) return -1
-      if (!b.date.year) return 1
-
-      // 比较年份
-      if (a.date.year !== b.date.year) {
-        return a.date.year - b.date.year
-      }
-
-      // 如果年份相同，比较月份
-      if (a.date.month !== b.date.month) {
-        if (!a.date.month) return -1
-        if (!b.date.month) return 1
-        return a.date.month - b.date.month
-      }
-
-      // 如果月份也相同，比较日期
-      if (!a.date.day) return -1
-      if (!b.date.day) return 1
-      return a.date.day - b.date.day
-    })
+    events.value.sort((a, b) => compareFuzzyDate('asc', a.date, b.date))
 
     // 可以在这里添加保存到本地存储的逻辑
     return event
