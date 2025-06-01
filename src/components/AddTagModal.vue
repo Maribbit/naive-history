@@ -130,7 +130,7 @@ import {
 import { currentLanguage } from '@/i18n'
 import { computed, reactive, ref, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
-import { useTagStore, type TagType } from '@/stores/tagStore'
+import { useTagStore } from '@/stores/tagStore'
 import { v4 as uuidv4 } from 'uuid'
 
 const showAddTagModal = defineModel('show', { type: Boolean })
@@ -141,7 +141,7 @@ const formRef = ref<FormInst | null>(null)
 
 // 表单模型
 const formModel = reactive({
-  type: 'tag' as TagType,
+  type: 'tag' as "person" | "tag",
   nameZh: '',
   nameEn: '',
   color: '#2080f0',

@@ -3,11 +3,6 @@ import { ref } from 'vue'
 import type { RuntimePerson, RuntimeTag, RuntimeTagUnion } from '@/types/runtime'
 import { getLocalizedText } from '@/utils/localization'
 
-// 标签分类类型
-export type TagType = 'person' | 'tag'
-
-// 扩展包含类型的标签类型
-export type TagWithType = RuntimeTagUnion & { type: TagType }
 
 export const useTagStore = defineStore('tags', () => {
   // 状态
@@ -42,10 +37,10 @@ export const useTagStore = defineStore('tags', () => {
   }
 
   // 获取所有标签（包括人物和普通标签）
-  const getAllTags = (): TagWithType[] => {
+  const getAllTags = (): RuntimeTagUnion[] => {
     return [
-      ...people.value.map((p) => ({ ...p, type: 'person' as TagType })),
-      ...tags.value.map((t) => ({ ...t, type: 'tag' as TagType })),
+      ...people.value,
+      ...tags.value,
     ]
   }
 
@@ -56,12 +51,6 @@ export const useTagStore = defineStore('tags', () => {
       const nameB = getLocalizedText(b.name) || ''
       return nameA.localeCompare(nameB)
     })
-  }
-
-  // 按类型获取标签
-  const getTagsByType = (type: TagType) => {
-    if (type === 'person') return people.value
-    return tags.value
   }
 
   return {
@@ -75,6 +64,5 @@ export const useTagStore = defineStore('tags', () => {
     findTagById,
     getAllTags,
     getAllTagsSorted,
-    getTagsByType,
   }
 })

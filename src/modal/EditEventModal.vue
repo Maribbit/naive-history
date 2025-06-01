@@ -183,14 +183,14 @@ import { v4 as uuidv4 } from 'uuid'
 import IconTag from '@/components/IconTag.vue'
 import { FuzzyDate, FuzzyDateHierarchyError, FuzzyDateCalendarError } from 'fuzzy-date-ts'
 import type { FuzzyDateOptions } from 'fuzzy-date-ts'
-import type { TagWithType, TagType } from '@/stores/tagStore'
+import type { RuntimeTagUnion } from '@/types/runtime'
 
 interface Props {
-  tags: TagWithType[]
+  tags: RuntimeTagUnion[]
   show: boolean
   eventId?: string
 }
-const editingEventTags: Ref<TagWithType[]> = ref([])
+const editingEventTags: Ref<RuntimeTagUnion[]> = ref([])
 
 const props = defineProps<Props>()
 const emit = defineEmits(['update:show'])
@@ -345,8 +345,8 @@ const updateFormByEventId = (eventId: string) => {
     if (editingEvent?.title.zhCN) selectedLanguages.value.push('zh')
     if (editingEvent?.title.enUS) selectedLanguages.value.push('en')
     editingEventTags.value = []
-    if (editingEvent?.participants) editingEventTags.value.push(...editingEvent.participants.map((person) => ({...person, type: 'person' as TagType})))
-    if (editingEvent?.tags) editingEventTags.value.push(...editingEvent.tags.map((tag) => ({...tag, type: 'tag' as TagType})))
+    if (editingEvent?.participants) editingEventTags.value.push(...editingEvent.participants.map((person) => ({...person, type: 'person' as const})))
+    if (editingEvent?.tags) editingEventTags.value.push(...editingEvent.tags.map((tag) => ({...tag, type: 'tag' as const})))
   }
 }
 

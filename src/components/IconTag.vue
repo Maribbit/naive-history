@@ -38,7 +38,6 @@
 
 <script setup lang="ts">
 import { NTag, NIcon, NIconWrapper } from 'naive-ui'
-import type { TagType } from '@/stores/tagStore'
 import type { RuntimeTagUnion } from '@/types/runtime'
 import { generateTagColorObject } from '@/utils/color'
 import { getLocalizedText } from '@/utils/localization'
@@ -54,7 +53,7 @@ const themeVars = useThemeVars()
 
 interface Props {
   tag: RuntimeTagUnion
-  type: TagType | null
+  type: "person" | "tag" | null
   onClose?: () => void
   selected?: boolean
 }
@@ -65,7 +64,7 @@ const props = defineProps<Props>()
 const tagColorObject = computed(() => generateTagColorObject(props.tag.color))
 
 // 获取标签图标
-const getTagIcon = (type: TagType | null) => {
+const getTagIcon = (type: "person" | "tag" | null) => {
   if (type === 'person') return Person20Regular
   return Tag20Regular
 }

@@ -69,7 +69,7 @@
               class="tag-item"
               :type="tag.type"
               :selected="tagPool.some((t) => t.id === tag.id)"
-              @click="selectTag(tag, tag.type)"
+              @click="selectTag(tag)"
               draggable="true"
               @dragstart="onDragStart($event, tag)"
               @dragend="onDragEnd"
@@ -124,7 +124,7 @@
         }"
       >
         <div class="tag-header">
-          <icon-tag :tag="selectedTag" :type="selectedTagType" />
+          <icon-tag :tag="selectedTag" :type="selectedTag.type" />
           <n-button quaternary size="tiny" class="filter-button">
             <template #icon>
               <n-icon :component="Edit20Regular" />
@@ -151,7 +151,7 @@
 
 <script setup lang="ts">
 import { ref, computed } from 'vue'
-import { useTagStore, type TagType, type TagWithType } from '@/stores/tagStore'
+import { useTagStore } from '@/stores/tagStore'
 import { useEventStore } from '@/stores/eventStore'
 import { getLocalizedText } from '@/utils/localization'
 import { NEmpty, NScrollbar, NInput, NIcon, NButton, NTooltip, NP } from 'naive-ui'
@@ -193,13 +193,12 @@ const createEvent = () => {
 
 // 选中的标签
 const selectedTag = ref<RuntimeTagUnion | null>(null)
-const selectedTagType = ref<TagType | null>(null)
 
 // 标签池
-const tagPool = ref<TagWithType[]>([])
+const tagPool = ref<RuntimeTagUnion[]>([])
 
 // 拖拽相关方法
-const onDragStart = (event: DragEvent, tag: TagWithType) => {
+const onDragStart = (event: DragEvent, tag: RuntimeTagUnion) => {
   if (event.dataTransfer) {
     dragTagStore.startDragging()
     event.dataTransfer.setData('tagId', tag.id)
@@ -216,12 +215,11 @@ const onTagDropped = (event: DragEvent) => {
 
   if (event.dataTransfer) {
     const tagId = event.dataTransfer.getData('tagId')
-    const tagType = event.dataTransfer.getData('tagType') as TagType
 
     // 查找被拖拽的标签
     const allTags = tagStore.getAllTags()
-    const droppedTag = allTags.find((tag) => tag.id === tagId && tag.type === tagType) as
-      | TagWithType
+    const droppedTag = allTags.find((tag) => tag.id === tagId) as
+      | RuntimeTagUnion
       | undefined
 
     if (droppedTag && !tagPool.value.some((tag) => tag.id === tagId)) {
@@ -231,7 +229,7 @@ const onTagDropped = (event: DragEvent) => {
 }
 
 // 从标签池移除标签
-const removeFromPool = (tag: TagWithType) => {
+const removeFromPool = (tag: RuntimeTagUnion) => {
   tagPool.value = tagPool.value.filter((t) => t.id !== tag.id)
 }
 
@@ -241,15 +239,13 @@ const clearTagPool = () => {
 }
 
 // 选择标签
-const selectTag = (tag: TagWithType, type: TagType) => {
+const selectTag = (tag: RuntimeTagUnion) => {
   if (selectedTag.value?.id === tag.id) {
     // 如果点击的是已选中的标签，取消选择
     selectedTag.value = null
-    selectedTagType.value = null
   } else {
     // 否则，选择新标签
     selectedTag.value = tag
-    selectedTagType.value = type
   }
 }
 
@@ -257,10 +253,10 @@ const selectTag = (tag: TagWithType, type: TagType) => {
 eventStore.loadEvents()
 
 // 标签类型过滤器(单选)
-const activeFilterType = ref<TagType | null>(null)
+const activeFilterType = ref<"person" | "tag" | null>(null)
 
 // 设置标签类型过滤
-const setTagTypeFilter = (type: TagType) => {
+const setTagTypeFilter = (type: "person" | "tag") => {
   // 如果当前已选中该类型，则取消选择
   if (activeFilterType.value === type) {
     activeFilterType.value = null
@@ -272,9 +268,9 @@ const setTagTypeFilter = (type: TagType) => {
 
 // 标签搜索
 const searchText = ref('')
-const filteredTags = computed<TagWithType[]>(() => {
+const filteredTags = computed<RuntimeTagUnion[]>(() => {
   // 先获取所有带类型的标签
-  let tags = tagStore.getAllTags() as TagWithType[]
+  let tags = tagStore.getAllTags()
 
   // 按类型过滤(单选)
   if (activeFilterType.value) {
