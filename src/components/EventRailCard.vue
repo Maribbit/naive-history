@@ -8,7 +8,7 @@
     </template>
     <n-p v-if="isExpanded">{{ getLocalizedText(event.description) }}</n-p>
     <template #footer v-if="isExpanded">
-      <div class="tags-container">
+      <div class="tags-container" :class="{ 'tag-pool-active': dragTagStore.isDragging }">
         <!-- 人物标签 -->
         <div v-if="event.participants.length > 0" class="tag-group">
           <icon-tag
@@ -38,10 +38,13 @@ import { ref } from 'vue'
 import IconTag from './IconTag.vue'
 import { Edit20Regular } from '@vicons/fluent'
 import { NIcon } from 'naive-ui'
+import { useDragTagStore } from '@/stores/dragTagStore'
 
 const { event } = defineProps<{
   event: RuntimeEvent
 }>()
+
+const dragTagStore = useDragTagStore()
 
 const emit = defineEmits<{
   'click:edit': [eventId: string]
@@ -79,5 +82,9 @@ const handleEdit = () => {
 }
 .button {
   cursor: pointer;
+}
+
+.tag-pool-active {
+  background-color: rgba(0, 128, 255, 0.1);
 }
 </style>

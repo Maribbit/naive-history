@@ -82,7 +82,7 @@
       <div
         class="tag-pool"
         :style="{ borderColor: themeVars.borderColor }"
-        :class="{ 'tag-pool-active': isTagPoolActive }"
+        :class="{ 'tag-pool-active': dragTagStore.isDragging }"
         @dragover.prevent
         @drop="onTagDropped"
       >
@@ -169,10 +169,12 @@ import { useThemeVars } from 'naive-ui'
 import type { RuntimeTagUnion } from '@/types/runtime'
 import AddTagModal from './AddTagModal.vue'
 import CreateEventModal from '../modal/EditEventModal.vue'
+import { useDragTagStore } from '@/stores/dragTagStore'
 
 const themeVars = useThemeVars()
 const tagStore = useTagStore()
 const eventStore = useEventStore()
+const dragTagStore = useDragTagStore()
 const { t } = useI18n()
 
 const showAddTagModal = ref<boolean>(false)
@@ -195,19 +197,18 @@ const selectedTagType = ref<TagType | null>(null)
 
 // 标签池
 const tagPool = ref<TagWithType[]>([])
-const isTagPoolActive = ref(false)
 
 // 拖拽相关方法
 const onDragStart = (event: DragEvent, tag: TagWithType) => {
   if (event.dataTransfer) {
+    dragTagStore.startDragging()
     event.dataTransfer.setData('tagId', tag.id)
     event.dataTransfer.setData('tagType', tag.type)
-    isTagPoolActive.value = true
   }
 }
 
 const onDragEnd = () => {
-  isTagPoolActive.value = false
+  dragTagStore.stopDragging()
 }
 
 const onTagDropped = (event: DragEvent) => {
@@ -227,8 +228,6 @@ const onTagDropped = (event: DragEvent) => {
       tagPool.value.push(droppedTag)
     }
   }
-
-  isTagPoolActive.value = false
 }
 
 // 从标签池移除标签
