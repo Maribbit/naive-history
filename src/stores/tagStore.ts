@@ -38,7 +38,7 @@ export const useTagStore = defineStore('tags', () => {
     return tags.value.find((t) => t.id === id)
   }
 
-  // 获取所有标签（包括人物、地点和普通标签）
+  // 获取所有标签（包括人物和普通标签）
   const getAllTags = () => {
     return [
       ...people.value.map((p) => ({ ...p, type: 'person' as TagType })),

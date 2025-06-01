@@ -122,8 +122,8 @@ import { ref, watch, onMounted, onUnmounted, computed, provide } from 'vue'
 import { toggleLanguage as toggleI18nLanguage } from '@/i18n'
 
 // 注册所有可能的面板组件
-import TagPanel from './components/TagPanel.vue'
-import ExportDataModal from './components/ExportDataModal.vue'
+import TagPanel from '@/components/TagPanel.vue'
+import ExportDataModal from '@/components/ExportDataModal.vue'
 
 const props = defineProps<{
   isDark: boolean

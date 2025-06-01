@@ -2,7 +2,7 @@
 import { darkTheme } from 'naive-ui'
 import { NConfigProvider, NGlobalStyle, NThemeEditor } from 'naive-ui'
 import { onMounted, ref } from 'vue'
-import RouteLayout from './RouteLayout.vue'
+import RouteLayout from './layouts/RouteLayout.vue'
 import { useEventStore } from '@/stores/eventStore'
 
 const eventStore = useEventStore()
