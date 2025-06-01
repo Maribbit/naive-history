@@ -50,8 +50,8 @@ export async function loadHistoricalEvents(): Promise<SerializedStore> {
  */
 export function convertToRuntimeData(store: SerializedStore): RuntimeData {
   // 先将基础数据转换为运行时格式
-  const people = store.people as RuntimePerson[]
-  const tags = store.tags as RuntimeTag[]
+  const people = store.people.map(person => ({...person, type: "person" as const}))
+  const tags = store.tags.map(tag => ({...tag, type: "tag" as const}))
 
   // 然后转换事件，建立所有引用关系
   const events = store.events.map((event) => serializedToRuntime(event, people, tags))

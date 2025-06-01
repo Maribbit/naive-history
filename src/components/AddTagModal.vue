@@ -284,9 +284,9 @@ const handleAddTag = () => {
 
       // 根据类型保存到不同的数组
       if (formModel.type === 'person') {
-        tagStore.addPerson(newTag)
+        tagStore.addPerson({...newTag, type: "person"})
        } else {
-        tagStore.addTag(newTag)
+        tagStore.addTag({...newTag, type: "tag"})
       }
 
       // 重置表单并关闭模态框
