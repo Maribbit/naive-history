@@ -15,11 +15,11 @@
         </div>
         <div class="stats-row">
           <span class="stats-label">{{ t('exportPanel.peopleCount') }}:</span>
-          <span class="stats-value">{{ tagStore.people.length }}</span>
+          <span class="stats-value">{{ tagStore.getAllTagsOfType("person").length }}</span>
         </div>
         <div class="stats-row">
           <span class="stats-label">{{ t('exportPanel.tagCount') }}:</span>
-          <span class="stats-value">{{ tagStore.tags.length }}</span>
+          <span class="stats-value">{{ tagStore.getAllTagsOfType("tag").length }}</span>
         </div>
       </div>
 
@@ -76,8 +76,7 @@ const exportData = async () => {
     // 创建序列化数据
     const serializedData = runtimeToSerializedStore(
       eventStore.events,
-      tagStore.people,
-      tagStore.tags,
+      tagStore.allTags,
     )
 
     // 导出到文件

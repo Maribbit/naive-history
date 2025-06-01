@@ -25,9 +25,7 @@ export const useEventStore = defineStore('events', () => {
       const store = await loadHistoricalEvents()
       const runtimeData = convertToRuntimeData(store)
 
-      // 设置标签数据
-      tagStore.setPeople(runtimeData.people)
-      tagStore.setTags(runtimeData.tags)
+      tagStore.setAllTags([...runtimeData.people, ...runtimeData.tags])
 
       // 设置事件数据
       events.value = runtimeData.events

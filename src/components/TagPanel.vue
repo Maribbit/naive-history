@@ -217,7 +217,7 @@ const onTagDropped = (event: DragEvent) => {
     const tagId = event.dataTransfer.getData('tagId')
 
     // 查找被拖拽的标签
-    const allTags = tagStore.getAllTags()
+    const allTags = tagStore.allTags
     const droppedTag = allTags.find((tag) => tag.id === tagId) as
       | RuntimeTagUnion
       | undefined
@@ -270,7 +270,7 @@ const setTagTypeFilter = (type: "person" | "tag") => {
 const searchText = ref('')
 const filteredTags = computed<RuntimeTagUnion[]>(() => {
   // 先获取所有带类型的标签
-  let tags = tagStore.getAllTags()
+  let tags = tagStore.allTags
 
   // 按类型过滤(单选)
   if (activeFilterType.value) {
@@ -301,7 +301,7 @@ const sortedTags = computed(() => {
 
 // 是否有任何标签
 const hasAnyTags = computed(() => {
-  return tagStore.people.length > 0 || tagStore.tags.length > 0
+  return tagStore.allTags.length > 0
 })
 </script>
 
