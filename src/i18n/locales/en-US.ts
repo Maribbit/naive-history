@@ -51,6 +51,7 @@ export default {
     participants: 'Participants',
     tags: 'Tags',
     create_event: 'Create Event',
+    edit_event: 'Edit Event',
     year: 'Year',
     month: 'Month',
     day: 'Day',

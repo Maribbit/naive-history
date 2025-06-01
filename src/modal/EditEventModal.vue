@@ -2,7 +2,7 @@
   <n-modal v-model:show="showCreateEventModal" :mask-closable="false">
     <n-card
       style="width: 500px"
-      :title="t('event.create_event')"
+      :title="t(isEditMode ? 'event.edit_event' : 'event.create_event')"
       :bordered="false"
       size="huge"
       role="dialog"
@@ -176,19 +176,21 @@ import {
   type FormInst,
 } from 'naive-ui'
 import { currentLanguage } from '@/i18n'
-import { computed, reactive, ref, watch } from 'vue'
+import { computed, reactive, ref, watch, type Ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { useEventStore } from '@/stores/eventStore'
 import { v4 as uuidv4 } from 'uuid'
-import type { TagWithType } from '@/components/TagPanel.vue'
-import IconTag from './IconTag.vue'
+import IconTag from '@/components/IconTag.vue'
 import { FuzzyDate, FuzzyDateHierarchyError, FuzzyDateCalendarError } from 'fuzzy-date-ts'
 import type { FuzzyDateOptions } from 'fuzzy-date-ts'
+import type { TagWithType, TagType } from '@/stores/tagStore'
 
 interface Props {
   tags: TagWithType[]
   show: boolean
+  eventId?: string
 }
+const editingEventTags: Ref<TagWithType[]> = ref([])
 
 const props = defineProps<Props>()
 const emit = defineEmits(['update:show'])
@@ -197,6 +199,8 @@ const showCreateEventModal = computed({
   get: () => props.show,
   set: (value) => emit('update:show', value),
 })
+
+const isEditMode = computed(() => Boolean(props.eventId))
 
 const { t } = useI18n()
 const formRef = ref<FormInst | null>(null)
@@ -292,14 +296,16 @@ watch(selectedLanguages, () => {
 
 // 打开模态框时重置语言选择
 watch(showCreateEventModal, (value, oldValue) => {
-  if (value && !oldValue) {
+  if (value && !oldValue && !isEditMode.value) {
     selectedLanguages.value = getDefaultLanguages()
   }
 })
 
 // 按类型分类标签
-const personTags = computed(() => props.tags.filter((tag) => tag.type === 'person'))
-const normalTags = computed(() => props.tags.filter((tag) => tag.type === 'tag'))
+const displayTags = computed(() => isEditMode.value ? editingEventTags.value : props.tags)
+
+const personTags = computed(() => displayTags.value.filter((tag) => tag.type === 'person'))
+const normalTags = computed(() => displayTags.value.filter((tag) => tag.type === 'tag'))
 
 // 表单验证规则
 const rules: FormRules = {
@@ -325,8 +331,31 @@ const rules: FormRules = {
   ],
 }
 
+const updateFormByEventId = (eventId: string) => {
+  if (eventId) {
+    const editingEvent = eventStore.getEventById(eventId);
+    formModel.year = editingEvent?.date.year ?? null
+    formModel.month = editingEvent?.date.month ?? null
+    formModel.day = editingEvent?.date.day ?? null
+    formModel.titleZh = editingEvent?.title.zhCN ?? ''
+    formModel.titleEn = editingEvent?.title.enUS ?? ''
+    formModel.descriptionZh = editingEvent?.description.zhCN ?? ''
+    formModel.descriptionEn = editingEvent?.description.enUS ?? ''
+    selectedLanguages.value = []
+    if (editingEvent?.title.zhCN) selectedLanguages.value.push('zh')
+    if (editingEvent?.title.enUS) selectedLanguages.value.push('en')
+    editingEventTags.value = []
+    if (editingEvent?.participants) editingEventTags.value.push(...editingEvent.participants.map((person) => ({...person, type: 'person' as TagType})))
+    if (editingEvent?.tags) editingEventTags.value.push(...editingEvent.tags.map((tag) => ({...tag, type: 'tag' as TagType})))
+  }
+}
+
 // 重置表单
 const resetForm = () => {
+  if (props.eventId) {
+    updateFormByEventId(props.eventId)
+    return
+  }
   formModel.year = null
   formModel.month = null
   formModel.day = null
@@ -337,6 +366,9 @@ const resetForm = () => {
   selectedLanguages.value = getDefaultLanguages()
   formRef.value?.restoreValidation()
 }
+
+watch(() => props.eventId, () => resetForm(), { immediate: true })
+
 
 // 判断表单是否有效
 const isFormValid = computed(() => {
@@ -380,7 +412,7 @@ const handleCreateEvent = () => {
 
       // 创建事件对象
       const newEvent = {
-        id: uuidv4(),
+        id: props.eventId ?? uuidv4(),
         date,
         title: {
           zhCN: selectedLanguages.value.includes('zh') ? formModel.titleZh : undefined,
@@ -401,7 +433,11 @@ const handleCreateEvent = () => {
       }
 
       // 添加事件
-      eventStore.addEvent(newEvent)
+      if (!props.eventId) {
+        eventStore.addEvent(newEvent)
+      } else {
+        eventStore.updateEvent(newEvent)
+      }
 
       // 重置表单并关闭模态框
       resetForm()

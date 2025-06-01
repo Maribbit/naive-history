@@ -50,6 +50,7 @@ export default {
     participants: '参与者',
     tags: '标签',
     create_event: '创建事件',
+    edit_event: '编辑事件',
     year: '年',
     month: '月',
     day: '日',

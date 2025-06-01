@@ -23,6 +23,9 @@
           <icon-tag v-for="tag in event.tags" :key="tag.id" :tag="tag" type="tag" />
         </div>
       </div>
+      <div class="button-group">
+        <n-icon class="button" @click="handleEdit"><edit20-regular /></n-icon>
+      </div>
     </template>
   </n-card>
 </template>
@@ -33,15 +36,25 @@ import { getLocalizedText } from '@/utils/localization'
 import { NCard, NP, NH5, NH6 } from 'naive-ui'
 import { ref } from 'vue'
 import IconTag from './IconTag.vue'
+import { Edit20Regular } from '@vicons/fluent'
+import { NIcon } from 'naive-ui'
 
 const { event } = defineProps<{
   event: RuntimeEvent
+}>()
+
+const emit = defineEmits<{
+  'click:edit': [eventId: string]
 }>()
 
 const isExpanded = ref(false)
 
 const toggleExpand = () => {
   isExpanded.value = !isExpanded.value
+}
+
+const handleEdit = () => {
+  emit("click:edit", event.id)
 }
 </script>
 
@@ -58,6 +71,13 @@ const toggleExpand = () => {
   gap: 8px;
 }
 .n-h6 {
+  cursor: pointer;
+}
+.button-group {
+  display: flex;
+  justify-content: end;
+}
+.button {
   cursor: pointer;
 }
 </style>

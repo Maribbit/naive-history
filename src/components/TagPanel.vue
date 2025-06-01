@@ -151,7 +151,7 @@
 
 <script setup lang="ts">
 import { ref, computed } from 'vue'
-import { useTagStore, type TagType } from '@/stores/tagStore'
+import { useTagStore, type TagType, type TagWithType } from '@/stores/tagStore'
 import { useEventStore } from '@/stores/eventStore'
 import { getLocalizedText } from '@/utils/localization'
 import { NEmpty, NScrollbar, NInput, NIcon, NButton, NTooltip, NP } from 'naive-ui'
@@ -168,7 +168,7 @@ import { useI18n } from 'vue-i18n'
 import { useThemeVars } from 'naive-ui'
 import type { RuntimeTagUnion } from '@/types/runtime'
 import AddTagModal from './AddTagModal.vue'
-import CreateEventModal from './CreateEventModal.vue'
+import CreateEventModal from '../modal/EditEventModal.vue'
 
 const themeVars = useThemeVars()
 const tagStore = useTagStore()
@@ -192,9 +192,6 @@ const createEvent = () => {
 // 选中的标签
 const selectedTag = ref<RuntimeTagUnion | null>(null)
 const selectedTagType = ref<TagType | null>(null)
-
-// 扩展包含类型的标签类型
-export type TagWithType = RuntimeTagUnion & { type: TagType }
 
 // 标签池
 const tagPool = ref<TagWithType[]>([])

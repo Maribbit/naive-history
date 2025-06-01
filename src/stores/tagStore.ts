@@ -1,10 +1,13 @@
 import { defineStore } from 'pinia'
 import { ref } from 'vue'
-import type { RuntimePerson, RuntimeTag } from '@/types/runtime'
+import type { RuntimePerson, RuntimeTag, RuntimeTagUnion } from '@/types/runtime'
 import { getLocalizedText } from '@/utils/localization'
 
 // 标签分类类型
 export type TagType = 'person' | 'tag'
+
+// 扩展包含类型的标签类型
+export type TagWithType = RuntimeTagUnion & { type: TagType }
 
 export const useTagStore = defineStore('tags', () => {
   // 状态
@@ -39,7 +42,7 @@ export const useTagStore = defineStore('tags', () => {
   }
 
   // 获取所有标签（包括人物和普通标签）
-  const getAllTags = () => {
+  const getAllTags = (): TagWithType[] => {
     return [
       ...people.value.map((p) => ({ ...p, type: 'person' as TagType })),
       ...tags.value.map((t) => ({ ...t, type: 'tag' as TagType })),

@@ -41,14 +41,14 @@ export const useEventStore = defineStore('events', () => {
 
   // 添加新事件
   const addEvent = (event: RuntimeEvent) => {
-    // 添加到事件列表
     events.value.push(event)
-
-    // 按日期排序（较早的日期在前）
     events.value.sort((a, b) => compareFuzzyDate('asc', a.date, b.date))
-
-    // 可以在这里添加保存到本地存储的逻辑
     return event
+  }
+
+  const updateEvent = (data: Partial<RuntimeEvent> & {id: string}) => {
+    const eventToUpdate = getEventById(data.id)
+    if (eventToUpdate) Object.assign(eventToUpdate, data)
   }
 
   // 根据ID获取事件
@@ -67,6 +67,7 @@ export const useEventStore = defineStore('events', () => {
     error,
     loadEvents,
     addEvent,
+    updateEvent,
     getEventById,
     filterEvents,
   }
