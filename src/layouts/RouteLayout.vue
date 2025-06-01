@@ -69,7 +69,7 @@
         <n-split
           v-model:size="panelSize"
           direction="horizontal"
-          :max="isNarrowScreen ? 1 : 0.4"
+          :max="0.4"
           :min="0"
           :disabled="!isPanelMode"
           :on-update-size="handleResize"
@@ -78,7 +78,6 @@
             <div
               v-show="isPanelMode"
               class="panel"
-              :class="{ fullscreen: isNarrowScreen && isPanelMode }"
               :style="{
                 borderColor: themeVars.borderColor,
                 backgroundColor: themeVars.cardColor,
@@ -118,7 +117,7 @@ import {
   ArrowDownload20Regular,
 } from '@vicons/fluent'
 import { LanguageOutline } from '@vicons/ionicons5'
-import { ref, watch, onMounted, onUnmounted, computed, provide } from 'vue'
+import { ref, watch, computed, provide } from 'vue'
 import { toggleLanguage as toggleI18nLanguage } from '@/i18n'
 
 // 注册所有可能的面板组件
@@ -135,7 +134,6 @@ const emit = defineEmits<{
 
 const themeVars = useThemeVars()
 const isPanelMode = ref(false)
-const isNarrowScreen = ref(false)
 // 面板尺寸比例，当面板关闭时为0，打开时根据屏幕宽度设置
 const panelSize = ref<number>(0)
 // 当前激活的面板类型
@@ -157,20 +155,11 @@ const currentPanelComponent = computed(() => {
 // 监听面板模式变化，更新面板尺寸
 watch(isPanelMode, (newValue) => {
   if (newValue) {
-    // 在窄屏模式下，面板占据全屏
-    panelSize.value = isNarrowScreen.value ? 1 : 0.3
+    panelSize.value = 0.3
   } else {
     panelSize.value = 0
     // 如果关闭面板，清除当前激活的面板类型
     activePanelType.value = null
-  }
-})
-
-// 监听屏幕宽度变化，更新panelSize
-watch(isNarrowScreen, (newValue) => {
-  if (isPanelMode.value) {
-    // 如果面板已打开，则根据屏幕宽度调整面板大小
-    panelSize.value = newValue ? 1 : 0.3
   }
 })
 
@@ -202,23 +191,10 @@ const toggleLanguage = () => {
   toggleI18nLanguage()
 }
 
-const checkScreenWidth = () => {
-  isNarrowScreen.value = window.innerWidth < 500
-}
-
 // 提供面板控制函数给子组件使用
 provide('panelControls', {
   closePanel,
   isPanelMode,
-})
-
-onMounted(() => {
-  checkScreenWidth()
-  window.addEventListener('resize', checkScreenWidth)
-})
-
-onUnmounted(() => {
-  window.removeEventListener('resize', checkScreenWidth)
 })
 </script>
 
@@ -291,10 +267,6 @@ body {
   display: flex;
   flex-direction: column;
   width: 100%;
-}
-
-.panel.fullscreen {
-  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 }
 
 .panel-content {
