@@ -74,6 +74,19 @@
           :disabled="!isPanelMode"
           :on-update-size="handleResize"
         >
+          <template #resize-trigger>
+            <div
+              :style="{
+                height: '100%',
+                backgroundColor: themeVars.borderColor,
+                display: 'flex',
+                justifyContent: 'center',
+                alignItems: 'center',
+                borderRadius: '8px',
+                width: '1px'
+              }"
+            ></div>
+          </template>
           <template #1>
             <div
               v-show="isPanelMode"
@@ -136,6 +149,7 @@ const themeVars = useThemeVars()
 const isPanelMode = ref(false)
 // 面板尺寸比例，当面板关闭时为0，打开时根据屏幕宽度设置
 const panelSize = ref<number>(0)
+const latestPanelSize = ref<number>(0)
 // 当前激活的面板类型
 const activePanelType = ref<string | null>(null)
 // 导出模态框显示状态
@@ -154,8 +168,8 @@ const currentPanelComponent = computed(() => {
 
 // 监听面板模式变化，更新面板尺寸
 watch(isPanelMode, (newValue) => {
-  if (newValue) {
-    panelSize.value = 0.3
+  if (newValue ) {
+    panelSize.value = latestPanelSize.value > 0 ? latestPanelSize.value : 0.3
   } else {
     panelSize.value = 0
     // 如果关闭面板，清除当前激活的面板类型
@@ -180,6 +194,7 @@ const openTagPanel = () => {
 
 // 关闭当前面板
 const closePanel = () => {
+  latestPanelSize.value = panelSize.value
   isPanelMode.value = false
 }
 
