@@ -21,6 +21,12 @@
         label-width="auto"
         require-mark-placement="right-hanging"
       >
+        <n-form-item :label="t('tag.type')" path="type" label-placement="left">
+          <n-radio-group v-model:value="formModel.type">
+            <n-radio value="tag">{{ t('tag.tag') }}</n-radio>
+            <n-radio value="person">{{ t('tag.person') }}</n-radio>
+          </n-radio-group>
+        </n-form-item>
         <n-form-item :label="t('tag.color')" path="color" label-placement="left">
           <n-color-picker v-model:value="formModel.color" :show-alpha="false" :swatches="presetColors"/>
         </n-form-item>
@@ -54,7 +60,7 @@
 </template>
 
 <script lang="ts" setup>
-import { NDrawer, NDrawerContent, NForm, NFormItem, NInput, NColorPicker, NScrollbar, NButton } from 'naive-ui'
+import { NDrawer, NDrawerContent, NForm, NFormItem, NInput, NColorPicker, NScrollbar, NButton, NRadioGroup, NRadio } from 'naive-ui'
 import { useDrawerStore } from '@/stores/drawerStore'
 import { computed, reactive, toRaw } from 'vue'
 import { useI18n } from 'vue-i18n'
@@ -67,6 +73,7 @@ const title = computed(() => t('tag.add_new_tag'))
 const drawerStore = useDrawerStore()
 
 const formModel = reactive({
+  type: "tag" as const,
   name: {
     zhCN: '',
     enUS: '',
@@ -84,7 +91,6 @@ const resetForm = () => {
     zhCN: '',
     enUS: '',
   }
-  formModel.color = '#2080f0'
   formModel.description = {
     zhCN: '',
     enUS: '',
@@ -105,7 +111,6 @@ const tagStore = useTagStore()
 const handleConfirm = () => {
   const newTag = {
     id: uuidv4(),
-    type: "tag" as const,
     ...toRaw(formModel)
   }
   tagStore.addTag(newTag)
