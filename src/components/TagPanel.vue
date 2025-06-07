@@ -124,7 +124,7 @@
       >
         <div class="tag-header">
           <icon-tag :tag="selectedTag" :type="selectedTag.type" />
-          <n-button quaternary size="tiny" class="filter-button">
+          <n-button quaternary size="tiny" class="filter-button" @click="drawerStore.openTagDrawer(selectedTag)">
             <template #icon>
               <n-icon :component="Edit20Regular" />
             </template>

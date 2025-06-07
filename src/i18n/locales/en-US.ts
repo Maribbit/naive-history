@@ -24,6 +24,7 @@ export default {
     please_click_one_to_see_detail: 'Please click one tag to see its detail.',
     add_new_tag: 'Add New Tag',
     create_tag: 'Create Tag',
+    edit_tag: 'Edit Tag',
     create_event: 'Create Event',
     type: 'Type',
     name: 'Name',

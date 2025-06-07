@@ -23,6 +23,7 @@ export default {
     no_description: '暂无描述信息',
     please_click_one_to_see_detail: '点击一个标签以查看详情',
     add_new_tag: '添加新标签',
+    edit_tag: '编辑标签',
     create_tag: '创建标签',
     create_event: '创建事件',
     type: '类型',

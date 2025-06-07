@@ -13,7 +13,6 @@
   >
 
   <n-drawer-content :title="title" :closable="true" :footer-style="{ display: 'flex', justifyContent: 'space-between' }">
-    <n-scrollbar>
       <n-form
         :model="formModel"
         size="small"
@@ -36,7 +35,7 @@
             <n-input v-model:value="formModel.name.zhCN" placeholder="名称"/>
           </n-form-item>
           <n-form-item label="描述" path="description.zhCN" :show-label="false">
-            <n-input v-model:value="formModel.description.zhCN" placeholder="描述" type="textarea" :autosize="{ minRows: 3, maxRows: 10 }"/>
+            <n-input v-model:value="formModel.description.zhCN" placeholder="描述" type="textarea" :autosize="{ minRows: 3 }"/>
           </n-form-item>
         </fieldset>
         <fieldset>
@@ -45,11 +44,10 @@
             <n-input v-model:value="formModel.name.enUS" placeholder="Name"/>
           </n-form-item>
           <n-form-item label="Description" path="description.enUS" :show-label="false">
-            <n-input v-model:value="formModel.description.enUS" placeholder="Description" type="textarea" :autosize="{ minRows: 3, maxRows: 10 }"/>
+            <n-input v-model:value="formModel.description.enUS" placeholder="Description" type="textarea" :autosize="{ minRows: 3 }"/>
           </n-form-item>
         </fieldset>
       </n-form>
-    </n-scrollbar>
     <template #footer>
       <n-button text @click="resetForm">{{ t('common.reset') }}</n-button>
       <n-button text @click="handleConfirm">{{ t('common.confirm') }}</n-button>
@@ -60,17 +58,16 @@
 </template>
 
 <script lang="ts" setup>
-import { NDrawer, NDrawerContent, NForm, NFormItem, NInput, NColorPicker, NScrollbar, NButton, NRadioGroup, NRadio } from 'naive-ui'
+import { NDrawer, NDrawerContent, NForm, NFormItem, NInput, NColorPicker, NButton, NRadioGroup, NRadio } from 'naive-ui'
 import { useDrawerStore } from '@/stores/drawerStore'
-import { computed, reactive, toRaw } from 'vue'
+import { computed, reactive, toRaw, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { v4 as uuidv4 } from 'uuid'
 import { useTagStore } from '@/stores/tagStore'
 
-const { t } = useI18n()
-const title = computed(() => t('tag.add_new_tag'))
-
 const drawerStore = useDrawerStore()
+const { t } = useI18n()
+const title = computed(() => drawerStore.editingTag ? t('tag.edit_tag') : t('tag.add_new_tag'))
 
 const formModel = reactive({
   type: "tag" as const,
@@ -85,8 +82,11 @@ const formModel = reactive({
   },
 })
 
-
 const resetForm = () => {
+  if (drawerStore.editingTag) {
+    Object.assign(formModel, structuredClone(toRaw(drawerStore.editingTag)))
+    return
+  }
   formModel.name = {
     zhCN: '',
     enUS: '',
@@ -96,6 +96,8 @@ const resetForm = () => {
     enUS: '',
   }
 }
+
+watch(() => drawerStore.editingTag, resetForm, { immediate: true })
 
 const presetColors = [
   '#FF0000', // 红色
@@ -109,11 +111,15 @@ const presetColors = [
 
 const tagStore = useTagStore()
 const handleConfirm = () => {
-  const newTag = {
-    id: uuidv4(),
-    ...toRaw(formModel)
+  if (drawerStore.editingTag) {
+    tagStore.updateTag(drawerStore.editingTag.id, toRaw(formModel))
+  } else {
+    const newTag = {
+      id: uuidv4(),
+      ...toRaw(formModel)
+    }
+    tagStore.addTag(newTag)
   }
-  tagStore.addTag(newTag)
   resetForm()
   drawerStore.showEditTagDrawer = false
 }

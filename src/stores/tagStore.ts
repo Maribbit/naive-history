@@ -27,6 +27,17 @@ export const useTagStore = defineStore('tags', () => {
     return allTags.value.find((t) => t.id === id)
   }
 
+  const updateTag = (id: string, data: Partial<RuntimeTagUnion>) => {
+    const index = allTags.value.findIndex((t) => t.id === id)
+    if (index !== -1) {
+      allTags.value[index] = {
+        ...allTags.value[index],
+        ...data,
+        id
+      }
+    }
+  }
+
   return {
     allTags,
     getAllTagsOfType,
@@ -34,5 +45,6 @@ export const useTagStore = defineStore('tags', () => {
     addPerson,
     addTag,
     findTagById,
+    updateTag,
   }
 })
