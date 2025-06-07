@@ -26,6 +26,13 @@ const themeOverrides = {
   Tag: {
     borderRadius: '0',
   },
+  Drawer: {
+    titleFontSize: '14px',
+
+    headerPadding: '10px',
+    bodyPadding: '14px',
+    footerPadding: '11px'
+  }
 }
 </script>
 
@@ -37,3 +44,12 @@ const themeOverrides = {
     </n-theme-editor>
   </n-config-provider>
 </template>
+
+<style>
+fieldset {
+  padding-top: 22px;
+  border-width: 1px;
+  margin-bottom: 16px;
+  border-style: dashed;
+}
+</style>

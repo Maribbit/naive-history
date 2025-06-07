@@ -22,6 +22,7 @@ export default {
     no_description: '暂无描述信息',
     please_click_one_to_see_detail: '点击一个标签以查看详情',
     add_new_tag: '添加新标签',
+    create_tag: '创建标签',
     create_event: '创建事件',
     type: '标签类型',
     type_required: '请选择标签类型',
@@ -71,5 +72,9 @@ export default {
     exportButton: '导出数据',
     exportSuccessMessage: '数据已成功导出为JSON文件',
     exportErrorMessage: '导出数据时发生错误，请重试',
+  },
+  lang: {
+    zh_CN: '中文',
+    en_US: '英文',
   },
 }

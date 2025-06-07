@@ -105,8 +105,9 @@
             </div>
           </template>
           <template #2>
-            <div class="main-content">
+            <div class="main-content" id="main-content">
               <RouterView />
+              <EditTagDrawer />
             </div>
           </template>
         </n-split>
@@ -132,6 +133,7 @@ import {
 import { LanguageOutline } from '@vicons/ionicons5'
 import { ref, watch, computed, provide } from 'vue'
 import { toggleLanguage as toggleI18nLanguage } from '@/i18n'
+import EditTagDrawer from '@/drawer/EditTagDrawer.vue'
 
 // 注册所有可能的面板组件
 import TagPanel from '@/components/TagPanel.vue'
@@ -290,6 +292,7 @@ body {
 }
 
 .main-content {
+  position: relative;
   height: 100%;
   width: 100%;
   overflow: auto;

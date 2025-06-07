@@ -1,0 +1,111 @@
+<template>
+<n-drawer
+  v-model:show="drawerStore.showEditTagDrawer"
+  :default-width="300"
+  :min-width = "200"
+  :max-width = "400"
+  placement="left"
+  :mask-closable="false"
+  :resizable="true"
+  to="#main-content"
+  >
+
+  <n-drawer-content :title="title" :closable="true">
+    <n-scrollbar>
+      <n-form
+        :model="formModel"
+        label-placement="top"
+        label-width="auto"
+        require-mark-placement="right-hanging"
+      >
+        <n-form-item :label="t('tag.color')" path="color">
+          <n-color-picker v-model:value="formModel.color" :show-alpha="false" :swatches="presetColors"/>
+        </n-form-item>
+        <fieldset>
+          <legend>中文</legend>
+          <n-form-item label="名称" path="name.zhCN" :show-label="false">
+            <n-input v-model:value="formModel.name.zhCN" placeholder="名称"/>
+          </n-form-item>
+          <n-form-item label="描述" path="description.zhCN" :show-label="false">
+            <n-input v-model:value="formModel.description.zhCN" placeholder="描述" type="textarea" :autosize="{ minRows: 3, maxRows: 10 }"/>
+          </n-form-item>
+        </fieldset>
+        <fieldset>
+          <legend>English</legend>
+          <n-form-item label="Name" path="name.enUS" :show-label="false">
+            <n-input v-model:value="formModel.name.enUS" placeholder="Name"/>
+          </n-form-item>
+          <n-form-item label="Description" path="description.enUS" :show-label="false">
+            <n-input v-model:value="formModel.description.enUS" placeholder="Description" type="textarea" :autosize="{ minRows: 3, maxRows: 10 }"/>
+          </n-form-item>
+        </fieldset>
+      </n-form>
+    </n-scrollbar>
+    <template #footer>
+      <n-button text @click="handleConfirm">{{ t('common.confirm') }}</n-button>
+    </template>
+  </n-drawer-content>
+
+</n-drawer>
+</template>
+
+<script lang="ts" setup>
+import { NDrawer, NDrawerContent, NForm, NFormItem, NInput, NColorPicker, NScrollbar, NButton } from 'naive-ui'
+import { useDrawerStore } from '@/stores/drawerStore'
+import { computed, reactive, toRaw } from 'vue'
+import { useI18n } from 'vue-i18n'
+import { v4 as uuidv4 } from 'uuid'
+import { useTagStore } from '@/stores/tagStore'
+
+const { t } = useI18n()
+const title = computed(() => t('tag.add_new_tag'))
+
+const drawerStore = useDrawerStore()
+
+const formModel = reactive({
+  name: {
+    zhCN: undefined,
+    enUS: undefined,
+  },
+  color: '#2080f0',
+  description: {
+    zhCN: undefined,
+    enUS: undefined,
+  },
+})
+
+
+const resetForm = () => {
+  formModel.name = {
+    zhCN: undefined,
+    enUS: undefined,
+  }
+  formModel.color = '#2080f0'
+  formModel.description = {
+    zhCN: undefined,
+    enUS: undefined,
+  }
+}
+
+const presetColors = [
+  '#FF0000', // 红色
+  '#FF8C00', // 橙色
+  '#FFD700', // 金色
+  '#008000', // 绿色
+  '#0000FF', // 蓝色
+  '#800080', // 紫色
+  '#000000', // 黑色
+]
+
+const tagStore = useTagStore()
+const handleConfirm = () => {
+  const newTag = {
+    id: uuidv4(),
+    type: "tag" as const,
+    ...toRaw(formModel)
+  }
+  tagStore.addTag(newTag)
+  resetForm()
+  drawerStore.showEditTagDrawer = false
+}
+</script>

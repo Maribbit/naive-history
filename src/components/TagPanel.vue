@@ -49,13 +49,12 @@
         </n-tooltip>
       </div>
     </div>
-    <n-button @click="openAddTagModal" secondary size="tiny">
+    <n-button @click="drawerStore.openTagDrawer()" secondary size="tiny">
       <template #icon>
         <n-icon :component="AddCircle20Regular" />
       </template>
       {{ t('tag.add_new_tag') }}
     </n-button>
-    <AddTagModal v-model:show="showAddTagModal" />
     <CreateEventModal v-model:show="showCreateEventModal" :tags="tagPool" />
     <div class="content-container">
       <n-scrollbar class="tag-scrollbar">
@@ -167,9 +166,9 @@ import {
 import { useI18n } from 'vue-i18n'
 import { useThemeVars } from 'naive-ui'
 import type { RuntimeTagUnion } from '@/types/runtime'
-import AddTagModal from './AddTagModal.vue'
 import CreateEventModal from '../modal/EditEventModal.vue'
 import { useDragTagStore } from '@/stores/dragTagStore'
+import { useDrawerStore } from '@/stores/drawerStore'
 
 const themeVars = useThemeVars()
 const tagStore = useTagStore()
@@ -177,12 +176,9 @@ const eventStore = useEventStore()
 const dragTagStore = useDragTagStore()
 const { t } = useI18n()
 
-const showAddTagModal = ref<boolean>(false)
 const showCreateEventModal = ref<boolean>(false)
 
-const openAddTagModal = () => {
-  showAddTagModal.value = true
-}
+const drawerStore = useDrawerStore()
 
 // 创建事件方法
 const createEvent = () => {

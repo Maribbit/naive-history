@@ -22,6 +22,7 @@ export default {
     no_description: 'No description',
     please_click_one_to_see_detail: 'Please click one tag to see its detail.',
     add_new_tag: 'Add New Tag',
+    create_tag: 'Create Tag',
     create_event: 'Create Event',
     type: 'Tag Type',
     type_required: 'Please select tag type',
@@ -73,4 +74,8 @@ export default {
     exportSuccessMessage: 'Data has been successfully exported to JSON file',
     exportErrorMessage: 'An error occurred while exporting data, please try again',
   },
+  lang: {
+    zh_CN: 'Chinese',
+    en_US: 'English',
+  }
 }
