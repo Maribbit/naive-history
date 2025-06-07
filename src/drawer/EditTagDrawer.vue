@@ -7,6 +7,8 @@
   placement="left"
   :mask-closable="false"
   :resizable="true"
+  :trap-focus="false"
+  :block-scroll="false"
   to="#main-content"
   >
 
@@ -14,11 +16,12 @@
     <n-scrollbar>
       <n-form
         :model="formModel"
+        size="small"
         label-placement="top"
         label-width="auto"
         require-mark-placement="right-hanging"
       >
-        <n-form-item :label="t('tag.color')" path="color">
+        <n-form-item :label="t('tag.color')" path="color" label-placement="left">
           <n-color-picker v-model:value="formModel.color" :show-alpha="false" :swatches="presetColors"/>
         </n-form-item>
         <fieldset>
