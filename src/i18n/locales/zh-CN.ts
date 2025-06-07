@@ -6,6 +6,7 @@ export default {
     close: '关闭',
     cancel: '取消',
     confirm: '确认',
+    reset: '重置',
   },
   panel: {
     all_events: '所有事件',

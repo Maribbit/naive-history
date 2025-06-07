@@ -6,6 +6,7 @@ export default {
     close: 'Close',
     cancel: 'Cancel',
     confirm: 'Confirm',
+    reset: 'Reset',
   },
   panel: {
     all_events: 'All Events',

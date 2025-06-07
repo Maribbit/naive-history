@@ -12,7 +12,7 @@
   to="#main-content"
   >
 
-  <n-drawer-content :title="title" :closable="true">
+  <n-drawer-content :title="title" :closable="true" :footer-style="{ display: 'flex', justifyContent: 'space-between' }">
     <n-scrollbar>
       <n-form
         :model="formModel"
@@ -45,6 +45,7 @@
       </n-form>
     </n-scrollbar>
     <template #footer>
+      <n-button text @click="resetForm">{{ t('common.reset') }}</n-button>
       <n-button text @click="handleConfirm">{{ t('common.confirm') }}</n-button>
     </template>
   </n-drawer-content>
@@ -67,26 +68,26 @@ const drawerStore = useDrawerStore()
 
 const formModel = reactive({
   name: {
-    zhCN: undefined,
-    enUS: undefined,
+    zhCN: '',
+    enUS: '',
   },
   color: '#2080f0',
   description: {
-    zhCN: undefined,
-    enUS: undefined,
+    zhCN: '',
+    enUS: '',
   },
 })
 
 
 const resetForm = () => {
   formModel.name = {
-    zhCN: undefined,
-    enUS: undefined,
+    zhCN: '',
+    enUS: '',
   }
   formModel.color = '#2080f0'
   formModel.description = {
-    zhCN: undefined,
-    enUS: undefined,
+    zhCN: '',
+    enUS: '',
   }
 }
 
