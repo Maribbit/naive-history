@@ -116,9 +116,12 @@ import { NDrawer, NDrawerContent, NForm, NFormItem, NInputNumber, NButton, NInpu
 import { useDrawerStore } from '@/stores/drawerStore'
 import { computed, reactive } from 'vue'
 import { useI18n } from 'vue-i18n'
+import { v4 as uuidv4 } from 'uuid'
 import { useDragTagStore } from '@/stores/dragTagStore'
 import type { RuntimePerson, RuntimeTag } from '@/types/runtime'
 import IconTag from '@/components/IconTag.vue'
+import { FuzzyDate } from 'fuzzy-date-ts'
+import { useEventStore } from '@/stores/eventStore'
 
 const drawerStore = useDrawerStore()
 const { t } = useI18n()
@@ -147,12 +150,6 @@ const formModel = reactive({
 })
 
 const resetForm = () => {
-  const currentDate = new Date()
-  formModel.date = {
-    year: currentDate.getFullYear(),
-    month: currentDate.getMonth() + 1,
-    day: currentDate.getDate(),
-  }
   formModel.title = {
     zhCN: '',
     enUS: '',
@@ -165,7 +162,20 @@ const resetForm = () => {
   formModel.tags = []
 }
 
+const eventStore = useEventStore()
+
 const handleConfirm = () => {
+  const dateOptions = formModel.date
+  const date = new FuzzyDate(dateOptions)
+  const newEvent = {
+    id: uuidv4(),
+    date,
+    title: formModel.title,
+    description: formModel.description,
+    participants: formModel.participants,
+    tags: formModel.tags,
+  }
+  eventStore.addEvent(newEvent)
   resetForm()
   drawerStore.showEditEventDrawer = false
 }
