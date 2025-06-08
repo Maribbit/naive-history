@@ -28,11 +28,13 @@ const themeOverrides = {
   },
   Drawer: {
     titleFontSize: '14px',
-
     headerPadding: '10px',
     bodyPadding: '14px',
-    footerPadding: '11px'
-  }
+    footerPadding: '11px',
+  },
+  Button: {
+    border: 'none',
+  },
 }
 </script>
 

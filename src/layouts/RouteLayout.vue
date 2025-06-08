@@ -2,10 +2,13 @@
   <div class="app-container">
     <div class="main-layout">
       <!-- 始终显示在左侧的侧边栏 -->
-      <div class="sidebar" :style="{
-        borderColor: themeVars.borderColor,
-        backgroundColor: themeVars.cardColor,
-      }">
+      <div
+        class="sidebar"
+        :style="{
+          borderColor: themeVars.borderColor,
+          backgroundColor: themeVars.cardColor,
+        }"
+      >
         <div class="sidebar-utils">
           <!-- 语言切换按钮 -->
           <n-button circle size="small" @click="toggleLanguage" class="sidebar-btn">
@@ -25,8 +28,21 @@
           </n-button>
         </div>
         <div class="sidebar-nav">
+          <n-button circle size="small" @click="openAddTagDrawer" class="sidebar-btn">
+            <template #icon>
+              <n-icon size="16">
+                <BookmarkAdd20Regular />
+              </n-icon>
+            </template>
+          </n-button>
           <!-- 标签查询按钮 -->
-          <n-button v-if="!isPanelMode" circle size="small" @click="openTagPanel" class="sidebar-btn">
+          <n-button
+            v-if="!isPanelMode"
+            circle
+            size="small"
+            @click="openTagPanel"
+            class="sidebar-btn"
+          >
             <template #icon>
               <n-icon size="16">
                 <PanelLeft20Regular />
@@ -40,7 +56,6 @@
               </n-icon>
             </template>
           </n-button>
-
           <!-- 导出数据按钮 -->
           <n-button circle size="small" @click="showExportModal = true" class="sidebar-btn">
             <template #icon>
@@ -57,25 +72,37 @@
       <!-- 主要内容区 -->
       <div class="content-wrapper">
         <!-- 使用NSplit控制宽度，避免RouterView重新渲染 -->
-        <n-split v-model:size="panelSize" direction="horizontal" :max="0.4" :min="0" :disabled="!isPanelMode"
-          :on-update-size="handleResize">
+        <n-split
+          v-model:size="panelSize"
+          direction="horizontal"
+          :max="0.4"
+          :min="0"
+          :disabled="!isPanelMode"
+          :on-update-size="handleResize"
+        >
           <template #resize-trigger>
-            <div :style="{
-              height: '100%',
-              backgroundColor: themeVars.borderColor,
-              display: 'flex',
-              justifyContent: 'center',
-              alignItems: 'center',
-              borderRadius: '8px',
-              width: '1px'
-            }"></div>
+            <div
+              :style="{
+                height: '100%',
+                backgroundColor: themeVars.borderColor,
+                display: 'flex',
+                justifyContent: 'center',
+                alignItems: 'center',
+                borderRadius: '8px',
+                width: '1px',
+              }"
+            ></div>
           </template>
           <template #1>
-            <div v-show="isPanelMode" class="panel" :style="{
-              borderColor: themeVars.borderColor,
-              backgroundColor: themeVars.cardColor,
-              display: isPanelMode ? 'flex' : 'none',
-            }">
+            <div
+              v-show="isPanelMode"
+              class="panel"
+              :style="{
+                borderColor: themeVars.borderColor,
+                backgroundColor: themeVars.cardColor,
+                display: isPanelMode ? 'flex' : 'none',
+              }"
+            >
               <div class="panel-content">
                 <KeepAlive>
                   <component :is="currentPanelComponent" @close-panel="closePanel" />
@@ -109,6 +136,7 @@ import {
   PanelLeftContract20Filled,
   PanelLeft20Regular,
   ArrowDownload20Regular,
+  BookmarkAdd20Regular,
 } from '@vicons/fluent'
 import { LanguageOutline } from '@vicons/ionicons5'
 import { ref, watch, computed, provide } from 'vue'
@@ -119,6 +147,7 @@ import EditEventDrawer from '@/drawer/EditEventDrawer.vue'
 // 注册所有可能的面板组件
 import TagPanel from '@/components/TagPanel.vue'
 import ExportDataModal from '@/components/ExportDataModal.vue'
+import { useDrawerStore } from '@/stores/drawerStore'
 
 const props = defineProps<{
   isDark: boolean
@@ -187,6 +216,12 @@ const toggleTheme = () => {
 
 const toggleLanguage = () => {
   toggleI18nLanguage()
+}
+
+const drawerStore = useDrawerStore()
+
+const openAddTagDrawer = () => {
+  drawerStore.openTagDrawer()
 }
 
 // 提供面板控制函数给子组件使用

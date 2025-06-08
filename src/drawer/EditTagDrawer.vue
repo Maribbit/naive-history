@@ -66,6 +66,7 @@
         </fieldset>
       </n-form>
       <template #footer>
+        <n-button text @click="handleCancel">{{ t('common.cancel') }}</n-button>
         <n-button text @click="resetForm">{{ t('common.reset') }}</n-button>
         <n-button text @click="handleConfirm">{{ t('common.confirm') }}</n-button>
       </template>
@@ -146,6 +147,11 @@ const handleConfirm = () => {
     }
     tagStore.addTag(newTag)
   }
+  resetForm()
+  drawerStore.showEditTagDrawer = false
+}
+
+const handleCancel = () => {
   resetForm()
   drawerStore.showEditTagDrawer = false
 }

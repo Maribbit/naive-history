@@ -49,12 +49,6 @@
         </n-tooltip>
       </div>
     </div>
-    <n-button @click="drawerStore.openTagDrawer()" secondary size="tiny">
-      <template #icon>
-        <n-icon :component="AddCircle20Regular" />
-      </template>
-      {{ t('tag.add_new_tag') }}
-    </n-button>
     <CreateEventModal v-model:show="showCreateEventModal" :tags="tagPool" />
     <div class="content-container">
       <n-scrollbar class="tag-scrollbar">
@@ -124,7 +118,12 @@
       >
         <div class="tag-header">
           <icon-tag :tag="selectedTag" :type="selectedTag.type" />
-          <n-button quaternary size="tiny" class="filter-button" @click="drawerStore.openTagDrawer(selectedTag)">
+          <n-button
+            quaternary
+            size="tiny"
+            class="filter-button"
+            @click="drawerStore.openTagDrawer(selectedTag)"
+          >
             <template #icon>
               <n-icon :component="Edit20Regular" />
             </template>
@@ -214,9 +213,7 @@ const onTagDropped = (event: DragEvent) => {
 
     // 查找被拖拽的标签
     const allTags = tagStore.allTags
-    const droppedTag = allTags.find((tag) => tag.id === tagId) as
-      | RuntimeTagUnion
-      | undefined
+    const droppedTag = allTags.find((tag) => tag.id === tagId) as RuntimeTagUnion | undefined
 
     if (droppedTag && !tagPool.value.some((tag) => tag.id === tagId)) {
       tagPool.value.push(droppedTag)
@@ -249,10 +246,10 @@ const selectTag = (tag: RuntimeTagUnion) => {
 eventStore.loadEvents()
 
 // 标签类型过滤器(单选)
-const activeFilterType = ref<"person" | "tag" | null>(null)
+const activeFilterType = ref<'person' | 'tag' | null>(null)
 
 // 设置标签类型过滤
-const setTagTypeFilter = (type: "person" | "tag") => {
+const setTagTypeFilter = (type: 'person' | 'tag') => {
   // 如果当前已选中该类型，则取消选择
   if (activeFilterType.value === type) {
     activeFilterType.value = null
