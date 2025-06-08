@@ -10,62 +10,57 @@
         }"
       >
         <div class="sidebar-utils">
-          <!-- 语言切换按钮 -->
-          <n-button circle size="small" @click="toggleLanguage" class="sidebar-btn">
+          <n-button circle @click="toggleLanguage" class="sidebar-btn">
             <template #icon>
-              <n-icon size="16">
+              <n-icon>
                 <component :is="LanguageOutline" />
               </n-icon>
             </template>
           </n-button>
-          <!-- 主题切换按钮 -->
-          <n-button circle size="small" @click="toggleTheme" class="sidebar-btn">
+          <n-button circle @click="toggleTheme" class="sidebar-btn">
             <template #icon>
-              <n-icon size="16">
+              <n-icon>
                 <component :is="isDark ? WeatherSunny16Regular : WeatherMoon16Regular" />
               </n-icon>
             </template>
           </n-button>
         </div>
         <div class="sidebar-nav">
-          <n-button circle size="small" @click="openAddTagDrawer" class="sidebar-btn">
+          <n-button circle @click="openAddTagDrawer" class="sidebar-btn">
             <template #icon>
-              <n-icon size="16">
+              <n-icon>
                 <BookmarkAdd20Regular />
               </n-icon>
             </template>
           </n-button>
-          <!-- 标签查询按钮 -->
-          <n-button
-            v-if="!isPanelMode"
-            circle
-            size="small"
-            @click="openTagPanel"
-            class="sidebar-btn"
-          >
+          <n-button circle @click="openAddEventDrawer" class="sidebar-btn">
             <template #icon>
-              <n-icon size="16">
+              <n-icon>
+                <CalendarAdd20Regular />
+              </n-icon>
+            </template>
+          </n-button>
+          <n-button v-if="!isPanelMode" circle @click="openTagPanel" class="sidebar-btn">
+            <template #icon>
+              <n-icon>
                 <PanelLeft20Regular />
               </n-icon>
             </template>
           </n-button>
-          <n-button v-else circle size="small" @click="closePanel" class="sidebar-btn">
+          <n-button v-else circle @click="closePanel" class="sidebar-btn">
             <template #icon>
-              <n-icon size="16">
+              <n-icon>
                 <PanelLeftContract20Filled />
               </n-icon>
             </template>
           </n-button>
-          <!-- 导出数据按钮 -->
-          <n-button circle size="small" @click="showExportModal = true" class="sidebar-btn">
+          <n-button circle @click="showExportModal = true" class="sidebar-btn">
             <template #icon>
-              <n-icon size="16">
+              <n-icon>
                 <ArrowDownload20Regular />
               </n-icon>
             </template>
           </n-button>
-
-          <!-- 这里可以扩展更多的导航按钮 -->
         </div>
       </div>
 
@@ -137,6 +132,7 @@ import {
   PanelLeft20Regular,
   ArrowDownload20Regular,
   BookmarkAdd20Regular,
+  CalendarAdd20Regular,
 } from '@vicons/fluent'
 import { LanguageOutline } from '@vicons/ionicons5'
 import { ref, watch, computed, provide } from 'vue'
@@ -222,6 +218,10 @@ const drawerStore = useDrawerStore()
 
 const openAddTagDrawer = () => {
   drawerStore.openTagDrawer()
+}
+
+const openAddEventDrawer = () => {
+  drawerStore.openEventDrawer()
 }
 
 // 提供面板控制函数给子组件使用

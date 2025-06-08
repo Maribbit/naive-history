@@ -2,8 +2,8 @@
   <n-drawer
     v-model:show="drawerStore.showEditEventDrawer"
     :default-width="300"
-    min-width="300"
-    max-width="400"
+    :min-width="300"
+    :max-width="400"
     placement="left"
     :mask-closable="false"
     :resizable="true"
@@ -23,12 +23,74 @@
         label-width="auto"
         require-mark-placement="right-hanging"
       >
+        <n-form-item :label="t('event.date')" path="title">
+          <n-input-number
+            v-model:value="formModel.date.year"
+            :placeholder="t('event.year')"
+            :min="-10000"
+            :max="9999"
+            :show-button="false"
+            :style="{ 'flex-grow': 1 }"
+          />
+          <span :style="{ margin: '0 4px' }">-</span>
+          <n-input-number
+            v-model:value="formModel.date.month"
+            :placeholder="t('event.month')"
+            :min="1"
+            :max="12"
+            :show-button="false"
+            :style="{ 'flex-shrink': 1.5 }"
+          />
+          <span :style="{ margin: '0 4px' }">-</span>
+          <n-input-number
+            v-model:value="formModel.date.day"
+            :placeholder="t('event.day')"
+            :min="1"
+            :max="31"
+            :show-button="false"
+            :style="{ 'flex-shrink': 1.5 }"
+          />
+        </n-form-item>
+        <fieldset>
+          <legend>中文</legend>
+          <n-form-item label="标题" path="title.zhCN" :show-label="false">
+            <n-input v-model:value="formModel.title.zhCN" placeholder="标题" />
+          </n-form-item>
+          <n-form-item label="描述" path="description.zhCN" :show-label="false">
+            <n-input
+              v-model:value="formModel.description.zhCN"
+              placeholder="描述"
+              type="textarea"
+              :autosize="{ minRows: 3 }"
+            />
+          </n-form-item>
+        </fieldset>
+        <fieldset>
+          <legend>English</legend>
+          <n-form-item label="Title" path="title.enUS" :show-label="false">
+            <n-input v-model:value="formModel.title.enUS" placeholder="Title" />
+          </n-form-item>
+          <n-form-item label="Description" path="description.enUS" :show-label="false">
+            <n-input
+              v-model:value="formModel.description.enUS"
+              placeholder="Description"
+              type="textarea"
+              :autosize="{ minRows: 3 }"
+            />
+          </n-form-item>
+        </fieldset>
       </n-form>
+      <template #footer>
+        <n-button text @click="handleCancel">{{ t('common.cancel') }}</n-button>
+        <n-button text @click="resetForm">{{ t('common.reset') }}</n-button>
+        <n-button text @click="handleConfirm">{{ t('common.confirm') }}</n-button>
+      </template>
     </n-drawer-content>
   </n-drawer>
 </template>
 
 <script lang="ts" setup>
+import { NDrawer, NDrawerContent, NForm, NFormItem, NInputNumber, NButton, NInput } from 'naive-ui'
 import { useDrawerStore } from '@/stores/drawerStore'
 import { computed, reactive } from 'vue'
 import { useI18n } from 'vue-i18n'
@@ -36,7 +98,7 @@ import { useI18n } from 'vue-i18n'
 const drawerStore = useDrawerStore()
 const { t } = useI18n()
 const title = computed(() =>
-  drawerStore.editingEvent ? t('event.edit_event') : t('event.add_new_event'),
+  drawerStore.editingEvent ? t('event.edit_event') : t('event.create_event'),
 )
 
 const setupDate = new Date()
@@ -58,4 +120,33 @@ const formModel = reactive({
   participants: [],
   tags: [],
 })
+
+const resetForm = () => {
+  const currentDate = new Date()
+  formModel.date = {
+    year: currentDate.getFullYear(),
+    month: currentDate.getMonth() + 1,
+    day: currentDate.getDate(),
+  }
+  formModel.title = {
+    zhCN: '',
+    enUS: '',
+  }
+  formModel.description = {
+    zhCN: '',
+    enUS: '',
+  }
+  formModel.participants = []
+  formModel.tags = []
+}
+
+const handleConfirm = () => {
+  resetForm()
+  drawerStore.showEditEventDrawer = false
+}
+
+const handleCancel = () => {
+  resetForm()
+  drawerStore.showEditEventDrawer = false
+}
 </script>

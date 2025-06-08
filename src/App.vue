@@ -57,5 +57,6 @@ fieldset {
   border-width: 1px;
   margin-bottom: 16px;
   border-style: dashed;
+  border-color: var(--n-border-color);
 }
 </style>
