@@ -1,6 +1,5 @@
 <template>
   <div class="container">
-    <edit-event-modal :event-id="editingEvent" :tags="[]" v-model:show="showEditEventModal"/>
     <div
       class="topbar"
       :style="{
@@ -42,7 +41,6 @@
                   v-for="event in eventStore.events"
                   :key="event.id"
                   :event="event"
-                  @click:edit="editEvent"
                 />
               </div>
               <n-empty
@@ -69,21 +67,11 @@ import { useThemeVars } from 'naive-ui'
 import EventRailCard from '@/components/EventRailCard.vue'
 import { useI18n } from 'vue-i18n'
 import { useEventStore } from '@/stores/eventStore'
-import EditEventModal from '@/modal/EditEventModal.vue'
-import { ref } from 'vue'
-
-const editingEvent = ref<string | undefined>(undefined)
-const showEditEventModal = ref(false)
-const editEvent = (eventId: string) => {
-  editingEvent.value = eventId
-  showEditEventModal.value = true
-}
 
 const eventStore = useEventStore()
 
 const themeVars = useThemeVars()
 const { t } = useI18n()
-
 </script>
 
 <style scoped>
