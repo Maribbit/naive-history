@@ -9,6 +9,8 @@
     :resizable="true"
     :trap-focus="false"
     :block-scroll="false"
+    @dragover.prevent
+    @drop="onTagDropped"
     to="#main-content"
   >
     <n-drawer-content
@@ -79,6 +81,26 @@
             />
           </n-form-item>
         </fieldset>
+        <fieldset class="tag-pool">
+          <legend>{{ t('event.participants') }}</legend>
+          <icon-tag
+            v-for="tag in formModel.participants"
+            :key="tag.id"
+            :tag="tag"
+            :type="tag.type"
+            @close="formModel.participants = formModel.participants.filter((t) => t.id !== tag.id)"
+          />
+        </fieldset>
+        <fieldset class="tag-pool">
+          <legend>{{ t('event.tags') }}</legend>
+          <icon-tag
+            v-for="tag in formModel.tags"
+            :key="tag.id"
+            :tag="tag"
+            :type="tag.type"
+            @close="formModel.tags = formModel.tags.filter((t) => t.id !== tag.id)"
+          />
+        </fieldset>
       </n-form>
       <template #footer>
         <n-button text @click="handleCancel">{{ t('common.cancel') }}</n-button>
@@ -94,6 +116,9 @@ import { NDrawer, NDrawerContent, NForm, NFormItem, NInputNumber, NButton, NInpu
 import { useDrawerStore } from '@/stores/drawerStore'
 import { computed, reactive } from 'vue'
 import { useI18n } from 'vue-i18n'
+import { useDragTagStore } from '@/stores/dragTagStore'
+import type { RuntimePerson, RuntimeTag } from '@/types/runtime'
+import IconTag from '@/components/IconTag.vue'
 
 const drawerStore = useDrawerStore()
 const { t } = useI18n()
@@ -117,8 +142,8 @@ const formModel = reactive({
     zhCN: '',
     enUS: '',
   },
-  participants: [],
-  tags: [],
+  participants: [] as RuntimePerson[],
+  tags: [] as RuntimeTag[],
 })
 
 const resetForm = () => {
@@ -149,4 +174,27 @@ const handleCancel = () => {
   resetForm()
   drawerStore.showEditEventDrawer = false
 }
+
+const onTagDropped = (event: DragEvent) => {
+  event.preventDefault()
+  const dragTagStore = useDragTagStore()
+  const draggingTag = dragTagStore.draggingTag
+  if (!draggingTag) return
+  if (draggingTag.type === 'person' && !formModel.participants.includes(draggingTag)) {
+    formModel.participants.push(draggingTag)
+  }
+  if (draggingTag.type === 'tag' && !formModel.tags.includes(draggingTag)) {
+    formModel.tags.push(draggingTag)
+  }
+}
 </script>
+
+<style scoped>
+.tag-pool {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+  padding: 8px 8px 16px 8px;
+}
+</style>

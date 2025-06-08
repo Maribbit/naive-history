@@ -196,7 +196,7 @@ const tagPool = ref<RuntimeTagUnion[]>([])
 // 拖拽相关方法
 const onDragStart = (event: DragEvent, tag: RuntimeTagUnion) => {
   if (event.dataTransfer) {
-    dragTagStore.startDragging()
+    dragTagStore.startDragging(tag)
     event.dataTransfer.setData('tagId', tag.id)
     event.dataTransfer.setData('tagType', tag.type)
   }

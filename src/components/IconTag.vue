@@ -1,61 +1,29 @@
 <template>
-  <n-tag :color="tagColorObject" size="small" :bordered="false">
+  <n-tag :color="tagColorObject" size="small" :bordered="false" class="icon-tag">
     <template #icon>
       <n-icon>
         <component :is="getTagIcon(type)" />
       </n-icon>
     </template>
     {{ getLocalizedText(tag.name) }}
-    <n-icon-wrapper
-      :size="12"
-      v-if="selected"
-      :style="{
-        position: 'absolute',
-        transform: 'translate(0, 60%)',
-        border: `1px solid ${tagColorObject.color}`,
-        backgroundColor: tagColorObject.color,
-      }"
-      :color="themeVars.cardColor"
-    >
-      <n-icon :color="tagColorObject.textColor"><Checkmark12Filled /></n-icon>
-    </n-icon-wrapper>
-    <n-icon-wrapper
-      :size="12"
-      v-if="onClose !== undefined"
-      :style="{
-        position: 'absolute',
-        transform: 'translate(0, -60%)',
-        border: `1px solid ${tagColorObject.color}`,
-        cursor: 'pointer',
-        backgroundColor: tagColorObject.color,
-      }"
-      :color="themeVars.cardColor"
-    >
-      <n-icon :color="tagColorObject.textColor" @click="handleClose"><Dismiss12Regular /></n-icon>
-    </n-icon-wrapper>
+    <n-icon v-if="onClose !== undefined" @click="handleClose" size="10" class="close-tag-icon"
+      ><Dismiss12Regular
+    /></n-icon>
   </n-tag>
 </template>
 
 <script setup lang="ts">
-import { NTag, NIcon, NIconWrapper } from 'naive-ui'
+import { NTag, NIcon } from 'naive-ui'
 import type { RuntimeTagUnion } from '@/types/runtime'
 import { generateTagColorObject } from '@/utils/color'
 import { getLocalizedText } from '@/utils/localization'
-import {
-  Person20Regular,
-  Tag20Regular,
-  Checkmark12Filled,
-  Dismiss12Regular,
-} from '@vicons/fluent'
-import { useThemeVars } from 'naive-ui'
+import { Person20Regular, Tag20Regular, Dismiss12Regular } from '@vicons/fluent'
 import { computed } from 'vue'
-const themeVars = useThemeVars()
 
 interface Props {
   tag: RuntimeTagUnion
-  type: "person" | "tag" | null
+  type: 'person' | 'tag' | null
   onClose?: () => void
-  selected?: boolean
 }
 
 const props = defineProps<Props>()
@@ -64,7 +32,7 @@ const props = defineProps<Props>()
 const tagColorObject = computed(() => generateTagColorObject(props.tag.color))
 
 // 获取标签图标
-const getTagIcon = (type: "person" | "tag" | null) => {
+const getTagIcon = (type: 'person' | 'tag' | null) => {
   if (type === 'person') return Person20Regular
   return Tag20Regular
 }
@@ -73,3 +41,17 @@ const handleClose = () => {
   props.onClose?.()
 }
 </script>
+
+<style>
+.close-tag-icon {
+  cursor: pointer;
+}
+
+.icon-tag .close-tag-icon {
+  display: none;
+}
+
+.icon-tag:hover .close-tag-icon {
+  display: inline-block;
+}
+</style>

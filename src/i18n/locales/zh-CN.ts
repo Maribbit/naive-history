@@ -39,7 +39,7 @@ export default {
     date: '日期',
     title: '标题',
     description: '描述',
-    participants: '参与者',
+    participants: '人物',
     tags: '标签',
     create_event: '创建事件',
     edit_event: '编辑事件',
