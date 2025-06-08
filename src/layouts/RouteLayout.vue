@@ -2,13 +2,10 @@
   <div class="app-container">
     <div class="main-layout">
       <!-- 始终显示在左侧的侧边栏 -->
-      <div
-        class="sidebar"
-        :style="{
-          borderColor: themeVars.borderColor,
-          backgroundColor: themeVars.cardColor,
-        }"
-      >
+      <div class="sidebar" :style="{
+        borderColor: themeVars.borderColor,
+        backgroundColor: themeVars.cardColor,
+      }">
         <div class="sidebar-utils">
           <!-- 语言切换按钮 -->
           <n-button circle size="small" @click="toggleLanguage" class="sidebar-btn">
@@ -29,13 +26,7 @@
         </div>
         <div class="sidebar-nav">
           <!-- 标签查询按钮 -->
-          <n-button
-            v-if="!isPanelMode"
-            circle
-            size="small"
-            @click="openTagPanel"
-            class="sidebar-btn"
-          >
+          <n-button v-if="!isPanelMode" circle size="small" @click="openTagPanel" class="sidebar-btn">
             <template #icon>
               <n-icon size="16">
                 <PanelLeft20Regular />
@@ -66,37 +57,25 @@
       <!-- 主要内容区 -->
       <div class="content-wrapper">
         <!-- 使用NSplit控制宽度，避免RouterView重新渲染 -->
-        <n-split
-          v-model:size="panelSize"
-          direction="horizontal"
-          :max="0.4"
-          :min="0"
-          :disabled="!isPanelMode"
-          :on-update-size="handleResize"
-        >
+        <n-split v-model:size="panelSize" direction="horizontal" :max="0.4" :min="0" :disabled="!isPanelMode"
+          :on-update-size="handleResize">
           <template #resize-trigger>
-            <div
-              :style="{
-                height: '100%',
-                backgroundColor: themeVars.borderColor,
-                display: 'flex',
-                justifyContent: 'center',
-                alignItems: 'center',
-                borderRadius: '8px',
-                width: '1px'
-              }"
-            ></div>
+            <div :style="{
+              height: '100%',
+              backgroundColor: themeVars.borderColor,
+              display: 'flex',
+              justifyContent: 'center',
+              alignItems: 'center',
+              borderRadius: '8px',
+              width: '1px'
+            }"></div>
           </template>
           <template #1>
-            <div
-              v-show="isPanelMode"
-              class="panel"
-              :style="{
-                borderColor: themeVars.borderColor,
-                backgroundColor: themeVars.cardColor,
-                display: isPanelMode ? 'flex' : 'none',
-              }"
-            >
+            <div v-show="isPanelMode" class="panel" :style="{
+              borderColor: themeVars.borderColor,
+              backgroundColor: themeVars.cardColor,
+              display: isPanelMode ? 'flex' : 'none',
+            }">
               <div class="panel-content">
                 <KeepAlive>
                   <component :is="currentPanelComponent" @close-panel="closePanel" />
@@ -108,6 +87,7 @@
             <div class="main-content" id="main-content">
               <RouterView />
               <EditTagDrawer />
+              <EditEventDrawer />
             </div>
           </template>
         </n-split>
@@ -134,6 +114,7 @@ import { LanguageOutline } from '@vicons/ionicons5'
 import { ref, watch, computed, provide } from 'vue'
 import { toggleLanguage as toggleI18nLanguage } from '@/i18n'
 import EditTagDrawer from '@/drawer/EditTagDrawer.vue'
+import EditEventDrawer from '@/drawer/EditEventDrawer.vue'
 
 // 注册所有可能的面板组件
 import TagPanel from '@/components/TagPanel.vue'
@@ -170,8 +151,8 @@ const currentPanelComponent = computed(() => {
 
 // 监听面板模式变化，更新面板尺寸
 watch(isPanelMode, (newValue) => {
-  if (newValue ) {
-    panelSize.value = latestPanelSize.value > 0 ? latestPanelSize.value : 0.3
+  if (newValue) {
+    panelSize.value = latestPanelSize.value > 0 ? latestPanelSize.value : 0.2
   } else {
     panelSize.value = 0
     // 如果关闭面板，清除当前激活的面板类型
@@ -252,7 +233,8 @@ body {
 }
 
 .sidebar-panel-controls {
-  display: none; /* 隐藏原有的面板控制区域 */
+  display: none;
+  /* 隐藏原有的面板控制区域 */
 }
 
 .sidebar-nav {

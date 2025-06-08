@@ -1,18 +1,21 @@
 <template>
-<n-drawer
-  v-model:show="drawerStore.showEditTagDrawer"
-  :default-width="300"
-  :min-width = "200"
-  :max-width = "400"
-  placement="left"
-  :mask-closable="false"
-  :resizable="true"
-  :trap-focus="false"
-  :block-scroll="false"
-  to="#main-content"
+  <n-drawer
+    v-model:show="drawerStore.showEditTagDrawer"
+    :default-width="300"
+    :min-width="200"
+    :max-width="400"
+    placement="left"
+    :mask-closable="false"
+    :resizable="true"
+    :trap-focus="false"
+    :block-scroll="false"
+    to="#main-content"
   >
-
-  <n-drawer-content :title="title" :closable="true" :footer-style="{ display: 'flex', justifyContent: 'space-between' }">
+    <n-drawer-content
+      :title="title"
+      :closable="true"
+      :footer-style="{ display: 'flex', justifyContent: 'space-between' }"
+    >
       <n-form
         :model="formModel"
         size="small"
@@ -27,38 +30,61 @@
           </n-radio-group>
         </n-form-item>
         <n-form-item :label="t('tag.color')" path="color" label-placement="left">
-          <n-color-picker v-model:value="formModel.color" :show-alpha="false" :swatches="presetColors"/>
+          <n-color-picker
+            v-model:value="formModel.color"
+            :show-alpha="false"
+            :swatches="presetColors"
+          />
         </n-form-item>
         <fieldset>
           <legend>中文</legend>
           <n-form-item label="名称" path="name.zhCN" :show-label="false">
-            <n-input v-model:value="formModel.name.zhCN" placeholder="名称"/>
+            <n-input v-model:value="formModel.name.zhCN" placeholder="名称" />
           </n-form-item>
           <n-form-item label="描述" path="description.zhCN" :show-label="false">
-            <n-input v-model:value="formModel.description.zhCN" placeholder="描述" type="textarea" :autosize="{ minRows: 3 }"/>
+            <n-input
+              v-model:value="formModel.description.zhCN"
+              placeholder="描述"
+              type="textarea"
+              :autosize="{ minRows: 3 }"
+            />
           </n-form-item>
         </fieldset>
         <fieldset>
           <legend>English</legend>
           <n-form-item label="Name" path="name.enUS" :show-label="false">
-            <n-input v-model:value="formModel.name.enUS" placeholder="Name"/>
+            <n-input v-model:value="formModel.name.enUS" placeholder="Name" />
           </n-form-item>
           <n-form-item label="Description" path="description.enUS" :show-label="false">
-            <n-input v-model:value="formModel.description.enUS" placeholder="Description" type="textarea" :autosize="{ minRows: 3 }"/>
+            <n-input
+              v-model:value="formModel.description.enUS"
+              placeholder="Description"
+              type="textarea"
+              :autosize="{ minRows: 3 }"
+            />
           </n-form-item>
         </fieldset>
       </n-form>
-    <template #footer>
-      <n-button text @click="resetForm">{{ t('common.reset') }}</n-button>
-      <n-button text @click="handleConfirm">{{ t('common.confirm') }}</n-button>
-    </template>
-  </n-drawer-content>
-
-</n-drawer>
+      <template #footer>
+        <n-button text @click="resetForm">{{ t('common.reset') }}</n-button>
+        <n-button text @click="handleConfirm">{{ t('common.confirm') }}</n-button>
+      </template>
+    </n-drawer-content>
+  </n-drawer>
 </template>
 
 <script lang="ts" setup>
-import { NDrawer, NDrawerContent, NForm, NFormItem, NInput, NColorPicker, NButton, NRadioGroup, NRadio } from 'naive-ui'
+import {
+  NDrawer,
+  NDrawerContent,
+  NForm,
+  NFormItem,
+  NInput,
+  NColorPicker,
+  NButton,
+  NRadioGroup,
+  NRadio,
+} from 'naive-ui'
 import { useDrawerStore } from '@/stores/drawerStore'
 import { computed, reactive, toRaw, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
@@ -67,10 +93,10 @@ import { useTagStore } from '@/stores/tagStore'
 
 const drawerStore = useDrawerStore()
 const { t } = useI18n()
-const title = computed(() => drawerStore.editingTag ? t('tag.edit_tag') : t('tag.add_new_tag'))
+const title = computed(() => (drawerStore.editingTag ? t('tag.edit_tag') : t('tag.add_new_tag')))
 
 const formModel = reactive({
-  type: "tag" as const,
+  type: 'tag' as const,
   name: {
     zhCN: '',
     enUS: '',
@@ -116,7 +142,7 @@ const handleConfirm = () => {
   } else {
     const newTag = {
       id: uuidv4(),
-      ...toRaw(formModel)
+      ...toRaw(formModel),
     }
     tagStore.addTag(newTag)
   }
