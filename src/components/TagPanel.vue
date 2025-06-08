@@ -50,7 +50,6 @@
         <!-- 过滤按钮组 -->
       </div>
     </div>
-    <CreateEventModal v-model:show="showCreateEventModal" :tags="tagPool" />
     <div class="content-container">
       <n-scrollbar class="tag-scrollbar">
         <div class="tag-list">
@@ -71,43 +70,6 @@
           </div>
         </div>
       </n-scrollbar>
-
-      <!-- 标签池 -->
-      <div
-        class="tag-pool"
-        :style="{ borderColor: themeVars.borderColor }"
-        :class="{ 'tag-pool-active': dragTagStore.isDragging }"
-        @dragover.prevent
-        @drop="onTagDropped"
-      >
-        <div v-if="tagPool.length === 0" class="tag-pool-empty">
-          <n-p depth="3">{{ t('tag.drag_tags_here_to_create_event') }}</n-p>
-        </div>
-        <div v-else class="tag-pool-content">
-          <icon-tag
-            v-for="tag in tagPool"
-            :key="tag.id"
-            :tag="tag"
-            class="tag-pool-item"
-            :type="tag.type"
-            @close="removeFromPool(tag)"
-          />
-        </div>
-        <div class="tag-pool-buttons">
-          <n-button v-if="tagPool.length > 0" size="tiny" @click="clearTagPool">
-            <template #icon>
-              <n-icon :component="Delete20Regular" />
-            </template>
-            {{ t('tag.clear_selected') }}
-          </n-button>
-          <n-button v-if="tagPool.length > 0" size="tiny" @click="createEvent">
-            <template #icon>
-              <n-icon :component="AddCircle20Regular" />
-            </template>
-            {{ t('tag.create_event') }}
-          </n-button>
-        </div>
-      </div>
 
       <!-- 标签详细信息 -->
       <div
@@ -155,18 +117,10 @@ import { useEventStore } from '@/stores/eventStore'
 import { getLocalizedText } from '@/utils/localization'
 import { NEmpty, NScrollbar, NInput, NIcon, NButton, NTooltip, NP } from 'naive-ui'
 import IconTag from './IconTag.vue'
-import {
-  Person20Regular,
-  Tag20Regular,
-  Search20Regular,
-  Edit20Regular,
-  AddCircle20Regular,
-  Delete20Regular,
-} from '@vicons/fluent'
+import { Person20Regular, Tag20Regular, Search20Regular, Edit20Regular } from '@vicons/fluent'
 import { useI18n } from 'vue-i18n'
 import { useThemeVars } from 'naive-ui'
 import type { RuntimeTagUnion } from '@/types/runtime'
-import CreateEventModal from '../modal/EditEventModal.vue'
 import { useDragTagStore } from '@/stores/dragTagStore'
 import { useDrawerStore } from '@/stores/drawerStore'
 
@@ -176,16 +130,7 @@ const eventStore = useEventStore()
 const dragTagStore = useDragTagStore()
 const { t } = useI18n()
 
-const showCreateEventModal = ref<boolean>(false)
-
 const drawerStore = useDrawerStore()
-
-// 创建事件方法
-const createEvent = () => {
-  if (tagPool.value.length > 0) {
-    showCreateEventModal.value = true
-  }
-}
 
 // 选中的标签
 const selectedTag = ref<RuntimeTagUnion | null>(null)
@@ -204,32 +149,6 @@ const onDragStart = (event: DragEvent, tag: RuntimeTagUnion) => {
 
 const onDragEnd = () => {
   dragTagStore.stopDragging()
-}
-
-const onTagDropped = (event: DragEvent) => {
-  event.preventDefault()
-
-  if (event.dataTransfer) {
-    const tagId = event.dataTransfer.getData('tagId')
-
-    // 查找被拖拽的标签
-    const allTags = tagStore.allTags
-    const droppedTag = allTags.find((tag) => tag.id === tagId) as RuntimeTagUnion | undefined
-
-    if (droppedTag && !tagPool.value.some((tag) => tag.id === tagId)) {
-      tagPool.value.push(droppedTag)
-    }
-  }
-}
-
-// 从标签池移除标签
-const removeFromPool = (tag: RuntimeTagUnion) => {
-  tagPool.value = tagPool.value.filter((t) => t.id !== tag.id)
-}
-
-// 清空标签池
-const clearTagPool = () => {
-  tagPool.value = []
 }
 
 // 选择标签

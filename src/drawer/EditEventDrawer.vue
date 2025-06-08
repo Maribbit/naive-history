@@ -114,7 +114,7 @@
 <script lang="ts" setup>
 import { NDrawer, NDrawerContent, NForm, NFormItem, NInputNumber, NButton, NInput } from 'naive-ui'
 import { useDrawerStore } from '@/stores/drawerStore'
-import { computed, reactive } from 'vue'
+import { computed, reactive, toRaw, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { v4 as uuidv4 } from 'uuid'
 import { useDragTagStore } from '@/stores/dragTagStore'
@@ -150,6 +150,16 @@ const formModel = reactive({
 })
 
 const resetForm = () => {
+  if (drawerStore.editingEvent) {
+    Object.assign(formModel, {
+      title: structuredClone(toRaw(drawerStore.editingEvent.title)),
+      description: structuredClone(toRaw(drawerStore.editingEvent.description)),
+      date: structuredClone(toRaw(drawerStore.editingEvent.date)),
+      participants: [...drawerStore.editingEvent.participants],
+      tags: [...drawerStore.editingEvent.tags],
+    })
+    return
+  }
   formModel.title = {
     zhCN: '',
     enUS: '',
@@ -162,20 +172,26 @@ const resetForm = () => {
   formModel.tags = []
 }
 
+watch(() => drawerStore.editingEvent, resetForm, { immediate: true })
+
 const eventStore = useEventStore()
 
 const handleConfirm = () => {
   const dateOptions = formModel.date
   const date = new FuzzyDate(dateOptions)
-  const newEvent = {
-    id: uuidv4(),
+  const eventData = {
+    id: drawerStore.editingEvent ? drawerStore.editingEvent.id : uuidv4(),
     date,
     title: formModel.title,
     description: formModel.description,
     participants: formModel.participants,
     tags: formModel.tags,
   }
-  eventStore.addEvent(newEvent)
+  if (drawerStore.editingEvent) {
+    eventStore.updateEvent(eventData)
+  } else {
+    eventStore.addEvent(eventData)
+  }
   resetForm()
   drawerStore.showEditEventDrawer = false
 }

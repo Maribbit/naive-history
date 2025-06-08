@@ -39,6 +39,7 @@ import IconTag from './IconTag.vue'
 import { Edit20Regular } from '@vicons/fluent'
 import { NIcon } from 'naive-ui'
 import { useDragTagStore } from '@/stores/dragTagStore'
+import { useDrawerStore } from '@/stores/drawerStore'
 
 const { event } = defineProps<{
   event: RuntimeEvent
@@ -46,18 +47,16 @@ const { event } = defineProps<{
 
 const dragTagStore = useDragTagStore()
 
-const emit = defineEmits<{
-  'click:edit': [eventId: string]
-}>()
-
 const isExpanded = ref(false)
 
 const toggleExpand = () => {
   isExpanded.value = !isExpanded.value
 }
 
+const drawerStore = useDrawerStore()
+
 const handleEdit = () => {
-  emit("click:edit", event.id)
+  drawerStore.openEventDrawer(event)
 }
 </script>
 
