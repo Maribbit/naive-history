@@ -35,6 +35,10 @@ const themeOverrides = {
   Button: {
     border: 'none',
   },
+  Input: {
+    borderRadius: '0',
+    paddingMedium: '0 6px 0 12px',
+  },
 }
 </script>
 

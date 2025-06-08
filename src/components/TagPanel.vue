@@ -1,52 +1,53 @@
 <template>
   <div class="tag-panel">
-    <div class="search-container" :style="{ borderColor: themeVars.borderColor }">
+    <div class="search-container" :style="{ borderColor: 'none' }">
       <div class="search-wrapper">
         <n-input
           v-model:value="searchText"
           :placeholder="t('tag.search_placeholder')"
           class="search-input"
-          size="small"
+          size="medium"
         >
           <template #prefix>
             <n-icon :component="Search20Regular" />
           </template>
+          <template #suffix>
+            <n-tooltip placement="bottom" trigger="hover">
+              <template #trigger>
+                <n-button
+                  circle
+                  size="small"
+                  :type="activeFilterType === 'person' ? 'primary' : 'default'"
+                  @click="setTagTypeFilter('person')"
+                  class="filter-button"
+                >
+                  <template #icon>
+                    <n-icon :component="Person20Regular" />
+                  </template>
+                </n-button>
+              </template>
+              {{ t('tag.person') }}
+            </n-tooltip>
+            <n-tooltip placement="bottom" trigger="hover">
+              <template #trigger>
+                <n-button
+                  circle
+                  size="small"
+                  :type="activeFilterType === 'tag' ? 'primary' : 'default'"
+                  @click="setTagTypeFilter('tag')"
+                  class="filter-button"
+                >
+                  <template #icon>
+                    <n-icon :component="Tag20Regular" />
+                  </template>
+                </n-button>
+              </template>
+              {{ t('tag.tag') }}
+            </n-tooltip>
+          </template>
         </n-input>
 
         <!-- 过滤按钮组 -->
-        <n-tooltip placement="bottom" trigger="hover">
-          <template #trigger>
-            <n-button
-              circle
-              size="small"
-              :type="activeFilterType === 'person' ? 'primary' : 'default'"
-              @click="setTagTypeFilter('person')"
-              class="filter-button"
-            >
-              <template #icon>
-                <n-icon :component="Person20Regular" />
-              </template>
-            </n-button>
-          </template>
-          {{ t('tag.person') }}
-        </n-tooltip>
-
-        <n-tooltip placement="bottom" trigger="hover">
-          <template #trigger>
-            <n-button
-              circle
-              size="small"
-              :type="activeFilterType === 'tag' ? 'primary' : 'default'"
-              @click="setTagTypeFilter('tag')"
-              class="filter-button"
-            >
-              <template #icon>
-                <n-icon :component="Tag20Regular" />
-              </template>
-            </n-button>
-          </template>
-          {{ t('tag.tag') }}
-        </n-tooltip>
       </div>
     </div>
     <CreateEventModal v-model:show="showCreateEventModal" :tags="tagPool" />
@@ -308,10 +309,7 @@ const hasAnyTags = computed(() => {
 }
 
 .search-container {
-  padding: 2px;
   flex-shrink: 0;
-  border-bottom: 1px solid;
-  height: 34px;
   display: flex;
   align-items: center;
 }
@@ -322,10 +320,6 @@ const hasAnyTags = computed(() => {
   width: 100%;
   padding: 0;
   gap: 2px;
-}
-
-.search-input {
-  flex: 1;
 }
 
 .filter-button {
