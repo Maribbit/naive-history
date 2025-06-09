@@ -239,16 +239,20 @@ const handleConfirm = () => {
       toRaw({
         ...formModel,
         type: 'person',
-        birth: new FuzzyDate({
-          year: formModel.birth.year ?? new Date().getFullYear(),
-          month: formModel.birth.month ?? undefined,
-          day: formModel.birth.day ?? undefined,
-        }),
-        death: new FuzzyDate({
-          year: formModel.death.year ?? new Date().getFullYear(),
-          month: formModel.death.month ?? undefined,
-          day: formModel.death.day ?? undefined,
-        }),
+        birth: formModel.birth.year
+          ? new FuzzyDate({
+              year: formModel.birth.year,
+              month: formModel.birth.month ?? undefined,
+              day: formModel.birth.day ?? undefined,
+            })
+          : undefined,
+        death: formModel.death.year
+          ? new FuzzyDate({
+              year: formModel.death.year,
+              month: formModel.death.month ?? undefined,
+              day: formModel.death.day ?? undefined,
+            })
+          : undefined,
       }),
     )
   }
