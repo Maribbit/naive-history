@@ -1,5 +1,5 @@
 import type { SerializedStore } from '@/types/serialize'
-import { runtimeToSerialized } from './converter'
+import { runtimePersonToSerialized, runtimeToSerialized } from './converter'
 import type { RuntimeEvent, RuntimeTagUnion } from '@/types/runtime'
 
 /**
@@ -15,7 +15,7 @@ export function runtimeToSerializedStore(
 ): SerializedStore {
   return {
     events: events.map((event) => runtimeToSerialized(event)),
-    people: tags.filter(tag => tag.type === "person"),
+    people: tags.filter(tag => tag.type === "person").map(runtimePersonToSerialized),
     tags: tags.filter(tag => tag.type === "tag"),
     createdAt: Date.now(),
   }

@@ -1,10 +1,9 @@
 import { FuzzyDate } from 'fuzzy-date-ts'
 import type { FuzzyDateOptions } from 'fuzzy-date-ts'
-import type { RuntimeEvent } from '@/types/runtime'
+import type { RuntimeEvent, RuntimePerson } from '@/types/runtime'
 import type {
   SerializedEvent,
   SerializedPerson,
-  SerializedTag,
 } from '@/types/serialize'
 
 /**
@@ -16,8 +15,8 @@ export function runtimeToSerialized(event: RuntimeEvent): SerializedEvent {
     date: event.date.toString(),
     title: event.title,
     description: event.description,
-    participants: event.participants.map((p: SerializedPerson) => p.id),
-    tags: event.tags.map((t: SerializedTag) => t.id),
+    participants: event.participants.map((p) => p.id),
+    tags: event.tags.map((t) => t.id),
   }
 }
 
@@ -42,6 +41,33 @@ export function serializedToRuntime(
         ?.map((id: string) => participants.find((p) => p.id === id)!)
         .filter(Boolean) ?? [],
     tags: event.tags?.map((id: string) => tags.find((t) => t.id === id)!).filter(Boolean) ?? [],
+  }
+}
+
+export function serializedPersonToRuntime(
+  person: SerializedPerson,
+): RuntimePerson {
+  return {
+    id: person.id,
+    name: person.name,
+    color: person.color,
+    description: person.description,
+    birth: person.birth ? FuzzyDate.fromString(person.birth) : undefined,
+    death: person.death ? FuzzyDate.fromString(person.death) : undefined,
+    type: 'person',
+  }
+}
+
+export function runtimePersonToSerialized(
+  person: RuntimePerson,
+): SerializedPerson {
+  return {
+    id: person.id,
+    name: person.name,
+    color: person.color,
+    description: person.description,
+    birth: person.birth?.toString(),
+    death: person.death?.toString(),
   }
 }
 

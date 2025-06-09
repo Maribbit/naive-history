@@ -7,6 +7,9 @@ export default {
     cancel: '取消',
     confirm: '确认',
     reset: '重置',
+    year: '年',
+    month: '月',
+    day: '日',
   },
   panel: {
     all_events: '所有事件',
@@ -34,6 +37,8 @@ export default {
     description_en: '英文描述',
     drag_tags_here_to_create_event: '拖拽标签到这里以创建事件',
     clear_selected: '清空已选',
+    birth: '出生日期',
+    death: '逝世日期',
   },
   event: {
     date: '日期',
@@ -43,9 +48,6 @@ export default {
     tags: '标签',
     create_event: '创建事件',
     edit_event: '编辑事件',
-    year: '年',
-    month: '月',
-    day: '日',
     title_placeholder: '请输入事件标题',
     description_placeholder: '请输入事件描述',
     title_required: '事件标题为必填项',

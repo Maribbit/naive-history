@@ -49,8 +49,7 @@
       "description": {
         "zhCN": "秦始皇嬴政（公元前259年－公元前210年），战国末期秦国君主，后成为中国历史上首位完成大一统的皇帝。其活动区域主要集中于秦国核心地带（今陕西关中地区），后扩展至统一后的秦帝国全境（涵盖当时已知的中原及周边地区）。他是秦庄襄王之子，生母为赵姬，相国吕不韦曾担任其仲父，长子扶苏、少子胡亥为其直系继承人。",
         "enUS": "Qin Shi Huang (Ying Zheng) (259 BCE – 210 BCE) was the ruler of the state of Qin during the late Warring States period and later became the first emperor of a unified China. His primary sphere of activity was centered in the Qin heartland (modern-day Shaanxi's Guanzhong region), later expanding across the entire Qin Empire (encompassing the known Central Plains and surrounding territories). He was the son of King Zhuangxiang of Qin, with Zhao Ji as his mother. The chancellor Lü Buwei acted as his regent early in his reign, and his direct heirs included his eldest son, Fusu, and his youngest son, Huhai."
-      },
-      "type": "person"
+      }
     },
     {
       "id": "9e634471-e3cf-488d-b88c-63105c2fc404",
@@ -63,7 +62,8 @@
         "zhCN": "刘邦（公元前256年－公元前195年），沛郡丰邑（今江苏丰县）人，出身平民，曾任秦朝亭长。后参加反秦起义，成为汉王，最终击败项羽，建立汉朝，称帝为汉高祖。其活动区域包括中原及周边地区。妻子吕雉，儿子刘盈等为其直系亲属。",
         "enUS": "Liu Bang (256 BCE – 195 BCE), born in Fengyi, Pei Commandery (now Feng County, Jiangsu), was of humble origin and served as a village head under the Qin dynasty. He later joined the rebellion against Qin, became the King of Han, ultimately defeated Xiang Yu, and founded the Han dynasty, proclaiming himself Emperor Gaozu of Han. His sphere of activity encompassed the Central Plains and surrounding territories. His wife was Empress Lü Zhi, and his son Liu Ying was among his direct heirs."
       },
-      "type": "person"
+      "birth": "-256",
+      "death": "-195"
     },
     {
       "id": "6f6565c7-68af-478c-b39f-2cb6e9f6a6b4",
@@ -75,8 +75,7 @@
       "description": {
         "zhCN": "项羽（公元前232年－公元前202年），楚国下相（今江苏宿迁）人，楚国贵族后裔。他是反秦起义的重要将领，自称西楚霸王。其活动区域主要集中于楚地及中原。",
         "enUS": "Xiang Yu (232 BCE – 202 BCE), born in Xiaxiang, Chu (now Suqian, Jiangsu), was a descendant of the Chu nobility. He was a key military leader in the rebellion against the Qin dynasty and proclaimed himself Hegemon-King of Western Chu. His primary sphere of activity was in the Chu region and the Central Plains."
-      },
-      "type": "person"
+      }
     }
   ],
   "tags": [
@@ -94,5 +93,5 @@
       "type": "tag"
     }
   ],
-  "createdAt": 1748963147534
+  "createdAt": 1749474326160
 }

@@ -7,7 +7,7 @@ export interface SerializedEvent extends Event<string> {
   tags?: string[]
 }
 
-export type SerializedPerson = Person
+export type SerializedPerson = Person<string>
 
 export type SerializedTag = Tag
 

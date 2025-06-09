@@ -7,6 +7,9 @@ export default {
     cancel: 'Cancel',
     confirm: 'Confirm',
     reset: 'Reset',
+    year: 'Year',
+    month: 'Month',
+    day: 'Day',
   },
   panel: {
     all_events: 'All Events',
@@ -35,6 +38,8 @@ export default {
     drag_tags_here_to_create_event: 'Drag tags here to create event',
     clear_selected: 'Clear Selected',
     person: 'Person',
+    birth: 'Birth',
+    death: 'Death',
   },
   event: {
     date: 'Date',
@@ -44,9 +49,6 @@ export default {
     tags: 'Tags',
     create_event: 'Create Event',
     edit_event: 'Edit Event',
-    year: 'Year',
-    month: 'Month',
-    day: 'Day',
     title_placeholder: 'Enter event title',
     description_placeholder: 'Enter event description',
     title_required: 'Event title is required',

@@ -1,7 +1,7 @@
 import type { FuzzyDate } from 'fuzzy-date-ts'
 import type { Event, Person, Tag } from './core'
 
-export type RuntimePerson = Person & { type: 'person' }
+export type RuntimePerson = Person<FuzzyDate> & { type: 'person' }
 
 export type RuntimeTag = Tag & { type: 'tag' }
 

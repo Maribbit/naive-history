@@ -37,6 +37,62 @@
             :swatches="presetColors"
           />
         </n-form-item>
+        <n-form-item :label="t('tag.birth')" path="title" v-if="formModel.type === 'person'">
+          <n-input-number
+            v-model:value="formModel.birth.year"
+            :placeholder="t('common.year')"
+            :min="-10000"
+            :max="9999"
+            :show-button="false"
+            :style="{ 'flex-grow': 1 }"
+          />
+          <span :style="{ margin: '0 4px' }">-</span>
+          <n-input-number
+            v-model:value="formModel.birth.month"
+            :placeholder="t('common.month')"
+            :min="1"
+            :max="12"
+            :show-button="false"
+            :style="{ 'flex-shrink': 1.5 }"
+          />
+          <span :style="{ margin: '0 4px' }">-</span>
+          <n-input-number
+            v-model:value="formModel.birth.day"
+            :placeholder="t('common.day')"
+            :min="1"
+            :max="31"
+            :show-button="false"
+            :style="{ 'flex-shrink': 1.5 }"
+          />
+        </n-form-item>
+        <n-form-item :label="t('tag.death')" path="title" v-if="formModel.type === 'person'">
+          <n-input-number
+            v-model:value="formModel.death.year"
+            :placeholder="t('common.year')"
+            :min="-10000"
+            :max="9999"
+            :show-button="false"
+            :style="{ 'flex-grow': 1 }"
+          />
+          <span :style="{ margin: '0 4px' }">-</span>
+          <n-input-number
+            v-model:value="formModel.death.month"
+            :placeholder="t('common.month')"
+            :min="1"
+            :max="12"
+            :show-button="false"
+            :style="{ 'flex-shrink': 1.5 }"
+          />
+          <span :style="{ margin: '0 4px' }">-</span>
+          <n-input-number
+            v-model:value="formModel.death.day"
+            :placeholder="t('common.day')"
+            :min="1"
+            :max="31"
+            :show-button="false"
+            :style="{ 'flex-shrink': 1.5 }"
+          />
+        </n-form-item>
         <fieldset>
           <legend>中文</legend>
           <n-form-item label="名称" path="name.zhCN" :show-label="false">
@@ -86,19 +142,32 @@ import {
   NButton,
   NRadioGroup,
   NRadio,
+  NInputNumber,
 } from 'naive-ui'
 import { useDrawerStore } from '@/stores/drawerStore'
 import { computed, reactive, toRaw, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { v4 as uuidv4 } from 'uuid'
 import { useTagStore } from '@/stores/tagStore'
+import { FuzzyDate } from 'fuzzy-date-ts'
+import type { RuntimePerson, RuntimeTag } from '@/types/runtime'
 
 const drawerStore = useDrawerStore()
 const { t } = useI18n()
 const title = computed(() => (drawerStore.editingTag ? t('tag.edit_tag') : t('tag.add_new_tag')))
 
 const formModel = reactive({
-  type: 'tag' as const,
+  type: 'tag' as const as 'tag' | 'person',
+  birth: {
+    year: null as number | null,
+    month: null as number | null,
+    day: null as number | null,
+  },
+  death: {
+    year: null as number | null,
+    month: null as number | null,
+    day: null as number | null,
+  },
   name: {
     zhCN: '',
     enUS: '',
@@ -112,7 +181,30 @@ const formModel = reactive({
 
 const resetForm = () => {
   if (drawerStore.editingTag) {
-    Object.assign(formModel, structuredClone(toRaw(drawerStore.editingTag)))
+    if (drawerStore.editingTag.type === 'tag') {
+      Object.assign(formModel, {
+        ...structuredClone(toRaw(drawerStore.editingTag)),
+        type: 'tag',
+        birth: { year: null, month: null, day: null },
+        death: { year: null, month: null, day: null },
+      })
+    }
+    if (drawerStore.editingTag.type === 'person') {
+      Object.assign(formModel, {
+        ...structuredClone(toRaw(drawerStore.editingTag)),
+        type: 'person',
+        birth: {
+          year: drawerStore.editingTag.birth?.year ?? null,
+          month: drawerStore.editingTag.birth?.month ?? null,
+          day: drawerStore.editingTag.birth?.day ?? null,
+        },
+        death: {
+          year: drawerStore.editingTag.death?.year ?? null,
+          month: drawerStore.editingTag.death?.month ?? null,
+          day: drawerStore.editingTag.death?.day ?? null,
+        },
+      })
+    }
     return
   }
   formModel.name = {
@@ -139,17 +231,45 @@ const presetColors = [
 
 const tagStore = useTagStore()
 const handleConfirm = () => {
-  if (drawerStore.editingTag) {
-    tagStore.updateTag(drawerStore.editingTag.id, toRaw(formModel))
-  } else {
-    const newTag = {
-      id: uuidv4(),
-      ...toRaw(formModel),
-    }
-    tagStore.addTag(newTag)
+  if (formModel.type === 'tag') {
+    submitTag(toRaw({ ...formModel, type: 'tag', birth: undefined, death: undefined }))
+  }
+  if (formModel.type === 'person') {
+    submitPerson(
+      toRaw({
+        ...formModel,
+        type: 'person',
+        birth: new FuzzyDate({
+          year: formModel.birth.year ?? new Date().getFullYear(),
+          month: formModel.birth.month ?? undefined,
+          day: formModel.birth.day ?? undefined,
+        }),
+        death: new FuzzyDate({
+          year: formModel.death.year ?? new Date().getFullYear(),
+          month: formModel.death.month ?? undefined,
+          day: formModel.death.day ?? undefined,
+        }),
+      }),
+    )
   }
   resetForm()
   drawerStore.showEditTagDrawer = false
+}
+
+const submitTag = (tag: Omit<RuntimeTag, 'id'>) => {
+  if (drawerStore.editingTag) {
+    tagStore.updateTag(drawerStore.editingTag.id, tag)
+  } else {
+    tagStore.addTag({ ...tag, id: uuidv4() })
+  }
+}
+
+const submitPerson = (person: Omit<RuntimePerson, 'id'>) => {
+  if (drawerStore.editingTag) {
+    tagStore.updateTag(drawerStore.editingTag.id, person)
+  } else {
+    tagStore.addPerson({ ...person, id: uuidv4() })
+  }
 }
 
 const handleCancel = () => {

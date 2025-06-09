@@ -29,7 +29,7 @@
         <n-form-item :label="t('event.date')" path="title">
           <n-input-number
             v-model:value="formModel.date.year"
-            :placeholder="t('event.year')"
+            :placeholder="t('common.year')"
             :min="-10000"
             :max="9999"
             :show-button="false"
@@ -38,7 +38,7 @@
           <span :style="{ margin: '0 4px' }">-</span>
           <n-input-number
             v-model:value="formModel.date.month"
-            :placeholder="t('event.month')"
+            :placeholder="t('common.month')"
             :min="1"
             :max="12"
             :show-button="false"
@@ -47,7 +47,7 @@
           <span :style="{ margin: '0 4px' }">-</span>
           <n-input-number
             v-model:value="formModel.date.day"
-            :placeholder="t('event.day')"
+            :placeholder="t('common.day')"
             :min="1"
             :max="31"
             :show-button="false"
@@ -130,13 +130,11 @@ const title = computed(() =>
   drawerStore.editingEvent ? t('event.edit_event') : t('event.create_event'),
 )
 
-const setupDate = new Date()
-
 const formModel = reactive({
   date: {
-    year: setupDate.getFullYear(),
-    month: setupDate.getMonth() + 1,
-    day: setupDate.getDate(),
+    year: null as number | null,
+    month: null as number | null,
+    day: null as number | null,
   },
   title: {
     zhCN: '',
@@ -178,7 +176,11 @@ watch(() => drawerStore.editingEvent, resetForm, { immediate: true })
 const eventStore = useEventStore()
 
 const handleConfirm = () => {
-  const dateOptions = formModel.date
+  const dateOptions = {
+    year: formModel.date.year ?? new Date().getFullYear(),
+    month: formModel.date.month ?? undefined,
+    day: formModel.date.day ?? undefined,
+  }
   const date = new FuzzyDate(dateOptions)
   const eventData = {
     id: drawerStore.editingEvent ? drawerStore.editingEvent.id : uuidv4(),

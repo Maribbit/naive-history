@@ -15,7 +15,12 @@ export interface Tag {
   description?: LocalizedString
 }
 
-export type Person = Tag
+export interface Person<TDate> extends Tag {
+  // 生日
+  birth?: TDate
+  // 逝世日期
+  death?: TDate
+}
 
 export interface Event<TDate> {
   // 全局唯一ID
