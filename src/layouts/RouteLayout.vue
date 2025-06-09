@@ -24,6 +24,20 @@
               </n-icon>
             </template>
           </n-button>
+          <n-button v-if="!isPanelMode" circle @click="openTagPanel" class="sidebar-btn">
+            <template #icon>
+              <n-icon>
+                <PanelLeft20Regular />
+              </n-icon>
+            </template>
+          </n-button>
+          <n-button v-else circle @click="closePanel" class="sidebar-btn">
+            <template #icon>
+              <n-icon>
+                <PanelLeftContract20Filled />
+              </n-icon>
+            </template>
+          </n-button>
         </div>
         <div class="sidebar-nav">
           <n-button circle @click="openAddTagDrawer" class="sidebar-btn">
@@ -37,20 +51,6 @@
             <template #icon>
               <n-icon>
                 <CalendarAdd20Regular />
-              </n-icon>
-            </template>
-          </n-button>
-          <n-button v-if="!isPanelMode" circle @click="openTagPanel" class="sidebar-btn">
-            <template #icon>
-              <n-icon>
-                <PanelLeft20Regular />
-              </n-icon>
-            </template>
-          </n-button>
-          <n-button v-else circle @click="closePanel" class="sidebar-btn">
-            <template #icon>
-              <n-icon>
-                <PanelLeftContract20Filled />
               </n-icon>
             </template>
           </n-button>

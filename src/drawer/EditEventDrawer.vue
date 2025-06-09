@@ -9,6 +9,7 @@
     :resizable="true"
     :trap-focus="false"
     :block-scroll="false"
+    :show-mask="false"
     @dragover.prevent
     @drop="onTagDropped"
     to="#main-content"

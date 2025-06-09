@@ -9,6 +9,7 @@
     :resizable="true"
     :trap-focus="false"
     :block-scroll="false"
+    :show-mask="false"
     to="#main-content"
   >
     <n-drawer-content
