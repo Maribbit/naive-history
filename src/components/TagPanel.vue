@@ -61,51 +61,10 @@
               :tag="tag"
               class="tag-item"
               :type="tag.type"
-              :selected="tagPool.some((t) => t.id === tag.id)"
-              @click="selectTag(tag)"
-              draggable="true"
-              @dragstart="onDragStart($event, tag)"
-              @dragend="onDragEnd"
             />
           </div>
         </div>
       </n-scrollbar>
-
-      <!-- 标签详细信息 -->
-      <div
-        class="tag-details"
-        v-if="selectedTag"
-        :style="{
-          borderTop: `1px solid ${selectedTag.color}`,
-        }"
-      >
-        <div class="tag-header">
-          <icon-tag :tag="selectedTag" :type="selectedTag.type" />
-          <n-button
-            quaternary
-            size="tiny"
-            class="filter-button"
-            @click="drawerStore.openTagDrawer(selectedTag)"
-          >
-            <template #icon>
-              <n-icon :component="Edit20Regular" />
-            </template>
-          </n-button>
-        </div>
-        <div class="tag-details-content">
-          <div class="tag-description">
-            <template v-if="selectedTag.description">
-              <n-p depth="1">{{ getLocalizedText(selectedTag.description) }}</n-p>
-            </template>
-            <template v-else>
-              <n-p depth="2" class="no-description">{{ t('tag.no_description') }}</n-p>
-            </template>
-          </div>
-        </div>
-      </div>
-      <div v-else class="tag-prompt" :style="{ borderColor: themeVars.borderColor }">
-        <n-p depth="3">{{ t('tag.please_click_one_to_see_detail') }}</n-p>
-      </div>
     </div>
   </div>
 </template>
@@ -115,52 +74,15 @@ import { ref, computed } from 'vue'
 import { useTagStore } from '@/stores/tagStore'
 import { useEventStore } from '@/stores/eventStore'
 import { getLocalizedText } from '@/utils/localization'
-import { NEmpty, NScrollbar, NInput, NIcon, NButton, NTooltip, NP } from 'naive-ui'
+import { NEmpty, NScrollbar, NInput, NIcon, NButton, NTooltip } from 'naive-ui'
 import IconTag from './IconTag.vue'
-import { Person20Regular, Tag20Regular, Search20Regular, Edit20Regular } from '@vicons/fluent'
+import { Person20Regular, Tag20Regular, Search20Regular } from '@vicons/fluent'
 import { useI18n } from 'vue-i18n'
-import { useThemeVars } from 'naive-ui'
 import type { RuntimeTagUnion } from '@/types/runtime'
-import { useDragTagStore } from '@/stores/dragTagStore'
-import { useDrawerStore } from '@/stores/drawerStore'
 
-const themeVars = useThemeVars()
 const tagStore = useTagStore()
 const eventStore = useEventStore()
-const dragTagStore = useDragTagStore()
 const { t } = useI18n()
-
-const drawerStore = useDrawerStore()
-
-// 选中的标签
-const selectedTag = ref<RuntimeTagUnion | null>(null)
-
-// 标签池
-const tagPool = ref<RuntimeTagUnion[]>([])
-
-// 拖拽相关方法
-const onDragStart = (event: DragEvent, tag: RuntimeTagUnion) => {
-  if (event.dataTransfer) {
-    dragTagStore.startDragging(tag)
-    event.dataTransfer.setData('tagId', tag.id)
-    event.dataTransfer.setData('tagType', tag.type)
-  }
-}
-
-const onDragEnd = () => {
-  dragTagStore.stopDragging()
-}
-
-// 选择标签
-const selectTag = (tag: RuntimeTagUnion) => {
-  if (selectedTag.value?.id === tag.id) {
-    // 如果点击的是已选中的标签，取消选择
-    selectedTag.value = null
-  } else {
-    // 否则，选择新标签
-    selectedTag.value = tag
-  }
-}
 
 // 加载所有数据
 eventStore.loadEvents()
@@ -247,45 +169,6 @@ const hasAnyTags = computed(() => {
   transition: all 0.2s ease;
 }
 
-/* 标签池样式 */
-.tag-pool {
-  margin: 8px;
-  padding: 8px;
-  min-height: 50px;
-  border: 1px dashed;
-  transition: all 0.1s ease;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  flex-shrink: 0;
-}
-
-.tag-pool-active {
-  background-color: rgba(0, 128, 255, 0.1);
-  border-style: solid;
-}
-
-.tag-pool-empty {
-  width: 100%;
-  text-align: center;
-  font-style: italic;
-}
-
-.tag-pool-content {
-  padding: 8px;
-  width: 100%;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  align-items: center;
-}
-
-.tag-pool-buttons {
-  display: flex;
-  gap: 8px;
-  margin-left: auto;
-}
-
 .content-container {
   flex: 1;
   display: flex;
@@ -308,45 +191,5 @@ const hasAnyTags = computed(() => {
   flex-wrap: wrap;
   gap: 8px;
   padding: 8px 12px;
-}
-
-.tag-item {
-  cursor: pointer;
-  margin-right: 0;
-  transition: all 0.2s ease;
-}
-
-.tag-item:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-}
-
-/* 标签详细信息样式 */
-.tag-details {
-  margin-top: auto;
-  background-color: var(--n-color);
-  flex-shrink: 0;
-  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.05);
-  display: flex;
-  flex-direction: column;
-}
-
-.tag-header {
-  display: flex;
-  justify-content: space-between;
-}
-
-.tag-description {
-  padding: 8px 12px;
-}
-
-.no-description {
-  font-style: italic;
-}
-
-.tag-prompt {
-  border-top: 1px solid;
-  padding: 8px 12px;
-  font-style: italic;
 }
 </style>
