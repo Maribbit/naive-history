@@ -1,5 +1,11 @@
 <template>
-  <n-card size="small" content-style="padding-bottom: 0;">
+  <n-card
+    size="small"
+    content-style="padding-bottom: 0;"
+    :hoverable="true"
+    @mouseenter="hoverEventStore.startHovering(event)"
+    @mouseleave="hoverEventStore.stopHovering()"
+  >
     <template #header>
       <n-h6 @click="toggleExpand">{{ event.date.toString() }}</n-h6>
       <n-h5 @click="toggleExpand">{{ getLocalizedText(event.title) }}</n-h5>
@@ -38,12 +44,15 @@ import { Edit20Regular } from '@vicons/fluent'
 import { NIcon } from 'naive-ui'
 import { useDragTagStore } from '@/stores/dragTagStore'
 import { useDrawerStore } from '@/stores/drawerStore'
+import { useHoverEventStore } from '@/stores/hoverEventStore'
 
 const { event } = defineProps<{
   event: RuntimeEvent
 }>()
 
 const dragTagStore = useDragTagStore()
+
+const hoverEventStore = useHoverEventStore()
 
 const isExpanded = ref(false)
 

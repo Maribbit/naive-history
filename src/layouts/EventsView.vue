@@ -1,17 +1,5 @@
 <template>
   <div class="container">
-    <div
-      class="topbar"
-      :style="{
-        borderColor: themeVars.borderColor,
-        borderBottomWidth: '1px',
-        borderBottomStyle: 'solid',
-      }"
-    >
-      <svg width="8" height="12" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="4" cy="6" r="3" :fill="themeVars.textColorBase" />
-      </svg>
-    </div>
     <div class="content">
       <div
         class="event-list"
@@ -29,33 +17,69 @@
             backgroundColor: themeVars.cardColor,
             borderBottomWidth: '1px',
             borderBottomStyle: 'solid',
+            padding: '1px 0',
+            textAlign: 'center',
           }"
         >
           <n-h4>{{ t('panel.all_events') }}</n-h4>
         </div>
-        <n-scrollbar>
-          <div class="event-list-content">
-            <n-spin :show="eventStore.isLoading">
-              <div class="events-container">
-                <event-rail-card
-                  v-for="event in eventStore.events"
-                  :key="event.id"
-                  :event="event"
+        <div class="event-list-body">
+          <svg
+            ref="timelineSvg"
+            class="timeline-svg"
+            :width="5"
+            style="height: 100%"
+            preserveAspectRatio="none"
+          >
+            <template v-for="(dateInfo, index) in eventsDateList" :key="index">
+              <!-- 最早时间刻度 -->
+              <line
+                :x1="0"
+                :x2="3"
+                :y1="mapDateToPosition(dateInfo.earliestPadding)"
+                :y2="mapDateToPosition(dateInfo.earliestPadding)"
+                :stroke="themeVars.textColor3"
+                stroke-width="1"
+              />
+              <!-- 最晚时间刻度 -->
+              <line
+                :x1="0"
+                :x2="3"
+                :y1="mapDateToPosition(dateInfo.latestPadding)"
+                :y2="mapDateToPosition(dateInfo.latestPadding)"
+                :stroke="themeVars.textColor3"
+                stroke-width="1"
+              />
+            </template>
+            <!-- 悬停事件指示器 -->
+            <polygon
+              v-if="hoveringEventEarliestPadding !== null"
+              :points="`0,${mapDateToPosition(hoveringEventEarliestPadding)} 5,${mapDateToPosition(hoveringEventEarliestPadding) - 3} 5,${mapDateToPosition(hoveringEventEarliestPadding) + 3}`"
+              :fill="themeVars.primaryColor"
+              :stroke="themeVars.primaryColor"
+              stroke-width="0.5"
+            />
+          </svg>
+          <n-scrollbar>
+            <div class="event-list-content">
+              <n-spin :show="eventStore.isLoading">
+                <div class="events-container">
+                  <event-rail-card v-for="event in events" :key="event.id" :event="event" />
+                </div>
+                <n-empty
+                  v-if="eventStore.events.length === 0 && !eventStore.isLoading"
+                  :description="t('panel.no_events')"
                 />
-              </div>
-              <n-empty
-                v-if="eventStore.events.length === 0 && !eventStore.isLoading"
-                :description="t('panel.no_events')"
-              />
-              <n-result
-                v-if="eventStore.error"
-                status="error"
-                :title="t('panel.loading_failed')"
-                :description="eventStore.error.message"
-              />
-            </n-spin>
-          </div>
-        </n-scrollbar>
+                <n-result
+                  v-if="eventStore.error"
+                  status="error"
+                  :title="t('panel.loading_failed')"
+                  :description="eventStore.error.message"
+                />
+              </n-spin>
+            </div>
+          </n-scrollbar>
+        </div>
       </div>
     </div>
   </div>
@@ -67,8 +91,60 @@ import { useThemeVars } from 'naive-ui'
 import EventRailCard from '@/components/EventRailCard.vue'
 import { useI18n } from 'vue-i18n'
 import { useEventStore } from '@/stores/eventStore'
+import { storeToRefs } from 'pinia'
+import { computed, ref } from 'vue'
+import { fuzzyDateOptionsToDate } from '@/utils/converter'
+import { useHoverEventStore } from '@/stores/hoverEventStore'
 
 const eventStore = useEventStore()
+
+const { events } = storeToRefs(eventStore)
+
+// SVG模板引用
+const timelineSvg = ref<SVGElement>()
+
+const eventsDateList = computed(() => {
+  return events.value.map((event) => {
+    return {
+      earliestPadding: fuzzyDateOptionsToDate(event.date.getEarliestPaddingOptions()).valueOf(),
+      latestPadding: fuzzyDateOptionsToDate(event.date.getLatestPaddingOptions()).valueOf(),
+    }
+  })
+})
+
+const eventDateRange = computed(() => {
+  if (eventsDateList.value.length === 0) return [0, 0]
+  return [
+    eventsDateList.value[0]?.earliestPadding,
+    eventsDateList.value[eventsDateList.value.length - 1]?.latestPadding,
+  ]
+})
+
+const svgHeight = computed(() => {
+  return timelineSvg.value?.clientHeight || 0
+})
+
+// 将时间戳映射到SVG坐标系中的位置
+const mapDateToPosition = (timestamp: number) => {
+  const [minDate, maxDate] = eventDateRange.value
+  if (!minDate || !maxDate || minDate === maxDate) return 0
+
+  // 获取SVG实际高度
+  if (svgHeight.value === 0) return 0
+
+  const ratio = (timestamp - minDate) / (maxDate - minDate)
+  return ratio * svgHeight.value // 映射到实际SVG高度
+}
+
+const hoverEventStore = useHoverEventStore()
+
+const { hoveringEvent } = storeToRefs(hoverEventStore)
+
+const hoveringEventEarliestPadding = computed(() => {
+  return !hoveringEvent.value
+    ? null
+    : fuzzyDateOptionsToDate(hoveringEvent.value?.date.getEarliestPaddingOptions()).valueOf()
+})
 
 const themeVars = useThemeVars()
 const { t } = useI18n()
@@ -80,13 +156,6 @@ const { t } = useI18n()
   display: flex;
   flex-direction: column;
   overflow: hidden;
-}
-
-.topbar {
-  width: 100%;
-  flex: 0 0 auto;
-  display: flex;
-  justify-content: center;
 }
 
 .content {
@@ -108,15 +177,22 @@ const { t } = useI18n()
   border-style: solid;
 }
 
-.event-list-header {
-  text-align: center;
-  padding: 1px 0;
-}
-
 .event-list-content {
   flex: 1;
   overflow: hidden;
   padding: 16px;
+}
+
+.event-list-body {
+  flex: 1;
+  display: flex;
+  align-items: stretch;
+  overflow: hidden;
+}
+
+.timeline-svg {
+  flex-shrink: 0;
+  background: transparent;
 }
 
 .events-container {

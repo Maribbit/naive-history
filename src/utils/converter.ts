@@ -110,18 +110,16 @@ export function dateToFuzzyDate(
   return new FuzzyDate(options)
 }
 
-/**
- * 将 FuzzyDate 转换为 Date（使用最早可能的时间）
- */
-export function fuzzyDateToDate(fuzzyDate: FuzzyDate): Date {
-  const earliest = fuzzyDate.getEarliestPaddingOptions()
-  return new Date(
-    earliest.year,
-    earliest.month - 1, // 转换为从 0 开始的月份
-    earliest.day,
-    earliest.hour,
-    earliest.minute,
-    earliest.second,
-    earliest.millisecond,
+export function fuzzyDateOptionsToDate(options: FuzzyDateOptions): Date {
+  const date = new Date(
+    options.year,
+    (options.month ?? 1) - 1, // 转换为从 0 开始的月份
+    options.day ?? 1,
+    options.hour ?? 0,
+    options.minute ?? 0,
+    options.second ?? 0,
+    options.millisecond ?? 0,
   )
+  date.setFullYear(options.year) // 确保年份正确，修复0-99之间的错误
+  return date
 }
