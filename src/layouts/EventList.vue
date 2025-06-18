@@ -29,6 +29,18 @@
         style="height: 100%"
         preserveAspectRatio="none"
       >
+        <!-- 可见事件的背景区域 -->
+        <rect
+          v-for="(range, index) in visibleEventRanges"
+          :key="`bg-${index}`"
+          :x="0"
+          :y="range.y"
+          :width="5"
+          :height="range.height"
+          :fill="themeVars.primaryColorSuppl"
+          opacity="0.3"
+        />
+
         <template v-for="(dateInfo, index) in eventsDateList" :key="index">
           <!-- 最早时间刻度 -->
           <line
@@ -62,7 +74,12 @@
         <div class="event-list-content">
           <n-spin :show="loading">
             <div class="events-container">
-              <event-rail-card v-for="event in events" :key="event.id" :event="event" />
+              <event-rail-card
+                v-for="(event, index) in events"
+                :key="event.id"
+                :event="event"
+                :ref="(el) => registerEventCard(el, index)"
+              />
             </div>
             <n-empty v-if="events.length === 0 && !loading" :description="t('panel.no_events')" />
             <n-result v-if="error" status="error" :description="error.message" />
@@ -82,6 +99,7 @@ import { storeToRefs } from 'pinia'
 import { computed, ref } from 'vue'
 import { fuzzyDateOptionsToDate } from '@/utils/converter'
 import { useElementHeight } from '@/composables/useElementSize'
+import { useIntersectionObserver } from '@/composables/useIntersectionObserver'
 import type { RuntimeEvent } from '@/types/runtime'
 import { useI18n } from 'vue-i18n'
 const { t } = useI18n()
@@ -138,6 +156,46 @@ const mapDateToPosition = (timestamp: number) => {
   const ratio = (timestamp - minDate) / (maxDate - minDate)
   return ratio * svgHeight.value // 映射到实际SVG高度
 }
+
+// 计算可见事件的背景区域
+const { visibleIndices, observe } = useIntersectionObserver({
+  root: null, // 使用视口作为根
+  threshold: [0, 0.1], // 检测元素进入和离开视口
+  rootMargin: '0px',
+})
+const registerEventCard = (el: Element | { $el: Element } | null, index: number) => {
+  if (el) {
+    // 处理Vue组件实例或DOM元素
+    const element = '$el' in el ? el.$el : el
+    if (element instanceof Element) {
+      observe(element, index)
+    }
+  }
+}
+const visibleEventRanges = computed(() => {
+  if (visibleIndices.value.size === 0 || eventsDateList.value.length === 0) {
+    return []
+  }
+
+  // 获取最小和最大的可见索引
+  const visibleArray = Array.from(visibleIndices.value)
+  const minIndex = Math.min(...visibleArray)
+  const maxIndex = Math.max(...visibleArray)
+
+  // 计算背景区域的起始和结束位置
+  const startEvent = eventsDateList.value[minIndex]
+  const endEvent = eventsDateList.value[maxIndex]
+
+  const startY = mapDateToPosition(startEvent.earliestPadding)
+  const endY = mapDateToPosition(endEvent.latestPadding)
+
+  return [
+    {
+      y: Math.min(startY, endY),
+      height: Math.abs(endY - startY) + 2, // 添加一点padding
+    },
+  ]
+})
 
 const hoverEventStore = useHoverEventStore()
 
