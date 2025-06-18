@@ -92,7 +92,7 @@ import EventRailCard from '@/components/EventRailCard.vue'
 import { useI18n } from 'vue-i18n'
 import { useEventStore } from '@/stores/eventStore'
 import { storeToRefs } from 'pinia'
-import { computed, ref } from 'vue'
+import { computed, ref, onMounted, onUnmounted } from 'vue'
 import { fuzzyDateOptionsToDate } from '@/utils/converter'
 import { useHoverEventStore } from '@/stores/hoverEventStore'
 
@@ -102,6 +102,26 @@ const { events } = storeToRefs(eventStore)
 
 // SVG模板引用
 const timelineSvg = ref<SVGElement>()
+
+// 响应式的SVG高度
+const svgHeight = ref(0)
+
+// 更新SVG高度的函数
+const updateSvgHeight = () => {
+  if (timelineSvg.value) {
+    svgHeight.value = timelineSvg.value.clientHeight
+  }
+}
+
+// 监听窗口大小变化
+onMounted(() => {
+  updateSvgHeight()
+  window.addEventListener('resize', updateSvgHeight)
+})
+
+onUnmounted(() => {
+  window.removeEventListener('resize', updateSvgHeight)
+})
 
 const eventsDateList = computed(() => {
   return events.value.map((event) => {
@@ -118,10 +138,6 @@ const eventDateRange = computed(() => {
     eventsDateList.value[0]?.earliestPadding,
     eventsDateList.value[eventsDateList.value.length - 1]?.latestPadding,
   ]
-})
-
-const svgHeight = computed(() => {
-  return timelineSvg.value?.clientHeight || 0
 })
 
 // 将时间戳映射到SVG坐标系中的位置
