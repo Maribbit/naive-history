@@ -2,9 +2,7 @@
   <n-card size="small" content-style="padding-bottom: 0;">
     <template #header>
       <n-h6 @click="toggleExpand">{{ event.date.toString() }}</n-h6>
-    </template>
-    <template #header-extra>
-      <n-h5>{{ getLocalizedText(event.title) }}</n-h5>
+      <n-h5 @click="toggleExpand">{{ getLocalizedText(event.title) }}</n-h5>
     </template>
     <n-p v-if="isExpanded">{{ getLocalizedText(event.description) }}</n-p>
     <template #footer v-if="isExpanded">
@@ -72,7 +70,8 @@ const handleEdit = () => {
   flex-wrap: wrap;
   gap: 8px;
 }
-.n-h6 {
+.n-h6,
+.n-h5 {
   cursor: pointer;
 }
 .button-group {

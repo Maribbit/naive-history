@@ -19,23 +19,372 @@
       ]
     },
     {
-      "id": "a0982bdc-39b2-4309-be25-4a90f2784fcd",
-      "date": "-202",
+      "id": "0733b846-7cf4-4602-b493-72d9457b0366",
+      "date": "-202-01",
       "title": {
-        "zhCN": "汉朝建立",
-        "enUS": "Establishment of the Han Dynasty"
+        "zhCN": "项羽乌江自刎",
+        "enUS": "Xiang Yu's Suicide at Wujiang"
       },
       "description": {
-        "zhCN": "垓下之战中，刘邦军队击败项羽，项羽在乌江自刎。随后，刘邦在汜水之阳召集诸侯，称帝，建立汉朝。",
-        "enUS": "At the Battle of Gaixia, Liu Bang's forces defeated Xiang Yu, and Xiang Yu committed suicide at the Wu River. Subsequently, Liu Bang convened the feudal lords at north of Sishui and declared himself emperor, establishing the Han Dynasty."
+        "zhCN": "项羽率百余骑兵退至乌江（今安徽和县东北长江岸）。乌江亭长停船劝其渡江，项羽拒绝，令从骑下马步战。项羽独杀汉军数百人后，自刎身亡。",
+        "enUS": "Xiang Yu retreated to Wujiang River (northeast of modern He County, Anhui) with over a hundred cavalry. The Wujiang ferry master urged him to cross the river, but Xiang Yu refused. He ordered his men to dismount and engage in close combat. After killing hundreds of Han soldiers single-handedly, Xiang Yu committed suicide."
       },
       "participants": [
-        "9e634471-e3cf-488d-b88c-63105c2fc404",
         "6f6565c7-68af-478c-b39f-2cb6e9f6a6b4"
       ],
       "tags": [
         "20e89dd0-aa5d-4dd0-ac85-87cfa95ba411"
       ]
+    },
+    {
+      "id": "a0982bdc-39b2-4309-be25-4a90f2784fcd",
+      "date": "-202-02-28",
+      "title": {
+        "zhCN": "刘邦定陶称帝",
+        "enUS": "Liu Bang Proclaimed Emperor at Dingtao"
+      },
+      "description": {
+        "zhCN": "刘邦在定陶（今山东菏泽定陶区）汜水之阳举行登基大典。楚王韩信、梁王彭越等诸侯王联名上书拥立，刘邦接受帝位，定国号为“汉”，建都雒阳（后迁长安），正式建立汉王朝，史称西汉。",
+        "enUS": "Liu Bang held a coronation ceremony at the north bank of the Si River in Dingtao (modern Dingtao District, Heze, Shandong). Kings of Chu (Han Xin), Liang (Peng Yue), and other feudal lords jointly petitioned for his enthronement. Liu Bang accepted the imperial title, established the state name as \"Han,\" and initially set the capital at Luoyang (later moved to Chang'an), formally founding the Han Dynasty, historically known as the Western Han."
+      },
+      "participants": [
+        "9e634471-e3cf-488d-b88c-63105c2fc404"
+      ],
+      "tags": [
+        "20e89dd0-aa5d-4dd0-ac85-87cfa95ba411"
+      ]
+    },
+    {
+      "id": "7688de35-7506-4c51-93da-b38906755599",
+      "date": "8",
+      "title": {
+        "zhCN": "王莽篡汉自立",
+        "enUS": "Wang Mang Usurps the Han Throne"
+      },
+      "description": {
+        "zhCN": "王莽废黜孺子婴的帝位，自立为帝，改国号为‘新’，西汉灭亡。",
+        "enUS": "Wang Mang deposed the infant emperor Ruzi Ying, declared himself emperor, and established the Xin dynasty, ending the Western Han Dynasty."
+      },
+      "participants": [],
+      "tags": [
+        "20e89dd0-aa5d-4dd0-ac85-87cfa95ba411"
+      ]
+    },
+    {
+      "id": "fbeb7172-6b2d-41ff-906c-9195158c5760",
+      "date": "220-11",
+      "title": {
+        "zhCN": "东汉灭亡",
+        "enUS": "End of the Eastern Han Dynasty"
+      },
+      "description": {
+        "zhCN": "汉献帝刘协在许昌（今河南许昌）将帝位禅让于魏王曹丕，东汉灭亡。",
+        "enUS": "Emperor Xian of Han abdicated the throne to Cao Pi, King of Wei, in Xuchang (modern Xuchang, Henan), ending the Eastern Han Dynasty."
+      },
+      "participants": [],
+      "tags": [
+        "20e89dd0-aa5d-4dd0-ac85-87cfa95ba411"
+      ]
+    },
+    {
+      "id": "836a24d2-ecbe-436a-bca6-61a9dd16cb8d",
+      "date": "265-12",
+      "title": {
+        "zhCN": "曹奂禅位于司马炎",
+        "enUS": "Emperor Cao Huan Abdicates to Sima Yan"
+      },
+      "description": {
+        "zhCN": "魏元帝曹奂在洛阳被迫将帝位禅让于晋王司马炎。司马炎改国号为晋，追尊司马懿为宣帝、司马师为景帝、司马昭为文帝，曹魏灭亡。",
+        "enUS": "Emperor Cao Huan of Wei was forced to abdicate the throne to Sima Yan, King of Jin, in Luoyang. Sima Yan established the Jin dynasty, posthumously honoring Sima Yi as Emperor Xuan, Sima Shi as Emperor Jing, and Sima Zhao as Emperor Wen, marking the end of Cao Wei."
+      },
+      "participants": [],
+      "tags": [
+        "20e89dd0-aa5d-4dd0-ac85-87cfa95ba411"
+      ]
+    },
+    {
+      "id": "52649893-718d-499c-b65f-a8181b863a89",
+      "date": "317-03",
+      "title": {
+        "zhCN": "司马睿建康称帝建东晋",
+        "enUS": "Sima Rui Establishes Eastern Jin in Jiankang"
+      },
+      "description": {
+        "zhCN": "西晋宗室琅琊王司马睿在南渡世族与江东豪强支持下，于建康（今江苏南京）称晋王，次年正式称帝，重建晋朝政权，史称东晋。此举标志着西晋法统在江南的延续，北方则陷入十六国割据局面。",
+        "enUS": "Sima Rui, a royal clansman of the Western Jin, proclaimed himself King of Jin in Jiankang (modern Nanjing, Jiangsu) with the support of southern gentry clans. He formally ascended the throne the following year, reestablishing the Jin dynasty, historically known as the Eastern Jin. This marked the continuation of Jin legitimacy in southern China, while the north descended into the Sixteen Kingdoms era."
+      },
+      "participants": [],
+      "tags": [
+        "20e89dd0-aa5d-4dd0-ac85-87cfa95ba411"
+      ]
+    },
+    {
+      "id": "d3e56a25-a6ce-493e-b42e-8be3944a6b5c",
+      "date": "420-06",
+      "title": {
+        "zhCN": "晋恭帝禅位于刘裕",
+        "enUS": "Emperor Gong of Jin Abdicates to Liu Yu"
+      },
+      "description": {
+        "zhCN": "晋恭帝司马德文在建康（今江苏南京）被迫将帝位禅让于宋王刘裕。刘裕改国号为宋，追尊其父刘翘为孝穆皇帝，东晋灭亡，南朝宋建立。",
+        "enUS": "Emperor Gong of Jin was forced to abdicate the throne to Liu Yu, King of Song, in Jiankang (modern Nanjing, Jiangsu). Liu Yu established the Song dynasty, posthumously honoring his father Liu Qiao as Emperor Xiaomu, marking the end of the Eastern Jin and the beginning of the Liu Song dynasty."
+      },
+      "participants": [],
+      "tags": [
+        "20e89dd0-aa5d-4dd0-ac85-87cfa95ba411"
+      ]
+    },
+    {
+      "id": "32169099-fe7d-43b8-91aa-548bb94c429e",
+      "date": "479-04",
+      "title": {
+        "zhCN": "宋顺帝禅位于萧道成",
+        "enUS": "Emperor Shun of Song Abdicates to Xiao Daocheng"
+      },
+      "description": {
+        "zhCN": "宋顺帝刘准在建康（今江苏南京）被迫将帝位禅让于齐王萧道成。萧道成改国号为齐，追尊其父萧承之为宣皇帝，刘宋灭亡，南齐建立。",
+        "enUS": "Emperor Shun of Song was forced to abdicate the throne to Xiao Daocheng, King of Qi, in Jiankang (modern Nanjing, Jiangsu). Xiao Daocheng established the Qi dynasty, posthumously honoring his father Xiao Chengzhi as Emperor Xuan, marking the end of the Liu Song dynasty and the beginning of the Southern Qi."
+      },
+      "participants": [],
+      "tags": [
+        "20e89dd0-aa5d-4dd0-ac85-87cfa95ba411"
+      ]
+    },
+    {
+      "id": "937881d6-a178-4490-a9e3-910d342890cf",
+      "date": "502-04",
+      "title": {
+        "zhCN": "齐和帝禅位于萧衍",
+        "enUS": "Emperor He of Qi Abdicates to Xiao Yan"
+      },
+      "description": {
+        "zhCN": "齐和帝萧宝融在建康（今江苏南京）被迫将帝位禅让于梁王萧衍。萧衍改国号为梁，追尊其父萧顺之为太祖文皇帝，南齐灭亡，南朝梁建立。",
+        "enUS": "Emperor He of Qi was forced to abdicate the throne to Xiao Yan, King of Liang, in Jiankang (modern Nanjing, Jiangsu). Xiao Yan established the Liang dynasty, posthumously honoring his father Xiao Shunzhi as Emperor Wen, marking the end of the Southern Qi and the beginning of the Liang dynasty."
+      },
+      "participants": [],
+      "tags": [
+        "20e89dd0-aa5d-4dd0-ac85-87cfa95ba411"
+      ]
+    },
+    {
+      "id": "180fa80c-964e-4ca4-89ed-79200b08f5d0",
+      "date": "557-10",
+      "title": {
+        "zhCN": "梁敬帝禅位于陈霸先",
+        "enUS": "Emperor Jing of Liang Abdicates to Chen Baxian"
+      },
+      "description": {
+        "zhCN": "梁敬帝萧方智在建康（今江苏南京）被迫将帝位禅让于陈王陈霸先。陈霸先改国号为陈，追尊其父陈文赞为景皇帝，南朝梁灭亡，南朝陈建立。",
+        "enUS": "Emperor Jing of Liang was forced to abdicate the throne to Chen Baxian, King of Chen, in Jiankang (modern Nanjing, Jiangsu). Chen Baxian established the Chen dynasty, posthumously honoring his father Chen Wenzan as Emperor Jing, marking the end of the Liang dynasty and the beginning of the Chen dynasty."
+      },
+      "participants": [],
+      "tags": [
+        "20e89dd0-aa5d-4dd0-ac85-87cfa95ba411"
+      ]
+    },
+    {
+      "id": "05c36f67-3060-43f7-aca6-35abe52827d6",
+      "date": "589-01",
+      "title": {
+        "zhCN": "隋军攻陷建康俘陈后主",
+        "enUS": "Sui Army Captures Jiankang and Emperor Chen of Chen"
+      },
+      "description": {
+        "zhCN": "隋朝晋王杨广统率五十一万大军分八路南征。隋将韩擒虎率精兵夜渡采石矶，贺若弼突破京口防线，两军会师建康（今江苏南京）。陈后主陈叔宝拒纳守城良策，隋军攻破台城，陈叔宝藏身枯井被俘，南朝陈灭亡，隋朝完成中国统一。",
+        "enUS": "The Sui prince Yang Guang led a 518,000-strong army in eight divisions to invade the south. General Han Qinhu crossed the Yangtze at night via Caishiji, while He Ruobi broke through the Jingkou defense line. Their forces converged on Jiankang (modern Nanjing, Jiangsu). Emperor Chen Shubao ignored defensive proposals; the Sui army breached the palace, captured Chen Shubao hiding in a dry well, and ended the Chen dynasty, completing China's reunification."
+      },
+      "participants": [],
+      "tags": [
+        "20e89dd0-aa5d-4dd0-ac85-87cfa95ba411"
+      ]
+    },
+    {
+      "id": "070ed013-c678-4756-8864-685a7cd6d309",
+      "date": "618-05",
+      "title": {
+        "zhCN": "隋恭帝禅位于李渊",
+        "enUS": "Emperor Gong of Sui Abdicates to Li Yuan"
+      },
+      "description": {
+        "zhCN": "隋恭帝杨侑在长安（今陕西西安）被迫将帝位禅让于唐王李渊。李渊改国号为唐，追尊其父李昞为世祖元皇帝，隋朝灭亡，唐朝建立。",
+        "enUS": "Emperor Gong of Sui was forced to abdicate the throne to Li Yuan, King of Tang, in Chang'an (modern Xi'an, Shaanxi). Li Yuan established the Tang dynasty, posthumously honoring his father Li Bing as Emperor Yuan, marking the end of the Sui dynasty and the beginning of the Tang dynasty."
+      },
+      "participants": [],
+      "tags": [
+        "20e89dd0-aa5d-4dd0-ac85-87cfa95ba411"
+      ]
+    },
+    {
+      "id": "809dd8aa-ca14-47a3-8f7c-d242806aac18",
+      "date": "907-04",
+      "title": {
+        "zhCN": "唐哀帝禅位于朱温",
+        "enUS": "Emperor Ai of Tang Abdicates to Zhu Wen"
+      },
+      "description": {
+        "zhCN": "唐哀帝李柷在朱温胁迫下于洛阳禅让帝位。朱温改国号为梁，史称后梁，自立为梁太祖，改元开平，定都开封（今河南开封），唐朝灭亡，五代十国时期开始。",
+        "enUS": "Emperor Ai of Tang was forced to abdicate to Zhu Wen in Luoyang. Zhu Wen established the Liang dynasty (Later Liang), proclaimed himself Emperor Taizu, changed the era to Kaiping, and set the capital at Kaifeng (modern Henan), marking the end of the Tang dynasty and the beginning of the Five Dynasties and Ten Kingdoms period."
+      },
+      "participants": [],
+      "tags": [
+        "20e89dd0-aa5d-4dd0-ac85-87cfa95ba411"
+      ]
+    },
+    {
+      "id": "7e180f55-0788-4064-8701-f099f148c728",
+      "date": "923-10",
+      "title": {
+        "zhCN": "后唐灭后梁之战",
+        "enUS": "Later Tang's Conquest of Later Liang"
+      },
+      "description": {
+        "zhCN": "后唐庄宗李存勖率军攻破后梁都城开封。梁末帝朱友贞命部将皇甫麟将其杀死后自刎，后梁灭亡。李存勖定都洛阳，国号唐，史称后唐，五代进入后唐时期。",
+        "enUS": "Emperor Zhuangzong of Later Tang, Li Cunxu, captured the Later Liang capital Kaifeng. Emperor Mo of Liang ordered his general Huangfu Lin to kill him before committing suicide, marking the fall of Later Liang. Li Cunxu established the Tang dynasty (Later Tang) with its capital in Luoyang, initiating the Later Tang phase of the Five Dynasties period."
+      },
+      "participants": [],
+      "tags": [
+        "20e89dd0-aa5d-4dd0-ac85-87cfa95ba411"
+      ]
+    },
+    {
+      "id": "15e7155f-8202-4d60-bb59-a7c1aad4c588",
+      "date": "936-11",
+      "title": {
+        "zhCN": "石敬瑭割地称臣灭后唐",
+        "enUS": "Shi Jingtang Overthrows Later Tang by Ceding Territory to Khitan"
+      },
+      "description": {
+        "zhCN": "后唐河东节度使石敬瑭勾结契丹，以割让幽云十六州、称臣称儿为条件，借契丹军攻陷洛阳。末帝李从珂携传国玉玺自焚于玄武楼，后唐灭亡。石敬瑭受契丹册封为帝，国号晋，史称后晋，定都开封。",
+        "enUS": "Shi Jingtang, military governor of Hedong under Later Tang, colluded with the Khitan. By ceding the Sixteen Prefectures (Yanyun), acknowledging Khitan suzerainty, and addressing Emperor Taizong of Liao as 'Father Emperor', he secured Khitan military support. Emperor Mo of Later Tang, Li Congke, committed suicide by fire in Xuanwu Tower with the imperial seal. Shi Jingtang was then enthroned by the Khitan, establishing the Jin dynasty (Later Jin) with its capital at Kaifeng."
+      },
+      "participants": [],
+      "tags": [
+        "20e89dd0-aa5d-4dd0-ac85-87cfa95ba411"
+      ]
+    },
+    {
+      "id": "aca0af71-97a5-4228-ae5f-e6f8ac89112f",
+      "date": "947-02",
+      "title": {
+        "zhCN": "刘知远太原称帝建后汉",
+        "enUS": "Liu Zhiyuan Proclaims Himself Emperor of Later Han in Taiyuan"
+      },
+      "description": {
+        "zhCN": "河东节度使刘知远在太原称帝，沿用后晋天福年号。同年六月契丹北撤后，刘知远率军入主开封，改国号为汉，史称后汉，后晋灭亡，中原进入后汉时期。",
+        "enUS": "Liu Zhiyuan, military governor of Hedong, proclaimed himself emperor in Taiyuan, retaining the Later Jin era name. In June, after the Khitan withdrawal, Liu Zhiyuan led his army into Kaifeng, established the Han dynasty (Later Han), marking the end of Later Jin and the beginning of Later Han rule in Central China."
+      },
+      "participants": [],
+      "tags": [
+        "20e89dd0-aa5d-4dd0-ac85-87cfa95ba411"
+      ]
+    },
+    {
+      "id": "cb1f6851-b279-4226-befb-9a762e96f475",
+      "date": "951-01",
+      "title": {
+        "zhCN": "澶州兵变与后周建立",
+        "enUS": "Chanzhou Mutiny and the Founding of Later Zhou"
+      },
+      "description": {
+        "zhCN": "后汉大将郭威在澶州（今河南濮阳）被将士拥立为帝，黄袍加身。郭威率军返京，迫后汉李太后下诏禅位，改国号为周，史称后周，后汉灭亡。",
+        "enUS": "The Later Han general Guo Wei was proclaimed emperor by his troops at Chanzhou (modern Puyang, Henan), who draped him in a yellow robe. Guo Wei marched back to the capital, forced Empress Dowager Li to issue an abdication edict, established the Zhou dynasty (Later Zhou), marking the end of Later Han."
+      },
+      "participants": [],
+      "tags": [
+        "20e89dd0-aa5d-4dd0-ac85-87cfa95ba411"
+      ]
+    },
+    {
+      "id": "2ee56df9-741f-4b87-a820-fdca663811f8",
+      "date": "960-01",
+      "title": {
+        "zhCN": "陈桥兵变与宋朝建立",
+        "enUS": "Chenqiao Mutiny and the Founding of the Song Dynasty"
+      },
+      "description": {
+        "zhCN": "后周禁军统帅赵匡胤借抵御契丹之名率军北上，行至陈桥驿（今河南封丘）时被将士拥立为帝，黄袍加身。赵匡胤回师开封，迫后周恭帝柴宗训禅位，改国号为宋，定都开封，后周灭亡，五代十国时期结束。",
+        "enUS": "Zhao Kuangyin, commander of the Later Zhou imperial guards, led troops north under the pretext of resisting the Khitan invasion. At Chenqiao Post (modern Fengqiu, Henan), he was proclaimed emperor by his troops and draped in a yellow robe. Returning to Kaifeng, he forced Emperor Gong of Later Zhou to abdicate, established the Song dynasty with its capital at Kaifeng, marking the end of Later Zhou and the conclusion of the Five Dynasties and Ten Kingdoms period."
+      },
+      "participants": [],
+      "tags": [
+        "20e89dd0-aa5d-4dd0-ac85-87cfa95ba411"
+      ]
+    },
+    {
+      "id": "cdea6a7c-bc38-4f59-b96d-38682904fd46",
+      "date": "1279-03",
+      "title": {
+        "zhCN": "崖山海战与宋朝覆灭",
+        "enUS": "Battle of Yashan and the Fall of the Song Dynasty"
+      },
+      "description": {
+        "zhCN": "元军与宋军在崖山海域决战。宋军溃败，丞相陆秀夫背负八岁的宋末帝赵昺投海殉国，随行十万军民相继跳海，南宋灭亡。元世祖忽必烈统一全国，建立元朝，终结自唐末以来近四百年的分裂局面。",
+        "enUS": "The Yuan and Song forces clashed in the Battle of Yashan. After the Song army collapsed, Prime Minister Lu Xiufu carried the eight-year-old Emperor Zhao Bing on his back and leaped into the sea to die for his country. Approximately 100,000 soldiers and civilians followed suit, marking the fall of the Southern Song. Kublai Khan unified China and established the Yuan dynasty, ending nearly four centuries of fragmentation since the late Tang Dynasty."
+      },
+      "participants": [],
+      "tags": [
+        "20e89dd0-aa5d-4dd0-ac85-87cfa95ba411"
+      ]
+    },
+    {
+      "id": "df85b720-1d1c-42e1-b115-9f59975a613f",
+      "date": "1368",
+      "title": {
+        "zhCN": "明太祖起兵灭元建明",
+        "enUS": "Zhu Yuanzhang Overthrows Yuan and Establishes the Ming Dynasty"
+      },
+      "description": {
+        "zhCN": "正月，朱元璋在应天府（今南京）称帝，国号大明，年号洪武。同年八月，明军攻占元大都（今北京），元顺帝北逃上都，元朝在中原的统治结束，明朝正式建立。",
+        "enUS": "In January, Zhu Yuanzhang proclaimed himself emperor in Yingtian Prefecture (modern Nanjing), establishing the Ming dynasty. By August of the same year, Ming forces captured the Yuan capital Dadu (modern Beijing), forcing Emperor Toghon Temür to flee north to Shangdu. This marked the end of Yuan rule in Central China and the formal rise of the Ming dynasty."
+      },
+      "participants": [],
+      "tags": [
+        "20e89dd0-aa5d-4dd0-ac85-87cfa95ba411"
+      ]
+    },
+    {
+      "id": "e299dbfd-5e89-4abc-9f79-88ced545404f",
+      "date": "1644",
+      "title": {
+        "zhCN": "大顺灭明与清军入关",
+        "enUS": "Li Zicheng Overthrows Ming and Qing Conquest"
+      },
+      "description": {
+        "zhCN": "三月，李自成率大顺军攻占北京，崇祯帝自缢，明朝灭亡。同年四月，明将吴三桂降清，引清军入关击败大顺军。五月，清军占领北京，十月顺治帝迁都北京，清朝确立全国统治，大顺政权瓦解。",
+        "enUS": "In March 1644, Li Zicheng's Shun army captured Beijing, prompting the Chongzhen Emperor to commit suicide and ending the Ming dynasty. In April, Ming general Wu Sangui surrendered to the Qing, leading to the Qing army's entry through Shanhaiguan. By October, the Qing Shunzhi Emperor moved the capital to Beijing, establishing Qing rule over China while the Shun regime collapsed."
+      },
+      "participants": [],
+      "tags": [
+        "20e89dd0-aa5d-4dd0-ac85-87cfa95ba411"
+      ]
+    },
+    {
+      "id": "49c4cfbd-63f1-477e-bbc6-1e1e7e2dd162",
+      "date": "1912-02-12",
+      "title": {
+        "zhCN": "清帝退位",
+        "enUS": "Abdication of the Qing Emperor"
+      },
+      "description": {
+        "zhCN": "清隆裕太后代表宣统帝溥仪颁布《退位诏书》，宣布清朝统治结束，接受共和政体。",
+        "enUS": "Empress Dowager Longyu issued the Abdication Edict on behalf of Emperor Puyi, ending Qing rule and accepting a republican form of government."
+      },
+      "participants": [],
+      "tags": []
+    },
+    {
+      "id": "37b5756b-05f6-4832-92b2-16f4e9b2de39",
+      "date": "1912-02-13",
+      "title": {
+        "zhCN": "孙中山辞职与袁世凯接任",
+        "enUS": "Sun Yat-sen's Resignation and Yuan Shikai's Succession"
+      },
+      "description": {
+        "zhCN": "孙中山履行承诺向南京临时参议院提交辞职咨文，正式辞去中华民国临时大总统职务，并举荐袁世凯继任。同时提出三项附加条件：临时政府须设于南京、新总统须到南京就职、新总统必须遵守《中华民国临时约法》。此举标志着辛亥革命的成果正式移交袁世凯，开启共和政权过渡阶段。",
+        "enUS": "Sun Yat-sen submitted his resignation as Provisional President to the Nanjing Provisional Senate, recommending Yuan Shikai as his successor. He stipulated three conditions: the provisional government must be located in Nanjing, the new president must be inaugurated in Nanjing, and must abide by the Provisional Constitution. This marked the formal transfer of the fruits of the Xinhai Revolution to Yuan Shikai, initiating the transition of the republican regime."
+      },
+      "participants": [],
+      "tags": []
     }
   ],
   "people": [
@@ -47,9 +396,11 @@
       },
       "color": "#9E1B32",
       "description": {
-        "zhCN": "秦始皇嬴政（公元前259年－公元前210年），战国末期秦国君主，后成为中国历史上首位完成大一统的皇帝。其活动区域主要集中于秦国核心地带（今陕西关中地区），后扩展至统一后的秦帝国全境（涵盖当时已知的中原及周边地区）。他是秦庄襄王之子，生母为赵姬，相国吕不韦曾担任其仲父，长子扶苏、少子胡亥为其直系继承人。",
-        "enUS": "Qin Shi Huang (Ying Zheng) (259 BCE – 210 BCE) was the ruler of the state of Qin during the late Warring States period and later became the first emperor of a unified China. His primary sphere of activity was centered in the Qin heartland (modern-day Shaanxi's Guanzhong region), later expanding across the entire Qin Empire (encompassing the known Central Plains and surrounding territories). He was the son of King Zhuangxiang of Qin, with Zhao Ji as his mother. The chancellor Lü Buwei acted as his regent early in his reign, and his direct heirs included his eldest son, Fusu, and his youngest son, Huhai."
-      }
+        "zhCN": "战国末期秦国君主，后成为中国历史上首位完成大一统的皇帝。其活动区域主要集中于秦国核心地带（今陕西关中地区），后扩展至统一后的秦帝国全境（涵盖当时已知的中原及周边地区）。他是秦庄襄王之子，生母为赵姬，相国吕不韦曾担任其仲父，长子扶苏、少子胡亥为其直系继承人。",
+        "enUS": "The ruler of the state of Qin during the late Warring States period and later became the first emperor of a unified China. His primary sphere of activity was centered in the Qin heartland (modern-day Shaanxi's Guanzhong region), later expanding across the entire Qin Empire (encompassing the known Central Plains and surrounding territories). He was the son of King Zhuangxiang of Qin, with Zhao Ji as his mother. The chancellor Lü Buwei acted as his regent early in his reign, and his direct heirs included his eldest son, Fusu, and his youngest son, Huhai."
+      },
+      "birth": "-259",
+      "death": "-210"
     },
     {
       "id": "9e634471-e3cf-488d-b88c-63105c2fc404",
@@ -59,8 +410,8 @@
       },
       "color": "#F04A20",
       "description": {
-        "zhCN": "刘邦（公元前256年－公元前195年），沛郡丰邑（今江苏丰县）人，出身平民，曾任秦朝亭长。后参加反秦起义，成为汉王，最终击败项羽，建立汉朝，称帝为汉高祖。其活动区域包括中原及周边地区。妻子吕雉，儿子刘盈等为其直系亲属。",
-        "enUS": "Liu Bang (256 BCE – 195 BCE), born in Fengyi, Pei Commandery (now Feng County, Jiangsu), was of humble origin and served as a village head under the Qin dynasty. He later joined the rebellion against Qin, became the King of Han, ultimately defeated Xiang Yu, and founded the Han dynasty, proclaiming himself Emperor Gaozu of Han. His sphere of activity encompassed the Central Plains and surrounding territories. His wife was Empress Lü Zhi, and his son Liu Ying was among his direct heirs."
+        "zhCN": "沛郡丰邑（今江苏丰县）人，出身平民，曾任秦朝亭长。后参加反秦起义，成为汉王，最终击败项羽，建立汉朝，称帝为汉高祖。其活动区域包括中原及周边地区。妻子吕雉，儿子刘盈等为其直系亲属。",
+        "enUS": "Born in Fengyi, Pei Commandery (now Feng County, Jiangsu), was of humble origin and served as a village head under the Qin dynasty. He later joined the rebellion against Qin, became the King of Han, ultimately defeated Xiang Yu, and founded the Han dynasty, proclaiming himself Emperor Gaozu of Han. His sphere of activity encompassed the Central Plains and surrounding territories. His wife was Empress Lü Zhi, and his son Liu Ying was among his direct heirs."
       },
       "birth": "-256",
       "death": "-195"
@@ -73,9 +424,11 @@
       },
       "color": "#10525E",
       "description": {
-        "zhCN": "项羽（公元前232年－公元前202年），楚国下相（今江苏宿迁）人，楚国贵族后裔。他是反秦起义的重要将领，自称西楚霸王。其活动区域主要集中于楚地及中原。",
-        "enUS": "Xiang Yu (232 BCE – 202 BCE), born in Xiaxiang, Chu (now Suqian, Jiangsu), was a descendant of the Chu nobility. He was a key military leader in the rebellion against the Qin dynasty and proclaimed himself Hegemon-King of Western Chu. His primary sphere of activity was in the Chu region and the Central Plains."
-      }
+        "zhCN": "楚国下相（今江苏宿迁）人，楚国贵族后裔。他是反秦起义的重要将领，自称西楚霸王。其活动区域主要集中于楚地及中原。",
+        "enUS": "Born in Xiaxiang, Chu (now Suqian, Jiangsu), was a descendant of the Chu nobility. He was a key military leader in the rebellion against the Qin dynasty and proclaimed himself Hegemon-King of Western Chu. His primary sphere of activity was in the Chu region and the Central Plains."
+      },
+      "birth": "-232",
+      "death": "-202"
     }
   ],
   "tags": [
@@ -93,5 +446,5 @@
       "type": "tag"
     }
   ],
-  "createdAt": 1749474326160
+  "createdAt": 1749738816946
 }
