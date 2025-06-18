@@ -25,7 +25,7 @@
       <svg
         ref="timelineSvg"
         class="timeline-svg"
-        :width="5"
+        :width="10"
         style="height: 100%"
         preserveAspectRatio="none"
       >
@@ -33,7 +33,7 @@
           <!-- 最早时间刻度 -->
           <line
             :x1="0"
-            :x2="3"
+            :x2="4"
             :y1="mapDateToPosition(dateInfo.earliestPadding)"
             :y2="mapDateToPosition(dateInfo.earliestPadding)"
             :stroke="themeVars.textColor3"
@@ -42,7 +42,7 @@
           <!-- 最晚时间刻度 -->
           <line
             :x1="0"
-            :x2="3"
+            :x2="4"
             :y1="mapDateToPosition(dateInfo.latestPadding)"
             :y2="mapDateToPosition(dateInfo.latestPadding)"
             :stroke="themeVars.textColor3"
@@ -52,7 +52,7 @@
         <!-- 悬停事件指示器 -->
         <polygon
           v-if="hoveringEventEarliestPadding !== null"
-          :points="`0,${mapDateToPosition(hoveringEventEarliestPadding)} 5,${mapDateToPosition(hoveringEventEarliestPadding) - 3} 5,${mapDateToPosition(hoveringEventEarliestPadding) + 3}`"
+          :points="`4,${mapDateToPosition(hoveringEventEarliestPadding)} 10,${mapDateToPosition(hoveringEventEarliestPadding) - 3} 10,${mapDateToPosition(hoveringEventEarliestPadding) + 3}`"
           :fill="themeVars.primaryColor"
           :stroke="themeVars.primaryColor"
           stroke-width="0.5"
@@ -166,7 +166,7 @@ const themeVars = useThemeVars()
 .event-list-content {
   flex: 1;
   overflow: hidden;
-  padding: 16px 16px 16px 12px;
+  padding: 16px 16px 16px 6px;
 }
 
 .event-list-body {
