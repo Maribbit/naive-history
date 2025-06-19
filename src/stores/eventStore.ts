@@ -3,7 +3,7 @@ import { ref } from 'vue'
 import { loadHistoricalEvents, convertToRuntimeData } from '@/utils/data-loader'
 import type { RuntimeEvent } from '@/types/runtime'
 import { useTagStore } from './tagStore'
-import { compareFuzzyDate } from '@/utils/calculation'
+import { compareFuzzyDate } from '@/utils/date-util'
 
 export const useEventStore = defineStore('events', () => {
   // 获取标签存储

@@ -1,15 +1,16 @@
 import type { Event, Person, Tag } from './core'
 
-export interface SerializedEvent extends Event<string> {
-  // 参与者ID列表
-  participants?: string[]
-  // 标签ID列表
-  tags?: string[]
+export type SerializedEvent = Event<string>
+
+export type SerializedPerson = Person<string> & {
+  // 事件ID列表
+  events?: string[]
 }
 
-export type SerializedPerson = Person<string>
-
-export type SerializedTag = Tag
+export type SerializedTag = Tag & {
+  // 事件ID列表
+  events?: string[]
+}
 
 export interface SerializedStore {
   events: SerializedEvent[]

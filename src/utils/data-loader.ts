@@ -1,7 +1,6 @@
 import { FuzzyDate } from 'fuzzy-date-ts'
-import type { SerializedStore } from '@/types/serialize'
+import type { SerializedPerson, SerializedStore, SerializedTag } from '@/types/serialize'
 import type { RuntimeEvent, RuntimePerson, RuntimeTag } from '@/types/runtime'
-import { serializedPersonToRuntime, serializedToRuntime } from './converter'
 
 interface ValidationErrorDetails {
   date?: string
@@ -49,18 +48,110 @@ export async function loadHistoricalEvents(): Promise<SerializedStore> {
  * 将序列化的数据转换为运行时数据
  */
 export function convertToRuntimeData(store: SerializedStore): RuntimeData {
-  // 先将基础数据转换为运行时格式
-  const people = store.people.map(serializedPersonToRuntime)
-  const tags = store.tags.map(tag => ({...tag, type: "tag" as const}))
-
-  // 然后转换事件，建立所有引用关系
-  const events = store.events.map((event) => serializedToRuntime(event, people, tags))
+  const {events, people, tags} = serializedStoreToRuntime(store)
 
   return {
     events,
     people,
     tags,
     createdAt: new Date(store.createdAt),
+  }
+}
+
+
+function serializedStoreToRuntime(
+  store: SerializedStore
+): {
+  events: RuntimeEvent[];
+  people: RuntimePerson[];
+  tags: RuntimeTag[];
+} {
+  const eventRelatedTagsMap = buildEventRelatedTagsMap(store.tags)
+  const eventRelatedPeopleMap = buildEventRelatedPeopleMap(store.people)
+  const people = store.people.map(serializedPersonToRuntime)
+  const tags = store.tags.map(serializedTagToRuntime)
+  const peopleMap = new Map<string, RuntimePerson>()
+  for (const person of people) {
+    peopleMap.set(person.id, person)
+  }
+  const tagsMap = new Map<string, RuntimeTag>()
+  for (const tag of tags) {
+    tagsMap.set(tag.id, tag)
+  }
+  const events: RuntimeEvent[] = store.events.map((event) => {
+    return {
+      id: event.id,
+      date: FuzzyDate.fromString(event.date),
+      title: event.title,
+      description: event.description,
+      participants: eventRelatedPeopleMap.get(event.id)?.map((id) => peopleMap.get(id)!) ?? [],
+      tags: eventRelatedTagsMap.get(event.id)?.map((id) => tagsMap.get(id)!) ?? [],
+    }
+  })
+  return {
+    events,
+    people,
+    tags,
+  }
+}
+
+function buildEventRelatedTagsMap(
+  tags: SerializedTag[],
+): Map<string, string[]> {
+  const map = new Map<string, string[]>()
+  for (const tag of tags) {
+    if (tag.events) {
+      for (const eventId of tag.events) {
+        if (!map.has(eventId)) {
+          map.set(eventId, [])
+        }
+        map.get(eventId)?.push(tag.id)
+      }
+    }
+  }
+  return map
+}
+
+function buildEventRelatedPeopleMap(
+  people: SerializedPerson[],
+): Map<string, string[]> {
+  const map = new Map<string, string[]>()
+  for (const person of people) {
+    if (person.events) {
+      for (const eventId of person.events) {
+        if (!map.has(eventId)) {
+          map.set(eventId, [])
+        }
+        map.get(eventId)?.push(person.id)
+      }
+    }
+  }
+  return map
+}
+
+function serializedPersonToRuntime(
+  person: SerializedPerson,
+): RuntimePerson {
+  return {
+    id: person.id,
+    name: person.name,
+    color: person.color,
+    description: person.description,
+    birth: person.birth ? FuzzyDate.fromString(person.birth) : undefined,
+    death: person.death ? FuzzyDate.fromString(person.death) : undefined,
+    type: 'person',
+  }
+}
+
+function serializedTagToRuntime(
+  tag: SerializedTag,
+): RuntimeTag {
+  return {
+    id: tag.id,
+    name: tag.name,
+    color: tag.color,
+    description: tag.description,
+    type: 'tag',
   }
 }
 
@@ -103,21 +194,6 @@ export function validateStore(store: SerializedStore): void {
         date: event.date,
         error: error as Error,
       })
-    }
-
-    // 验证引用关系
-    for (const participantId of event.participants || []) {
-      if (!store.people.find((p) => p.id === participantId)) {
-        throw new DataValidationError(
-          `Event ${event.id} references non-existent person ${participantId}`,
-        )
-      }
-    }
-
-    for (const tagId of event.tags || []) {
-      if (!store.tags.find((t) => t.id === tagId)) {
-        throw new DataValidationError(`Event ${event.id} references non-existent tag ${tagId}`)
-      }
     }
 
     // 验证多语言字段

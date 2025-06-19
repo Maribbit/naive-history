@@ -15,11 +15,11 @@
         </div>
         <div class="stats-row">
           <span class="stats-label">{{ t('exportPanel.peopleCount') }}:</span>
-          <span class="stats-value">{{ tagStore.getAllTagsOfType("person").length }}</span>
+          <span class="stats-value">{{ tagStore.getAllTagsOfType('person').length }}</span>
         </div>
         <div class="stats-row">
           <span class="stats-label">{{ t('exportPanel.tagCount') }}:</span>
-          <span class="stats-value">{{ tagStore.getAllTagsOfType("tag").length }}</span>
+          <span class="stats-value">{{ tagStore.getAllTagsOfType('tag').length }}</span>
         </div>
       </div>
 
@@ -51,7 +51,7 @@ import { NModal, NCard, NButton, NAlert } from 'naive-ui'
 import { useI18n } from 'vue-i18n'
 import { useEventStore } from '@/stores/eventStore'
 import { useTagStore } from '@/stores/tagStore'
-import { runtimeToSerializedStore, exportToJsonFile } from '@/utils/exporter'
+import { runtimeToSerializedStore, exportToJsonFile } from '@/utils/data-exporter'
 
 const showExportModal = defineModel('show', { type: Boolean })
 
@@ -74,10 +74,7 @@ const exportData = async () => {
     isExporting.value = true
 
     // 创建序列化数据
-    const serializedData = runtimeToSerializedStore(
-      eventStore.events,
-      tagStore.allTags,
-    )
+    const serializedData = runtimeToSerializedStore(eventStore.events, tagStore.allTags)
 
     // 导出到文件
     exportToJsonFile(serializedData)
