@@ -28,12 +28,7 @@ const eventStore = useEventStore()
 const { events } = storeToRefs(eventStore)
 
 const railStore = useRailStore()
-const allRails = computed(() =>
-  railStore.rails.map((rail, index) => ({
-    id: index,
-    ...rail,
-  })),
-)
+const allRails = computed(() => railStore.rails)
 
 const getRailTitle = (rail: EventRail): string => {
   if (rail.tags.length === 0) {

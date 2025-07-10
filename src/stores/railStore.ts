@@ -1,36 +1,74 @@
 import type { RuntimeView } from "@/types/runtime";
 import { defineStore } from "pinia";
 import { ref } from "vue";
+import { v4 } from "uuid";
 
-export type EventRail = RuntimeView
+export type EventRail = RuntimeView & {
+  id: string
+}
 
 export const useRailStore = defineStore('rail', () => {
   const rails = ref<EventRail[]>([{
+    id: v4(),
     tags: [],
     tagsRelation: 'disjunctive',
   }]);
 
-  const addRailAfter = (index: number, rail: EventRail) => {
+  const findRailIndexById = (id: string): number => {
+    return rails.value.findIndex(rail => rail.id === id);
+  };
+
+  const addRailAfter = (id: string, rail: RuntimeView) => {
+    const index = findRailIndexById(id);
     if (index < 0 || index > rails.value.length) {
-      throw new Error('Invalid index');
+      return; // Invalid index, do nothing
     }
+    rails.value.splice(index + 1, 0, {
+      ...rail,
+      id: v4(),
+    });
+  };
+
+  const addRailBefore = (id: string, rail: RuntimeView) => {
+    const index = findRailIndexById(id);
+    if (index < 0 || index >= rails.value.length) {
+      return; // Invalid index, do nothing
+    }
+    rails.value.splice(index, 0, {
+      ...rail,
+      id: v4(),
+    });
+  };
+
+  const moveRailForward = (id: string) => {
+    const index = findRailIndexById(id);
+    if (index < 0 || index >= rails.value.length - 1) {
+      return; // Invalid index, do nothing
+    }
+    const rail = rails.value[index];
+    rails.value.splice(index, 1);
     rails.value.splice(index + 1, 0, rail);
   };
 
-  const addRailBefore = (index: number, rail: EventRail) => {
-    if (index < 0 || index >= rails.value.length) {
-      throw new Error('Invalid index');
+  const moveRailBackward = (id: string) => {
+    const index = findRailIndexById(id);
+    if (index < 1 || index >= rails.value.length) {
+      return; // Invalid index, do nothing
     }
-    rails.value.splice(index, 0, rail);
+    const rail = rails.value[index];
+    rails.value.splice(index, 1);
+    rails.value.splice(index - 1, 0, rail);
   };
 
-  const updateRail = (index: number, rail: Partial<EventRail>) => {
+  const updateRail = (id: string, rail: Partial<EventRail>) => {
+    const index = findRailIndexById(id);
     if (index >= 0 && index < rails.value.length) {
       Object.assign(rails.value[index], rail);
     }
   };
 
-  const removeRail = (index: number) => {
+  const removeRail = (id: string) => {
+    const index = findRailIndexById(id);
     if (index >= 0 && index < rails.value.length) {
       rails.value.splice(index, 1);
     }
@@ -42,5 +80,7 @@ export const useRailStore = defineStore('rail', () => {
     addRailBefore,
     updateRail,
     removeRail,
+    moveRailForward,
+    moveRailBackward,
   };
 })

@@ -9,7 +9,6 @@
     }"
   >
     <div
-      class="event-list-header"
       :style="{
         borderColor: themeVars.borderColor,
         backgroundColor: themeVars.cardColor,
@@ -19,7 +18,21 @@
         textAlign: 'center',
       }"
     >
-      <n-h4 @click="toggleEditRail" style="cursor: pointer">{{ title }}</n-h4>
+      <div class="title-row">
+        <n-button text @click="moveRailBackward">
+          <n-icon><chevronLeft20-regular /></n-icon>
+        </n-button>
+        <n-button text @click="addRailBefore">
+          <n-icon><add20-regular /></n-icon>
+        </n-button>
+        <n-h4 @click="toggleEditRail" style="cursor: pointer; flex-grow: 1">{{ title }}</n-h4>
+        <n-button text @click="addRailAfter">
+          <n-icon><add20-regular /></n-icon>
+        </n-button>
+        <n-button text @click="moveRailForward">
+          <n-icon><chevronRight20-regular /></n-icon>
+        </n-button>
+      </div>
       <div class="tag-pool" v-if="railEditing" @dragover.prevent @drop="onTagDroppedHeader">
         <span v-if="!railTags.length">({{ t('rail.drag_tags_here_to_filter_events') }})</span>
         <icon-tag
@@ -101,7 +114,7 @@
 </template>
 
 <script setup lang="ts">
-import { NScrollbar, NH4, NSpin, NEmpty, NResult } from 'naive-ui'
+import { NScrollbar, NH4, NSpin, NEmpty, NResult, NIcon, NButton } from 'naive-ui'
 import { useThemeVars } from 'naive-ui'
 import EventRailCard from '@/components/EventRailCard.vue'
 import { useHoverEventStore } from '@/stores/hoverEventStore'
@@ -115,6 +128,7 @@ import { useI18n } from 'vue-i18n'
 import IconTag from '@/components/IconTag.vue'
 import { useRailStore } from '@/stores/railStore'
 import { useDragTagStore } from '@/stores/dragTagStore'
+import { Add20Regular, ChevronRight20Regular, ChevronLeft20Regular } from '@vicons/fluent'
 
 const { t } = useI18n()
 
@@ -123,7 +137,7 @@ interface Props {
   title?: string
   loading?: boolean
   error?: Error | null
-  railId: number
+  railId: string
   railTags: RuntimeTagUnion[]
 }
 
@@ -223,6 +237,32 @@ const themeVars = useThemeVars()
 
 const railEditing = ref(false)
 
+const addRailBefore = () => {
+  const railStore = useRailStore()
+  railStore.addRailBefore(props.railId, {
+    tags: [],
+    tagsRelation: 'disjunctive',
+  })
+}
+
+const addRailAfter = () => {
+  const railStore = useRailStore()
+  railStore.addRailAfter(props.railId, {
+    tags: [],
+    tagsRelation: 'disjunctive',
+  })
+}
+
+const moveRailForward = () => {
+  const railStore = useRailStore()
+  railStore.moveRailForward(props.railId)
+}
+
+const moveRailBackward = () => {
+  const railStore = useRailStore()
+  railStore.moveRailBackward(props.railId)
+}
+
 const toggleEditRail = () => {
   railEditing.value = !railEditing.value
 }
@@ -249,6 +289,13 @@ const onTagDroppedHeader = (event: DragEvent) => {
 </script>
 
 <style scoped>
+.title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
 .event-list {
   width: 350px;
   height: 100%;
