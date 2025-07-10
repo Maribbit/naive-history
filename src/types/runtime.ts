@@ -11,3 +11,8 @@ export interface RuntimeEvent extends Event<FuzzyDate> {
   participants: RuntimePerson[]
   tags: RuntimeTag[]
 }
+
+export interface RuntimeView {
+  tags: RuntimeTagUnion[];
+  tagsRelation: 'disjunctive' | 'conjunctive';
+}

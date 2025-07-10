@@ -10,7 +10,7 @@ export function useIntersectionObserver(options: IntersectionObserverInit = {}) 
   const visibleIndices = ref(new Set<number>())
 
   // 存储元素到索引的映射
-  const elementIndexMap = new WeakMap<Element, number>()
+  let elementIndexMap = new WeakMap<Element, number>()
 
   let observer: IntersectionObserver | null = null
 
@@ -21,6 +21,10 @@ export function useIntersectionObserver(options: IntersectionObserverInit = {}) 
   }
 
   onMounted(() => {
+    generateObserver()
+  })
+
+  const generateObserver = () => {
     observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         const index = elementIndexMap.get(entry.target)
@@ -33,7 +37,7 @@ export function useIntersectionObserver(options: IntersectionObserverInit = {}) 
         }
       })
     }, defaultOptions)
-  })
+  }
 
   onUnmounted(() => {
     if (observer) {
@@ -64,9 +68,23 @@ export function useIntersectionObserver(options: IntersectionObserverInit = {}) 
     }
   }
 
+  /**
+   * 刷新观察器，重新生成观察器并清除之前的可见索引
+   * 这在动态添加或删除元素时很有用
+   */
+  const refreshObserver = () => {
+    if(observer) {
+      observer.disconnect()
+    }
+    visibleIndices.value.clear()
+    elementIndexMap = new WeakMap<Element, number>()
+    generateObserver()
+  }
+
   return {
     visibleIndices,
     observe,
     unobserve,
+    refreshObserver,
   }
 }

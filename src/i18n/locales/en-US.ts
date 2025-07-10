@@ -35,7 +35,6 @@ export default {
     name_en: 'English Name',
     description_zh: 'Chinese Description',
     description_en: 'English Description',
-    drag_tags_here_to_create_event: 'Drag tags here to create event',
     clear_selected: 'Clear Selected',
     person: 'Person',
     birth: 'Birth',
@@ -66,6 +65,9 @@ export default {
     exportButton: 'Export Data',
     exportSuccessMessage: 'Data has been successfully exported to JSON file',
     exportErrorMessage: 'An error occurred while exporting data, please try again',
+  },
+  rail: {
+    drag_tags_here_to_filter_events: 'Drag tags here to filter events',
   },
   lang: {
     zh_CN: 'Chinese',

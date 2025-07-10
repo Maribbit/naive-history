@@ -35,7 +35,6 @@ export default {
     name_en: '英文名称',
     description_zh: '中文描述',
     description_en: '英文描述',
-    drag_tags_here_to_create_event: '拖拽标签到这里以创建事件',
     clear_selected: '清空已选',
     birth: '出生日期',
     death: '逝世日期',
@@ -65,6 +64,9 @@ export default {
     exportButton: '导出数据',
     exportSuccessMessage: '数据已成功导出为JSON文件',
     exportErrorMessage: '导出数据时发生错误，请重试',
+  },
+  rail: {
+    drag_tags_here_to_filter_events: '将标签拖到此处以过滤事件',
   },
   lang: {
     zh_CN: '中文',

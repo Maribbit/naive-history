@@ -54,11 +54,6 @@ export const useEventStore = defineStore('events', () => {
     return events.value.find((event) => event.id === id)
   }
 
-  // 筛选事件
-  const filterEvents = (filterFn: (event: RuntimeEvent) => boolean) => {
-    return events.value.filter(filterFn)
-  }
-
   return {
     events,
     isLoading,
@@ -67,6 +62,5 @@ export const useEventStore = defineStore('events', () => {
     addEvent,
     updateEvent,
     getEventById,
-    filterEvents,
   }
 })

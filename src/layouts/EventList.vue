@@ -19,7 +19,17 @@
         textAlign: 'center',
       }"
     >
-      <n-h4>{{ title }}</n-h4>
+      <n-h4 @click="toggleEditRail" style="cursor: pointer">{{ title }}</n-h4>
+      <div class="tag-pool" v-if="railEditing" @dragover.prevent @drop="onTagDroppedHeader">
+        <span v-if="!railTags.length">({{ t('rail.drag_tags_here_to_filter_events') }})</span>
+        <icon-tag
+          v-for="tag in railTags"
+          :key="tag.id"
+          :tag="tag"
+          :type="tag.type"
+          @close="deleteRailTag(tag.id)"
+        />
+      </div>
     </div>
     <div class="event-list-body">
       <svg
@@ -100,19 +110,21 @@ import { computed, ref } from 'vue'
 import { fuzzyDateOptionsToDate } from '@/utils/date-util'
 import { useElementHeight } from '@/composables/useElementSize'
 import { useIntersectionObserver } from '@/composables/useIntersectionObserver'
-import type { RuntimeEvent } from '@/types/runtime'
+import type { RuntimeEvent, RuntimeTagUnion } from '@/types/runtime'
 import { useI18n } from 'vue-i18n'
+import IconTag from '@/components/IconTag.vue'
+import { useRailStore } from '@/stores/railStore'
+import { useDragTagStore } from '@/stores/dragTagStore'
+
 const { t } = useI18n()
 
 interface Props {
-  /** 事件列表 */
   events: RuntimeEvent[]
-  /** 列表标题 */
   title?: string
-  /** 加载状态 */
   loading?: boolean
-  /** 错误信息 */
   error?: Error | null
+  railId: number
+  railTags: RuntimeTagUnion[]
 }
 
 const props = withDefaults(defineProps<Props>(), {
@@ -158,7 +170,7 @@ const mapDateToPosition = (timestamp: number) => {
 }
 
 // 计算可见事件的背景区域
-const { visibleIndices, observe } = useIntersectionObserver({
+const { visibleIndices, observe, refreshObserver } = useIntersectionObserver({
   root: null, // 使用视口作为根
   threshold: [0, 0.1], // 检测元素进入和离开视口
   rootMargin: '0px',
@@ -208,6 +220,32 @@ const hoveringEventEarliestPadding = computed(() => {
 })
 
 const themeVars = useThemeVars()
+
+const railEditing = ref(false)
+
+const toggleEditRail = () => {
+  railEditing.value = !railEditing.value
+}
+
+const deleteRailTag = (tagId: string) => {
+  const railStore = useRailStore()
+  railStore.updateRail(props.railId, {
+    tags: props.railTags.filter((tag) => tag.id !== tagId),
+  })
+  refreshObserver()
+}
+
+const onTagDroppedHeader = (event: DragEvent) => {
+  event.preventDefault()
+  const dragTagStore = useDragTagStore()
+  const draggingTag = dragTagStore.draggingTag
+  if (!draggingTag) return
+  const railStore = useRailStore()
+  railStore.updateRail(props.railId, {
+    tags: [...props.railTags, draggingTag],
+  })
+  refreshObserver()
+}
 </script>
 
 <style scoped>
@@ -243,5 +281,14 @@ const themeVars = useThemeVars()
   display: flex;
   flex-direction: column;
   gap: 10px;
+}
+
+.tag-pool {
+  min-height: 50px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 8px;
+  justify-content: center;
 }
 </style>
