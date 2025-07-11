@@ -119,7 +119,7 @@ import { useThemeVars } from 'naive-ui'
 import EventRailCard from '@/components/EventRailCard.vue'
 import { useHoverEventStore } from '@/stores/hoverEventStore'
 import { storeToRefs } from 'pinia'
-import { computed, ref } from 'vue'
+import { computed, ref, onMounted } from 'vue'
 import { fuzzyDateOptionsToDate } from '@/utils/date-util'
 import { useElementHeight } from '@/composables/useElementSize'
 import { useIntersectionObserver } from '@/composables/useIntersectionObserver'
@@ -189,15 +189,31 @@ const { visibleIndices, observe, refreshObserver } = useIntersectionObserver({
   threshold: [0, 0.1], // 检测元素进入和离开视口
   rootMargin: '0px',
 })
+
+// 存储待观察的元素队列
+const pendingElements = ref<Array<{ element: Element; index: number }>>([])
+
 const registerEventCard = (el: Element | { $el: Element } | null, index: number) => {
   if (el) {
     // 处理Vue组件实例或DOM元素
     const element = '$el' in el ? el.$el : el
     if (element instanceof Element) {
-      observe(element, index)
+      // 尝试立即观察，如果观察器还未准备好，则加入队列（这可能发生在新添加列表的时候）
+      if (!observe(element, index)) {
+        pendingElements.value.push({ element, index })
+      }
     }
   }
 }
+
+// 在组件挂载后处理待观察的元素
+onMounted(() => {
+  // 处理所有待观察的元素
+  pendingElements.value.forEach(({ element, index }) => {
+    observe(element, index)
+  })
+  pendingElements.value = []
+})
 const visibleEventRanges = computed(() => {
   if (visibleIndices.value.size === 0 || eventsDateList.value.length === 0) {
     return []

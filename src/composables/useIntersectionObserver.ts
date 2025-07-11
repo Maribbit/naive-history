@@ -49,12 +49,15 @@ export function useIntersectionObserver(options: IntersectionObserverInit = {}) 
    * 注册需要观察的元素
    * @param element 要观察的元素
    * @param index 元素对应的索引
+   * @returns 是否成功注册观察
    */
   const observe = (element: Element, index: number) => {
     if (observer) {
       elementIndexMap.set(element, index)
       observer.observe(element)
+      return true
     }
+    return false
   }
 
   /**
