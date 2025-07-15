@@ -61,6 +61,18 @@
       }
     },
     {
+      "id": "09d6506a-e409-4db5-a716-14a47b823e74",
+      "date": "239",
+      "title": {
+        "zhCN": "邪马台国遣使至魏",
+        "enUS": "Yamatai Kingdom Sends Envoys to Wei"
+      },
+      "description": {
+        "zhCN": "倭女王卑弥呼派遣使者至中国曹魏，获封“亲魏倭王”。",
+        "enUS": "Himiko, queen of the Yamatai Kingdom, sent envoys to China's Wei dynasty and was granted the title \"Queen of Wa, Friendly to Wei.\""
+      }
+    },
+    {
       "id": "836a24d2-ecbe-436a-bca6-61a9dd16cb8d",
       "date": "265-12",
       "title": {
@@ -82,6 +94,18 @@
       "description": {
         "zhCN": "西晋宗室琅琊王司马睿在南渡世族与江东豪强支持下，于建康（今江苏南京）称晋王，次年正式称帝，重建晋朝政权，史称东晋。此举标志着西晋法统在江南的延续，北方则陷入十六国割据局面。",
         "enUS": "Sima Rui, a royal clansman of the Western Jin, proclaimed himself King of Jin in Jiankang (modern Nanjing, Jiangsu) with the support of southern gentry clans. He formally ascended the throne the following year, reestablishing the Jin dynasty, historically known as the Eastern Jin. This marked the continuation of Jin legitimacy in southern China, while the north descended into the Sixteen Kingdoms era."
+      }
+    },
+    {
+      "id": "6c2b54d8-c67e-4f4e-87b6-7056f3e27fdd",
+      "date": "400",
+      "title": {
+        "zhCN": "大和政权确立",
+        "enUS": "Establishment of Yamato Polity"
+      },
+      "description": {
+        "zhCN": "以大和地区（今奈良县）为中心的政权通过军事扩张统一日本列岛大部分地区。",
+        "enUS": "The Yamato polity, centered in modern Nara Prefecture, unified most of Japan through military expansion."
       }
     },
     {
@@ -145,6 +169,18 @@
       }
     },
     {
+      "id": "33e473bb-a605-439e-81f4-2bb54393d5e9",
+      "date": "592",
+      "title": {
+        "zhCN": "苏我马子拥立推古天皇",
+        "enUS": "Soga no Umako Installs Empress Suiko"
+      },
+      "description": {
+        "zhCN": "苏我马子拥立敏达天皇遗孀炊屋姬为推古天皇，圣德太子任摄政，苏我氏垄断朝政。",
+        "enUS": "Soga no Umako installed Princess Nukatabe (widow of Emperor Bidatsu) as Empress Suiko, with Prince Shōtoku as regent, marking the dominance of the Soga clan."
+      }
+    },
+    {
       "id": "070ed013-c678-4756-8864-685a7cd6d309",
       "date": "618-05",
       "title": {
@@ -154,6 +190,30 @@
       "description": {
         "zhCN": "隋恭帝杨侑在长安（今陕西西安）被迫将帝位禅让于唐王李渊。李渊改国号为唐，追尊其父李昞为世祖元皇帝，隋朝灭亡，唐朝建立。",
         "enUS": "Emperor Gong of Sui was forced to abdicate the throne to Li Yuan, King of Tang, in Chang'an (modern Xi'an, Shaanxi). Li Yuan established the Tang dynasty, posthumously honoring his father Li Bing as Emperor Yuan, marking the end of the Sui dynasty and the beginning of the Tang dynasty."
+      }
+    },
+    {
+      "id": "14dfbcb1-03d7-42ea-92b3-e9ae38338fcc",
+      "date": "645",
+      "title": {
+        "zhCN": "大化改新开始",
+        "enUS": "Taika Reforms Initiated"
+      },
+      "description": {
+        "zhCN": "中大兄皇子与中臣镰足发动政变诛杀苏我入鹿，孝德天皇即位并推行大化改新，藤原氏（中臣镰足后裔）逐渐掌权。",
+        "enUS": "Prince Naka no Ōe and Nakatomi no Kamatari assassinated Soga no Iruka, leading to Emperor Kōtoku's enthronement and the Taika Reforms, while the Fujiwara clan (descendants of Kamatari) rose to power."
+      }
+    },
+    {
+      "id": "2ca0aeb7-def4-4209-9709-9cb3e85fa165",
+      "date": "710",
+      "title": {
+        "zhCN": "迁都平城京",
+        "enUS": "Capital Moved to Heijō-kyō"
+      },
+      "description": {
+        "zhCN": "元明天皇将都城从藤原京迁至平城京（今奈良市），开启奈良时代。",
+        "enUS": "Empress Genmei moved the capital from Fujiwara-kyō to Heijō-kyō (modern Nara), marking the start of the Nara period."
       }
     },
     {
@@ -229,6 +289,54 @@
       }
     },
     {
+      "id": "9d67dcd2-eed5-4a9d-a3f4-b5de26cdab54",
+      "date": "1167",
+      "title": {
+        "zhCN": "平清盛任太政大臣",
+        "enUS": "Taira no Kiyomori Appointed Daijō-daijin"
+      },
+      "description": {
+        "zhCN": "平清盛成为首位武士出身的太政大臣，平氏家族控制朝廷。",
+        "enUS": "Taira no Kiyomori became the first samurai to hold the position of Daijō-daijin (Chancellor), establishing the Taira clan's control over the imperial court."
+      }
+    },
+    {
+      "id": "921f3a62-dd17-4afa-b03d-27a791837d64",
+      "date": "1185",
+      "title": {
+        "zhCN": "坛之浦之战平氏灭亡",
+        "enUS": "Taira Clan Defeated at Dan-no-ura"
+      },
+      "description": {
+        "zhCN": "源义经在坛之浦海战中歼灭平氏，幼帝安德天皇投海，源赖朝成为实际统治者。",
+        "enUS": "Minamoto no Yoshitsune destroyed the Taira clan in the naval battle of Dan-no-ura, where child Emperor Antoku drowned, leaving Minamoto no Yoritomo as de facto ruler."
+      }
+    },
+    {
+      "id": "efd73933-ff03-4f0f-9ae5-5e86665febf0",
+      "date": "1192",
+      "title": {
+        "zhCN": "源赖朝任征夷大将军",
+        "enUS": "Minamoto no Yoritomo Appointed Shōgun"
+      },
+      "description": {
+        "zhCN": "源赖朝被天皇任命为征夷大将军，在镰仓设立幕府，武士政权开始。",
+        "enUS": "Minamoto no Yoritomo was appointed shōgun by the emperor, establishing the Kamakura shogunate and initiating samurai rule."
+      }
+    },
+    {
+      "id": "a254c2d8-6a4a-4ac0-8465-3f82684ade91",
+      "date": "1274",
+      "title": {
+        "zhCN": "元军首次入侵日本",
+        "enUS": "First Mongol Invasion of Japan"
+      },
+      "description": {
+        "zhCN": "元朝与高丽联军进攻九州北部，因台风撤退。",
+        "enUS": "A combined Mongol-Yuan and Korean force attacked northern Kyushu but retreated due to a typhoon."
+      }
+    },
+    {
       "id": "cdea6a7c-bc38-4f59-b96d-38682904fd46",
       "date": "1279-03",
       "title": {
@@ -238,6 +346,18 @@
       "description": {
         "zhCN": "元军与宋军在崖山海域决战。宋军溃败，丞相陆秀夫背负八岁的宋末帝赵昺投海殉国，随行十万军民相继跳海，南宋灭亡。元世祖忽必烈统一全国，建立元朝，终结自唐末以来近四百年的分裂局面。",
         "enUS": "The Yuan and Song forces clashed in the Battle of Yashan. After the Song army collapsed, Prime Minister Lu Xiufu carried the eight-year-old Emperor Zhao Bing on his back and leaped into the sea to die for his country. Approximately 100,000 soldiers and civilians followed suit, marking the fall of the Southern Song. Kublai Khan unified China and established the Yuan dynasty, ending nearly four centuries of fragmentation since the late Tang Dynasty."
+      }
+    },
+    {
+      "id": "369421ca-677b-4673-af05-db32539abeed",
+      "date": "1336",
+      "title": {
+        "zhCN": "足利尊氏建立室町幕府",
+        "enUS": "Ashikaga Takauji Establishes Muromachi Shogunate"
+      },
+      "description": {
+        "zhCN": "足利尊氏推翻后醍醐天皇的建武政权，拥立光明天皇并建立室町幕府。",
+        "enUS": "Ashikaga Takauji overthrew Emperor Go-Daigo's Kenmu Restoration, installed Emperor Kōmyō, and founded the Muromachi shogunate."
       }
     },
     {
@@ -253,6 +373,66 @@
       }
     },
     {
+      "id": "98936a94-bf4a-483e-a151-3436857573db",
+      "date": "1467",
+      "title": {
+        "zhCN": "应仁之乱开始",
+        "enUS": "Ōnin War Begins"
+      },
+      "description": {
+        "zhCN": "足利将军家内斗引发全国大名混战，室町幕府权威崩溃，战国时代开始。",
+        "enUS": "A succession dispute within the Ashikaga shogunate triggered nationwide conflict among daimyō, leading to the collapse of Muromachi shogunate authority and the start of the Sengoku period."
+      }
+    },
+    {
+      "id": "25439028-0415-4d03-bb2f-5fc32e4a316a",
+      "date": "1573",
+      "title": {
+        "zhCN": "织田信长驱逐足利义昭",
+        "enUS": "Oda Nobunaga Expels Ashikaga Yoshiaki"
+      },
+      "description": {
+        "zhCN": "织田信长攻入京都，流放末代将军足利义昭，室町幕府灭亡。",
+        "enUS": "Oda Nobunaga entered Kyoto and exiled the last shōgun Ashikaga Yoshiaki, ending the Muromachi shogunate."
+      }
+    },
+    {
+      "id": "4e41ea0b-7c2a-4730-9d3a-c58f642af58c",
+      "date": "1600",
+      "title": {
+        "zhCN": "关原之战德川家康获胜",
+        "enUS": "Tokugawa Ieyasu Wins at Sekigahara"
+      },
+      "description": {
+        "zhCN": "德川家康在关原之战击败石田三成等丰臣系大名。",
+        "enUS": "Tokugawa Ieyasu defeated Ishida Mitsunari and other Toyotomi loyalists at the Battle of Sekigahara."
+      }
+    },
+    {
+      "id": "8aaac846-dd3d-42b8-9b6b-38e09f716d31",
+      "date": "1603",
+      "title": {
+        "zhCN": "德川家康任征夷大将军",
+        "enUS": "Tokugawa Ieyasu Appointed Shōgun"
+      },
+      "description": {
+        "zhCN": "德川家康在江户（今东京）设立幕府，开启江户时代。",
+        "enUS": "Tokugawa Ieyasu established the Edo shogunate in modern Tokyo, beginning the Edo period."
+      }
+    },
+    {
+      "id": "d3258331-de22-43ae-92c4-79e95315173a",
+      "date": "1639",
+      "title": {
+        "zhCN": "锁国政策完成",
+        "enUS": "Sakoku Edicts Completed"
+      },
+      "description": {
+        "zhCN": "德川幕府禁止葡萄牙船只来航，仅允许中国、荷兰商船在长崎贸易。",
+        "enUS": "The Tokugawa shogunate banned Portuguese ships, restricting foreign trade to Chinese and Dutch merchants in Nagasaki."
+      }
+    },
+    {
       "id": "e299dbfd-5e89-4abc-9f79-88ced545404f",
       "date": "1644",
       "title": {
@@ -262,6 +442,30 @@
       "description": {
         "zhCN": "三月，李自成率大顺军攻占北京，崇祯帝自缢，明朝灭亡。同年四月，明将吴三桂降清，引清军入关击败大顺军。五月，清军占领北京，十月顺治帝迁都北京，清朝确立全国统治，大顺政权瓦解。",
         "enUS": "In March 1644, Li Zicheng's Shun army captured Beijing, prompting the Chongzhen Emperor to commit suicide and ending the Ming dynasty. In April, Ming general Wu Sangui surrendered to the Qing, leading to the Qing army's entry through Shanhaiguan. By October, the Qing Shunzhi Emperor moved the capital to Beijing, establishing Qing rule over China while the Shun regime collapsed."
+      }
+    },
+    {
+      "id": "6fef56cc-e84a-4724-b521-798879aca8b0",
+      "date": "1853",
+      "title": {
+        "zhCN": "佩里舰队抵达浦贺",
+        "enUS": "Perry's Fleet Arrives at Uraga"
+      },
+      "description": {
+        "zhCN": "美国海军准将佩里率舰队驶入江户湾，要求日本开国。",
+        "enUS": "U.S. Commodore Matthew C. Perry's fleet entered Edo Bay, demanding Japan open its ports."
+      }
+    },
+    {
+      "id": "62af453b-4640-463c-bedf-6bb200199920",
+      "date": "1868",
+      "title": {
+        "zhCN": "王政复古大号令颁布",
+        "enUS": "Meiji Restoration Declared"
+      },
+      "description": {
+        "zhCN": "明治天皇发布《王政复古大号令》，废除幕府制度，德川庆喜在戊辰战争后投降。",
+        "enUS": "Emperor Meiji issued the decree restoring imperial rule, abolishing the shogunate after Tokugawa Yoshinoue's surrender in the Boshin War."
       }
     },
     {
@@ -379,7 +583,102 @@
         "df85b720-1d1c-42e1-b115-9f59975a613f",
         "e299dbfd-5e89-4abc-9f79-88ced545404f"
       ]
+    },
+    {
+      "id": "11edb58d-623d-4333-9c66-d6c9e70ab36f",
+      "name": {
+        "zhCN": "政权更迭",
+        "enUS": "Dynastic Transition"
+      },
+      "color": "#4F270A",
+      "description": {
+        "zhCN": "用于标记全球范围内王朝、帝国、政权通过继承、革命、战争或其他形式发生的统治权变更事件。涵盖禅让、篡位、起义、征服等类型。",
+        "enUS": "Tags events of sovereignty transfer in dynasties, empires, or regimes worldwide, including succession, revolution, war, or other forms of power shifts. Covers abdication, usurpation, rebellion, conquest, etc."
+      },
+      "type": "tag",
+      "events": [
+        "121edda3-da00-4872-91a9-b78331ea33c5",
+        "a0982bdc-39b2-4309-be25-4a90f2784fcd",
+        "7688de35-7506-4c51-93da-b38906755599",
+        "fbeb7172-6b2d-41ff-906c-9195158c5760",
+        "836a24d2-ecbe-436a-bca6-61a9dd16cb8d",
+        "52649893-718d-499c-b65f-a8181b863a89",
+        "6c2b54d8-c67e-4f4e-87b6-7056f3e27fdd",
+        "d3e56a25-a6ce-493e-b42e-8be3944a6b5c",
+        "32169099-fe7d-43b8-91aa-548bb94c429e",
+        "937881d6-a178-4490-a9e3-910d342890cf",
+        "180fa80c-964e-4ca4-89ed-79200b08f5d0",
+        "05c36f67-3060-43f7-aca6-35abe52827d6",
+        "33e473bb-a605-439e-81f4-2bb54393d5e9",
+        "070ed013-c678-4756-8864-685a7cd6d309",
+        "14dfbcb1-03d7-42ea-92b3-e9ae38338fcc",
+        "809dd8aa-ca14-47a3-8f7c-d242806aac18",
+        "7e180f55-0788-4064-8701-f099f148c728",
+        "15e7155f-8202-4d60-bb59-a7c1aad4c588",
+        "aca0af71-97a5-4228-ae5f-e6f8ac89112f",
+        "cb1f6851-b279-4226-befb-9a762e96f475",
+        "2ee56df9-741f-4b87-a820-fdca663811f8",
+        "9d67dcd2-eed5-4a9d-a3f4-b5de26cdab54",
+        "921f3a62-dd17-4afa-b03d-27a791837d64",
+        "efd73933-ff03-4f0f-9ae5-5e86665febf0",
+        "cdea6a7c-bc38-4f59-b96d-38682904fd46",
+        "369421ca-677b-4673-af05-db32539abeed",
+        "df85b720-1d1c-42e1-b115-9f59975a613f",
+        "25439028-0415-4d03-bb2f-5fc32e4a316a",
+        "4e41ea0b-7c2a-4730-9d3a-c58f642af58c",
+        "8aaac846-dd3d-42b8-9b6b-38e09f716d31",
+        "e299dbfd-5e89-4abc-9f79-88ced545404f",
+        "62af453b-4640-463c-bedf-6bb200199920",
+        "49c4cfbd-63f1-477e-bbc6-1e1e7e2dd162",
+        "37b5756b-05f6-4832-92b2-16f4e9b2de39"
+      ]
+    },
+    {
+      "type": "tag",
+      "name": {
+        "zhCN": "前近代日本",
+        "enUS": "Pre-Modern Japan"
+      },
+      "color": "#9A0359",
+      "description": {
+        "zhCN": "从绳文时代（约前14000年）至江户幕府灭亡（1868年），涵盖原始社会、律令制国家、武家政权（镰仓/室町/江户幕府）等阶段，以天皇与幕府二元权力结构为特征。",
+        "enUS": "From the Jōmon period (c.14,000 BCE) to the fall of the Tokugawa shogunate (1868 CE), covering primitive society, centralized ritsuryō state, and feudal military governments (Kamakura/Muromachi/Edo shogunates), characterized by the dual power structure of emperors and shōguns."
+      },
+      "id": "694d3aa4-9691-406a-88a7-4884601335e7",
+      "events": [
+        "09d6506a-e409-4db5-a716-14a47b823e74",
+        "6c2b54d8-c67e-4f4e-87b6-7056f3e27fdd",
+        "33e473bb-a605-439e-81f4-2bb54393d5e9",
+        "14dfbcb1-03d7-42ea-92b3-e9ae38338fcc",
+        "2ca0aeb7-def4-4209-9709-9cb3e85fa165",
+        "9d67dcd2-eed5-4a9d-a3f4-b5de26cdab54",
+        "921f3a62-dd17-4afa-b03d-27a791837d64",
+        "efd73933-ff03-4f0f-9ae5-5e86665febf0",
+        "a254c2d8-6a4a-4ac0-8465-3f82684ade91",
+        "369421ca-677b-4673-af05-db32539abeed",
+        "98936a94-bf4a-483e-a151-3436857573db",
+        "25439028-0415-4d03-bb2f-5fc32e4a316a",
+        "4e41ea0b-7c2a-4730-9d3a-c58f642af58c",
+        "8aaac846-dd3d-42b8-9b6b-38e09f716d31",
+        "d3258331-de22-43ae-92c4-79e95315173a",
+        "6fef56cc-e84a-4724-b521-798879aca8b0",
+        "62af453b-4640-463c-bedf-6bb200199920"
+      ]
+    },
+    {
+      "type": "tag",
+      "name": {
+        "zhCN": "近现代日本",
+        "enUS": "Modern Japan"
+      },
+      "color": "#DEA4C5",
+      "description": {
+        "zhCN": "以明治维新（1868年）为起点，建立君主立宪制，经历军国主义扩张（1931-1945年）及战后民主化改革，形成现代政治经济体系。涵盖明治、大正、昭和、平成及令和时代。",
+        "enUS": "Beginning with the Meiji Restoration (1868 CE), Japan transitioned to a constitutional monarchy, underwent militarization (1931-1945) and postwar democratization, forming a modern political-economic system. Includes Meiji, Taishō, Shōwa, Heisei, and Reiwa eras."
+      },
+      "id": "3c546087-9294-4f70-9b4c-76384e351a08",
+      "events": []
     }
   ],
-  "createdAt": 1750320157010
+  "createdAt": 1752575232426
 }
