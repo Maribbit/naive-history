@@ -22,10 +22,11 @@ import { useEventStore } from '@/stores/eventStore'
 import { storeToRefs } from 'pinia'
 import { useRailStore, type EventRail } from '@/stores/railStore'
 import { getLocalizedText } from '@/utils/localization'
+import { hasTagById } from '@/utils/tag-util'
 import { computed } from 'vue'
 
 const eventStore = useEventStore()
-const { events } = storeToRefs(eventStore)
+const { events, isLoading } = storeToRefs(eventStore)
 
 const railStore = useRailStore()
 const allRails = computed(() => railStore.rails)
@@ -44,23 +45,31 @@ const getRailTitle = (rail: EventRail): string => {
 }
 
 const getRailRelatedEvents = (rail: EventRail) => {
-  if (rail.tags.length === 0) {
-    return eventStore.events
+  // Return empty array if events are still loading
+  if (isLoading.value || events.value.length === 0) {
+    return []
   }
+
+  if (rail.tags.length === 0) {
+    return events.value
+  }
+
   if (rail.tagsRelation === 'disjunctive') {
     return events.value.filter((event) =>
       rail.tags.some((tag) =>
-        tag.type === 'tag' ? event.tags.includes(tag) : event.participants.includes(tag),
+        tag.type === 'tag' ? hasTagById(event.tags, tag) : hasTagById(event.participants, tag),
       ),
     )
   }
+
   if (rail.tagsRelation === 'conjunctive') {
     return events.value.filter((event) =>
       rail.tags.every((tag) =>
-        tag.type === 'tag' ? event.tags.includes(tag) : event.participants.includes(tag),
+        tag.type === 'tag' ? hasTagById(event.tags, tag) : hasTagById(event.participants, tag),
       ),
     )
   }
+
   return []
 }
 

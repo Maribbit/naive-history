@@ -123,6 +123,7 @@ import type { RuntimePerson, RuntimeTag } from '@/types/runtime'
 import IconTag from '@/components/IconTag.vue'
 import { FuzzyDate } from 'fuzzy-date-ts'
 import { useEventStore } from '@/stores/eventStore'
+import { hasTagById } from '@/utils/tag-util'
 
 const drawerStore = useDrawerStore()
 const { t } = useI18n()
@@ -209,10 +210,11 @@ const onTagDropped = (event: DragEvent) => {
   const dragTagStore = useDragTagStore()
   const draggingTag = dragTagStore.draggingTag
   if (!draggingTag) return
-  if (draggingTag.type === 'person' && !formModel.participants.includes(draggingTag)) {
+
+  if (draggingTag.type === 'person' && !hasTagById(formModel.participants, draggingTag)) {
     formModel.participants.push(draggingTag)
   }
-  if (draggingTag.type === 'tag' && !formModel.tags.includes(draggingTag)) {
+  if (draggingTag.type === 'tag' && !hasTagById(formModel.tags, draggingTag)) {
     formModel.tags.push(draggingTag)
   }
 }

@@ -1,18 +1,54 @@
 import type { RuntimeView } from "@/types/runtime";
 import { defineStore } from "pinia";
-import { ref } from "vue";
+import { ref, watch } from "vue";
 import { v4 } from "uuid";
 
 export type EventRail = RuntimeView & {
   id: string
 }
 
-export const useRailStore = defineStore('rail', () => {
-  const rails = ref<EventRail[]>([{
+const RAILS_STORAGE_KEY = 'naive-history-rails';
+
+const loadRailsFromStorage = (): EventRail[] => {
+  try {
+    const stored = localStorage.getItem(RAILS_STORAGE_KEY);
+    if (stored) {
+      const parsed = JSON.parse(stored);
+      if (Array.isArray(parsed) && parsed.length > 0) {
+        return parsed;
+      }
+    }
+  } catch (error) {
+    console.warn('Failed to load rails from localStorage:', error);
+  }
+
+  // Return default state if no valid data found
+  return [{
     id: v4(),
     tags: [],
     tagsRelation: 'disjunctive',
-  }]);
+  }];
+};
+
+const saveRailsToStorage = (rails: EventRail[]) => {
+  try {
+    localStorage.setItem(RAILS_STORAGE_KEY, JSON.stringify(rails));
+  } catch (error) {
+    console.error('Failed to save rails to localStorage:', error);
+  }
+};
+
+export const useRailStore = defineStore('rail', () => {
+  const rails = ref<EventRail[]>(loadRailsFromStorage());
+
+  // Watch for changes and auto-save to localStorage
+  watch(
+    rails,
+    (newRails) => {
+      saveRailsToStorage(newRails);
+    },
+    { deep: true }
+  );
 
   const findRailIndexById = (id: string): number => {
     return rails.value.findIndex(rail => rail.id === id);
