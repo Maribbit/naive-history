@@ -49,6 +49,30 @@
       }
     },
     {
+      "id": "53f85f57-e1f1-4412-8573-a4d78cacb770",
+      "date": "43",
+      "title": {
+        "zhCN": "罗马帝国征服不列颠",
+        "enUS": "Roman Conquest of Britain"
+      },
+      "description": {
+        "zhCN": "罗马皇帝克劳狄乌斯派军入侵不列颠，建立罗马不列颠尼亚行省，首府为卡姆罗多努姆（今科尔切斯特）。",
+        "enUS": "Emperor Claudius sent Roman forces to invade Britain, establishing the province of Britannia with its capital at Camulodunum (modern Colchester)."
+      }
+    },
+    {
+      "id": "5a9ccdad-787a-4df6-a226-313251a029d6",
+      "date": "122",
+      "title": {
+        "zhCN": "哈德良长城动工",
+        "enUS": "Construction of Hadrian's Wall Begins"
+      },
+      "description": {
+        "zhCN": "罗马皇帝哈德良下令在不列颠岛北部修建长城，横跨今英格兰北部，用于防御北方部落。",
+        "enUS": "Emperor Hadrian ordered the construction of a defensive wall across northern Britain (modern northern England) to guard against northern tribes."
+      }
+    },
+    {
       "id": "fbeb7172-6b2d-41ff-906c-9195158c5760",
       "date": "220-11",
       "title": {
@@ -118,6 +142,18 @@
       "description": {
         "zhCN": "晋恭帝司马德文在建康（今江苏南京）被迫将帝位禅让于宋王刘裕。刘裕改国号为宋，追尊其父刘翘为孝穆皇帝，东晋灭亡，南朝宋建立。",
         "enUS": "Emperor Gong of Jin was forced to abdicate the throne to Liu Yu, King of Song, in Jiankang (modern Nanjing, Jiangsu). Liu Yu established the Song dynasty, posthumously honoring his father Liu Qiao as Emperor Xiaomu, marking the end of the Eastern Jin and the beginning of the Liu Song dynasty."
+      }
+    },
+    {
+      "id": "982d5693-5307-4057-b466-e18b93b22912",
+      "date": "449",
+      "title": {
+        "zhCN": "盎格鲁-撒克逊人进入不列颠",
+        "enUS": "Anglo-Saxon Migration to Britain"
+      },
+      "description": {
+        "zhCN": "盎格鲁人、撒克逊人和朱特人从北欧渡海进入不列颠，逐步建立肯特、威塞克斯等七国。",
+        "enUS": "Angles, Saxons, and Jutes migrated from northern Europe to Britain, establishing kingdoms such as Kent and Wessex, marking the start of the Heptarchy period."
       }
     },
     {
@@ -217,6 +253,18 @@
       }
     },
     {
+      "id": "5c147e81-30f2-4169-b654-bc87d500fca7",
+      "date": "878",
+      "title": {
+        "zhCN": "阿尔弗雷德击败丹麦人",
+        "enUS": "Alfred the Great Defeats the Danes"
+      },
+      "description": {
+        "zhCN": "威塞克斯国王阿尔弗雷德在爱丁顿战役中击败丹麦维京军队，签订《韦德莫尔条约》，确立丹麦法区与英格兰分治。",
+        "enUS": "King Alfred of Wessex defeated the Danish Vikings at the Battle of Edington, resulting in the Treaty of Wedmore that partitioned England between Anglo-Saxons and Danes."
+      }
+    },
+    {
       "id": "809dd8aa-ca14-47a3-8f7c-d242806aac18",
       "date": "907-04",
       "title": {
@@ -289,6 +337,42 @@
       }
     },
     {
+      "id": "15eae448-cff7-47c1-a190-0c7ec75738f9",
+      "date": "1016",
+      "title": {
+        "zhCN": "克努特大帝统治英格兰",
+        "enUS": "Cnut the Great Rules England"
+      },
+      "description": {
+        "zhCN": "丹麦国王克努特击败盎格鲁-撒克逊军队，兼任英格兰国王，建立北海帝国。",
+        "enUS": "Danish King Cnut defeated Anglo-Saxon forces and became King of England, founding the North Sea Empire."
+      }
+    },
+    {
+      "id": "e6210b2b-09d9-4e72-a42e-d2082580464d",
+      "date": "1066-10-14",
+      "title": {
+        "zhCN": "黑斯廷斯战役",
+        "enUS": "Battle of Hastings"
+      },
+      "description": {
+        "zhCN": "诺曼底公爵威廉在英格兰南部的黑斯廷斯击败盎格鲁-撒克逊国王哈罗德二世，随后加冕为英格兰国王威廉一世。",
+        "enUS": "Duke William of Normandy defeated Anglo-Saxon King Harold II at Hastings, later crowned as King William I of England."
+      }
+    },
+    {
+      "id": "870b05d0-864b-46cd-b7e5-a77e78351c12",
+      "date": "1066-12-25",
+      "title": {
+        "zhCN": "威廉一世加冕",
+        "enUS": "Coronation of William I"
+      },
+      "description": {
+        "zhCN": "诺曼底公爵威廉在威斯敏斯特教堂加冕为英格兰国王。",
+        "enUS": "Duke William of Normandy was crowned King of England at Westminster Abbey."
+      }
+    },
+    {
       "id": "9d67dcd2-eed5-4a9d-a3f4-b5de26cdab54",
       "date": "1167",
       "title": {
@@ -322,6 +406,18 @@
       "description": {
         "zhCN": "源赖朝被天皇任命为征夷大将军，在镰仓设立幕府，武士政权开始。",
         "enUS": "Minamoto no Yoritomo was appointed shōgun by the emperor, establishing the Kamakura shogunate and initiating samurai rule."
+      }
+    },
+    {
+      "id": "73b6804d-755d-4afc-8c10-a4e67f6b0c72",
+      "date": "1215-06-15",
+      "title": {
+        "zhCN": "约翰王签署《大宪章》",
+        "enUS": "King John Signs Magna Carta"
+      },
+      "description": {
+        "zhCN": "英格兰国王约翰在兰尼米德与贵族签署《大宪章》，规定国王需遵守法律。",
+        "enUS": "King John signed the Magna Carta at Runnymede, limiting royal power by law."
       }
     },
     {
@@ -361,6 +457,30 @@
       }
     },
     {
+      "id": "4ca038db-5458-4eb3-901f-75ff08c957f8",
+      "date": "1337",
+      "title": {
+        "zhCN": "英法百年战争开始",
+        "enUS": "Hundred Years' War Begins"
+      },
+      "description": {
+        "zhCN": "英格兰国王爱德华三世以法国王位继承权为由，对法国宣战。",
+        "enUS": "King Edward III of England declared war on France, claiming the French throne."
+      }
+    },
+    {
+      "id": "907fab48-e1af-448e-b2af-19d60a041fea",
+      "date": "1348",
+      "title": {
+        "zhCN": "黑死病传入英格兰",
+        "enUS": "Black Death Reaches England"
+      },
+      "description": {
+        "zhCN": "鼠疫经欧洲大陆传入英格兰，导致大规模人口死亡。",
+        "enUS": "The bubonic plague arrived in England from continental Europe, causing mass mortality."
+      }
+    },
+    {
       "id": "df85b720-1d1c-42e1-b115-9f59975a613f",
       "date": "1368",
       "title": {
@@ -370,6 +490,18 @@
       "description": {
         "zhCN": "正月，朱元璋在应天府（今南京）称帝，国号大明，年号洪武。同年八月，明军攻占元大都（今北京），元顺帝北逃上都，元朝在中原的统治结束，明朝正式建立。",
         "enUS": "In January, Zhu Yuanzhang proclaimed himself emperor in Yingtian Prefecture (modern Nanjing), establishing the Ming dynasty. By August of the same year, Ming forces captured the Yuan capital Dadu (modern Beijing), forcing Emperor Toghon Temür to flee north to Shangdu. This marked the end of Yuan rule in Central China and the formal rise of the Ming dynasty."
+      }
+    },
+    {
+      "id": "b79670f8-2e40-4bf8-8c6e-63f3a51e4137",
+      "date": "1455",
+      "title": {
+        "zhCN": "玫瑰战争开始",
+        "enUS": "Wars of the Roses Begin"
+      },
+      "description": {
+        "zhCN": "约克家族与兰开斯特家族在圣奥尔本斯首次交战，争夺英格兰王位。",
+        "enUS": "The Houses of York and Lancaster fought their first battle at St Albans over the English throne."
       }
     },
     {
@@ -385,6 +517,42 @@
       }
     },
     {
+      "id": "9fca6f73-e6c5-4804-a042-8c3198e576f5",
+      "date": "1485-08-22",
+      "title": {
+        "zhCN": "亨利七世加冕",
+        "enUS": "Coronation of Henry VII"
+      },
+      "description": {
+        "zhCN": "亨利·都铎在博斯沃思原野战役后加冕为英格兰国王，建立都铎王朝。",
+        "enUS": "Henry Tudor was crowned King of England after the Battle of Bosworth Field, founding the Tudor dynasty."
+      }
+    },
+    {
+      "id": "c123ecd7-4a3c-4173-bfe2-148b7d2fa5fe",
+      "date": "1534",
+      "title": {
+        "zhCN": "《至尊法案》颁布",
+        "enUS": "Act of Supremacy Passed"
+      },
+      "description": {
+        "zhCN": "英格兰议会通过法案，宣布亨利八世为英格兰教会最高领袖。",
+        "enUS": "The English Parliament passed the Act of Supremacy, declaring Henry VIII the Supreme Head of the Church of England."
+      }
+    },
+    {
+      "id": "7ae25b0c-7655-4767-b49e-72f524ed32b4",
+      "date": "1558-11-17",
+      "title": {
+        "zhCN": "伊丽莎白一世加冕",
+        "enUS": "Coronation of Elizabeth I"
+      },
+      "description": {
+        "zhCN": "亨利八世之女伊丽莎白·都铎在威斯敏斯特教堂加冕为英格兰女王。",
+        "enUS": "Elizabeth Tudor, daughter of Henry VIII, was crowned Queen of England at Westminster Abbey."
+      }
+    },
+    {
       "id": "25439028-0415-4d03-bb2f-5fc32e4a316a",
       "date": "1573",
       "title": {
@@ -394,6 +562,18 @@
       "description": {
         "zhCN": "织田信长攻入京都，流放末代将军足利义昭，室町幕府灭亡。",
         "enUS": "Oda Nobunaga entered Kyoto and exiled the last shōgun Ashikaga Yoshiaki, ending the Muromachi shogunate."
+      }
+    },
+    {
+      "id": "95f4027f-490d-4432-b574-79d24fb0e009",
+      "date": "1588-07",
+      "title": {
+        "zhCN": "格拉沃利讷海战",
+        "enUS": "Battle of Gravelines"
+      },
+      "description": {
+        "zhCN": "英格兰海军在英吉利海峡与西班牙无敌舰队交战。",
+        "enUS": "The English navy engaged the Spanish Armada in the Channel."
       }
     },
     {
@@ -421,6 +601,18 @@
       }
     },
     {
+      "id": "03cee402-162c-40d8-b41b-4316ebd36ba9",
+      "date": "1603",
+      "title": {
+        "zhCN": "詹姆斯一世继位",
+        "enUS": "James I Succeeds to the Throne"
+      },
+      "description": {
+        "zhCN": "苏格兰国王詹姆斯六世继承英格兰王位，统一两国王权。",
+        "enUS": "James VI of Scotland became James I of England, uniting the crowns."
+      }
+    },
+    {
       "id": "d3258331-de22-43ae-92c4-79e95315173a",
       "date": "1639",
       "title": {
@@ -442,6 +634,30 @@
       "description": {
         "zhCN": "三月，李自成率大顺军攻占北京，崇祯帝自缢，明朝灭亡。同年四月，明将吴三桂降清，引清军入关击败大顺军。五月，清军占领北京，十月顺治帝迁都北京，清朝确立全国统治，大顺政权瓦解。",
         "enUS": "In March 1644, Li Zicheng's Shun army captured Beijing, prompting the Chongzhen Emperor to commit suicide and ending the Ming dynasty. In April, Ming general Wu Sangui surrendered to the Qing, leading to the Qing army's entry through Shanhaiguan. By October, the Qing Shunzhi Emperor moved the capital to Beijing, establishing Qing rule over China while the Shun regime collapsed."
+      }
+    },
+    {
+      "id": "a3220699-351d-47ee-a37c-be331b92a21e",
+      "date": "1649-01-30",
+      "title": {
+        "zhCN": "查理一世被处决",
+        "enUS": "Execution of Charles I"
+      },
+      "description": {
+        "zhCN": "英格兰国王查理一世在伦敦白厅前被斩首。",
+        "enUS": "King Charles I was beheaded outside the Banqueting House in London."
+      }
+    },
+    {
+      "id": "8d049654-24a7-498c-ac3f-c47ad2fb557c",
+      "date": "1688-11",
+      "title": {
+        "zhCN": "威廉三世登陆英格兰",
+        "enUS": "William III Lands in England"
+      },
+      "description": {
+        "zhCN": "荷兰执政威廉三世率军登陆托贝，接受议会邀请取代詹姆斯二世。",
+        "enUS": "William of Orange landed at Torbay with an army, accepting Parliament's invitation to replace James II."
       }
     },
     {
@@ -600,6 +816,7 @@
         "121edda3-da00-4872-91a9-b78331ea33c5",
         "a0982bdc-39b2-4309-be25-4a90f2784fcd",
         "7688de35-7506-4c51-93da-b38906755599",
+        "53f85f57-e1f1-4412-8573-a4d78cacb770",
         "fbeb7172-6b2d-41ff-906c-9195158c5760",
         "836a24d2-ecbe-436a-bca6-61a9dd16cb8d",
         "52649893-718d-499c-b65f-a8181b863a89",
@@ -618,12 +835,15 @@
         "aca0af71-97a5-4228-ae5f-e6f8ac89112f",
         "cb1f6851-b279-4226-befb-9a762e96f475",
         "2ee56df9-741f-4b87-a820-fdca663811f8",
+        "15eae448-cff7-47c1-a190-0c7ec75738f9",
+        "870b05d0-864b-46cd-b7e5-a77e78351c12",
         "9d67dcd2-eed5-4a9d-a3f4-b5de26cdab54",
         "921f3a62-dd17-4afa-b03d-27a791837d64",
         "efd73933-ff03-4f0f-9ae5-5e86665febf0",
         "cdea6a7c-bc38-4f59-b96d-38682904fd46",
         "369421ca-677b-4673-af05-db32539abeed",
         "df85b720-1d1c-42e1-b115-9f59975a613f",
+        "9fca6f73-e6c5-4804-a042-8c3198e576f5",
         "25439028-0415-4d03-bb2f-5fc32e4a316a",
         "4e41ea0b-7c2a-4730-9d3a-c58f642af58c",
         "8aaac846-dd3d-42b8-9b6b-38e09f716d31",
@@ -634,7 +854,7 @@
       ]
     },
     {
-      "type": "tag",
+      "id": "694d3aa4-9691-406a-88a7-4884601335e7",
       "name": {
         "zhCN": "前近代日本",
         "enUS": "Pre-Modern Japan"
@@ -644,7 +864,7 @@
         "zhCN": "从绳文时代（约前14000年）至江户幕府灭亡（1868年），涵盖原始社会、律令制国家、武家政权（镰仓/室町/江户幕府）等阶段，以天皇与幕府二元权力结构为特征。",
         "enUS": "From the Jōmon period (c.14,000 BCE) to the fall of the Tokugawa shogunate (1868 CE), covering primitive society, centralized ritsuryō state, and feudal military governments (Kamakura/Muromachi/Edo shogunates), characterized by the dual power structure of emperors and shōguns."
       },
-      "id": "694d3aa4-9691-406a-88a7-4884601335e7",
+      "type": "tag",
       "events": [
         "09d6506a-e409-4db5-a716-14a47b823e74",
         "6c2b54d8-c67e-4f4e-87b6-7056f3e27fdd",
@@ -666,7 +886,7 @@
       ]
     },
     {
-      "type": "tag",
+      "id": "3c546087-9294-4f70-9b4c-76384e351a08",
       "name": {
         "zhCN": "近现代日本",
         "enUS": "Modern Japan"
@@ -676,9 +896,56 @@
         "zhCN": "以明治维新（1868年）为起点，建立君主立宪制，经历军国主义扩张（1931-1945年）及战后民主化改革，形成现代政治经济体系。涵盖明治、大正、昭和、平成及令和时代。",
         "enUS": "Beginning with the Meiji Restoration (1868 CE), Japan transitioned to a constitutional monarchy, underwent militarization (1931-1945) and postwar democratization, forming a modern political-economic system. Includes Meiji, Taishō, Shōwa, Heisei, and Reiwa eras."
       },
-      "id": "3c546087-9294-4f70-9b4c-76384e351a08",
+      "type": "tag",
+      "events": []
+    },
+    {
+      "type": "tag",
+      "color": "#000033",
+      "name": {
+        "zhCN": "前现代英国",
+        "enUS": "Pre-Modern Britain"
+      },
+      "description": {
+        "zhCN": "从史前文明至光荣革命（1688年），涵盖凯尔特人定居、罗马统治、盎格鲁-撒克逊七国、诺曼征服、封建王朝（金雀花、都铎、斯图亚特）等阶段，以王权与贵族斗争、宗教改革和殖民扩张初兴为特征。",
+        "enUS": "From prehistoric settlements to the Glorious Revolution (1688 CE), covering Celtic tribes, Roman occupation, Anglo-Saxon heptarchy, Norman Conquest, and feudal dynasties (Plantagenet, Tudor, Stuart), characterized by monarchy-aristocracy conflicts, Reformation, and early colonial expansion."
+      },
+      "id": "b056f8f5-5290-466c-a08a-e4a9a0120389",
+      "events": [
+        "53f85f57-e1f1-4412-8573-a4d78cacb770",
+        "5a9ccdad-787a-4df6-a226-313251a029d6",
+        "982d5693-5307-4057-b466-e18b93b22912",
+        "5c147e81-30f2-4169-b654-bc87d500fca7",
+        "15eae448-cff7-47c1-a190-0c7ec75738f9",
+        "e6210b2b-09d9-4e72-a42e-d2082580464d",
+        "870b05d0-864b-46cd-b7e5-a77e78351c12",
+        "73b6804d-755d-4afc-8c10-a4e67f6b0c72",
+        "4ca038db-5458-4eb3-901f-75ff08c957f8",
+        "907fab48-e1af-448e-b2af-19d60a041fea",
+        "b79670f8-2e40-4bf8-8c6e-63f3a51e4137",
+        "9fca6f73-e6c5-4804-a042-8c3198e576f5",
+        "c123ecd7-4a3c-4173-bfe2-148b7d2fa5fe",
+        "7ae25b0c-7655-4767-b49e-72f524ed32b4",
+        "95f4027f-490d-4432-b574-79d24fb0e009",
+        "03cee402-162c-40d8-b41b-4316ebd36ba9",
+        "a3220699-351d-47ee-a37c-be331b92a21e",
+        "8d049654-24a7-498c-ac3f-c47ad2fb557c"
+      ]
+    },
+    {
+      "type": "tag",
+      "color": "#0000AA",
+      "name": {
+        "zhCN": "现代英国",
+        "enUS": "Modern Britain"
+      },
+      "description": {
+        "zhCN": "以光荣革命确立君主立宪制为起点，经历工业革命、大英帝国扩张、两次世界大战及战后转型，形成现代政治经济体系。涵盖汉诺威王朝、温莎王朝及当代政党政治阶段。",
+        "enUS": "Beginning with the constitutional monarchy established by the Glorious Revolution (1689 CE), it witnessed the Industrial Revolution, British Empire's rise and fall, two World Wars, and postwar transformation into a modern political-economic system, spanning Hanover-Windsor dynasties and party politics."
+      },
+      "id": "da36efb3-835c-43cf-af9a-66850f37c944",
       "events": []
     }
   ],
-  "createdAt": 1752575232426
+  "createdAt": 1752584248409
 }
