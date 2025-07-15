@@ -232,13 +232,25 @@ const presetColors = [
 const tagStore = useTagStore()
 const handleConfirm = () => {
   if (formModel.type === 'tag') {
-    submitTag(toRaw({ ...formModel, type: 'tag', birth: undefined, death: undefined }))
+    submitTag(
+      toRaw({
+        type: 'tag',
+        color: formModel.color,
+        birth: undefined,
+        death: undefined,
+        name: toRaw(formModel.name),
+        description: toRaw(formModel.description),
+      }),
+    )
   }
   if (formModel.type === 'person') {
     submitPerson(
       toRaw({
         ...formModel,
         type: 'person',
+        color: formModel.color,
+        name: toRaw(formModel.name),
+        description: toRaw(formModel.description),
         birth: formModel.birth.year
           ? new FuzzyDate({
               year: formModel.birth.year,
