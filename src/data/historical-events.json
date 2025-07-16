@@ -1,6 +1,222 @@
 {
   "events": [
     {
+      "id": "8a9d5560-4b0d-4632-a86f-56caa2e2a284",
+      "date": "-1200",
+      "title": {
+        "zhCN": "多利亚人南迁与迈锡尼城邦覆灭",
+        "enUS": "Dorian Migration and Fall of Mycenaean Citadels"
+      },
+      "description": {
+        "zhCN": "多利亚人自希腊北部南下，攻占迈锡尼、梯林斯等城邦，焚毁宫殿，线形文字B停止使用。",
+        "enUS": "Dorian tribes migrated southward from northern Greece, capturing Mycenae, Tiryns, and other citadels, burning palaces and ending the use of Linear B script."
+      }
+    },
+    {
+      "id": "833e981b-183f-40af-9634-ce5b3fe41182",
+      "date": "-660",
+      "title": {
+        "zhCN": "斯巴达武力兼并美塞尼亚",
+        "enUS": "Spartan Conquest of Messenia"
+      },
+      "description": {
+        "zhCN": "斯巴达军队攻占美塞尼亚地区，将当地居民贬为希洛人（国有奴隶），建立黑劳士制度。",
+        "enUS": "Spartan forces seized the region of Messenia, enslaving its inhabitants as Helots (state-owned serfs) and establishing the Helotry system."
+      }
+    },
+    {
+      "id": "abf1e138-243d-4e8b-97ec-d6486d9ee63d",
+      "date": "-594",
+      "title": {
+        "zhCN": "梭伦颁布解负令与新宪法",
+        "enUS": "Solon Enacts Seisachtheia and New Constitution"
+      },
+      "description": {
+        "zhCN": "梭伦当选雅典执政官，废除债务奴隶制，按财产划分公民等级（五百斗、骑士、双牛、雇工），设立四百人会议和陪审法庭。",
+        "enUS": "Elected archon of Athens, Solon abolished debt slavery, divided citizens into four property-based classes (pentacosiomedimni, hippeis, zeugitae, thetes), and established the Council of 400 and popular courts."
+      }
+    },
+    {
+      "id": "816e2af8-1cd7-475c-bb5f-870f3a8f518a",
+      "date": "-561",
+      "title": {
+        "zhCN": "庇西特拉图武力控制雅典",
+        "enUS": "Peisistratus Seizes Power in Athens"
+      },
+      "description": {
+        "zhCN": "庇西特拉图率私人武装占领卫城，解散公民大会，建立个人独裁统治。",
+        "enUS": "Peisistratus led a private militia to occupy the Acropolis, dissolved the Assembly, and established personal autocratic rule."
+      }
+    },
+    {
+      "id": "01079251-5e5f-4d37-88c8-85f7d72daf23",
+      "date": "-508",
+      "title": {
+        "zhCN": "雅典民主制度立法确立",
+        "enUS": "Legislative Establishment of Athenian Democracy"
+      },
+      "description": {
+        "zhCN": "克里斯提尼废除血缘部落，设立十个地域部落，创建五百人会议和陶片放逐法。",
+        "enUS": "Cleisthenes abolished kinship-based tribes, established ten geographic tribes, and created the Council of 500 and ostracism procedure."
+      }
+    },
+    {
+      "id": "33273c88-2d49-4c66-a016-99b53b9ed83f",
+      "date": "-490",
+      "title": {
+        "zhCN": "马拉松战役",
+        "enUS": "Battle of Marathon"
+      },
+      "description": {
+        "zhCN": "雅典将军米提亚德率一万重装步兵在马拉松平原阻击波斯远征军，两翼包抄战术击溃敌军，波斯舰队撤回亚洲。",
+        "enUS": "Athenian general Miltiades commanded 10,000 hoplites to repel Persian landing forces at Marathon using flanking tactics, forcing Persian fleet to retreat to Asia."
+      }
+    },
+    {
+      "id": "ed64ce45-868f-4863-9830-ef5c888fc280",
+      "date": "-480-08",
+      "title": {
+        "zhCN": "温泉关战役",
+        "enUS": "Battle of Thermopylae"
+      },
+      "description": {
+        "zhCN": "斯巴达国王列奥尼达率三百王室卫队及盟军共七千人，在温泉关隘口阻击薛西斯大军三日，全员战死。",
+        "enUS": "Spartan king Leonidas led 300 royal guards and 7,000 allies to block Xerxes' army at Thermopylae pass for three days; all defenders perished."
+      }
+    },
+    {
+      "id": "419a94c6-6b10-4629-b1ad-f1e36b35b357",
+      "date": "-447",
+      "title": {
+        "zhCN": "伯里克利启动卫城重建工程",
+        "enUS": "Pericles Initiates Acropolis Reconstruction"
+      },
+      "description": {
+        "zhCN": "雅典执政官伯里克利动用提洛同盟金库资金，委派雕塑家菲迪亚斯主持帕特农神庙建造，重建被波斯焚毁的卫城建筑群。",
+        "enUS": "Athenian statesman Pericles used Delian League treasury funds to commission sculptor Phidias for Parthenon construction, rebuilding Acropolis complex destroyed by Persians."
+      }
+    },
+    {
+      "id": "7ee9e957-3550-4cdc-88fb-1686100b16c7",
+      "date": "-404",
+      "title": {
+        "zhCN": "斯巴达扶植雅典寡头政权",
+        "enUS": "Spartan Imposition of Oligarchy in Athens"
+      },
+      "description": {
+        "zhCN": "伯罗奔尼撒战争后，斯巴达将领莱山得指派三十贵族组成寡头政府，中止民主机构。",
+        "enUS": "After the Peloponnesian War, Spartan commander Lysander appointed thirty nobles to form an oligarchy, suspending democratic institutions."
+      }
+    },
+    {
+      "id": "133a2dd2-fdf5-4e8e-b34b-a606dcc53c10",
+      "date": "-399",
+      "title": {
+        "zhCN": "雅典公民法庭判处苏格拉底死刑",
+        "enUS": "Athenian Court Sentences Socrates to Death"
+      },
+      "description": {
+        "zhCN": "哲学家苏格拉底被控亵渎神明与腐蚀青年，五百人陪审团以280票对220票判处其饮毒堇汁死刑。",
+        "enUS": "Philosopher Socrates was charged with impiety and corrupting youth; 500-juror court sentenced him to drink hemlock by 280 to 220 votes."
+      }
+    },
+    {
+      "id": "24be7021-7551-4308-8e54-1acf356f154c",
+      "date": "-371-07",
+      "title": {
+        "zhCN": "留克特拉战役与斯巴达霸权终结",
+        "enUS": "Battle of Leuctra and End of Spartan Hegemony"
+      },
+      "description": {
+        "zhCN": "底比斯将领伊巴密浓达在留克特拉平原以斜线战术击败斯巴达军，斯巴达王克莱昂伯罗图斯阵亡。",
+        "enUS": "Theban general Epaminondas employed an oblique formation to defeat the Spartan army at Leuctra, resulting in the death of King Cleombrotus of Sparta."
+      }
+    },
+    {
+      "id": "709e50ab-1716-44c7-9f5f-1d35c4398c83",
+      "date": "-346",
+      "title": {
+        "zhCN": "演说家伊索克拉底致信马其顿王腓力二世",
+        "enUS": "Orator Isocrates Addresses Philip II of Macedon"
+      },
+      "description": {
+        "zhCN": "雅典演说家伊索克拉底发表《致腓力书》，呼吁马其顿国王领导希腊各邦东征波斯以解决城邦内斗。",
+        "enUS": "Athenian orator Isocrates published 'To Philip', urging Macedonian king to lead Greek states in an eastern campaign against Persia to resolve internal conflicts."
+      }
+    },
+    {
+      "id": "a430ba86-51ea-4888-bbbb-6d6b10fa4af2",
+      "date": "-338",
+      "title": {
+        "zhCN": "喀罗尼亚战役与科林斯同盟成立",
+        "enUS": "Battle of Chaeronea and Formation of League of Corinth"
+      },
+      "description": {
+        "zhCN": "马其顿腓力二世在喀罗尼亚击败雅典-底比斯联军，次年召集希腊城邦签订盟约，确立马其顿霸权。",
+        "enUS": "Macedonian king Philip II defeated the Athenian-Theban alliance at Chaeronea. The following year, Greek city-states signed a treaty establishing Macedonian hegemony."
+      }
+    },
+    {
+      "id": "a49327ef-73a6-4c51-8720-3bad96299bbc",
+      "date": "-335",
+      "title": {
+        "zhCN": "亚历山大军队摧毁底比斯城",
+        "enUS": "Alexander's Destruction of Thebes"
+      },
+      "description": {
+        "zhCN": "底比斯趁亚历山大北上时反叛马其顿统治，亚历山大率军攻破城池，处决六千人，幸存者被卖为奴并焚毁城市。。",
+        "enUS": "Thebes rebelled against Macedonian rule while Alexander campaigned north. Alexander's forces captured the city, executed 6,000 rebels, enslaved survivors, and razed the city."
+      }
+    },
+    {
+      "id": "5f30beb0-3fe3-4b26-b39b-d944eb999b79",
+      "date": "-334-05",
+      "title": {
+        "zhCN": "亚历山大东征首战击败波斯总督",
+        "enUS": "Alexander's Victory at Granicus River"
+      },
+      "description": {
+        "zhCN": "亚历山大率军渡过赫勒斯滂海峡后，在小亚细亚格拉尼库斯河岸击溃波斯总督门农指挥的军队。",
+        "enUS": "After crossing the Hellespont, Alexander defeated the army of Persian satraps commanded by Memnon of Rhodes at the Granicus River in Asia Minor."
+      }
+    },
+    {
+      "id": "70a61c47-bc96-4ca9-b2aa-5f13b6e8fa1d",
+      "date": "-331-10",
+      "title": {
+        "zhCN": "亚历山大在美索不达米亚歼灭波斯主力军",
+        "enUS": "Decisive Macedonian Victory at Gaugamela"
+      },
+      "description": {
+        "zhCN": "亚历山大军队在巴比伦以北高加米拉平原击溃波斯国王大流士三世亲率的主力部队，大流士逃亡后被杀。",
+        "enUS": "Alexander's forces crushed the Persian army led by Darius III on the plains of Gaugamela north of Babylon. Darius fled and was later killed."
+      }
+    },
+    {
+      "id": "400515a2-8edf-420e-8876-4d9367ff3f2b",
+      "date": "-323-06",
+      "title": {
+        "zhCN": "亚历山大三世于巴比伦病逝",
+        "enUS": "Death of Alexander III in Babylon"
+      },
+      "description": {
+        "zhCN": "亚历山大在巴比伦宫殿突发高热，十日后病逝，未指定继承人。",
+        "enUS": "Alexander developed a sudden fever in the palace of Babylon and died ten days later without naming a successor."
+      }
+    },
+    {
+      "id": "eb8eb07c-309a-4bba-9c26-3790932e6e6f",
+      "date": "-322",
+      "title": {
+        "zhCN": "马其顿镇压希腊城邦独立运动",
+        "enUS": "Macedonian Suppression of Lamian War"
+      },
+      "description": {
+        "zhCN": "马其顿摄政安提帕特在色萨利克兰农战役击败雅典-埃托利亚联军，雅典民主政体被寡头取代。",
+        "enUS": "Macedonian regent Antipater defeated the Athenian-Aetolian coalition at Crannon in Thessaly, replacing Athenian democracy with an oligarchy."
+      }
+    },
+    {
       "id": "121edda3-da00-4872-91a9-b78331ea33c5",
       "date": "-221",
       "title": {
@@ -34,6 +250,18 @@
       "description": {
         "zhCN": "刘邦在定陶（今山东菏泽定陶区）汜水之阳举行登基大典。楚王韩信、梁王彭越等诸侯王联名上书拥立，刘邦接受帝位，定国号为“汉”，建都雒阳（后迁长安），正式建立汉王朝，史称西汉。",
         "enUS": "Liu Bang held a coronation ceremony at the north bank of the Si River in Dingtao (modern Dingtao District, Heze, Shandong). Kings of Chu (Han Xin), Liang (Peng Yue), and other feudal lords jointly petitioned for his enthronement. Liu Bang accepted the imperial title, established the state name as \"Han,\" and initially set the capital at Luoyang (later moved to Chang'an), formally founding the Han Dynasty, historically known as the Western Han."
+      }
+    },
+    {
+      "id": "20fe40e4-14f9-4818-bb43-d20971d7fff0",
+      "date": "-146",
+      "title": {
+        "zhCN": "罗马军队彻底摧毁科林斯城",
+        "enUS": "Roman Destruction of Corinth"
+      },
+      "description": {
+        "zhCN": "执政官卢基乌斯·穆米乌斯攻占反抗罗马统治的科林斯城，成年男性被处决，妇孺被卖为奴，城市建筑焚毁。",
+        "enUS": "Consul Lucius Mummius captured rebellious Corinth, executed adult males, sold women and children into slavery, and burned the city."
       }
     },
     {
@@ -813,8 +1041,21 @@
       },
       "type": "tag",
       "events": [
+        "8a9d5560-4b0d-4632-a86f-56caa2e2a284",
+        "833e981b-183f-40af-9634-ce5b3fe41182",
+        "816e2af8-1cd7-475c-bb5f-870f3a8f518a",
+        "01079251-5e5f-4d37-88c8-85f7d72daf23",
+        "7ee9e957-3550-4cdc-88fb-1686100b16c7",
+        "24be7021-7551-4308-8e54-1acf356f154c",
+        "a430ba86-51ea-4888-bbbb-6d6b10fa4af2",
+        "a49327ef-73a6-4c51-8720-3bad96299bbc",
+        "5f30beb0-3fe3-4b26-b39b-d944eb999b79",
+        "70a61c47-bc96-4ca9-b2aa-5f13b6e8fa1d",
+        "400515a2-8edf-420e-8876-4d9367ff3f2b",
+        "eb8eb07c-309a-4bba-9c26-3790932e6e6f",
         "121edda3-da00-4872-91a9-b78331ea33c5",
         "a0982bdc-39b2-4309-be25-4a90f2784fcd",
+        "20fe40e4-14f9-4818-bb43-d20971d7fff0",
         "7688de35-7506-4c51-93da-b38906755599",
         "53f85f57-e1f1-4412-8573-a4d78cacb770",
         "fbeb7172-6b2d-41ff-906c-9195158c5760",
@@ -900,17 +1141,17 @@
       "events": []
     },
     {
-      "type": "tag",
-      "color": "#000033",
+      "id": "b056f8f5-5290-466c-a08a-e4a9a0120389",
       "name": {
         "zhCN": "前现代英国",
         "enUS": "Pre-Modern Britain"
       },
+      "color": "#000033",
       "description": {
         "zhCN": "从史前文明至光荣革命（1688年），涵盖凯尔特人定居、罗马统治、盎格鲁-撒克逊七国、诺曼征服、封建王朝（金雀花、都铎、斯图亚特）等阶段，以王权与贵族斗争、宗教改革和殖民扩张初兴为特征。",
         "enUS": "From prehistoric settlements to the Glorious Revolution (1688 CE), covering Celtic tribes, Roman occupation, Anglo-Saxon heptarchy, Norman Conquest, and feudal dynasties (Plantagenet, Tudor, Stuart), characterized by monarchy-aristocracy conflicts, Reformation, and early colonial expansion."
       },
-      "id": "b056f8f5-5290-466c-a08a-e4a9a0120389",
+      "type": "tag",
       "events": [
         "53f85f57-e1f1-4412-8573-a4d78cacb770",
         "5a9ccdad-787a-4df6-a226-313251a029d6",
@@ -933,19 +1174,81 @@
       ]
     },
     {
-      "type": "tag",
-      "color": "#0000AA",
+      "id": "da36efb3-835c-43cf-af9a-66850f37c944",
       "name": {
         "zhCN": "现代英国",
         "enUS": "Modern Britain"
       },
+      "color": "#0000AA",
       "description": {
         "zhCN": "以光荣革命确立君主立宪制为起点，经历工业革命、大英帝国扩张、两次世界大战及战后转型，形成现代政治经济体系。涵盖汉诺威王朝、温莎王朝及当代政党政治阶段。",
         "enUS": "Beginning with the constitutional monarchy established by the Glorious Revolution (1689 CE), it witnessed the Industrial Revolution, British Empire's rise and fall, two World Wars, and postwar transformation into a modern political-economic system, spanning Hanover-Windsor dynasties and party politics."
       },
-      "id": "da36efb3-835c-43cf-af9a-66850f37c944",
+      "type": "tag",
+      "events": []
+    },
+    {
+      "type": "tag",
+      "color": "#170900",
+      "name": {
+        "zhCN": "欧洲中世纪",
+        "enUS": "Medieval Europe"
+      },
+      "description": {
+        "zhCN": "从西罗马帝国灭亡至东罗马帝国陷落，以封建制度、基督教会权威和庄园经济为特征，社会结构呈现等级秩序。",
+        "enUS": "From the fall of Western Rome to the collapse of Byzantium, marked by feudalism, Christian theocracy, and manorial economy, with hierarchical social structures."
+      },
+      "id": "4df73e90-e6ef-4920-b082-c08aa14ee533",
+      "events": []
+    },
+    {
+      "type": "tag",
+      "color": "#1468AD",
+      "name": {
+        "zhCN": "古希腊",
+        "enUS": "Ancient Greek"
+      },
+      "description": {
+        "zhCN": "从爱琴文明至罗马征服，涵盖克里特-迈锡尼文明、荷马时代、城邦鼎盛期（雅典、斯巴达）及希腊化时代。",
+        "enUS": "From the Aegean civilizations to Roman conquest, covering Minoan-Mycenaean cultures, Homeric Age, city-state zenith (Athens, Sparta), and Hellenistic era."
+      },
+      "id": "43cb5812-fe15-41e7-8f7c-f300bb4fa59e",
+      "events": [
+        "8a9d5560-4b0d-4632-a86f-56caa2e2a284",
+        "833e981b-183f-40af-9634-ce5b3fe41182",
+        "abf1e138-243d-4e8b-97ec-d6486d9ee63d",
+        "816e2af8-1cd7-475c-bb5f-870f3a8f518a",
+        "01079251-5e5f-4d37-88c8-85f7d72daf23",
+        "33273c88-2d49-4c66-a016-99b53b9ed83f",
+        "ed64ce45-868f-4863-9830-ef5c888fc280",
+        "419a94c6-6b10-4629-b1ad-f1e36b35b357",
+        "7ee9e957-3550-4cdc-88fb-1686100b16c7",
+        "133a2dd2-fdf5-4e8e-b34b-a606dcc53c10",
+        "24be7021-7551-4308-8e54-1acf356f154c",
+        "709e50ab-1716-44c7-9f5f-1d35c4398c83",
+        "a430ba86-51ea-4888-bbbb-6d6b10fa4af2",
+        "a49327ef-73a6-4c51-8720-3bad96299bbc",
+        "5f30beb0-3fe3-4b26-b39b-d944eb999b79",
+        "70a61c47-bc96-4ca9-b2aa-5f13b6e8fa1d",
+        "400515a2-8edf-420e-8876-4d9367ff3f2b",
+        "eb8eb07c-309a-4bba-9c26-3790932e6e6f",
+        "20fe40e4-14f9-4818-bb43-d20971d7fff0"
+      ]
+    },
+    {
+      "type": "tag",
+      "color": "#62005A",
+      "name": {
+        "zhCN": "古罗马",
+        "enUS": "Ancient Roman"
+      },
+      "description": {
+        "zhCN": "从王政时代至西罗马灭亡，经历共和国扩张、帝国统一及东西分裂，以意大利半岛为中心，涵盖地中海全域的法律体系、军事征服和工程建筑传统。",
+        "enUS": "From the Roman Kingdom to the fall of Western Rome, spanning Republican expansion, imperial unification, and division, centered on Italy with Mediterranean-wide legal systems, military conquests, and architectural legacy."
+      },
+      "id": "5c4f795f-cd71-4155-83a5-93ff87171ad8",
       "events": []
     }
   ],
-  "createdAt": 1752584248409
+  "createdAt": 1752640943244
 }
