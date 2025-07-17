@@ -25,7 +25,13 @@
         <n-button text @click="addRailBefore">
           <n-icon><add20-regular /></n-icon>
         </n-button>
+        <n-button text @click="removeRail" v-if="railEditing">
+          <n-icon><subtract20-regular /></n-icon>
+        </n-button>
         <n-h4 @click="toggleEditRail" style="cursor: pointer; flex-grow: 1">{{ title }}</n-h4>
+        <n-button text @click="removeRail" v-if="railEditing">
+          <n-icon><subtract20-regular /></n-icon>
+        </n-button>
         <n-button text @click="addRailAfter">
           <n-icon><add20-regular /></n-icon>
         </n-button>
@@ -128,7 +134,12 @@ import { useI18n } from 'vue-i18n'
 import IconTag from '@/components/IconTag.vue'
 import { useRailStore } from '@/stores/railStore'
 import { useDragTagStore } from '@/stores/dragTagStore'
-import { Add20Regular, ChevronRight20Regular, ChevronLeft20Regular } from '@vicons/fluent'
+import {
+  Add20Regular,
+  Subtract20Regular,
+  ChevronRight20Regular,
+  ChevronLeft20Regular,
+} from '@vicons/fluent'
 
 const { t } = useI18n()
 
@@ -279,6 +290,11 @@ const moveRailBackward = () => {
   railStore.moveRailBackward(props.railId)
 }
 
+const removeRail = () => {
+  const railStore = useRailStore()
+  railStore.removeRail(props.railId)
+}
+
 const toggleEditRail = () => {
   railEditing.value = !railEditing.value
 }
@@ -313,7 +329,7 @@ const onTagDroppedHeader = (event: DragEvent) => {
 }
 
 .event-list {
-  width: 350px;
+  width: 300px;
   height: 100%;
   margin: 0;
   display: flex;
