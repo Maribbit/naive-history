@@ -7,6 +7,8 @@
       borderLeftWidth: '1px',
       borderRightWidth: '1px',
     }"
+    @mouseenter="handleMouseEnter"
+    @mouseleave="handleMouseLeave"
   >
     <div
       :style="{
@@ -134,6 +136,7 @@ import { useI18n } from 'vue-i18n'
 import IconTag from '@/components/IconTag.vue'
 import { useRailStore } from '@/stores/railStore'
 import { useDragTagStore } from '@/stores/dragTagStore'
+import { useGlobalTimelineStore } from '@/stores/globalTimelineStore'
 import {
   Add20Regular,
   Subtract20Regular,
@@ -164,6 +167,18 @@ const props = withDefaults(defineProps<Props>(), {
 const timelineSvg = ref<SVGElement>()
 
 const svgHeight = useElementHeight(timelineSvg)
+
+// 全局时间轴store
+const globalTimelineStore = useGlobalTimelineStore()
+
+// 悬浮处理方法
+const handleMouseEnter = () => {
+  globalTimelineStore.setHoveredRail(props.railId)
+}
+
+const handleMouseLeave = () => {
+  globalTimelineStore.setHoveredRail(null)
+}
 
 const eventsDateList = computed(() => {
   return props.events.map((event) => {

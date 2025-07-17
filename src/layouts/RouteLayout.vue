@@ -106,10 +106,14 @@
             </div>
           </template>
           <template #2>
-            <div class="main-content" id="main-content">
-              <RouterView />
-              <EditTagDrawer />
-              <EditEventDrawer />
+            <div class="main-content-container">
+              <div class="main-content" id="main-content">
+                <RouterView />
+                <EditTagDrawer />
+                <EditEventDrawer />
+              </div>
+              <!-- 全局时间轴 -->
+              <GlobalTimeline />
             </div>
           </template>
         </n-split>
@@ -143,6 +147,7 @@ import EditEventDrawer from '@/drawer/EditEventDrawer.vue'
 // 注册所有可能的面板组件
 import TagPanel from '@/components/TagPanel.vue'
 import ExportDataModal from '@/components/ExportDataModal.vue'
+import GlobalTimeline from '@/components/GlobalTimeline.vue'
 import { useDrawerStore } from '@/stores/drawerStore'
 
 const props = defineProps<{
@@ -308,10 +313,17 @@ body {
   overflow: auto;
 }
 
+.main-content-container {
+  display: flex;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
 .main-content {
   position: relative;
   height: 100%;
-  width: 100%;
+  flex: 1;
   overflow: auto;
 }
 
