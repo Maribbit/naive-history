@@ -20,8 +20,8 @@
         "enUS": "Founding of Rome"
       },
       "description": {
-        "zhCN": "传说罗慕路斯在帕拉提诺山建立罗马城，杀其弟雷穆斯，成为首任国王。",
-        "enUS": "Legend holds that Romulus established Rome on Palatine Hill after killing his brother Remus, becoming its first king."
+        "zhCN": "传说中罗慕路斯在台伯河畔帕拉蒂尼山建立罗马城，标志着古罗马历史的开端。",
+        "enUS": "According to legend, Romulus founded the city of Rome on the Palatine Hill by the Tiber River, marking the beginning of ancient Roman history."
       }
     },
     {
@@ -76,12 +76,12 @@
       "id": "b900c9f1-2208-44b7-8808-7fe7341e9160",
       "date": "-509",
       "title": {
-        "zhCN": "罗马共和国建立",
-        "enUS": "Establishment of Roman Republic"
+        "zhCN": "罗马共和国成立",
+        "enUS": "Founding of the Roman Republic"
       },
       "description": {
-        "zhCN": "罗马贵族卢基乌斯·尤尼乌斯·布鲁图斯领导民众驱逐国王塔克文，废除王政，设立两名任期一年的执政官。",
-        "enUS": "Aristocrat Lucius Junius Brutus led the expulsion of King Tarquinius Superbus, abolished monarchy, and established two annually elected consuls."
+        "zhCN": "罗马推翻了最后一位国王卢修斯·塔克文·苏佩布的统治，建立了共和制政体，由元老院、执政官和人民大会共同管理。",
+        "enUS": "Rome overthrew the rule of its last king, Lucius Tarquinius Superbus, and established a republican government managed by the Senate, consuls, and popular assemblies."
       }
     },
     {
@@ -106,6 +106,18 @@
       "description": {
         "zhCN": "小亚细亚的希腊城邦反抗波斯统治的起义，雅典给予援助，成为希波战争的直接导火索。",
         "enUS": "Greek city-states in Asia Minor revolted against Persian rule, with Athenian aid, directly sparking the Greco-Persian Wars."
+      }
+    },
+    {
+      "id": "32fc11f3-24f2-4b2f-9151-5fbcf3e28fed",
+      "date": "-494",
+      "title": {
+        "zhCN": "平民第一次大撤离",
+        "enUS": "First Secession of the Plebs"
+      },
+      "description": {
+        "zhCN": "罗马平民因债务和政治权利不公，集体撤离罗马城至圣山，迫使贵族设立保民官，以保护平民利益。",
+        "enUS": "Roman plebeians collectively withdrew from Rome to the Sacred Mount due to debt and political inequality, forcing the patricians to establish the office of Tribune of the Plebs to protect plebeian interests."
       }
     },
     {
@@ -142,6 +154,18 @@
       "description": {
         "zhCN": "罗马首部成文法刻于十二块铜表，公开陈列于广场，确立法律面前平民与贵族平等原则。",
         "enUS": "Rome's first written law code inscribed on bronze tablets displayed in the Forum, establishing equality before the law for plebeians and patricians."
+      }
+    },
+    {
+      "id": "5d05ca9d-2251-4b57-890d-d59054684a64",
+      "date": "-449",
+      "title": {
+        "zhCN": "平民第二次大撤离",
+        "enUS": "Second Secession of the Plebs"
+      },
+      "description": {
+        "zhCN": "平民再次集体撤离，要求重新设立保民官，并使十二铜表法得到更广泛的实施，巩固了平民权利。",
+        "enUS": "Plebeians again collectively seceded, demanding the re-establishment of the Tribune of the Plebs and broader implementation of the Twelve Tables, solidifying plebeian rights."
       }
     },
     {
@@ -190,6 +214,30 @@
       "description": {
         "zhCN": "哲学家苏格拉底被控亵渎神明与腐蚀青年，五百人陪审团以280票对220票判处其饮毒堇汁死刑。",
         "enUS": "Philosopher Socrates was charged with impiety and corrupting youth; 500-juror court sentenced him to drink hemlock by 280 to 220 votes."
+      }
+    },
+    {
+      "id": "c37635a2-ea62-4eaa-aa27-a2f36ccc431d",
+      "date": "-396",
+      "title": {
+        "zhCN": "罗马攻克维爱",
+        "enUS": "Rome Conquers Veii"
+      },
+      "description": {
+        "zhCN": "经过十年围攻，罗马将军卡米卢斯率军攻陷伊特鲁里亚重要城邦维爱，极大扩张了罗马领土和资源，巩固了其在拉丁姆地区的霸权。",
+        "enUS": "After a ten-year siege, Roman general Camillus captured Veii, a major Etruscan city-state, significantly expanding Roman territory and resources and solidifying its dominance in Latium."
+      }
+    },
+    {
+      "id": "20c7d9ad-102e-4d87-88dc-8d39ea292afb",
+      "date": "-390",
+      "title": {
+        "zhCN": "高卢人洗劫罗马",
+        "enUS": "Sack of Rome by Gauls"
+      },
+      "description": {
+        "zhCN": "卢人入侵并洗劫了罗马城，焚毁了部分建筑，对罗马造成巨大打击，但罗马最终得以重建并从中吸取教训。",
+        "enUS": "Gauls invaded and sacked the city of Rome, burning parts of it, causing significant damage to Rome, but Rome was eventually rebuilt and learned from the experience."
       }
     },
     {
@@ -289,6 +337,18 @@
       }
     },
     {
+      "id": "05c5ec6f-51bb-4e90-ac6a-bc7cd2047e16",
+      "date": "-312",
+      "title": {
+        "zhCN": "阿皮亚大道开工",
+        "enUS": "Construction of Appian Way Begins"
+      },
+      "description": {
+        "zhCN": "罗马修建连接罗马与卡普亚的重要军事和商业大道，促进了人员物资流通，对罗马的军事扩张和经济发展意义重大。",
+        "enUS": "Rome began construction of a vital military and commercial road connecting Rome and Capua, facilitating the movement of people and goods, and significantly impacting Roman military expansion and economic development."
+      }
+    },
+    {
       "id": "a49327ef-73a6-4c51-8720-3bad96299bbc",
       "date": "-280",
       "title": {
@@ -313,6 +373,18 @@
       }
     },
     {
+      "id": "842ddbf7-ab7e-4a36-87ca-78c04c07bde2",
+      "date": "-264",
+      "title": {
+        "zhCN": "第一次布匿战争爆发",
+        "enUS": "First Punic War Begins"
+      },
+      "description": {
+        "zhCN": "罗马与迦太基为争夺西西里岛控制权爆发冲突，标志着罗马共和国向海外扩张的开始。",
+        "enUS": "Conflict erupted between Rome and Carthage over control of Sicily, marking the beginning of the Roman Republic's overseas expansion."
+      }
+    },
+    {
       "id": "775b5d42-7cdf-49ea-8cbd-7beaa5f2a069",
       "date": "-242",
       "title": {
@@ -322,6 +394,18 @@
       "description": {
         "zhCN": "叙拉古的伟大科学家和数学家阿基米德在罗马围攻中城破身亡，他的许多发明和原理对科学发展有深远影响。",
         "enUS": "Archimedes, the great scientist and mathematician of Syracuse, died during the Roman siege of the city; his many inventions and principles had a profound impact on scientific development."
+      }
+    },
+    {
+      "id": "b5448610-598e-4636-a1ea-d54f9250e624",
+      "date": "-241",
+      "title": {
+        "zhCN": "第一次布匿战争结束",
+        "enUS": "First Punic War Ends"
+      },
+      "description": {
+        "zhCN": "罗马战胜迦太基，获得西西里岛、撒丁岛和科西嘉岛，成为地中海地区的主要海上强国。",
+        "enUS": "Rome defeated Carthage, gaining Sicily, Sardinia, and Corsica, becoming a major naval power in the Mediterranean region."
       }
     },
     {
@@ -338,14 +422,14 @@
     },
     {
       "id": "d4082c73-3c2f-41c8-9948-fa2e0ad858ab",
-      "date": "-216",
+      "date": "-218",
       "title": {
-        "zhCN": "坎尼战役",
-        "enUS": "Hannibal's Victory at Cannae"
+        "zhCN": "第二次布匿战争爆发",
+        "enUS": "Second Punic War Begins"
       },
       "description": {
-        "zhCN": "迦太基统帅汉尼拔以双翼包抄战术全歼八万罗马军队，执政官保卢斯战死。",
-        "enUS": "Carthaginian general Hannibal annihilated 80,000 Roman troops with a double-envelopment tactic; Consul Lucius Aemilius Paullus died in battle."
+        "zhCN": "迦太基将军汉尼拔翻越阿尔卑斯山入侵意大利，引发了罗马与迦太基之间规模最大、影响最深远的战争。",
+        "enUS": "Carthaginian general Hannibal invaded Italy by crossing the Alps, sparking the largest and most impactful war between Rome and Carthage."
       }
     },
     {
@@ -373,6 +457,18 @@
       }
     },
     {
+      "id": "8d0833f4-c74e-485d-9435-8f626f02f904",
+      "date": "-201",
+      "title": {
+        "zhCN": "第二次布匿战争结束",
+        "enUS": "Second Punic War Ends"
+      },
+      "description": {
+        "zhCN": "迦太基战败，被迫割让所有海外领土并缴纳巨额赔款，罗马成为地中海西部毋庸置疑的霸主。",
+        "enUS": "Carthage was defeated, forced to cede all overseas territories and pay a large indemnity, making Rome the undisputed hegemon of the Western Mediterranean."
+      }
+    },
+    {
       "id": "f749e31c-6972-47c8-8c40-5c2adba29afb",
       "date": "-197",
       "title": {
@@ -397,6 +493,18 @@
       }
     },
     {
+      "id": "f6560193-2bff-42f1-bd28-31c325429c3d",
+      "date": "-149",
+      "title": {
+        "zhCN": "第三次布匿战争爆发",
+        "enUS": "Third Punic War Begins"
+      },
+      "description": {
+        "zhCN": "罗马对迦太基发起最后的战争，以彻底摧毁其潜在的威胁，反映了罗马的扩张野心。",
+        "enUS": "Rome launched a final war against Carthage to completely destroy its potential threat, reflecting Rome's expansionist ambitions."
+      }
+    },
+    {
       "id": "20fe40e4-14f9-4818-bb43-d20971d7fff0",
       "date": "-146",
       "title": {
@@ -409,27 +517,39 @@
       }
     },
     {
+      "id": "23a8d189-bf88-404f-a1d3-827639e23e13",
+      "date": "-146",
+      "title": {
+        "zhCN": "迦太基城被毁",
+        "enUS": "Destruction of Carthage"
+      },
+      "description": {
+        "zhCN": "罗马攻陷并彻底摧毁迦太基城，标志着迦太基的终结，其领土成为罗马非洲行省。",
+        "enUS": "Rome captured and completely destroyed the city of Carthage, marking the end of Carthage, with its territory becoming the Roman province of Africa."
+      }
+    },
+    {
       "id": "8d39e70c-fc3e-45c2-994d-d8ebc6fdfc32",
       "date": "-133",
       "title": {
-        "zhCN": "提比略·格拉古遭元老院贵族杀害",
-        "enUS": "Assassination of Tiberius Gracchus"
+        "zhCN": "提比略·格拉古改革",
+        "enUS": "Tiberius Gracchus' Reforms"
       },
       "description": {
-        "zhCN": "保民官提比略·格拉古提出土地改革法案遭元老院否决，其在公民大会现场被贵族支持者杀害。",
-        "enUS": "Tribune Tiberius Gracchus was killed by senators' supporters at the Assembly after his land reform bill was rejected by the Senate."
+        "zhCN": "保民官提比略·格拉古提出土地改革法案，旨在解决贫富分化和社会矛盾，但最终被反对派刺杀，开启了罗马政治暴力的先河。",
+        "enUS": "Tiberius Gracchus, a tribune of the plebs, proposed land reform to address wealth disparity and social conflict, but was ultimately assassinated by opponents, initiating an era of political violence in Rome."
       }
     },
     {
       "id": "29fdcf0b-322f-4b64-8061-661159ea13ed",
       "date": "-107",
       "title": {
-        "zhCN": "盖乌斯·马略推行募兵制",
-        "enUS": "Gaius Marius Institutes Professional Army"
+        "zhCN": "马略军事改革开始",
+        "enUS": "Marius' Military Reforms Begin"
       },
       "description": {
-        "zhCN": "执政官马略废除财产兵役限制，允许无产者入伍，由国家统一装备并发军饷。",
-        "enUS": "Consul Gaius Marius abolished property requirements for soldiers, allowing proletarians to enlist with state-provided equipment and salaries."
+        "zhCN": "盖乌斯·马略允许无产者入伍，创建了职业化军队，增强了军队战斗力，但也为个人军事独裁埋下伏笔。",
+        "enUS": "Gaius Marius allowed landless citizens to enlist, creating a professional army that increased military effectiveness but also laid the groundwork for individual military dictatorships."
       }
     },
     {
@@ -437,23 +557,83 @@
       "date": "-82",
       "title": {
         "zhCN": "苏拉进军罗马",
-        "enUS": "Sulla Seizes Rome by Force"
+        "enUS": "Sulla's First March on Rome"
       },
       "description": {
-        "zhCN": "卢基乌斯·科尔内利乌斯·苏拉率军团攻入罗马城，宣布自己为独裁官，实施“公敌宣告”清除政敌。",
-        "enUS": "Lucius Cornelius Sulla led legions into Rome, declared himself dictator, and initiated proscriptions to eliminate political opponents."
+        "zhCN": "马略的对手苏拉率军攻入罗马城，镇压政治对手，开创了罗马将领以武力干预政治的先例，标志着罗马共和国危机的加剧。",
+        "enUS": "Sulla, Marius' opponent, marched his army into Rome to suppress political rivals, setting a precedent for Roman generals to intervene in politics by force and escalating the crisis of the Roman Republic."
       }
     },
     {
       "id": "2115a065-3a1a-4848-b464-ae8cdb124617",
-      "date": "-49-01-10",
+      "date": "-73",
       "title": {
-        "zhCN": "凯撒率军跨越卢比孔河",
-        "enUS": "Caesar Crosses the Rubicon River"
+        "zhCN": "斯巴达克斯起义爆发",
+        "enUS": "Spartacus' Revolt Begins"
       },
       "description": {
-        "zhCN": "尤利乌斯·凯撒违反法律率第十三军团渡河进军意大利，触发内战。",
-        "enUS": "Julius Caesar led the 13th Legion across the Rubicon into Italy, violating Roman law and triggering civil war."
+        "zhCN": "角斗士斯巴达克斯领导大规模奴隶起义，震撼了罗马共和国，暴露了奴隶制度的脆弱性。",
+        "enUS": "The gladiator Spartacus led a massive slave revolt that shook the Roman Republic and exposed the fragility of the slave system."
+      }
+    },
+    {
+      "id": "25ad18a8-b121-4570-85ef-d278053af568",
+      "date": "-71",
+      "title": {
+        "zhCN": "斯巴达克斯起义被镇压",
+        "enUS": "Spartacus' Revolt Suppressed"
+      },
+      "description": {
+        "zhCN": "克拉苏和庞培联手镇压了斯巴达克斯起义，数千名起义者被处死，显示了罗马统治的残酷性。",
+        "enUS": "Crassus and Pompey together suppressed Spartacus' revolt, with thousands of rebels executed, demonstrating the brutality of Roman rule."
+      }
+    },
+    {
+      "id": "0d894b8d-d98e-4adc-8cf7-9335ad3773b1",
+      "date": "-60",
+      "title": {
+        "zhCN": "第一次三巨头同盟成立",
+        "enUS": "Formation of the First Triumvirate"
+      },
+      "description": {
+        "zhCN": "凯撒、庞培和克拉苏秘密结盟，共同掌握罗马政治权力，架空元老院，是共和国走向衰落的重要标志。",
+        "enUS": "Caesar, Pompey, and Crassus secretly formed an alliance to jointly wield Roman political power, bypassing the Senate, marking a significant sign of the Republic's decline."
+      }
+    },
+    {
+      "id": "4326261a-4990-44bc-baf4-f7e60b42f0df",
+      "date": "-58",
+      "title": {
+        "zhCN": "凯撒开始高卢战争",
+        "enUS": "Caesar Begins Gallic Wars"
+      },
+      "description": {
+        "zhCN": "凯撒在高卢地区发动一系列战役，最终征服高卢，为罗马带来了巨大财富和声望，也锻炼了他的军事力量。",
+        "enUS": "Caesar launched a series of campaigns in Gaul, ultimately conquering it, bringing immense wealth and prestige to Rome, and honing his military prowess."
+      }
+    },
+    {
+      "id": "7ba63625-dc32-4abb-b762-26b3a319b996",
+      "date": "-49",
+      "title": {
+        "zhCN": "凯撒渡过卢比孔河",
+        "enUS": "Caesar Crosses the Rubicon"
+      },
+      "description": {
+        "zhCN": "凯撒率军渡过卢比孔河，向罗马进军，标志着罗马内战的全面爆发，成为一句著名的历史格言。",
+        "enUS": "Caesar crossed the Rubicon with his army and marched on Rome, marking the full outbreak of the Roman Civil War and becoming a famous historical idiom."
+      }
+    },
+    {
+      "id": "0aa328eb-6bac-4a46-9ef6-605f26c3cc3f",
+      "date": "-49",
+      "title": {
+        "zhCN": "儒略历颁布",
+        "enUS": "Julian Calendar Introduced"
+      },
+      "description": {
+        "zhCN": "凯撒推行新的历法，比旧历更精确，成为欧洲沿用了16个世纪的标准历法，体现了罗马的科学和管理进步。",
+        "enUS": "Caesar introduced a new calendar, more accurate than the old one, which became the standard calendar in Europe for 16 centuries, reflecting Roman scientific and administrative progress."
       }
     },
     {
@@ -464,32 +644,56 @@
         "enUS": "Assassination of Julius Caesar"
       },
       "description": {
-        "zhCN": "尤利乌斯·凯撒在元老院被布鲁图斯、卡西乌斯等共和派议员刺杀，触发内战。",
-        "enUS": "Julius Caesar was assassinated in the Senate by republicans including Brutus and Cassius, triggering civil war."
+        "zhCN": "罗马独裁者凯撒在元老院被共和派刺杀，旨在恢复共和，但反而引发了更激烈的内战和政治混乱。",
+        "enUS": "Julius Caesar, dictator of Rome, was assassinated by republican conspirators in the Senate, intending to restore the Republic, but instead triggering more intense civil war and political chaos."
       }
     },
     {
       "id": "5a6d4ca7-d7a8-4c10-a387-71e500a57f1f",
-      "date": "-43-11",
+      "date": "-43",
       "title": {
         "zhCN": "后三头同盟成立",
         "enUS": "Formation of Second Triumvirate"
       },
       "description": {
-        "zhCN": "屋大维、马克·安东尼、马库斯·雷必达在博诺尼亚签订盟约，共同统治罗马五年。",
-        "enUS": "Octavian, Mark Antony, and Marcus Lepidus signed a five-year power-sharing pact at Bononia."
+        "zhCN": "屋大维、安东尼和雷必达结成同盟，共同掌握罗马权力，旨在报复刺杀凯撒者并分割权力。",
+        "enUS": "Octavian, Antony, and Lepidus formed an alliance to jointly wield Roman power, aiming to avenge Caesar's assassination and divide authority."
       }
     },
     {
       "id": "91965f5d-9b8c-4c2b-b850-71098ef26e84",
-      "date": "-31-09-02",
+      "date": "-31",
       "title": {
-        "zhCN": "屋大维舰队歼灭安东尼-埃及联军",
-        "enUS": "Octavian's Fleet Destroys Antony-Cleopatra Forces"
+        "zhCN": "亚克兴海战",
+        "enUS": "Battle of Actium"
       },
       "description": {
-        "zhCN": "阿格里帕指挥屋大维舰队在希腊西海岸击溃安东尼与克里奥帕特拉联合舰队，安东尼逃亡埃及。",
-        "enUS": "Agrippa commanded Octavian's fleet to defeat Antony and Cleopatra's navy off western Greece; Antony fled to Egypt."
+        "zhCN": "屋大维的舰队在希腊西海岸的亚克兴角击败安东尼和克利奥帕特拉的联军，标志着罗马内战的最终胜利。",
+        "enUS": "Octavian's fleet defeated the combined forces of Antony and Cleopatra at Actium on the western coast of Greece, marking the final victory of the Roman Civil War."
+      }
+    },
+    {
+      "id": "ccfb55bd-e84d-4778-8f3b-4098ce0f4447",
+      "date": "-30",
+      "title": {
+        "zhCN": "埃及并入罗马行省",
+        "enUS": "Egypt Annexed as Roman Province"
+      },
+      "description": {
+        "zhCN": "屋大维攻占埃及，克利奥帕特拉和安东尼自杀，埃及成为罗马的一个行省，为罗马提供了重要的粮食和财富来源。",
+        "enUS": "Octavian conquered Egypt, leading to the suicides of Cleopatra and Antony, and Egypt became a Roman province, providing Rome with a crucial source of grain and wealth."
+      }
+    },
+    {
+      "id": "ca716398-435d-4f14-8e94-1b18825063fb",
+      "date": "-27",
+      "title": {
+        "zhCN": "屋大维被授予奥古斯都称号",
+        "enUS": "Octavian Granted Title of Augustus"
+      },
+      "description": {
+        "zhCN": "元老院授予屋大维“奥古斯都”称号，标志着罗马共和国的终结和罗马帝国的开端，开创了罗马和平与繁荣的时代。",
+        "enUS": "The Senate granted Octavian the title of 'Augustus,' marking the end of the Roman Republic and the beginning of the Roman Empire, ushering in an era of Roman peace and prosperity."
       }
     },
     {
@@ -505,18 +709,6 @@
       }
     },
     {
-      "id": "ca716398-435d-4f14-8e94-1b18825063fb",
-      "date": "27-01-16",
-      "title": {
-        "zhCN": "屋大维获封奥古斯都",
-        "enUS": "Octavian Granted Title Augustus"
-      },
-      "description": {
-        "zhCN": "元老院授予屋大维“奥古斯都”称号，保留执政官、保民官及行省军队指挥权。",
-        "enUS": "The Senate granted Octavian the title 'Augustus' while he retained consulship, tribunician power, and military command over provinces."
-      }
-    },
-    {
       "id": "53f85f57-e1f1-4412-8573-a4d78cacb770",
       "date": "43",
       "title": {
@@ -529,27 +721,111 @@
       }
     },
     {
+      "id": "381aa89f-6383-4be3-b0d7-3d78f2a0d016",
+      "date": "54",
+      "title": {
+        "zhCN": "尼禄继位",
+        "enUS": "Nero Becomes Emperor"
+      },
+      "description": {
+        "zhCN": "克劳狄乌斯逝世后，尼禄继位，其统治初期表现良好，但后期因暴政和荒淫引发广泛不满。",
+        "enUS": "After Claudius' death, Nero ascended to the throne. His early reign was promising, but his later rule was marked by tyranny and extravagance, leading to widespread discontent."
+      }
+    },
+    {
+      "id": "603a3dfe-1b65-43fe-8c24-cf2dd5870e13",
+      "date": "64",
+      "title": {
+        "zhCN": "罗马大火",
+        "enUS": "Great Fire of Rome"
+      },
+      "description": {
+        "zhCN": "罗马城发生大规模火灾，对城市造成巨大破坏，尼禄被指控纵火并嫁祸基督徒，加剧了对基督徒的迫害。",
+        "enUS": "A massive fire broke out in Rome, causing extensive damage to the city. Nero was accused of arson and blaming Christians, intensifying the persecution of Christians."
+      }
+    },
+    {
       "id": "0b41f53e-4603-4d91-bf9d-1bf73c63bc7d",
       "date": "69",
       "title": {
-        "zhCN": "四帝之年",
-        "enUS": "Year of the Four Emperors"
+        "zhCN": "尼禄自杀与“四帝之年”开始",
+        "enUS": "Nero's Suicide and the 'Year of the Four Emperors' Begins"
       },
       "description": {
-        "zhCN": "尼禄死后，加尔巴被近卫军拥立，半年后被奥托刺杀；奥托被维特里乌斯击败自杀；维特里乌斯被韦帕芗军队处决。",
-        "enUS": "After Nero's death: Galba proclaimed by Praetorians, murdered by Otho after six months; Otho defeated by Vitellius and committed suicide; Vitellius executed by Vespasian's troops."
+        "zhCN": "尼禄因叛乱而自杀，导致罗马帝国陷入内战，一年内出现了四位皇帝，标志着帝国政治不稳定期的到来。",
+        "enUS": "Nero committed suicide due to rebellion, plunging the Roman Empire into civil war. Four emperors emerged within a single year, marking the beginning of a period of political instability for the empire."
+      }
+    },
+    {
+      "id": "c5f40809-fa01-4b69-ba07-b24761c8449d",
+      "date": "70",
+      "title": {
+        "zhCN": "耶路撒冷被攻陷",
+        "enUS": "Fall of Jerusalem"
+      },
+      "description": {
+        "zhCN": "罗马将军提图斯率军攻陷耶路撒冷，摧毁了第二圣殿，结束了第一次犹太战争，对犹太历史和文化产生了深远影响。",
+        "enUS": "Roman general Titus captured Jerusalem and destroyed the Second Temple, ending the First Jewish-Roman War, which had a profound impact on Jewish history and culture."
       }
     },
     {
       "id": "193ec195-fee7-4b72-bf77-c40dfcf68e23",
-      "date": "79-10-24",
+      "date": "79-08-24",
       "title": {
-        "zhCN": "维苏威火山埋没庞贝城",
-        "enUS": "Vesuvius Eruption Buries Pompeii"
+        "zhCN": "维苏威火山爆发",
+        "enUS": "Eruption of Mount Vesuvius"
       },
       "description": {
-        "zhCN": "火山爆发掩埋庞贝、赫库兰尼姆等城市，老普林尼为观测现象窒息身亡。",
-        "enUS": "Eruption buried Pompeii and Herculaneum; naturalist Pliny the Elder died observing the phenomenon."
+        "zhCN": "维苏威火山爆发，摧毁了庞贝、赫库兰尼姆等城市，造成巨大人员伤亡，但也为后世留下了保存完好的罗马城市遗址。",
+        "enUS": "Mount Vesuvius erupted, destroying cities like Pompeii and Herculaneum and causing immense casualties, but also preserving well-preserved Roman urban archaeological sites for posterity."
+      }
+    },
+    {
+      "id": "06d7d4a0-8ea4-410d-84dc-4bdbcfb467ff",
+      "date": "80",
+      "title": {
+        "zhCN": "罗马斗兽场竣工",
+        "enUS": "Colosseum Completed"
+      },
+      "description": {
+        "zhCN": "提图斯皇帝完成了其父韦斯巴芗启动的罗马斗兽场建设，成为罗马帝国宏伟建筑的象征，用于角斗士比赛和公共表演。",
+        "enUS": "Emperor Titus completed the construction of the Colosseum, initiated by his father Vespasian. It became a symbol of monumental Roman architecture, used for gladiatorial contests and public spectacles."
+      }
+    },
+    {
+      "id": "d4d20261-df37-4871-aaa9-d9af06f79dd9",
+      "date": "96",
+      "title": {
+        "zhCN": "图密善遇刺与五贤帝时代开始",
+        "enUS": "Assassination of Domitian and Beginning of the Five Good Emperors"
+      },
+      "description": {
+        "zhCN": "图密善被刺杀，元老院推举涅尔瓦继位，开启了罗马帝国长达近一个世纪的“五贤帝时代”，标志着相对和平与繁荣。",
+        "enUS": "Domitian was assassinated, and the Senate elected Nerva as emperor, initiating the nearly century-long 'Five Good Emperors' period of the Roman Empire, marked by relative peace and prosperity."
+      }
+    },
+    {
+      "id": "61b67e70-35ca-4d5a-8208-95291e563f62",
+      "date": "106",
+      "title": {
+        "zhCN": "罗马征服达契亚",
+        "enUS": "Roman Conquest of Dacia"
+      },
+      "description": {
+        "zhCN": "图拉真皇帝在两次达契亚战争后彻底征服达契亚王国，将其变为罗马行省，为帝国带来了巨额黄金和财富。",
+        "enUS": "Emperor Trajan completely conquered the Dacian kingdom after two Dacian Wars, transforming it into a Roman province and bringing immense gold and wealth to the empire."
+      }
+    },
+    {
+      "id": "d9af4790-850b-4e82-8f83-2982180ebe11",
+      "date": "113",
+      "title": {
+        "zhCN": "图拉真柱建成",
+        "enUS": "Trajan's Column Completed"
+      },
+      "description": {
+        "zhCN": "为纪念图拉真皇帝征服达契亚而修建的宏伟胜利柱，其螺旋浮雕生动描绘了战争场景，是罗马艺术和工程的杰作。",
+        "enUS": "A magnificent victory column built to commemorate Emperor Trajan's conquest of Dacia, with spiral reliefs vividly depicting war scenes, a masterpiece of Roman art and engineering."
       }
     },
     {
@@ -560,8 +836,32 @@
         "enUS": "Construction of Hadrian's Wall Begins"
       },
       "description": {
-        "zhCN": "罗马皇帝哈德良下令在不列颠岛北部修建长城，横跨今英格兰北部，用于防御北方部落。",
-        "enUS": "Emperor Hadrian ordered the construction of a defensive wall across northern Britain (modern northern England) to guard against northern tribes."
+        "zhCN": "哈德良皇帝下令在不列颠修建大型防御工事，以巩固帝国北部边界，防止野蛮部落入侵，是罗马防御工事的杰作。",
+        "enUS": "Emperor Hadrian ordered the construction of a large defensive fortification in Britain to secure the empire's northern border and prevent barbarian invasions, a masterpiece of Roman defensive engineering."
+      }
+    },
+    {
+      "id": "264cfa5c-2c84-4be3-bfc8-564c41258c74",
+      "date": "142",
+      "title": {
+        "zhCN": "安东尼长城开始修建",
+        "enUS": "Construction of Antonine Wall Begins"
+      },
+      "description": {
+        "zhCN": "安东尼·庇护在不列颠修建新的防御工事，一度取代哈德良长城成为罗马在不列颠的最北界。",
+        "enUS": "Antoninus Pius began constructing new fortifications in Britain, temporarily replacing Hadrian's Wall as Rome's northernmost frontier in Britain."
+      }
+    },
+    {
+      "id": "b724054e-6cd4-4bb9-81ea-113ed6663066",
+      "date": "165",
+      "title": {
+        "zhCN": "安东尼瘟疫爆发",
+        "enUS": "Antonine Plague Begins"
+      },
+      "description": {
+        "zhCN": "罗马帝国爆发大规模瘟疫，可能为天花或麻疹，导致大量人口死亡，对帝国社会和经济造成严重打击。",
+        "enUS": "A widespread plague, possibly smallpox or measles, erupted in the Roman Empire, causing significant population loss and severely impacting the empire's society and economy."
       }
     },
     {
@@ -572,8 +872,8 @@
         "enUS": "Constitutio Antoniniana"
       },
       "description": {
-        "zhCN": "皇帝卡拉卡拉颁布敕令，赋予帝国境内所有自由民罗马公民身份，扩大税基。",
-        "enUS": "Emperor Caracalla decreed Roman citizenship to all free inhabitants of the Empire, expanding the tax base."
+        "zhCN": "卡拉卡拉皇帝颁布敕令，授予帝国境内所有自由民罗马公民权，极大扩展了公民群体，但也导致公民权贬值和税基扩大。",
+        "enUS": "Emperor Caracalla issued an edict granting Roman citizenship to all free men within the empire, significantly expanding the citizen body but also devaluing citizenship and broadening the tax base."
       }
     },
     {
@@ -589,6 +889,18 @@
       }
     },
     {
+      "id": "db42e376-2eff-4509-b080-e07293269782",
+      "date": "235",
+      "title": {
+        "zhCN": "“三世纪危机”开始",
+        "enUS": "Beginning of the 'Crisis of the Third Century'"
+      },
+      "description": {
+        "zhCN": "塞维鲁王朝最后一位皇帝被刺杀，罗马帝国陷入长达50年的政治、军事和经济危机，频繁更换皇帝，边境压力巨大。",
+        "enUS": "The assassination of the last Severan emperor plunged the Roman Empire into a 50-year political, military, and economic crisis, marked by frequent changes in emperors and immense border pressure."
+      }
+    },
+    {
       "id": "09d6506a-e409-4db5-a716-14a47b823e74",
       "date": "239",
       "title": {
@@ -601,6 +913,18 @@
       }
     },
     {
+      "id": "580ce038-b290-44fa-8ca7-5664836c44bc",
+      "date": "260",
+      "title": {
+        "zhCN": "高卢帝国建立",
+        "enUS": "Gallic Empire Established"
+      },
+      "description": {
+        "zhCN": "罗马将领波斯图穆斯在高卢、不列颠和西班牙等地建立独立的政权，进一步分裂了罗马帝国，反映了中央政府的失控。",
+        "enUS": "Roman general Postumus established an independent polity in Gaul, Britain, and Hispania, further fragmenting the Roman Empire and reflecting the central government's loss of control."
+      }
+    },
+    {
       "id": "836a24d2-ecbe-436a-bca6-61a9dd16cb8d",
       "date": "265-12",
       "title": {
@@ -610,6 +934,114 @@
       "description": {
         "zhCN": "魏元帝曹奂在洛阳被迫将帝位禅让于晋王司马炎。司马炎改国号为晋，追尊司马懿为宣帝、司马师为景帝、司马昭为文帝，曹魏灭亡。",
         "enUS": "Emperor Cao Huan of Wei was forced to abdicate the throne to Sima Yan, King of Jin, in Luoyang. Sima Yan established the Jin dynasty, posthumously honoring Sima Yi as Emperor Xuan, Sima Shi as Emperor Jing, and Sima Zhao as Emperor Wen, marking the end of Cao Wei."
+      }
+    },
+    {
+      "id": "52397cb6-5700-444a-b14b-66c174154488",
+      "date": "267",
+      "title": {
+        "zhCN": "帕尔米拉帝国建立",
+        "enUS": "Palmyrene Empire Established"
+      },
+      "description": {
+        "zhCN": "东部帕尔米拉的统治者奥登纳图斯死后，其妻芝诺比娅建立独立帝国，控制了罗马东部行省，加剧了帝国分裂。",
+        "enUS": "After the death of Odenathus, ruler of Palmyra in the East, his wife Zenobia established an independent empire, controlling Rome's eastern provinces and intensifying the empire's fragmentation."
+      }
+    },
+    {
+      "id": "11f13d86-2b5b-4117-8e1a-92cf2dad5b5c",
+      "date": "271",
+      "title": {
+        "zhCN": "奥勒良城墙开始修建",
+        "enUS": "Construction of Aurelian Walls Begins"
+      },
+      "description": {
+        "zhCN": "奥勒良皇帝为保护罗马城免受蛮族入侵而修建了坚固的城墙，标志着罗马帝国防御策略的转变。",
+        "enUS": "Aurelian ascended to the throne. With his exceptional military and political skills, he reunified the Roman Empire in a short period, earning the title 'Restorer of the World'."
+      }
+    },
+    {
+      "id": "7e1622b9-71b4-4e4e-ae07-33ac9a346f79",
+      "date": "272",
+      "title": {
+        "zhCN": "罗马收复帕尔米拉",
+        "enUS": "Rome Recovers Palmyra"
+      },
+      "description": {
+        "zhCN": "奥勒良皇帝击败芝诺比娅的帕尔米拉军队，收复了东方分裂的行省，短暂恢复了帝国的统一。",
+        "enUS": "Emperor Aurelian defeated Zenobia's Palmyrene army and recovered the seceded eastern provinces, briefly restoring the empire's unity."
+      }
+    },
+    {
+      "id": "704f0e13-1846-44b5-93be-d59035cadad5",
+      "date": "274",
+      "title": {
+        "zhCN": "罗马收复高卢帝国",
+        "enUS": "Rome Recovers Gallic Empire"
+      },
+      "description": {
+        "zhCN": "奥勒良皇帝通过军事行动和外交手段，将高卢帝国重新并入罗马帝国，基本结束了“三世纪危机”中的分裂局面。",
+        "enUS": "Through military action and diplomacy, Emperor Aurelian reintegrated the Gallic Empire into the Roman Empire, largely ending the fragmentation seen during the 'Crisis of the Third Century'."
+      }
+    },
+    {
+      "id": "ebba0184-8b10-4377-a4ac-881531233a56",
+      "date": "293",
+      "title": {
+        "zhCN": "四帝共治制度正式建立",
+        "enUS": "Tetrarchy Officially Established"
+      },
+      "description": {
+        "zhCN": "戴克里先正式设立四帝共治制度，将帝国划分为东西两部，各设一位奥古斯都和一位凯撒，以分担统治压力并确保继承。",
+        "enUS": "Diocletian formally established the Tetrarchy, dividing the empire into Eastern and Western halves, each with an Augustus and a Caesar, to share governing responsibilities and ensure succession."
+      }
+    },
+    {
+      "id": "cd8a5197-e583-4bbb-892d-c8b8dd3974e6",
+      "date": "301",
+      "title": {
+        "zhCN": "戴克里先颁布《最高限价法令》",
+        "enUS": "Diocletian's Edict on Maximum Prices"
+      },
+      "description": {
+        "zhCN": "为了遏制通货膨胀，戴克里先皇帝颁布法令，对商品和劳务价格设置最高限价，但未能成功稳定经济，反而导致黑市盛行。",
+        "enUS": "To curb inflation, Emperor Diocletian issued an edict setting maximum prices for goods and services, but it failed to stabilize the economy and instead led to widespread black markets."
+      }
+    },
+    {
+      "id": "6d0f43a9-775d-46e3-b4da-033de2a9bda9",
+      "date": "303",
+      "title": {
+        "zhCN": "戴克里先大迫害开始",
+        "enUS": "Beginning of Diocletianic Persecution"
+      },
+      "description": {
+        "zhCN": "戴克里先皇帝对基督徒发起帝国史上最后一次也是最残酷的大规模迫害，旨在恢复传统罗马宗教和维护帝国统一。",
+        "enUS": "Emperor Diocletian launched the last and most severe large-scale persecution of Christians in imperial history, aiming to restore traditional Roman religion and maintain imperial unity."
+      }
+    },
+    {
+      "id": "b82376f1-0fd3-458f-9f2a-ed742a252d21",
+      "date": "312",
+      "title": {
+        "zhCN": "米尔维安大桥战役",
+        "enUS": "Battle of Milvian Bridge"
+      },
+      "description": {
+        "zhCN": "君士坦丁在罗马米尔维安大桥击败马克森提乌斯，成为西罗马帝国的唯一统治者，传说他在此战前看到了十字架的异象。",
+        "enUS": "Constantine defeated Maxentius at the Milvian Bridge in Rome, becoming the sole ruler of the Western Roman Empire. Legend states he saw a vision of a cross before this battle."
+      }
+    },
+    {
+      "id": "41cf7676-135e-4f24-b2f4-6ebde6a91dea",
+      "date": "313",
+      "title": {
+        "zhCN": "米兰敕令颁布",
+        "enUS": "Edict of Milan Issued"
+      },
+      "description": {
+        "zhCN": "君士坦丁大帝与李锡尼共同颁布法令，宣布罗马帝国境内对所有宗教信仰自由，结束了对基督徒的迫害。",
+        "enUS": "Emperor Constantine and Licinius jointly issued an edict declaring religious freedom for all faiths within the Roman Empire, ending the persecution of Christians."
       }
     },
     {
@@ -632,20 +1064,44 @@
         "enUS": "Foundation of Constantinople"
       },
       "description": {
-        "zhCN": "君士坦丁一世迁都拜占庭，更名为新罗马（后称君士坦丁堡），举行献城仪式。",
-        "enUS": "Constantine I relocated the capital to Byzantium, renamed Nova Roma (later Constantinople), with formal dedication ceremonies."
+        "zhCN": "君士坦丁大帝将帝国首都从罗马迁至拜占庭，更名为君士坦丁堡，标志着罗马帝国政治重心东移，并对帝国未来发展产生深远影响。",
+        "enUS": "Emperor Constantine moved the imperial capital from Rome to Byzantium, renaming it Constantinople. This marked a shift in the Roman Empire's political center eastward and had a profound impact on its future development."
+      }
+    },
+    {
+      "id": "106d0d44-bfe0-4296-aaf1-a29234492b0c",
+      "date": "378",
+      "title": {
+        "zhCN": "阿德里安堡战役",
+        "enUS": "Battle of Adrianople"
+      },
+      "description": {
+        "zhCN": "哥特人在阿德里安堡大败罗马军队，瓦伦斯皇帝阵亡，此战役被认为是罗马帝国衰落的转折点。",
+        "enUS": "The Goths decisively defeated the Roman army at Adrianople, and Emperor Valens was killed. This battle is considered a turning point in the decline of the Roman Empire."
+      }
+    },
+    {
+      "id": "4eb52cab-2782-424c-8ac4-bd5f887fd273",
+      "date": "391",
+      "title": {
+        "zhCN": "狄奥多西一世禁止所有异教崇拜",
+        "enUS": "Theodosius I Forbids All Pagan Worship"
+      },
+      "description": {
+        "zhCN": "狄奥多西一世彻底禁止所有异教崇拜和献祭活动，标志着基督教在罗马帝国的完全胜利和异教的终结。",
+        "enUS": "Theodosius I completely forbade all pagan worship and sacrifices, marking the complete triumph of Christianity in the Roman Empire and the end of paganism."
       }
     },
     {
       "id": "7d106719-f025-4e29-a490-45d826a8855b",
       "date": "395-01-17",
       "title": {
-        "zhCN": "罗马帝国正式东西分治",
-        "enUS": "Final Division of Roman Empire"
+        "zhCN": "罗马帝国正式分裂",
+        "enUS": "Formal Division of the Roman Empire"
       },
       "description": {
-        "zhCN": "狄奥多西一世临终前将帝国分予两子：阿卡迪乌斯获东部，霍诺留获西部。",
-        "enUS": "Theodosius I bequeathed the empire to his sons: Arcadius received the eastern half, Honorius the western half."
+        "zhCN": "狄奥多西一世逝世后，罗马帝国正式分为东罗马帝国和西罗马帝国，从此再未统一，是帝国历史上的重要分水岭。",
+        "enUS": "After Theodosius I's death, the Roman Empire formally split into the Eastern and Western Roman Empires, never to be reunited, a significant watershed in imperial history."
       }
     },
     {
@@ -661,6 +1117,30 @@
       }
     },
     {
+      "id": "5edf415b-567a-473b-8f2a-6260d90716f5",
+      "date": "406-12-31",
+      "title": {
+        "zhCN": "莱茵河防线崩溃",
+        "enUS": "Collapse of the Rhine Frontier"
+      },
+      "description": {
+        "zhCN": "汪达尔人、阿兰人、苏维汇人等日耳曼部落渡过冰封的莱茵河，大规模入侵高卢，标志着罗马帝国西部边境防御体系的崩溃。",
+        "enUS": "Vandal, Alan, and Suebian Germanic tribes crossed the frozen Rhine River, massively invading Gaul, marking the collapse of the Western Roman Empire's border defense system."
+      }
+    },
+    {
+      "id": "feaaecf8-34b8-4bff-bf38-b434a8936f8b",
+      "date": "410-08-24",
+      "title": {
+        "zhCN": "哥特人洗劫罗马",
+        "enUS": "Sack of Rome by Visigoths"
+      },
+      "description": {
+        "zhCN": "西哥特国王阿拉里克率领军队攻入罗马城并进行洗劫，对罗马的心理冲击巨大，被视为帝国衰落的象征性事件。",
+        "enUS": "Visigothic King Alaric led his army into Rome and sacked it, causing immense psychological shock to Rome and becoming a symbolic event of the empire's decline."
+      }
+    },
+    {
       "id": "d3e56a25-a6ce-493e-b42e-8be3944a6b5c",
       "date": "420-06",
       "title": {
@@ -673,6 +1153,30 @@
       }
     },
     {
+      "id": "2f7f2e08-2921-40b3-ad60-20dba6482b15",
+      "date": "429",
+      "title": {
+        "zhCN": "汪达尔人入侵北非",
+        "enUS": "Vandals Invade North Africa"
+      },
+      "description": {
+        "zhCN": "汪达尔人越过直布罗陀海峡入侵罗马帝国重要的粮食产地北非，对西罗马帝国的经济和军事造成致命打击。",
+        "enUS": "The Vandals crossed the Strait of Gibraltar and invaded North Africa, a vital grain-producing region for the Roman Empire, dealing a fatal blow to the economy and military of the Western Roman Empire."
+      }
+    },
+    {
+      "id": "6b9e3acd-522e-441c-be6e-0a482ffdf97b",
+      "date": "439",
+      "title": {
+        "zhCN": "汪达尔人攻占迦太基",
+        "enUS": "Vandals Capture Carthage"
+      },
+      "description": {
+        "zhCN": "汪达尔人攻占并定都罗马帝国在北非最重要的城市迦太基，建立了独立的汪达尔王国，控制了西地中海的海上贸易。",
+        "enUS": "The Vandals captured and established their capital in Carthage, the most important Roman city in North Africa, forming an independent Vandal kingdom and controlling maritime trade in the Western Mediterranean."
+      }
+    },
+    {
       "id": "982d5693-5307-4057-b466-e18b93b22912",
       "date": "449",
       "title": {
@@ -682,6 +1186,18 @@
       "description": {
         "zhCN": "盎格鲁人、撒克逊人和朱特人从北欧渡海进入不列颠，逐步建立肯特、威塞克斯等七国。",
         "enUS": "Angles, Saxons, and Jutes migrated from northern Europe to Britain, establishing kingdoms such as Kent and Wessex, marking the start of the Heptarchy period."
+      }
+    },
+    {
+      "id": "1fc57dfd-8108-41a4-845c-8d606c3e62f0",
+      "date": "455-06-02",
+      "title": {
+        "zhCN": "汪达尔人洗劫罗马",
+        "enUS": "Sack of Rome by Vandals"
+      },
+      "description": {
+        "zhCN": "汪达尔国王盖萨里克率舰队从北非抵达罗马，对城市进行了为期两周的洗劫，比哥特人洗劫更为彻底。",
+        "enUS": "Vandal king Gaiseric led his fleet from North Africa to Rome, sacking the city for two weeks, a more thorough plunder than the Visigothic sack."
       }
     },
     {
@@ -1301,23 +1817,14 @@
       },
       "type": "tag",
       "events": [
-        "b900c9f1-2208-44b7-8808-7fe7341e9160",
         "121edda3-da00-4872-91a9-b78331ea33c5",
         "a0982bdc-39b2-4309-be25-4a90f2784fcd",
-        "cbd939f9-9619-4d93-8429-0db8d232b6ed",
-        "2485dabc-e9a8-4237-945c-c6536f22b4d9",
-        "5a6d4ca7-d7a8-4c10-a387-71e500a57f1f",
         "7688de35-7506-4c51-93da-b38906755599",
-        "ca716398-435d-4f14-8e94-1b18825063fb",
-        "53f85f57-e1f1-4412-8573-a4d78cacb770",
-        "0b41f53e-4603-4d91-bf9d-1bf73c63bc7d",
         "fbeb7172-6b2d-41ff-906c-9195158c5760",
         "836a24d2-ecbe-436a-bca6-61a9dd16cb8d",
         "52649893-718d-499c-b65f-a8181b863a89",
-        "7d106719-f025-4e29-a490-45d826a8855b",
         "6c2b54d8-c67e-4f4e-87b6-7056f3e27fdd",
         "d3e56a25-a6ce-493e-b42e-8be3944a6b5c",
-        "74622d71-8eac-4c8b-8aa4-6572abfdf287",
         "32169099-fe7d-43b8-91aa-548bb94c429e",
         "937881d6-a178-4490-a9e3-910d342890cf",
         "180fa80c-964e-4ca4-89ed-79200b08f5d0",
@@ -1476,32 +1983,78 @@
       },
       "color": "#62005A",
       "description": {
-        "zhCN": "从王政时代至西罗马灭亡，经历共和国扩张、帝国统一及东西分裂，以意大利半岛为中心，涵盖地中海全域的法律体系、军事征服和工程建筑传统。",
-        "enUS": "From the Roman Kingdom to the fall of Western Rome, spanning Republican expansion, imperial unification, and division, centered on Italy with Mediterranean-wide legal systems, military conquests, and architectural legacy."
+        "zhCN": "约公元前753年（建城）至公元476年（西罗马帝国灭亡），地中海地区的帝国文明，以其共和制、帝国扩张、法律体系、工程技术和文化遗产而闻名。",
+        "enUS": "Circa 753 BCE (founding) to 476 CE (fall of Western Roman Empire), a Mediterranean imperial civilization renowned for its republic, imperial expansion, legal system, engineering, and cultural legacy."
       },
       "type": "tag",
       "events": [
         "78eb0f87-d480-46df-9e92-c35355b800e7",
         "aee1a6e8-58ff-478a-a3a9-cae9152a1c4e",
         "b900c9f1-2208-44b7-8808-7fe7341e9160",
+        "32fc11f3-24f2-4b2f-9151-5fbcf3e28fed",
         "636ffe60-fc70-42bb-a8af-052edc63c26d",
+        "5d05ca9d-2251-4b57-890d-d59054684a64",
+        "c37635a2-ea62-4eaa-aa27-a2f36ccc431d",
+        "20c7d9ad-102e-4d87-88dc-8d39ea292afb",
+        "05c5ec6f-51bb-4e90-ac6a-bc7cd2047e16",
         "a89d6ccb-9de9-48fe-9419-bf31f2ad17b5",
+        "842ddbf7-ab7e-4a36-87ca-78c04c07bde2",
+        "b5448610-598e-4636-a1ea-d54f9250e624",
         "d4082c73-3c2f-41c8-9948-fa2e0ad858ab",
+        "8d0833f4-c74e-485d-9435-8f626f02f904",
+        "f749e31c-6972-47c8-8c40-5c2adba29afb",
+        "8f369dfe-10af-45bf-8eee-0fee3fac8820",
+        "f6560193-2bff-42f1-bd28-31c325429c3d",
+        "20fe40e4-14f9-4818-bb43-d20971d7fff0",
+        "23a8d189-bf88-404f-a1d3-827639e23e13",
         "8d39e70c-fc3e-45c2-994d-d8ebc6fdfc32",
         "29fdcf0b-322f-4b64-8061-661159ea13ed",
         "cbd939f9-9619-4d93-8429-0db8d232b6ed",
         "2115a065-3a1a-4848-b464-ae8cdb124617",
+        "25ad18a8-b121-4570-85ef-d278053af568",
+        "0d894b8d-d98e-4adc-8cf7-9335ad3773b1",
+        "4326261a-4990-44bc-baf4-f7e60b42f0df",
+        "7ba63625-dc32-4abb-b762-26b3a319b996",
+        "0aa328eb-6bac-4a46-9ef6-605f26c3cc3f",
         "2485dabc-e9a8-4237-945c-c6536f22b4d9",
         "5a6d4ca7-d7a8-4c10-a387-71e500a57f1f",
         "91965f5d-9b8c-4c2b-b850-71098ef26e84",
+        "ccfb55bd-e84d-4778-8f3b-4098ce0f4447",
         "ca716398-435d-4f14-8e94-1b18825063fb",
         "53f85f57-e1f1-4412-8573-a4d78cacb770",
+        "381aa89f-6383-4be3-b0d7-3d78f2a0d016",
+        "603a3dfe-1b65-43fe-8c24-cf2dd5870e13",
         "0b41f53e-4603-4d91-bf9d-1bf73c63bc7d",
+        "c5f40809-fa01-4b69-ba07-b24761c8449d",
         "193ec195-fee7-4b72-bf77-c40dfcf68e23",
+        "06d7d4a0-8ea4-410d-84dc-4bdbcfb467ff",
+        "d4d20261-df37-4871-aaa9-d9af06f79dd9",
+        "61b67e70-35ca-4d5a-8208-95291e563f62",
+        "d9af4790-850b-4e82-8f83-2982180ebe11",
         "5a9ccdad-787a-4df6-a226-313251a029d6",
+        "264cfa5c-2c84-4be3-bfc8-564c41258c74",
+        "b724054e-6cd4-4bb9-81ea-113ed6663066",
         "3e3710a6-032d-43d0-b239-342b1a4c6bf3",
+        "db42e376-2eff-4509-b080-e07293269782",
+        "580ce038-b290-44fa-8ca7-5664836c44bc",
+        "52397cb6-5700-444a-b14b-66c174154488",
+        "11f13d86-2b5b-4117-8e1a-92cf2dad5b5c",
+        "7e1622b9-71b4-4e4e-ae07-33ac9a346f79",
+        "704f0e13-1846-44b5-93be-d59035cadad5",
+        "ebba0184-8b10-4377-a4ac-881531233a56",
+        "cd8a5197-e583-4bbb-892d-c8b8dd3974e6",
+        "6d0f43a9-775d-46e3-b4da-033de2a9bda9",
+        "b82376f1-0fd3-458f-9f2a-ed742a252d21",
+        "41cf7676-135e-4f24-b2f4-6ebde6a91dea",
         "ce285691-52f6-4bb0-b884-d4a64787dfc2",
+        "106d0d44-bfe0-4296-aaf1-a29234492b0c",
+        "4eb52cab-2782-424c-8ac4-bd5f887fd273",
         "7d106719-f025-4e29-a490-45d826a8855b",
+        "5edf415b-567a-473b-8f2a-6260d90716f5",
+        "feaaecf8-34b8-4bff-bf38-b434a8936f8b",
+        "2f7f2e08-2921-40b3-ad60-20dba6482b15",
+        "6b9e3acd-522e-441c-be6e-0a482ffdf97b",
+        "1fc57dfd-8108-41a4-845c-8d606c3e62f0",
         "74622d71-8eac-4c8b-8aa4-6572abfdf287"
       ]
     },
@@ -1517,7 +2070,9 @@
         "enUS": "Circa 3100 BCE to 30 BCE, a Northeast African civilization along the Nile River, characterized by pharaonic rule, pyramids, hieroglyphs, and unique religious beliefs."
       },
       "type": "tag",
-      "events": []
+      "events": [
+        "ccfb55bd-e84d-4778-8f3b-4098ce0f4447"
+      ]
     },
     {
       "id": "f7ba15cd-c587-4a12-b9b9-45d05e0c9e8a",
@@ -1702,17 +2257,17 @@
       "events": []
     },
     {
-      "type": "tag",
-      "color": "#DED3E3",
+      "id": "200ff0f7-06ca-4a7e-9b2b-7a80351fc59b",
       "name": {
         "zhCN": "文化与艺术",
         "enUS": "Culture & Arts"
       },
+      "color": "#DED3E3",
       "description": {
         "zhCN": "涵盖人类在精神和审美领域的所有创造与表达，包括文学、音乐、绘画、雕塑、建筑、戏剧、舞蹈、哲学思想、宗教习俗、生活方式和价值观等，反映特定时代和群体的精神面貌与审美追求。",
         "enUS": "Encompasses all human creations and expressions in the spiritual and aesthetic domains, including literature, music, painting, sculpture, architecture, drama, dance, philosophical thought, religious customs, lifestyles, and values, reflecting the spiritual outlook and aesthetic pursuits of specific eras and groups."
       },
-      "id": "200ff0f7-06ca-4a7e-9b2b-7a80351fc59b",
+      "type": "tag",
       "events": [
         "8a9d5560-4b0d-4632-a86f-56caa2e2a284",
         "833e981b-183f-40af-9634-ce5b3fe41182",
@@ -1720,104 +2275,189 @@
         "133a2dd2-fdf5-4e8e-b34b-a606dcc53c10",
         "23080936-6c43-40a4-b91a-67d957f0c009",
         "1898406e-e27e-42b9-9d50-d4b831e399db",
-        "a49327ef-73a6-4c51-8720-3bad96299bbc"
+        "a49327ef-73a6-4c51-8720-3bad96299bbc",
+        "a89d6ccb-9de9-48fe-9419-bf31f2ad17b5",
+        "06d7d4a0-8ea4-410d-84dc-4bdbcfb467ff",
+        "d9af4790-850b-4e82-8f83-2982180ebe11",
+        "6d0f43a9-775d-46e3-b4da-033de2a9bda9",
+        "41cf7676-135e-4f24-b2f4-6ebde6a91dea",
+        "4eb52cab-2782-424c-8ac4-bd5f887fd273"
       ]
     },
     {
-      "type": "tag",
-      "color": "#FFD199",
+      "id": "5fc10b45-1a33-4f2e-a20c-aaa043e89bf7",
       "name": {
         "zhCN": "社会变革",
         "enUS": "Social Transformation"
       },
+      "color": "#FFD199",
       "description": {
         "zhCN": "指社会结构、制度、阶级关系、权力分配及意识形态等方面的根本性、长期性变动。可能由内部矛盾、外部冲击、思想解放或技术进步引发，导致社会面貌的深刻改变。",
         "enUS": "Refers to fundamental and long-term changes in social structures, institutions, class relations, power distribution, and ideologies. It may be triggered by internal conflicts, external impacts, intellectual liberation, or technological advancements, leading to profound alterations in the social landscape."
       },
-      "id": "5fc10b45-1a33-4f2e-a20c-aaa043e89bf7",
+      "type": "tag",
       "events": [
         "8a9d5560-4b0d-4632-a86f-56caa2e2a284",
+        "78eb0f87-d480-46df-9e92-c35355b800e7",
         "346dc1cb-ed5f-4203-9901-56a80ad000c4",
         "abf1e138-243d-4e8b-97ec-d6486d9ee63d",
+        "aee1a6e8-58ff-478a-a3a9-cae9152a1c4e",
+        "b900c9f1-2208-44b7-8808-7fe7341e9160",
         "01079251-5e5f-4d37-88c8-85f7d72daf23",
         "816e2af8-1cd7-475c-bb5f-870f3a8f518a",
+        "32fc11f3-24f2-4b2f-9151-5fbcf3e28fed",
+        "636ffe60-fc70-42bb-a8af-052edc63c26d",
+        "5d05ca9d-2251-4b57-890d-d59054684a64",
         "7ee9e957-3550-4cdc-88fb-1686100b16c7",
         "eb8eb07c-309a-4bba-9c26-3790932e6e6f",
         "24be7021-7551-4308-8e54-1acf356f154c",
         "a430ba86-51ea-4888-bbbb-6d6b10fa4af2",
         "5f30beb0-3fe3-4b26-b39b-d944eb999b79",
         "400515a2-8edf-420e-8876-4d9367ff3f2b",
+        "05c5ec6f-51bb-4e90-ac6a-bc7cd2047e16",
         "f749e31c-6972-47c8-8c40-5c2adba29afb",
         "8f369dfe-10af-45bf-8eee-0fee3fac8820",
-        "20fe40e4-14f9-4818-bb43-d20971d7fff0"
+        "20fe40e4-14f9-4818-bb43-d20971d7fff0",
+        "8d39e70c-fc3e-45c2-994d-d8ebc6fdfc32",
+        "29fdcf0b-322f-4b64-8061-661159ea13ed",
+        "cbd939f9-9619-4d93-8429-0db8d232b6ed",
+        "2115a065-3a1a-4848-b464-ae8cdb124617",
+        "25ad18a8-b121-4570-85ef-d278053af568",
+        "0d894b8d-d98e-4adc-8cf7-9335ad3773b1",
+        "2485dabc-e9a8-4237-945c-c6536f22b4d9",
+        "5a6d4ca7-d7a8-4c10-a387-71e500a57f1f",
+        "ccfb55bd-e84d-4778-8f3b-4098ce0f4447",
+        "ca716398-435d-4f14-8e94-1b18825063fb",
+        "53f85f57-e1f1-4412-8573-a4d78cacb770",
+        "381aa89f-6383-4be3-b0d7-3d78f2a0d016",
+        "0b41f53e-4603-4d91-bf9d-1bf73c63bc7d",
+        "d4d20261-df37-4871-aaa9-d9af06f79dd9",
+        "61b67e70-35ca-4d5a-8208-95291e563f62",
+        "b724054e-6cd4-4bb9-81ea-113ed6663066",
+        "3e3710a6-032d-43d0-b239-342b1a4c6bf3",
+        "db42e376-2eff-4509-b080-e07293269782",
+        "580ce038-b290-44fa-8ca7-5664836c44bc",
+        "52397cb6-5700-444a-b14b-66c174154488",
+        "7e1622b9-71b4-4e4e-ae07-33ac9a346f79",
+        "704f0e13-1846-44b5-93be-d59035cadad5",
+        "ebba0184-8b10-4377-a4ac-881531233a56",
+        "cd8a5197-e583-4bbb-892d-c8b8dd3974e6",
+        "41cf7676-135e-4f24-b2f4-6ebde6a91dea",
+        "ce285691-52f6-4bb0-b884-d4a64787dfc2",
+        "4eb52cab-2782-424c-8ac4-bd5f887fd273",
+        "7d106719-f025-4e29-a490-45d826a8855b",
+        "6b9e3acd-522e-441c-be6e-0a482ffdf97b",
+        "74622d71-8eac-4c8b-8aa4-6572abfdf287"
       ]
     },
     {
-      "type": "tag",
-      "color": "#2BFF2B",
+      "id": "72cb1573-c972-4716-95b8-c9c76ea050af",
       "name": {
         "zhCN": "探索与发现",
         "enUS": "Exploration & Discovery"
       },
+      "color": "#2BFF2B",
       "description": {
         "zhCN": "指人类对未知地理区域、自然规律、科学原理、宇宙奥秘或自身内在世界的系统性探索和认识过程，通常带来知识的拓展和观念的更新。",
         "enUS": "Refers to humanity's systematic process of exploring and understanding unknown geographical areas, natural laws, scientific principles, cosmic mysteries, or one's inner world, often leading to the expansion of knowledge and the renewal of concepts."
       },
-      "id": "72cb1573-c972-4716-95b8-c9c76ea050af",
+      "type": "tag",
       "events": [
         "1898406e-e27e-42b9-9d50-d4b831e399db",
-        "775b5d42-7cdf-49ea-8cbd-7beaa5f2a069"
+        "775b5d42-7cdf-49ea-8cbd-7beaa5f2a069",
+        "0aa328eb-6bac-4a46-9ef6-605f26c3cc3f"
       ]
     },
     {
-      "type": "tag",
-      "color": "#C3AEFF",
+      "id": "f1304912-8558-4db1-b949-85a6b5cacc17",
       "name": {
         "zhCN": "发明创造",
         "enUS": "Invention & Innovation"
       },
+      "color": "#C3AEFF",
       "description": {
         "zhCN": "指人类运用智慧和技能，创造出前所未有的工具、技术、方法或产品，以解决问题、提高效率、改善生活或推动社会进步。强调从无到有的突破或现有事物的显著改进。",
         "enUS": "Refers to humanity's use of intellect and skill to create unprecedented tools, technologies, methods, or products to solve problems, improve efficiency, enhance lives, or drive social progress. It emphasizes breakthroughs from scratch or significant improvements to existing things."
       },
-      "id": "f1304912-8558-4db1-b949-85a6b5cacc17",
+      "type": "tag",
       "events": [
         "8a9d5560-4b0d-4632-a86f-56caa2e2a284",
         "833e981b-183f-40af-9634-ce5b3fe41182",
         "419a94c6-6b10-4629-b1ad-f1e36b35b357",
         "23080936-6c43-40a4-b91a-67d957f0c009",
+        "05c5ec6f-51bb-4e90-ac6a-bc7cd2047e16",
         "a49327ef-73a6-4c51-8720-3bad96299bbc",
-        "775b5d42-7cdf-49ea-8cbd-7beaa5f2a069"
+        "775b5d42-7cdf-49ea-8cbd-7beaa5f2a069",
+        "29fdcf0b-322f-4b64-8061-661159ea13ed",
+        "0aa328eb-6bac-4a46-9ef6-605f26c3cc3f",
+        "06d7d4a0-8ea4-410d-84dc-4bdbcfb467ff",
+        "d9af4790-850b-4e82-8f83-2982180ebe11",
+        "5a9ccdad-787a-4df6-a226-313251a029d6",
+        "264cfa5c-2c84-4be3-bfc8-564c41258c74",
+        "11f13d86-2b5b-4117-8e1a-92cf2dad5b5c",
+        "cd8a5197-e583-4bbb-892d-c8b8dd3974e6"
       ]
     },
     {
-      "type": "tag",
-      "color": "#000000",
+      "id": "6f67780f-363d-4ae6-bde5-a8a45b02396f",
       "name": {
         "zhCN": "重大灾难",
         "enUS": "Major Disasters"
       },
+      "color": "#000000",
       "description": {
         "zhCN": "指对人类社会造成巨大生命财产损失、环境破坏或深远社会影响的自然事件（如地震、海啸、瘟疫）或人为事故（如战争、大型事故）。",
         "enUS": "Refers to natural events (e.g., earthquakes, tsunamis, pandemics) or human-made incidents (e.g., wars, major accidents) that cause massive loss of life and property, environmental damage, or profound social impact on human society."
       },
-      "id": "6f67780f-363d-4ae6-bde5-a8a45b02396f",
+      "type": "tag",
       "events": [
         "816e2af8-1cd7-475c-bb5f-870f3a8f518a",
         "33273c88-2d49-4c66-a016-99b53b9ed83f",
         "ed64ce45-868f-4863-9830-ef5c888fc280",
         "7ee9e957-3550-4cdc-88fb-1686100b16c7",
         "eb8eb07c-309a-4bba-9c26-3790932e6e6f",
+        "c37635a2-ea62-4eaa-aa27-a2f36ccc431d",
+        "20c7d9ad-102e-4d87-88dc-8d39ea292afb",
         "24be7021-7551-4308-8e54-1acf356f154c",
         "a430ba86-51ea-4888-bbbb-6d6b10fa4af2",
         "5f30beb0-3fe3-4b26-b39b-d944eb999b79",
         "709e50ab-1716-44c7-9f5f-1d35c4398c83",
         "70a61c47-bc96-4ca9-b2aa-5f13b6e8fa1d",
+        "842ddbf7-ab7e-4a36-87ca-78c04c07bde2",
+        "b5448610-598e-4636-a1ea-d54f9250e624",
+        "d4082c73-3c2f-41c8-9948-fa2e0ad858ab",
+        "8d0833f4-c74e-485d-9435-8f626f02f904",
         "f749e31c-6972-47c8-8c40-5c2adba29afb",
         "8f369dfe-10af-45bf-8eee-0fee3fac8820",
-        "20fe40e4-14f9-4818-bb43-d20971d7fff0"
+        "f6560193-2bff-42f1-bd28-31c325429c3d",
+        "20fe40e4-14f9-4818-bb43-d20971d7fff0",
+        "23a8d189-bf88-404f-a1d3-827639e23e13",
+        "cbd939f9-9619-4d93-8429-0db8d232b6ed",
+        "2115a065-3a1a-4848-b464-ae8cdb124617",
+        "25ad18a8-b121-4570-85ef-d278053af568",
+        "4326261a-4990-44bc-baf4-f7e60b42f0df",
+        "7ba63625-dc32-4abb-b762-26b3a319b996",
+        "91965f5d-9b8c-4c2b-b850-71098ef26e84",
+        "ccfb55bd-e84d-4778-8f3b-4098ce0f4447",
+        "53f85f57-e1f1-4412-8573-a4d78cacb770",
+        "603a3dfe-1b65-43fe-8c24-cf2dd5870e13",
+        "0b41f53e-4603-4d91-bf9d-1bf73c63bc7d",
+        "c5f40809-fa01-4b69-ba07-b24761c8449d",
+        "193ec195-fee7-4b72-bf77-c40dfcf68e23",
+        "61b67e70-35ca-4d5a-8208-95291e563f62",
+        "b724054e-6cd4-4bb9-81ea-113ed6663066",
+        "7e1622b9-71b4-4e4e-ae07-33ac9a346f79",
+        "704f0e13-1846-44b5-93be-d59035cadad5",
+        "6d0f43a9-775d-46e3-b4da-033de2a9bda9",
+        "b82376f1-0fd3-458f-9f2a-ed742a252d21",
+        "106d0d44-bfe0-4296-aaf1-a29234492b0c",
+        "5edf415b-567a-473b-8f2a-6260d90716f5",
+        "feaaecf8-34b8-4bff-bf38-b434a8936f8b",
+        "2f7f2e08-2921-40b3-ad60-20dba6482b15",
+        "6b9e3acd-522e-441c-be6e-0a482ffdf97b",
+        "1fc57dfd-8108-41a4-845c-8d606c3e62f0"
       ]
     }
   ],
-  "createdAt": 1752813433293
+  "createdAt": 1752826762032
 }
