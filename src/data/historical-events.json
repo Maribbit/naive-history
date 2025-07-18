@@ -2,14 +2,14 @@
   "events": [
     {
       "id": "8a9d5560-4b0d-4632-a86f-56caa2e2a284",
-      "date": "-1200",
+      "date": "-776",
       "title": {
-        "zhCN": "多利亚人南迁与迈锡尼城邦覆灭",
-        "enUS": "Dorian Migration and Fall of Mycenaean Citadels"
+        "zhCN": "首次奥林匹克运动会举办",
+        "enUS": "First Olympic Games Held"
       },
       "description": {
-        "zhCN": "多利亚人自希腊北部南下，攻占迈锡尼、梯林斯等城邦，焚毁宫殿，线形文字B停止使用。",
-        "enUS": "Dorian tribes migrated southward from northern Greece, capturing Mycenae, Tiryns, and other citadels, burning palaces and ending the use of Linear B script."
+        "zhCN": "希腊城邦间为祭祀宙斯而举办的体育竞技活动，标志着泛希腊文化的形成，促进了城邦间的交流与和平。",
+        "enUS": "Athletic competitions held by Greek city-states to honor Zeus, marking the formation of pan-Hellenic culture and promoting inter-city-state exchange and peace."
       }
     },
     {
@@ -26,26 +26,38 @@
     },
     {
       "id": "833e981b-183f-40af-9634-ce5b3fe41182",
-      "date": "-660",
+      "date": "-750",
       "title": {
-        "zhCN": "斯巴达武力兼并美塞尼亚",
-        "enUS": "Spartan Conquest of Messenia"
+        "zhCN": "荷马史诗《伊利亚特》和《奥德赛》问世",
+        "enUS": "Homer's Epics 'The Iliad' and 'The Odyssey' Emerge"
       },
       "description": {
-        "zhCN": "斯巴达军队攻占美塞尼亚地区，将当地居民贬为希洛人（国有奴隶），建立黑劳士制度。",
-        "enUS": "Spartan forces seized the region of Messenia, enslaving its inhabitants as Helots (state-owned serfs) and establishing the Helotry system."
+        "zhCN": "被认为是西方文学的奠基之作，塑造了希腊神话与英雄形象，对西方文化和文学产生了深远影响。",
+        "enUS": "Considered foundational works of Western literature, shaping Greek mythology and heroic figures, with a profound impact on Western culture and literature."
+      }
+    },
+    {
+      "id": "346dc1cb-ed5f-4203-9901-56a80ad000c4",
+      "date": "-621",
+      "title": {
+        "zhCN": "德拉古立法",
+        "enUS": "Draco's Law Code Enacted"
+      },
+      "description": {
+        "zhCN": "雅典的第一部成文法典，以严酷著称，遏制了贵族滥用权力，但未根本解决社会矛盾。",
+        "enUS": "Athens' first written law code, known for its severity, curbed aristocratic abuse of power but did not fundamentally resolve social conflicts."
       }
     },
     {
       "id": "abf1e138-243d-4e8b-97ec-d6486d9ee63d",
       "date": "-594",
       "title": {
-        "zhCN": "梭伦颁布解负令与新宪法",
-        "enUS": "Solon Enacts Seisachtheia and New Constitution"
+        "zhCN": "梭伦改革",
+        "enUS": "Solon's Reforms"
       },
       "description": {
-        "zhCN": "梭伦当选雅典执政官，废除债务奴隶制，按财产划分公民等级（五百斗、骑士、双牛、雇工），设立四百人会议和陪审法庭。",
-        "enUS": "Elected archon of Athens, Solon abolished debt slavery, divided citizens into four property-based classes (pentacosiomedimni, hippeis, zeugitae, thetes), and established the Council of 400 and popular courts."
+        "zhCN": "雅典执政官梭伦推行一系列政治经济改革，废除债务奴隶制，按财产划分公民等级，为雅典民主奠定基础。",
+        "enUS": "Athenian archon Solon implemented a series of political and economic reforms, abolishing debt slavery and categorizing citizens by wealth, laying the foundation for Athenian democracy."
       }
     },
     {
@@ -58,18 +70,6 @@
       "description": {
         "zhCN": "塞尔维乌斯·图利乌斯推行军事与政治改革，按财产划分公民等级，设立百人队大会取代氏族会议。",
         "enUS": "Servius Tullius implemented military and political reforms, dividing citizens into property-based classes and replacing tribal assemblies with the Centuriate Assembly."
-      }
-    },
-    {
-      "id": "816e2af8-1cd7-475c-bb5f-870f3a8f518a",
-      "date": "-561",
-      "title": {
-        "zhCN": "庇西特拉图武力控制雅典",
-        "enUS": "Peisistratus Seizes Power in Athens"
-      },
-      "description": {
-        "zhCN": "庇西特拉图率私人武装占领卫城，解散公民大会，建立个人独裁统治。",
-        "enUS": "Peisistratus led a private militia to occupy the Acropolis, dissolved the Assembly, and established personal autocratic rule."
       }
     },
     {
@@ -88,12 +88,24 @@
       "id": "01079251-5e5f-4d37-88c8-85f7d72daf23",
       "date": "-508",
       "title": {
-        "zhCN": "雅典民主制度立法确立",
-        "enUS": "Legislative Establishment of Athenian Democracy"
+        "zhCN": "克利斯提尼改革",
+        "enUS": "Cleisthenes' Reforms"
       },
       "description": {
-        "zhCN": "克里斯提尼废除血缘部落，设立十个地域部落，创建五百人会议和陶片放逐法。",
-        "enUS": "Cleisthenes abolished kinship-based tribes, established ten geographic tribes, and created the Council of 500 and ostracism procedure."
+        "zhCN": "雅典政治家克利斯提尼推行民主改革，以地域取代血缘划分部落，创立陶片放逐法，标志着雅典民主制度的确立。",
+        "enUS": "Athenian statesman Cleisthenes enacted democratic reforms, replacing kinship with territorial divisions for tribes and establishing ostracism, marking the establishment of Athenian democracy."
+      }
+    },
+    {
+      "id": "816e2af8-1cd7-475c-bb5f-870f3a8f518a",
+      "date": "-500",
+      "title": {
+        "zhCN": "爱奥尼亚起义",
+        "enUS": "Ionian Revolt"
+      },
+      "description": {
+        "zhCN": "小亚细亚的希腊城邦反抗波斯统治的起义，雅典给予援助，成为希波战争的直接导火索。",
+        "enUS": "Greek city-states in Asia Minor revolted against Persian rule, with Athenian aid, directly sparking the Greco-Persian Wars."
       }
     },
     {
@@ -104,20 +116,20 @@
         "enUS": "Battle of Marathon"
       },
       "description": {
-        "zhCN": "雅典将军米提亚德率一万重装步兵在马拉松平原阻击波斯远征军，两翼包抄战术击溃敌军，波斯舰队撤回亚洲。",
-        "enUS": "Athenian general Miltiades commanded 10,000 hoplites to repel Persian landing forces at Marathon using flanking tactics, forcing Persian fleet to retreat to Asia."
+        "zhCN": "雅典和普拉塔亚联军在马拉松平原击败了入侵的波斯军队，阻止了波斯对希腊的首次大规模入侵。",
+        "enUS": "Athenian and Plataean forces defeated the invading Persian army on the plain of Marathon, halting the first major Persian invasion of Greece."
       }
     },
     {
       "id": "ed64ce45-868f-4863-9830-ef5c888fc280",
-      "date": "-480-08",
+      "date": "-480",
       "title": {
         "zhCN": "温泉关战役",
         "enUS": "Battle of Thermopylae"
       },
       "description": {
-        "zhCN": "斯巴达国王列奥尼达率三百王室卫队及盟军共七千人，在温泉关隘口阻击薛西斯大军三日，全员战死。",
-        "enUS": "Spartan king Leonidas led 300 royal guards and 7,000 allies to block Xerxes' army at Thermopylae pass for three days; all defenders perished."
+        "zhCN": "斯巴达国王列奥尼达率少量希腊联军在温泉关抵抗波斯大军，虽最终战败但为希腊海军赢得宝贵时间，成为英勇抵抗的象征。",
+        "enUS": "Spartan King Leonidas led a small contingent of Greek allied forces to resist the large Persian army at Thermopylae; though ultimately defeated, it bought valuable time for the Greek navy and became a symbol of heroic resistance."
       }
     },
     {
@@ -136,32 +148,44 @@
       "id": "419a94c6-6b10-4629-b1ad-f1e36b35b357",
       "date": "-447",
       "title": {
-        "zhCN": "伯里克利启动卫城重建工程",
-        "enUS": "Pericles Initiates Acropolis Reconstruction"
+        "zhCN": "帕特农神庙动工",
+        "enUS": "Construction of the Parthenon Begins"
       },
       "description": {
-        "zhCN": "雅典执政官伯里克利动用提洛同盟金库资金，委派雕塑家菲迪亚斯主持帕特农神庙建造，重建被波斯焚毁的卫城建筑群。",
-        "enUS": "Athenian statesman Pericles used Delian League treasury funds to commission sculptor Phidias for Parthenon construction, rebuilding Acropolis complex destroyed by Persians."
+        "zhCN": "雅典为祭祀雅典娜而建造的宏伟神庙，是古希腊建筑艺术的典范，体现了黄金时代的雅典繁荣。",
+        "enUS": "A magnificent temple built in Athens to honor Athena, it stands as a prime example of ancient Greek architectural art and embodies the prosperity of Athens during its Golden Age."
       }
     },
     {
       "id": "7ee9e957-3550-4cdc-88fb-1686100b16c7",
-      "date": "-404",
+      "date": "-429",
       "title": {
-        "zhCN": "斯巴达扶植雅典寡头政权",
-        "enUS": "Spartan Imposition of Oligarchy in Athens"
+        "zhCN": "伯罗奔尼撒战争爆发",
+        "enUS": "Peloponnesian War Begins"
       },
       "description": {
-        "zhCN": "伯罗奔尼撒战争后，斯巴达将领莱山得指派三十贵族组成寡头政府，中止民主机构。",
-        "enUS": "After the Peloponnesian War, Spartan commander Lysander appointed thirty nobles to form an oligarchy, suspending democratic institutions."
+        "zhCN": "雅典和斯巴达两大军事集团之间的长期战争，深刻改变了希腊城邦格局，导致希腊世界衰落。",
+        "enUS": "A protracted war between the two major military blocs of Athens and Sparta, profoundly altering the Greek city-state landscape and leading to the decline of the Greek world."
+      }
+    },
+    {
+      "id": "eb8eb07c-309a-4bba-9c26-3790932e6e6f",
+      "date": "-404",
+      "title": {
+        "zhCN": "伯罗奔尼撒战争结束",
+        "enUS": "Peloponnesian War Ends"
+      },
+      "description": {
+        "zhCN": "斯巴达在爱琴海击败雅典海军，雅典投降，其霸权结束，斯巴达取得希腊霸权。",
+        "enUS": "Sparta defeated the Athenian navy in the Aegean Sea, leading to Athens' surrender, the end of its hegemony, and the establishment of Spartan dominance in Greece."
       }
     },
     {
       "id": "133a2dd2-fdf5-4e8e-b34b-a606dcc53c10",
       "date": "-399",
       "title": {
-        "zhCN": "雅典公民法庭判处苏格拉底死刑",
-        "enUS": "Athenian Court Sentences Socrates to Death"
+        "zhCN": "苏格拉底之死",
+        "enUS": "Death of Socrates"
       },
       "description": {
         "zhCN": "哲学家苏格拉底被控亵渎神明与腐蚀青年，五百人陪审团以280票对220票判处其饮毒堇汁死刑。",
@@ -172,8 +196,8 @@
       "id": "23080936-6c43-40a4-b91a-67d957f0c009",
       "date": "-387",
       "title": {
-        "zhCN": "柏拉图在雅典建立阿卡德米学园",
-        "enUS": "Plato Establishes Academy in Athens"
+        "zhCN": "柏拉图建立学园",
+        "enUS": "Plato Establishes the Academy"
       },
       "description": {
         "zhCN": "柏拉图于雅典西北郊阿卡德米运动场购地建校，系统讲授哲学、数学与政治学，学园持续运营至公元529年。",
@@ -182,98 +206,98 @@
     },
     {
       "id": "24be7021-7551-4308-8e54-1acf356f154c",
-      "date": "-371-07",
+      "date": "-371",
       "title": {
-        "zhCN": "留克特拉战役与斯巴达霸权终结",
-        "enUS": "Battle of Leuctra and End of Spartan Hegemony"
+        "zhCN": "留克特拉战役",
+        "enUS": "Battle of Leuctra"
       },
       "description": {
-        "zhCN": "底比斯将领伊巴密浓达在留克特拉平原以斜线战术击败斯巴达军，斯巴达王克莱昂伯罗图斯阵亡。",
+        "zhCN": "底比斯在伊巴密浓达的领导下击败斯巴达，结束了斯巴达在希腊的霸权，开启了底比斯的短暂崛起。",
         "enUS": "Theban general Epaminondas employed an oblique formation to defeat the Spartan army at Leuctra, resulting in the death of King Cleombrotus of Sparta."
-      }
-    },
-    {
-      "id": "709e50ab-1716-44c7-9f5f-1d35c4398c83",
-      "date": "-346",
-      "title": {
-        "zhCN": "演说家伊索克拉底致信马其顿王腓力二世",
-        "enUS": "Orator Isocrates Addresses Philip II of Macedon"
-      },
-      "description": {
-        "zhCN": "雅典演说家伊索克拉底发表《致腓力书》，呼吁马其顿国王领导希腊各邦东征波斯以解决城邦内斗。",
-        "enUS": "Athenian orator Isocrates published 'To Philip', urging Macedonian king to lead Greek states in an eastern campaign against Persia to resolve internal conflicts."
       }
     },
     {
       "id": "a430ba86-51ea-4888-bbbb-6d6b10fa4af2",
       "date": "-338",
       "title": {
-        "zhCN": "喀罗尼亚战役与科林斯同盟成立",
-        "enUS": "Battle of Chaeronea and Formation of League of Corinth"
+        "zhCN": "喀罗尼亚战役",
+        "enUS": "Battle of Chaeronea"
       },
       "description": {
-        "zhCN": "马其顿腓力二世在喀罗尼亚击败雅典-底比斯联军，次年召集希腊城邦签订盟约，确立马其顿霸权。",
-        "enUS": "Macedonian king Philip II defeated the Athenian-Theban alliance at Chaeronea. The following year, Greek city-states signed a treaty establishing Macedonian hegemony."
-      }
-    },
-    {
-      "id": "a49327ef-73a6-4c51-8720-3bad96299bbc",
-      "date": "-335",
-      "title": {
-        "zhCN": "亚历山大军队摧毁底比斯城",
-        "enUS": "Alexander's Destruction of Thebes"
-      },
-      "description": {
-        "zhCN": "底比斯趁亚历山大北上时反叛马其顿统治，亚历山大率军攻破城池，处决六千人，幸存者被卖为奴并焚毁城市。。",
-        "enUS": "Thebes rebelled against Macedonian rule while Alexander campaigned north. Alexander's forces captured the city, executed 6,000 rebels, enslaved survivors, and razed the city."
+        "zhCN": "马其顿国王腓力二世击败雅典和底比斯联军，标志着希腊城邦独立时代的终结，马其顿霸权的建立。",
+        "enUS": "Philip II of Macedon defeated the allied forces of Athens and Thebes, marking the end of the independent era for Greek city-states and the establishment of Macedonian hegemony."
       }
     },
     {
       "id": "5f30beb0-3fe3-4b26-b39b-d944eb999b79",
-      "date": "-334-05",
+      "date": "-334",
       "title": {
-        "zhCN": "亚历山大东征首战击败波斯总督",
-        "enUS": "Alexander's Victory at Granicus River"
+        "zhCN": "亚历山大东征开始",
+        "enUS": "Alexander's Eastern Campaign Begins"
       },
       "description": {
-        "zhCN": "亚历山大率军渡过赫勒斯滂海峡后，在小亚细亚格拉尼库斯河岸击溃波斯总督门农指挥的军队。",
-        "enUS": "After crossing the Hellespont, Alexander defeated the army of Persian satraps commanded by Memnon of Rhodes at the Granicus River in Asia Minor."
+        "zhCN": "亚历山大率军远征波斯帝国，开启了对东方世界的征服，极大地扩展了希腊文化的影响范围。",
+        "enUS": "Alexander led his army on an expedition to the Persian Empire, beginning the conquest of the Eastern world and greatly expanding the reach of Greek culture."
+      }
+    },
+    {
+      "id": "709e50ab-1716-44c7-9f5f-1d35c4398c83",
+      "date": "-333",
+      "title": {
+        "zhCN": "伊苏斯战役",
+        "enUS": "Battle of Issus"
+      },
+      "description": {
+        "zhCN": "亚历山大在伊苏斯击败波斯大流士三世，是亚历山大东征的重要胜利之一，进一步削弱了波斯帝国的力量。",
+        "enUS": "Alexander defeated Darius III of Persia at Issus, one of the key victories of Alexander's eastern campaign, further weakening the Persian Empire's power."
       }
     },
     {
       "id": "70a61c47-bc96-4ca9-b2aa-5f13b6e8fa1d",
-      "date": "-331-10",
+      "date": "-331",
       "title": {
-        "zhCN": "亚历山大在美索不达米亚歼灭波斯主力军",
-        "enUS": "Decisive Macedonian Victory at Gaugamela"
+        "zhCN": "高加米拉战役",
+        "enUS": "Battle of Gaugamela"
       },
       "description": {
-        "zhCN": "亚历山大军队在巴比伦以北高加米拉平原击溃波斯国王大流士三世亲率的主力部队，大流士逃亡后被杀。",
-        "enUS": "Alexander's forces crushed the Persian army led by Darius III on the plains of Gaugamela north of Babylon. Darius fled and was later killed."
+        "zhCN": "亚历山大再次击败波斯大流士三世，此役基本决定了波斯帝国的命运，亚历山大成为“亚洲之王”。",
+        "enUS": "Alexander once again defeated Darius III of Persia; this battle largely sealed the fate of the Persian Empire, and Alexander became 'King of Asia'."
       }
     },
     {
       "id": "400515a2-8edf-420e-8876-4d9367ff3f2b",
-      "date": "-323-06",
+      "date": "-323",
       "title": {
-        "zhCN": "亚历山大三世于巴比伦病逝",
-        "enUS": "Death of Alexander III in Babylon"
+        "zhCN": "亚历山大大帝逝世",
+        "enUS": "Death of Alexander the Great"
       },
       "description": {
-        "zhCN": "亚历山大在巴比伦宫殿突发高热，十日后病逝，未指定继承人。",
-        "enUS": "Alexander developed a sudden fever in the palace of Babylon and died ten days later without naming a successor."
+        "zhCN": "亚历山大在巴比伦去世，其庞大的帝国随即分裂，开启了希腊化时代。",
+        "enUS": "Alexander died in Babylon, and his vast empire subsequently fragmented, ushering in the Hellenistic Age."
       }
     },
     {
-      "id": "eb8eb07c-309a-4bba-9c26-3790932e6e6f",
+      "id": "1898406e-e27e-42b9-9d50-d4b831e399db",
       "date": "-322",
       "title": {
-        "zhCN": "马其顿镇压希腊城邦独立运动",
-        "enUS": "Macedonian Suppression of Lamian War"
+        "zhCN": "亚里士多德逝世",
+        "enUS": "Death of Aristotle"
       },
       "description": {
-        "zhCN": "马其顿摄政安提帕特在色萨利克兰农战役击败雅典-埃托利亚联军，雅典民主政体被寡头取代。",
-        "enUS": "Macedonian regent Antipater defeated the Athenian-Aetolian coalition at Crannon in Thessaly, replacing Athenian democracy with an oligarchy."
+        "zhCN": "古希腊哲学家亚里士多德去世，他的思想体系对逻辑学、形而上学、伦理学、政治学等领域产生深远影响。",
+        "enUS": "The ancient Greek philosopher Aristotle died; his philosophical system profoundly influenced fields such as logic, metaphysics, ethics, and politics."
+      }
+    },
+    {
+      "id": "a49327ef-73a6-4c51-8720-3bad96299bbc",
+      "date": "-280",
+      "title": {
+        "zhCN": "罗德岛巨像建成",
+        "enUS": "Colossus of Rhodes Completed"
+      },
+      "description": {
+        "zhCN": "为纪念罗德岛人民战胜入侵者而建造的太阳神赫利俄斯巨像，是古代世界七大奇迹之一，展现了希腊化时期雕塑艺术的宏伟成就。",
+        "enUS": "A colossal statue of the sun god Helios built to commemorate the people of Rhodes' victory over invaders, it was one of the Seven Wonders of the Ancient World, showcasing the magnificent achievements of Hellenistic sculpture."
       }
     },
     {
@@ -286,6 +310,18 @@
       "description": {
         "zhCN": "贵族布鲁图斯为父亲葬礼举办三对角斗士表演，开启罗马角斗文化传统。",
         "enUS": "Aristocrat Junius Brutus held three gladiator duits at his father's funeral, initiating Rome's gladiatorial tradition."
+      }
+    },
+    {
+      "id": "775b5d42-7cdf-49ea-8cbd-7beaa5f2a069",
+      "date": "-242",
+      "title": {
+        "zhCN": "阿基米德逝世",
+        "enUS": "Death of Archimedes"
+      },
+      "description": {
+        "zhCN": "叙拉古的伟大科学家和数学家阿基米德在罗马围攻中城破身亡，他的许多发明和原理对科学发展有深远影响。",
+        "enUS": "Archimedes, the great scientist and mathematician of Syracuse, died during the Roman siege of the city; his many inventions and principles had a profound impact on scientific development."
       }
     },
     {
@@ -337,15 +373,39 @@
       }
     },
     {
+      "id": "f749e31c-6972-47c8-8c40-5c2adba29afb",
+      "date": "-197",
+      "title": {
+        "zhCN": "库诺斯克法莱战役",
+        "enUS": "Battle of Cynoscephalae"
+      },
+      "description": {
+        "zhCN": "罗马共和国在此役中击败马其顿腓力五世，标志着马其顿霸权的终结和罗马在希腊影响力的大幅提升。",
+        "enUS": "The Roman Republic defeated Philip V of Macedon in this battle, marking the end of Macedonian hegemony and a significant increase in Roman influence in Greece."
+      }
+    },
+    {
+      "id": "8f369dfe-10af-45bf-8eee-0fee3fac8820",
+      "date": "-168",
+      "title": {
+        "zhCN": "皮德纳战役",
+        "enUS": "Battle of Pydna"
+      },
+      "description": {
+        "zhCN": "罗马在皮德纳决定性地击败马其顿珀尔修斯，标志着马其顿王国的彻底灭亡，希腊城邦彻底失去独立性。",
+        "enUS": "Rome decisively defeated Perseus of Macedon at Pydna, marking the complete downfall of the Macedonian Kingdom and the definitive loss of independence for Greek city-states."
+      }
+    },
+    {
       "id": "20fe40e4-14f9-4818-bb43-d20971d7fff0",
       "date": "-146",
       "title": {
-        "zhCN": "罗马军队彻底摧毁科林斯城",
+        "zhCN": "科林斯被罗马摧毁",
         "enUS": "Roman Destruction of Corinth"
       },
       "description": {
-        "zhCN": "执政官卢基乌斯·穆米乌斯攻占反抗罗马统治的科林斯城，成年男性被处决，妇孺被卖为奴，城市建筑焚毁。",
-        "enUS": "Consul Lucius Mummius captured rebellious Corinth, executed adult males, sold women and children into slavery, and burned the city."
+        "zhCN": "罗马军团攻陷并彻底摧毁科林斯城，作为对希腊反抗的惩罚，标志着罗马对希腊的完全征服。",
+        "enUS": "Roman legions captured and utterly destroyed the city of Corinth as punishment for Greek resistance, marking Rome's complete conquest of Greece."
       }
     },
     {
@@ -1189,59 +1249,7 @@
       }
     }
   ],
-  "people": [
-    {
-      "id": "cc646fc3-1c5b-4579-91cb-4ac245e8bd6b",
-      "name": {
-        "zhCN": "嬴政",
-        "enUS": "Ying Zheng"
-      },
-      "color": "#9E1B32",
-      "description": {
-        "zhCN": "战国末期秦国君主，后成为中国历史上首位完成大一统的皇帝。其活动区域主要集中于秦国核心地带（今陕西关中地区），后扩展至统一后的秦帝国全境（涵盖当时已知的中原及周边地区）。他是秦庄襄王之子，生母为赵姬，相国吕不韦曾担任其仲父，长子扶苏、少子胡亥为其直系继承人。",
-        "enUS": "The ruler of the state of Qin during the late Warring States period and later became the first emperor of a unified China. His primary sphere of activity was centered in the Qin heartland (modern-day Shaanxi's Guanzhong region), later expanding across the entire Qin Empire (encompassing the known Central Plains and surrounding territories). He was the son of King Zhuangxiang of Qin, with Zhao Ji as his mother. The chancellor Lü Buwei acted as his regent early in his reign, and his direct heirs included his eldest son, Fusu, and his youngest son, Huhai."
-      },
-      "birth": "-259",
-      "death": "-210",
-      "events": [
-        "121edda3-da00-4872-91a9-b78331ea33c5"
-      ]
-    },
-    {
-      "id": "9e634471-e3cf-488d-b88c-63105c2fc404",
-      "name": {
-        "zhCN": "刘邦",
-        "enUS": "Liu Bang"
-      },
-      "color": "#F04A20",
-      "description": {
-        "zhCN": "沛郡丰邑（今江苏丰县）人，出身平民，曾任秦朝亭长。后参加反秦起义，成为汉王，最终击败项羽，建立汉朝，称帝为汉高祖。其活动区域包括中原及周边地区。妻子吕雉，儿子刘盈等为其直系亲属。",
-        "enUS": "Born in Fengyi, Pei Commandery (now Feng County, Jiangsu), was of humble origin and served as a village head under the Qin dynasty. He later joined the rebellion against Qin, became the King of Han, ultimately defeated Xiang Yu, and founded the Han dynasty, proclaiming himself Emperor Gaozu of Han. His sphere of activity encompassed the Central Plains and surrounding territories. His wife was Empress Lü Zhi, and his son Liu Ying was among his direct heirs."
-      },
-      "birth": "-256",
-      "death": "-195",
-      "events": [
-        "a0982bdc-39b2-4309-be25-4a90f2784fcd"
-      ]
-    },
-    {
-      "id": "6f6565c7-68af-478c-b39f-2cb6e9f6a6b4",
-      "name": {
-        "zhCN": "项羽",
-        "enUS": "Xiang Yu"
-      },
-      "color": "#10525E",
-      "description": {
-        "zhCN": "楚国下相（今江苏宿迁）人，楚国贵族后裔。他是反秦起义的重要将领，自称西楚霸王。其活动区域主要集中于楚地及中原。",
-        "enUS": "Born in Xiaxiang, Chu (now Suqian, Jiangsu), was a descendant of the Chu nobility. He was a key military leader in the rebellion against the Qin dynasty and proclaimed himself Hegemon-King of Western Chu. His primary sphere of activity was in the Chu region and the Central Plains."
-      },
-      "birth": "-232",
-      "death": "-202",
-      "events": [
-        "0733b846-7cf4-4602-b493-72d9457b0366"
-      ]
-    }
-  ],
+  "people": [],
   "tags": [
     {
       "id": "20e89dd0-aa5d-4dd0-ac85-87cfa95ba411",
@@ -1293,22 +1301,9 @@
       },
       "type": "tag",
       "events": [
-        "8a9d5560-4b0d-4632-a86f-56caa2e2a284",
-        "833e981b-183f-40af-9634-ce5b3fe41182",
-        "816e2af8-1cd7-475c-bb5f-870f3a8f518a",
         "b900c9f1-2208-44b7-8808-7fe7341e9160",
-        "01079251-5e5f-4d37-88c8-85f7d72daf23",
-        "7ee9e957-3550-4cdc-88fb-1686100b16c7",
-        "24be7021-7551-4308-8e54-1acf356f154c",
-        "a430ba86-51ea-4888-bbbb-6d6b10fa4af2",
-        "a49327ef-73a6-4c51-8720-3bad96299bbc",
-        "5f30beb0-3fe3-4b26-b39b-d944eb999b79",
-        "70a61c47-bc96-4ca9-b2aa-5f13b6e8fa1d",
-        "400515a2-8edf-420e-8876-4d9367ff3f2b",
-        "eb8eb07c-309a-4bba-9c26-3790932e6e6f",
         "121edda3-da00-4872-91a9-b78331ea33c5",
         "a0982bdc-39b2-4309-be25-4a90f2784fcd",
-        "20fe40e4-14f9-4818-bb43-d20971d7fff0",
         "cbd939f9-9619-4d93-8429-0db8d232b6ed",
         "2485dabc-e9a8-4237-945c-c6536f22b4d9",
         "5a6d4ca7-d7a8-4c10-a387-71e500a57f1f",
@@ -1360,10 +1355,10 @@
         "zhCN": "前近代日本",
         "enUS": "Pre-Modern Japan"
       },
-      "color": "#9A0359",
+      "color": "#A0522D",
       "description": {
-        "zhCN": "从绳文时代（约前14000年）至江户幕府灭亡（1868年），涵盖原始社会、律令制国家、武家政权（镰仓/室町/江户幕府）等阶段，以天皇与幕府二元权力结构为特征。",
-        "enUS": "From the Jōmon period (c.14,000 BCE) to the fall of the Tokugawa shogunate (1868 CE), covering primitive society, centralized ritsuryō state, and feudal military governments (Kamakura/Muromachi/Edo shogunates), characterized by the dual power structure of emperors and shōguns."
+        "zhCN": "约公元300年（弥生时代）至1868年（明治维新前），日本社会形成武士阶层、幕府统治，长期处于相对孤立的封建社会。",
+        "enUS": "Circa 300 CE (Yayoi period) to 1868 (pre-Meiji Restoration), Japanese society formed samurai class and shogunate rule, remaining a relatively isolated feudal society for centuries."
       },
       "type": "tag",
       "events": [
@@ -1434,65 +1429,42 @@
       ]
     },
     {
-      "id": "da36efb3-835c-43cf-af9a-66850f37c944",
-      "name": {
-        "zhCN": "现代英国",
-        "enUS": "Modern Britain"
-      },
-      "color": "#0000AA",
-      "description": {
-        "zhCN": "以光荣革命确立君主立宪制为起点，经历工业革命、大英帝国扩张、两次世界大战及战后转型，形成现代政治经济体系。涵盖汉诺威王朝、温莎王朝及当代政党政治阶段。",
-        "enUS": "Beginning with the constitutional monarchy established by the Glorious Revolution (1689 CE), it witnessed the Industrial Revolution, British Empire's rise and fall, two World Wars, and postwar transformation into a modern political-economic system, spanning Hanover-Windsor dynasties and party politics."
-      },
-      "type": "tag",
-      "events": []
-    },
-    {
-      "id": "4df73e90-e6ef-4920-b082-c08aa14ee533",
-      "name": {
-        "zhCN": "欧洲中世纪",
-        "enUS": "Medieval Europe"
-      },
-      "color": "#170900",
-      "description": {
-        "zhCN": "从西罗马帝国灭亡至东罗马帝国陷落，以封建制度、基督教会权威和庄园经济为特征，社会结构呈现等级秩序。",
-        "enUS": "From the fall of Western Rome to the collapse of Byzantium, marked by feudalism, Christian theocracy, and manorial economy, with hierarchical social structures."
-      },
-      "type": "tag",
-      "events": []
-    },
-    {
       "id": "43cb5812-fe15-41e7-8f7c-f300bb4fa59e",
       "name": {
         "zhCN": "古希腊",
         "enUS": "Ancient Greek"
       },
-      "color": "#1468AD",
+      "color": "#87CEEB",
       "description": {
-        "zhCN": "从爱琴文明至罗马征服，涵盖克里特-迈锡尼文明、荷马时代、城邦鼎盛期（雅典、斯巴达）及希腊化时代。",
-        "enUS": "From the Aegean civilizations to Roman conquest, covering Minoan-Mycenaean cultures, Homeric Age, city-state zenith (Athens, Sparta), and Hellenistic era."
+        "zhCN": "约公元前800年至公元前600年（古风时期）至公元前146年（罗马征服），地中海东部的城邦文明，是西方哲学、民主、戏剧、科学和艺术的摇篮。",
+        "enUS": "Circa 800 BCE (Archaic period) to 146 BCE (Roman conquest), a Mediterranean city-state civilization that was the cradle of Western philosophy, democracy, drama, science, and art."
       },
       "type": "tag",
       "events": [
         "8a9d5560-4b0d-4632-a86f-56caa2e2a284",
         "833e981b-183f-40af-9634-ce5b3fe41182",
+        "346dc1cb-ed5f-4203-9901-56a80ad000c4",
         "abf1e138-243d-4e8b-97ec-d6486d9ee63d",
-        "816e2af8-1cd7-475c-bb5f-870f3a8f518a",
         "01079251-5e5f-4d37-88c8-85f7d72daf23",
+        "816e2af8-1cd7-475c-bb5f-870f3a8f518a",
         "33273c88-2d49-4c66-a016-99b53b9ed83f",
         "ed64ce45-868f-4863-9830-ef5c888fc280",
         "419a94c6-6b10-4629-b1ad-f1e36b35b357",
         "7ee9e957-3550-4cdc-88fb-1686100b16c7",
+        "eb8eb07c-309a-4bba-9c26-3790932e6e6f",
         "133a2dd2-fdf5-4e8e-b34b-a606dcc53c10",
         "23080936-6c43-40a4-b91a-67d957f0c009",
         "24be7021-7551-4308-8e54-1acf356f154c",
-        "709e50ab-1716-44c7-9f5f-1d35c4398c83",
         "a430ba86-51ea-4888-bbbb-6d6b10fa4af2",
-        "a49327ef-73a6-4c51-8720-3bad96299bbc",
         "5f30beb0-3fe3-4b26-b39b-d944eb999b79",
+        "709e50ab-1716-44c7-9f5f-1d35c4398c83",
         "70a61c47-bc96-4ca9-b2aa-5f13b6e8fa1d",
         "400515a2-8edf-420e-8876-4d9367ff3f2b",
-        "eb8eb07c-309a-4bba-9c26-3790932e6e6f",
+        "1898406e-e27e-42b9-9d50-d4b831e399db",
+        "a49327ef-73a6-4c51-8720-3bad96299bbc",
+        "775b5d42-7cdf-49ea-8cbd-7beaa5f2a069",
+        "f749e31c-6972-47c8-8c40-5c2adba29afb",
+        "8f369dfe-10af-45bf-8eee-0fee3fac8820",
         "20fe40e4-14f9-4818-bb43-d20971d7fff0"
       ]
     },
@@ -1532,7 +1504,320 @@
         "7d106719-f025-4e29-a490-45d826a8855b",
         "74622d71-8eac-4c8b-8aa4-6572abfdf287"
       ]
+    },
+    {
+      "id": "9f913866-2640-4061-ae3b-56871dce6235",
+      "name": {
+        "zhCN": "古埃及",
+        "enUS": "Ancient Egypt"
+      },
+      "color": "#FFCF2F",
+      "description": {
+        "zhCN": "约公元前3100年至公元前30年，位于尼罗河畔的东北非文明，以法老统治、金字塔、象形文字及独特宗教信仰为特征。",
+        "enUS": "Circa 3100 BCE to 30 BCE, a Northeast African civilization along the Nile River, characterized by pharaonic rule, pyramids, hieroglyphs, and unique religious beliefs."
+      },
+      "type": "tag",
+      "events": []
+    },
+    {
+      "id": "f7ba15cd-c587-4a12-b9b9-45d05e0c9e8a",
+      "name": {
+        "zhCN": "美索不达米亚文明",
+        "enUS": "Mesopotamian Civilization"
+      },
+      "color": "#D2B48C",
+      "description": {
+        "zhCN": "约公元前3500年至公元前539年，位于两河流域（底格里斯河和幼发拉底河之间）的西亚文明，孕育了苏美尔、阿卡德、巴比伦和亚述等多个早期城邦和帝国，发明了楔形文字。",
+        "enUS": "Circa 3500 BCE to 539 BCE, a West Asian civilization situated between the Tigris and Euphrates rivers, giving rise to early city-states and empires like Sumer, Akkad, Babylon, and Assyria, and inventing cuneiform script."
+      },
+      "type": "tag",
+      "events": []
+    },
+    {
+      "id": "aef32eb7-3424-4cf3-b0cc-a3e4514e18d6",
+      "name": {
+        "zhCN": "古印度",
+        "enUS": "Ancient India"
+      },
+      "color": "#A66900",
+      "description": {
+        "zhCN": "约公元前2500年（印度河流域文明）至公元6世纪（笈多帝国），南亚次大陆的文明，孕育了印度教、佛教等宗教，发展了独特的哲学、数学和天文学。",
+        "enUS": "Circa 2500 BCE (Indus Valley Civilization) to 6th century CE (Gupta Empire), a South Asian subcontinent civilization that gave rise to religions like Hinduism and Buddhism, and developed unique philosophy, mathematics, and astronomy."
+      },
+      "type": "tag",
+      "events": []
+    },
+    {
+      "id": "d285da7e-e9b2-4fe8-9ea8-d25b9d8f34a3",
+      "name": {
+        "zhCN": "拜占庭帝国",
+        "enUS": "Byzantine Empire"
+      },
+      "color": "#A66900",
+      "description": {
+        "zhCN": "公元330年（君士坦丁堡建城）至1453年（君士坦丁堡陷落），罗马帝国在东部的延续，以君士坦丁堡为中心，融合了罗马政治、希腊文化和基督教信仰。",
+        "enUS": "330 CE (founding of Constantinople) to 1453 CE (fall of Constantinople), the continuation of the Roman Empire in the East, centered in Constantinople, blending Roman politics, Greek culture, and Christian faith."
+      },
+      "type": "tag",
+      "events": []
+    },
+    {
+      "id": "396ad2ed-8476-4f32-a919-a67330cfdd36",
+      "name": {
+        "zhCN": "伊斯兰文明",
+        "enUS": "Islamic Civilization"
+      },
+      "color": "#008000",
+      "description": {
+        "zhCN": "公元7世纪（伊斯兰教兴起）至13世纪（蒙古入侵），起源于阿拉伯半岛，通过扩张形成了横跨亚、非、欧的广大帝国，在科学、艺术、哲学等领域取得卓越成就。",
+        "enUS": "7th century CE (rise of Islam) to 13th century CE (Mongol invasions), originating in the Arabian Peninsula, it expanded into a vast empire spanning Asia, Africa, and Europe, achieving remarkable advancements in science, art, and philosophy."
+      },
+      "type": "tag",
+      "events": []
+    },
+    {
+      "id": "527d12d7-5340-413f-ac22-ac662e07a950",
+      "name": {
+        "zhCN": "近代中国",
+        "enUS": "Modern China"
+      },
+      "color": "#8B0000",
+      "description": {
+        "zhCN": "约1840年鸦片战争至1949年中华人民共和国成立，中华文明在西方冲击下经历衰落、觉醒与变革，包含晚清、中华民国等时期。",
+        "enUS": "Circa 1840 (Opium Wars) to 1949 (founding of PRC), the Chinese civilization experienced decline, awakening, and transformation under Western influence, covering late Qing Dynasty and Republic of China periods."
+      },
+      "type": "tag",
+      "events": []
+    },
+    {
+      "id": "17cbc874-0f76-4eee-8381-b7737738649c",
+      "name": {
+        "zhCN": "现代中国",
+        "enUS": "Contemporary China"
+      },
+      "color": "#F40002",
+      "description": {
+        "zhCN": "1949年中华人民共和国成立至今，中国社会在社会主义建设、改革开放中迅速发展，取得显著经济成就并重返国际舞台中心。",
+        "enUS": "From 1949 (founding of PRC) to present, Chinese society has rapidly developed through socialist construction and reform and opening-up, achieving significant economic success and re-emerging as a major global power."
+      },
+      "type": "tag",
+      "events": []
+    },
+    {
+      "id": "539d9bd5-ef81-4385-84ee-21569f67a5a8",
+      "name": {
+        "zhCN": "近代美国",
+        "enUS": "Modern America"
+      },
+      "color": "#00008B",
+      "description": {
+        "zhCN": "约1776年独立战争至1945年二战结束，美国从殖民地走向独立，经历内战、工业化、两次世界大战，逐步成为世界强国。",
+        "enUS": "Circa 1776 (Revolutionary War) to 1945 (end of WWII), the United States transitioned from colonies to independence, experienced civil war, industrialization, and two World Wars, gradually becoming a global power."
+      },
+      "type": "tag",
+      "events": []
+    },
+    {
+      "id": "1689b3cd-bf48-4fe1-8035-7b92e6c997bd",
+      "name": {
+        "zhCN": "现代美国",
+        "enUS": "Contemporary America"
+      },
+      "color": "#4682B4",
+      "description": {
+        "zhCN": "1945年二战结束至今，美国在全球冷战中成为超级大国，并在科技、经济、文化等领域保持领先地位，同时面临国内社会挑战。",
+        "enUS": "From 1945 (end of WWII) to present, the United States emerged as a superpower during the Cold War, maintaining leadership in technology, economy, and culture, while facing domestic social challenges."
+      },
+      "type": "tag",
+      "events": []
+    },
+    {
+      "id": "892f5cf2-9a6f-40a8-8e5f-7711d18f0989",
+      "name": {
+        "zhCN": "近代日本",
+        "enUS": "Modern Japan"
+      },
+      "color": "#B22222",
+      "description": {
+        "zhCN": "1868年明治维新至1945年二战结束，日本通过明治维新实现现代化和军事扩张，建立大日本帝国并参与两次世界大战。",
+        "enUS": "From 1868 (Meiji Restoration) to 1945 (end of WWII), Japan achieved modernization and military expansion through the Meiji Restoration, establishing the Empire of Japan and participating in two World Wars."
+      },
+      "type": "tag",
+      "events": []
+    },
+    {
+      "id": "335cd87d-3dab-453c-b583-f84bfd3daad3",
+      "name": {
+        "zhCN": "现代日本",
+        "enUS": "Contemporary Japan"
+      },
+      "color": "#DC143C",
+      "description": {
+        "zhCN": "1945年二战结束至今，日本在战后重建中迅速崛起为经济强国，并在科技、文化领域具有全球影响力。",
+        "enUS": "From 1945 (end of WWII) to present, Japan rapidly rose as an economic power during postwar reconstruction, and maintains global influence in technology and culture."
+      },
+      "type": "tag",
+      "events": []
+    },
+    {
+      "id": "b2118957-ce60-46ea-9089-c5d3a2ef0974",
+      "name": {
+        "zhCN": "中世纪欧洲",
+        "enUS": "Medieval Europe"
+      },
+      "color": "#110B07",
+      "description": {
+        "zhCN": "约公元476年（西罗马帝国灭亡）至15世纪末（文艺复兴），欧洲社会以封建制度和基督教（天主教会）为核心，经历了黑暗时代、加洛林文艺复兴和晚期中世纪的变革。",
+        "enUS": "Circa 476 CE (fall of Western Roman Empire) to late 15th century (Renaissance), European society was centered around feudalism and Christianity (Catholic Church), experiencing the Dark Ages, Carolingian Renaissance, and late medieval transformations."
+      },
+      "type": "tag",
+      "events": []
+    },
+    {
+      "id": "3e612af6-74ef-4ca2-87fd-6be51019c1ec",
+      "name": {
+        "zhCN": "近代欧洲",
+        "enUS": "Early Modern Europe"
+      },
+      "color": "#6A5ACD",
+      "description": {
+        "zhCN": "约15世纪末（文艺复兴）至18世纪末（法国大革命），欧洲经历文艺复兴、宗教改革、地理大发现、科学革命和启蒙运动，民族国家兴起，为现代世界奠定基础。",
+        "enUS": "Circa late 15th century (Renaissance) to late 18th century (French Revolution), Europe underwent the Renaissance, Reformation, Age of Discovery, Scientific Revolution, and Enlightenment, with the rise of nation-states laying the groundwork for the modern world."
+      },
+      "type": "tag",
+      "events": []
+    },
+    {
+      "id": "8f050d0a-651a-490a-99d1-6bc029718c14",
+      "name": {
+        "zhCN": "现代欧洲",
+        "enUS": "Modern Europe"
+      },
+      "color": "#483D8B",
+      "description": {
+        "zhCN": "约18世纪末（法国大革命）至今，欧洲经历工业革命、民族主义兴盛、两次世界大战，战后走向一体化，形成了欧盟等超国家组织。",
+        "enUS": "Circa late 18th century (French Revolution) to present, Europe experienced the Industrial Revolution, rise of nationalism, two World Wars, and post-war integration, forming supranational organizations like the European Union."
+      },
+      "type": "tag",
+      "events": []
+    },
+    {
+      "type": "tag",
+      "color": "#DED3E3",
+      "name": {
+        "zhCN": "文化与艺术",
+        "enUS": "Culture & Arts"
+      },
+      "description": {
+        "zhCN": "涵盖人类在精神和审美领域的所有创造与表达，包括文学、音乐、绘画、雕塑、建筑、戏剧、舞蹈、哲学思想、宗教习俗、生活方式和价值观等，反映特定时代和群体的精神面貌与审美追求。",
+        "enUS": "Encompasses all human creations and expressions in the spiritual and aesthetic domains, including literature, music, painting, sculpture, architecture, drama, dance, philosophical thought, religious customs, lifestyles, and values, reflecting the spiritual outlook and aesthetic pursuits of specific eras and groups."
+      },
+      "id": "200ff0f7-06ca-4a7e-9b2b-7a80351fc59b",
+      "events": [
+        "8a9d5560-4b0d-4632-a86f-56caa2e2a284",
+        "833e981b-183f-40af-9634-ce5b3fe41182",
+        "419a94c6-6b10-4629-b1ad-f1e36b35b357",
+        "133a2dd2-fdf5-4e8e-b34b-a606dcc53c10",
+        "23080936-6c43-40a4-b91a-67d957f0c009",
+        "1898406e-e27e-42b9-9d50-d4b831e399db",
+        "a49327ef-73a6-4c51-8720-3bad96299bbc"
+      ]
+    },
+    {
+      "type": "tag",
+      "color": "#FFD199",
+      "name": {
+        "zhCN": "社会变革",
+        "enUS": "Social Transformation"
+      },
+      "description": {
+        "zhCN": "指社会结构、制度、阶级关系、权力分配及意识形态等方面的根本性、长期性变动。可能由内部矛盾、外部冲击、思想解放或技术进步引发，导致社会面貌的深刻改变。",
+        "enUS": "Refers to fundamental and long-term changes in social structures, institutions, class relations, power distribution, and ideologies. It may be triggered by internal conflicts, external impacts, intellectual liberation, or technological advancements, leading to profound alterations in the social landscape."
+      },
+      "id": "5fc10b45-1a33-4f2e-a20c-aaa043e89bf7",
+      "events": [
+        "8a9d5560-4b0d-4632-a86f-56caa2e2a284",
+        "346dc1cb-ed5f-4203-9901-56a80ad000c4",
+        "abf1e138-243d-4e8b-97ec-d6486d9ee63d",
+        "01079251-5e5f-4d37-88c8-85f7d72daf23",
+        "816e2af8-1cd7-475c-bb5f-870f3a8f518a",
+        "7ee9e957-3550-4cdc-88fb-1686100b16c7",
+        "eb8eb07c-309a-4bba-9c26-3790932e6e6f",
+        "24be7021-7551-4308-8e54-1acf356f154c",
+        "a430ba86-51ea-4888-bbbb-6d6b10fa4af2",
+        "5f30beb0-3fe3-4b26-b39b-d944eb999b79",
+        "400515a2-8edf-420e-8876-4d9367ff3f2b",
+        "f749e31c-6972-47c8-8c40-5c2adba29afb",
+        "8f369dfe-10af-45bf-8eee-0fee3fac8820",
+        "20fe40e4-14f9-4818-bb43-d20971d7fff0"
+      ]
+    },
+    {
+      "type": "tag",
+      "color": "#2BFF2B",
+      "name": {
+        "zhCN": "探索与发现",
+        "enUS": "Exploration & Discovery"
+      },
+      "description": {
+        "zhCN": "指人类对未知地理区域、自然规律、科学原理、宇宙奥秘或自身内在世界的系统性探索和认识过程，通常带来知识的拓展和观念的更新。",
+        "enUS": "Refers to humanity's systematic process of exploring and understanding unknown geographical areas, natural laws, scientific principles, cosmic mysteries, or one's inner world, often leading to the expansion of knowledge and the renewal of concepts."
+      },
+      "id": "72cb1573-c972-4716-95b8-c9c76ea050af",
+      "events": [
+        "1898406e-e27e-42b9-9d50-d4b831e399db",
+        "775b5d42-7cdf-49ea-8cbd-7beaa5f2a069"
+      ]
+    },
+    {
+      "type": "tag",
+      "color": "#C3AEFF",
+      "name": {
+        "zhCN": "发明创造",
+        "enUS": "Invention & Innovation"
+      },
+      "description": {
+        "zhCN": "指人类运用智慧和技能，创造出前所未有的工具、技术、方法或产品，以解决问题、提高效率、改善生活或推动社会进步。强调从无到有的突破或现有事物的显著改进。",
+        "enUS": "Refers to humanity's use of intellect and skill to create unprecedented tools, technologies, methods, or products to solve problems, improve efficiency, enhance lives, or drive social progress. It emphasizes breakthroughs from scratch or significant improvements to existing things."
+      },
+      "id": "f1304912-8558-4db1-b949-85a6b5cacc17",
+      "events": [
+        "8a9d5560-4b0d-4632-a86f-56caa2e2a284",
+        "833e981b-183f-40af-9634-ce5b3fe41182",
+        "419a94c6-6b10-4629-b1ad-f1e36b35b357",
+        "23080936-6c43-40a4-b91a-67d957f0c009",
+        "a49327ef-73a6-4c51-8720-3bad96299bbc",
+        "775b5d42-7cdf-49ea-8cbd-7beaa5f2a069"
+      ]
+    },
+    {
+      "type": "tag",
+      "color": "#000000",
+      "name": {
+        "zhCN": "重大灾难",
+        "enUS": "Major Disasters"
+      },
+      "description": {
+        "zhCN": "指对人类社会造成巨大生命财产损失、环境破坏或深远社会影响的自然事件（如地震、海啸、瘟疫）或人为事故（如战争、大型事故）。",
+        "enUS": "Refers to natural events (e.g., earthquakes, tsunamis, pandemics) or human-made incidents (e.g., wars, major accidents) that cause massive loss of life and property, environmental damage, or profound social impact on human society."
+      },
+      "id": "6f67780f-363d-4ae6-bde5-a8a45b02396f",
+      "events": [
+        "816e2af8-1cd7-475c-bb5f-870f3a8f518a",
+        "33273c88-2d49-4c66-a016-99b53b9ed83f",
+        "ed64ce45-868f-4863-9830-ef5c888fc280",
+        "7ee9e957-3550-4cdc-88fb-1686100b16c7",
+        "eb8eb07c-309a-4bba-9c26-3790932e6e6f",
+        "24be7021-7551-4308-8e54-1acf356f154c",
+        "a430ba86-51ea-4888-bbbb-6d6b10fa4af2",
+        "5f30beb0-3fe3-4b26-b39b-d944eb999b79",
+        "709e50ab-1716-44c7-9f5f-1d35c4398c83",
+        "70a61c47-bc96-4ca9-b2aa-5f13b6e8fa1d",
+        "f749e31c-6972-47c8-8c40-5c2adba29afb",
+        "8f369dfe-10af-45bf-8eee-0fee3fac8820",
+        "20fe40e4-14f9-4818-bb43-d20971d7fff0"
+      ]
     }
   ],
-  "createdAt": 1752672339100
+  "createdAt": 1752813433293
 }
