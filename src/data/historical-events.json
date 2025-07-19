@@ -1,6 +1,42 @@
 {
   "events": [
     {
+      "id": "216efa1b-f623-48bc-ae9b-0a298d814117",
+      "date": "-2560",
+      "title": {
+        "zhCN": "胡夫金字塔建成",
+        "enUS": "Great Pyramid of Giza Completed"
+      },
+      "description": {
+        "zhCN": "吉萨大金字塔为胡夫法老所建，是现存世界七大奇迹中唯一一座，展现了古埃及在数学、天文学和工程学方面的卓越成就。",
+        "enUS": "The Great Pyramid of Giza, built for Pharaoh Khufu, is the only remaining of the Seven Wonders of the Ancient World. It demonstrates ancient Egypt's exceptional achievements in mathematics, astronomy, and engineering."
+      }
+    },
+    {
+      "id": "ae17b5d5-779b-4ea7-8551-4e393e358fd3",
+      "date": "-1332",
+      "title": {
+        "zhCN": "图坦卡蒙统治",
+        "enUS": "Reign of Tutankhamun"
+      },
+      "description": {
+        "zhCN": "少年法老图坦卡蒙（Tutankhamun）恢复了传统的阿蒙神崇拜，其墓葬在20世纪被完整发现，提供了大量古埃及文明的珍贵信息。",
+        "enUS": "The young Pharaoh Tutankhamun restored the traditional worship of Amun. His tomb, discovered intact in the 20th century, provided a wealth of invaluable information about ancient Egyptian civilization."
+      }
+    },
+    {
+      "id": "c5eea825-33b5-4d1b-9065-cfe76e233c2f",
+      "date": "-1274",
+      "title": {
+        "zhCN": "卡迭石战役",
+        "enUS": "Battle of Kadesh"
+      },
+      "description": {
+        "zhCN": "拉美西斯二世率领埃及军队与赫梯帝国在叙利亚卡迭石爆发大规模战役，这是古代历史上记载最早的空前规模的战车战，最终以和解告终。",
+        "enUS": "Ramesses II led the Egyptian army in a large-scale battle against the Hittite Empire at Kadesh in Syria. This was the earliest recorded chariot battle of unprecedented scale in ancient history, ultimately ending in a peace treaty."
+      }
+    },
+    {
       "id": "d60f4d90-131b-434b-879c-14b0cb53f135",
       "date": "-1046",
       "title": {
@@ -85,6 +121,18 @@
       }
     },
     {
+      "id": "17f8b518-1945-4592-8c31-10cfe2c1322b",
+      "date": "-747",
+      "title": {
+        "zhCN": "努比亚（库施）王朝统治埃及",
+        "enUS": "Nubian (Kushite) Dynasty Rules Egypt"
+      },
+      "description": {
+        "zhCN": "来自南方努比亚的库施国王皮耶（Piye）征服埃及，建立了埃及第二十五王朝，一度恢复了埃及的统一和传统，被视为“黑人法老”时代。",
+        "enUS": "Piye, the Kushite king from Nubia to the south, conquered Egypt and established the Twenty-Fifth Dynasty. This period briefly restored Egyptian unity and traditions, and is known as the 'Black Pharaohs' era."
+      }
+    },
+    {
       "id": "3da2f52c-dac1-4f8d-9e6d-daab116c9311",
       "date": "-685",
       "title": {
@@ -94,6 +142,30 @@
       "description": {
         "zhCN": "齐桓公即位后，任用管仲为相，进行了一系列经济、军事和行政改革，使齐国迅速强大，成为春秋时期首位霸主。",
         "enUS": "After Duke Huan of Qi ascended to the throne, he appointed Guan Zhong as prime minister, initiating a series of economic, military, and administrative reforms that quickly strengthened Qi and made it the first hegemon of the Spring and Autumn period."
+      }
+    },
+    {
+      "id": "fa28fe2e-537e-46d4-ac8c-833713ba6b00",
+      "date": "-671",
+      "title": {
+        "zhCN": "亚述人入侵并占领埃及",
+        "enUS": "Assyrian Invasion and Occupation of Egypt"
+      },
+      "description": {
+        "zhCN": "新亚述帝国国王埃萨尔哈顿（Esarhaddon）率军入侵埃及，击败努比亚统治者，并占领孟菲斯，使埃及沦为亚述的附庸。",
+        "enUS": "Esarhaddon, king of the Neo-Assyrian Empire, led his army to invade Egypt, defeating the Nubian rulers and occupying Memphis, turning Egypt into an Assyrian vassal state."
+      }
+    },
+    {
+      "id": "7a545f4b-ce2c-43af-b591-a92fa74dcd70",
+      "date": "-664",
+      "title": {
+        "zhCN": "赛斯王朝（第二十六王朝）复兴",
+        "enUS": "Saite Dynasty (Twenty-Sixth Dynasty) Revival"
+      },
+      "description": {
+        "zhCN": "在亚述衰落后，普萨美提克一世（Psamtik I）统一埃及，建立赛斯王朝，埃及短暂复兴，重视贸易和希腊雇佣兵。",
+        "enUS": "After the decline of Assyria, Psamtik I unified Egypt, establishing the Saite Dynasty. Egypt experienced a brief revival, emphasizing trade and Greek mercenaries."
       }
     },
     {
@@ -166,6 +238,18 @@
       "description": {
         "zhCN": "春秋末期，孔子诞生于鲁国，他创立了儒家学派，其思想对中国乃至东亚文化产生了极其深远的影响。",
         "enUS": "In the late Spring and Autumn period, Confucius was born in the state of Lu. He founded the Confucian school of thought, whose ideas had an extremely profound influence on Chinese and even East Asian culture."
+      }
+    },
+    {
+      "id": "d4f537b3-a6a5-4a81-b5b2-21731bcb924a",
+      "date": "-525",
+      "title": {
+        "zhCN": "第一次波斯统治",
+        "enUS": "First Persian Rule"
+      },
+      "description": {
+        "zhCN": "波斯阿契美尼德王朝的冈比西斯二世（Cambyses II）攻灭埃及，建立了埃及第二十七王朝（第一次波斯统治），结束了埃及本土王朝的统治，成为波斯帝国的一个省。",
+        "enUS": "Cambyses II of the Achaemenid Persian Empire conquered Egypt, establishing the Twenty-Seventh Dynasty (First Persian Rule). This ended the rule of native Egyptian dynasties and made Egypt a province of the Persian Empire."
       }
     },
     {
@@ -421,6 +505,18 @@
       }
     },
     {
+      "id": "aba2a1db-b572-4d3a-8924-ffc6dfb1ed41",
+      "date": "-343",
+      "title": {
+        "zhCN": "第二次波斯统治",
+        "enUS": "Second Persian Rule"
+      },
+      "description": {
+        "zhCN": "在埃及短暂恢复独立后，波斯阿尔塔薛西斯三世（Artaxerxes III）再次征服埃及，实行更严酷的统治，加速了埃及人对外国统治的反感。",
+        "enUS": "After a brief period of Egyptian independence, Artaxerxes III of Persia reconquered Egypt, imposing harsher rule and intensifying Egyptian resentment towards foreign domination."
+      }
+    },
+    {
       "id": "a430ba86-51ea-4888-bbbb-6d6b10fa4af2",
       "date": "-338",
       "title": {
@@ -457,6 +553,18 @@
       }
     },
     {
+      "id": "644f6b4c-8b97-44d0-b3ac-ca2eb2519ba8",
+      "date": "-332",
+      "title": {
+        "zhCN": "亚历山大大帝征服埃及",
+        "enUS": "Alexander the Great Conquers Egypt"
+      },
+      "description": {
+        "zhCN": "亚历山大大帝在没有遇到抵抗的情况下征服埃及，被埃及人视为解放者，并建立了亚历山大城，开启了希腊化时代。",
+        "enUS": "Alexander the Great conquered Egypt without resistance and was regarded by the Egyptians as a liberator. He founded the city of Alexandria, initiating the Hellenistic era."
+      }
+    },
+    {
       "id": "70a61c47-bc96-4ca9-b2aa-5f13b6e8fa1d",
       "date": "-331",
       "title": {
@@ -466,6 +574,18 @@
       "description": {
         "zhCN": "亚历山大再次击败波斯大流士三世，此役基本决定了波斯帝国的命运，亚历山大成为“亚洲之王”。",
         "enUS": "Alexander once again defeated Darius III of Persia; this battle largely sealed the fate of the Persian Empire, and Alexander became 'King of Asia'."
+      }
+    },
+    {
+      "id": "2023d0a5-fbf6-42a9-9398-f229c74cee81",
+      "date": "-331",
+      "title": {
+        "zhCN": "亚历山大城建立",
+        "enUS": "Alexandria Founded"
+      },
+      "description": {
+        "zhCN": "亚历山大大帝在尼罗河三角洲西部建立亚历山大城，它迅速发展成为古代世界重要的文化、商业和学术中心，拥有著名的亚历山大图书馆和灯塔。",
+        "enUS": "Alexander the Great founded Alexandria on the western Nile Delta. It rapidly grew into a crucial cultural, commercial, and intellectual center of the ancient world, home to the famous Library of Alexandria and Lighthouse of Alexandria."
       }
     },
     {
@@ -514,6 +634,18 @@
       "description": {
         "zhCN": "赵武灵王推行“胡服骑射”改革，学习北方游牧民族的骑兵战术和服饰，极大地增强了赵国的军事实力。",
         "enUS": "King Wuling of Zhao implemented the 'Hu-style dress and cavalry tactics' reform, learning cavalry warfare and attire from northern nomadic tribes, which greatly enhanced Zhao's military strength."
+      }
+    },
+    {
+      "id": "6d512dde-c4b1-4bfd-a06f-33e1fe07c3eb",
+      "date": "-305",
+      "title": {
+        "zhCN": "托勒密王朝建立",
+        "enUS": "Ptolemaic Dynasty Established"
+      },
+      "description": {
+        "zhCN": "亚历山大大帝去世后，其部将托勒密一世（Ptolemy I Soter）在埃及建立托勒密王朝，定都亚历山大城，开始了长达近300年的希腊人统治。",
+        "enUS": "After the death of Alexander the Great, his general Ptolemy I Soter established the Ptolemaic Dynasty in Egypt, with Alexandria as its capital, beginning nearly 300 years of Greek rule."
       }
     },
     {
@@ -742,6 +874,18 @@
       "description": {
         "zhCN": "罗马共和国在此役中击败马其顿腓力五世，标志着马其顿霸权的终结和罗马在希腊影响力的大幅提升。",
         "enUS": "The Roman Republic defeated Philip V of Macedon in this battle, marking the end of Macedonian hegemony and a significant increase in Roman influence in Greece."
+      }
+    },
+    {
+      "id": "8eae39b4-ccbc-41ae-aa8a-e9954c6e345c",
+      "date": "-196",
+      "title": {
+        "zhCN": "罗塞塔石碑",
+        "enUS": "Carving of the Rosetta Stone"
+      },
+      "description": {
+        "zhCN": "托勒密五世时期刻写，包含相同内容的三种文字（古埃及圣书体、世俗体和古希腊文），是后来法国学者商博良解读古埃及象形文字的关键。",
+        "enUS": "Carved during the reign of Ptolemy V, the Rosetta Stone contains the same text in three scripts (ancient Egyptian hieroglyphic, Demotic, and ancient Greek). It was crucial for the French scholar Jean-François Champollion in deciphering ancient Egyptian hieroglyphs."
       }
     },
     {
@@ -997,15 +1141,15 @@
       }
     },
     {
-      "id": "ccfb55bd-e84d-4778-8f3b-4098ce0f4447",
+      "id": "3f56d9c3-17fd-4030-921e-5a29ecfd2d8a",
       "date": "-30",
       "title": {
-        "zhCN": "埃及并入罗马行省",
-        "enUS": "Egypt Annexed as Roman Province"
+        "zhCN": "埃及并入罗马帝国",
+        "enUS": "Egypt Annexed by Roman Empire"
       },
       "description": {
-        "zhCN": "屋大维攻占埃及，克利奥帕特拉和安东尼自杀，埃及成为罗马的一个行省，为罗马提供了重要的粮食和财富来源。",
-        "enUS": "Octavian conquered Egypt, leading to the suicides of Cleopatra and Antony, and Egypt became a Roman province, providing Rome with a crucial source of grain and wealth."
+        "zhCN": "屋大维在亚克兴角战役中击败马克·安东尼和克利奥帕特拉七世，埃及成为罗马帝国的一个行省，标志着古埃及法老统治的彻底终结。",
+        "enUS": "Octavian (later Augustus) defeated Mark Antony and Cleopatra VII at the Battle of Actium. Egypt became a Roman province, marking the definitive end of pharaonic rule in ancient Egypt."
       }
     },
     {
@@ -3710,9 +3854,12 @@
         "a430ba86-51ea-4888-bbbb-6d6b10fa4af2",
         "5f30beb0-3fe3-4b26-b39b-d944eb999b79",
         "709e50ab-1716-44c7-9f5f-1d35c4398c83",
+        "644f6b4c-8b97-44d0-b3ac-ca2eb2519ba8",
         "70a61c47-bc96-4ca9-b2aa-5f13b6e8fa1d",
+        "2023d0a5-fbf6-42a9-9398-f229c74cee81",
         "400515a2-8edf-420e-8876-4d9367ff3f2b",
         "1898406e-e27e-42b9-9d50-d4b831e399db",
+        "6d512dde-c4b1-4bfd-a06f-33e1fe07c3eb",
         "a49327ef-73a6-4c51-8720-3bad96299bbc",
         "775b5d42-7cdf-49ea-8cbd-7beaa5f2a069",
         "f749e31c-6972-47c8-8c40-5c2adba29afb",
@@ -3764,7 +3911,7 @@
         "2485dabc-e9a8-4237-945c-c6536f22b4d9",
         "5a6d4ca7-d7a8-4c10-a387-71e500a57f1f",
         "91965f5d-9b8c-4c2b-b850-71098ef26e84",
-        "ccfb55bd-e84d-4778-8f3b-4098ce0f4447",
+        "3f56d9c3-17fd-4030-921e-5a29ecfd2d8a",
         "ca716398-435d-4f14-8e94-1b18825063fb",
         "53f85f57-e1f1-4412-8573-a4d78cacb770",
         "381aa89f-6383-4be3-b0d7-3d78f2a0d016",
@@ -3816,22 +3963,20 @@
       },
       "type": "tag",
       "events": [
-        "ccfb55bd-e84d-4778-8f3b-4098ce0f4447"
+        "216efa1b-f623-48bc-ae9b-0a298d814117",
+        "ae17b5d5-779b-4ea7-8551-4e393e358fd3",
+        "c5eea825-33b5-4d1b-9065-cfe76e233c2f",
+        "17f8b518-1945-4592-8c31-10cfe2c1322b",
+        "fa28fe2e-537e-46d4-ac8c-833713ba6b00",
+        "7a545f4b-ce2c-43af-b591-a92fa74dcd70",
+        "d4f537b3-a6a5-4a81-b5b2-21731bcb924a",
+        "aba2a1db-b572-4d3a-8924-ffc6dfb1ed41",
+        "644f6b4c-8b97-44d0-b3ac-ca2eb2519ba8",
+        "2023d0a5-fbf6-42a9-9398-f229c74cee81",
+        "6d512dde-c4b1-4bfd-a06f-33e1fe07c3eb",
+        "8eae39b4-ccbc-41ae-aa8a-e9954c6e345c",
+        "3f56d9c3-17fd-4030-921e-5a29ecfd2d8a"
       ]
-    },
-    {
-      "id": "f7ba15cd-c587-4a12-b9b9-45d05e0c9e8a",
-      "name": {
-        "zhCN": "美索不达米亚文明",
-        "enUS": "Mesopotamian Civilization"
-      },
-      "color": "#D2B48C",
-      "description": {
-        "zhCN": "约公元前3500年至公元前539年，位于两河流域（底格里斯河和幼发拉底河之间）的西亚文明，孕育了苏美尔、阿卡德、巴比伦和亚述等多个早期城邦和帝国，发明了楔形文字。",
-        "enUS": "Circa 3500 BCE to 539 BCE, a West Asian civilization situated between the Tigris and Euphrates rivers, giving rise to early city-states and empires like Sumer, Akkad, Babylon, and Assyria, and inventing cuneiform script."
-      },
-      "type": "tag",
-      "events": []
     },
     {
       "id": "aef32eb7-3424-4cf3-b0cc-a3e4514e18d6",
@@ -4023,16 +4168,20 @@
       },
       "type": "tag",
       "events": [
+        "216efa1b-f623-48bc-ae9b-0a298d814117",
+        "ae17b5d5-779b-4ea7-8551-4e393e358fd3",
         "8a9d5560-4b0d-4632-a86f-56caa2e2a284",
         "833e981b-183f-40af-9634-ce5b3fe41182",
         "77ece289-2fc5-48dd-8f95-ed224a58637c",
         "419a94c6-6b10-4629-b1ad-f1e36b35b357",
         "133a2dd2-fdf5-4e8e-b34b-a606dcc53c10",
         "23080936-6c43-40a4-b91a-67d957f0c009",
+        "2023d0a5-fbf6-42a9-9398-f229c74cee81",
         "1898406e-e27e-42b9-9d50-d4b831e399db",
         "a49327ef-73a6-4c51-8720-3bad96299bbc",
         "a89d6ccb-9de9-48fe-9419-bf31f2ad17b5",
         "a40c1406-ac41-4a07-bb65-6982ba48c14b",
+        "8eae39b4-ccbc-41ae-aa8a-e9954c6e345c",
         "dd2319e1-af1a-47ae-9bb3-e9daef3af754",
         "43e7cf48-cc44-4b53-9d48-a0ab336c801d",
         "b483c34c-a127-4a4e-8136-27c70b661623",
@@ -4066,18 +4215,24 @@
       },
       "type": "tag",
       "events": [
+        "ae17b5d5-779b-4ea7-8551-4e393e358fd3",
+        "c5eea825-33b5-4d1b-9065-cfe76e233c2f",
         "d60f4d90-131b-434b-879c-14b0cb53f135",
         "2de9bab2-269f-4c65-afa7-5a7069b9b5bc",
         "8a9d5560-4b0d-4632-a86f-56caa2e2a284",
         "c35a628c-7f70-4145-828c-8dbc9da3bc97",
         "4a86fd73-0e41-4181-9912-12abad509486",
         "78eb0f87-d480-46df-9e92-c35355b800e7",
+        "17f8b518-1945-4592-8c31-10cfe2c1322b",
         "3da2f52c-dac1-4f8d-9e6d-daab116c9311",
+        "fa28fe2e-537e-46d4-ac8c-833713ba6b00",
+        "7a545f4b-ce2c-43af-b591-a92fa74dcd70",
         "4a6a7d59-cfcf-4f0a-862b-9b172d461354",
         "346dc1cb-ed5f-4203-9901-56a80ad000c4",
         "9a0dd910-6125-4ac2-8ae3-3254f350313f",
         "abf1e138-243d-4e8b-97ec-d6486d9ee63d",
         "aee1a6e8-58ff-478a-a3a9-cae9152a1c4e",
+        "d4f537b3-a6a5-4a81-b5b2-21731bcb924a",
         "b900c9f1-2208-44b7-8808-7fe7341e9160",
         "01079251-5e5f-4d37-88c8-85f7d72daf23",
         "816e2af8-1cd7-475c-bb5f-870f3a8f518a",
@@ -4092,11 +4247,14 @@
         "c44ce456-34e2-4f12-8ac4-db383134ec33",
         "24be7021-7551-4308-8e54-1acf356f154c",
         "549469a3-2540-4156-ae9a-9bb893b38138",
+        "aba2a1db-b572-4d3a-8924-ffc6dfb1ed41",
         "a430ba86-51ea-4888-bbbb-6d6b10fa4af2",
         "5f30beb0-3fe3-4b26-b39b-d944eb999b79",
+        "644f6b4c-8b97-44d0-b3ac-ca2eb2519ba8",
         "400515a2-8edf-420e-8876-4d9367ff3f2b",
         "05c5ec6f-51bb-4e90-ac6a-bc7cd2047e16",
         "424f113d-4286-44b8-a41c-899ddb91a340",
+        "6d512dde-c4b1-4bfd-a06f-33e1fe07c3eb",
         "b56b7241-1006-4a3b-9a04-681e2fda33ba",
         "121edda3-da00-4872-91a9-b78331ea33c5",
         "42b78e6f-2135-4b7c-9286-318c46a21cc2",
@@ -4119,7 +4277,7 @@
         "07aa6e25-b7a0-4cfb-8d0e-0c125fa006e3",
         "2485dabc-e9a8-4237-945c-c6536f22b4d9",
         "5a6d4ca7-d7a8-4c10-a387-71e500a57f1f",
-        "ccfb55bd-e84d-4778-8f3b-4098ce0f4447",
+        "3f56d9c3-17fd-4030-921e-5a29ecfd2d8a",
         "ca716398-435d-4f14-8e94-1b18825063fb",
         "7688de35-7506-4c51-93da-b38906755599",
         "64345553-90e6-4584-a9b5-84cbce7f9e05",
@@ -4301,16 +4459,19 @@
       },
       "type": "tag",
       "events": [
+        "216efa1b-f623-48bc-ae9b-0a298d814117",
         "8a9d5560-4b0d-4632-a86f-56caa2e2a284",
         "833e981b-183f-40af-9634-ce5b3fe41182",
         "419a94c6-6b10-4629-b1ad-f1e36b35b357",
         "23080936-6c43-40a4-b91a-67d957f0c009",
+        "2023d0a5-fbf6-42a9-9398-f229c74cee81",
         "05c5ec6f-51bb-4e90-ac6a-bc7cd2047e16",
         "424f113d-4286-44b8-a41c-899ddb91a340",
         "a49327ef-73a6-4c51-8720-3bad96299bbc",
         "775b5d42-7cdf-49ea-8cbd-7beaa5f2a069",
         "121edda3-da00-4872-91a9-b78331ea33c5",
         "a40c1406-ac41-4a07-bb65-6982ba48c14b",
+        "8eae39b4-ccbc-41ae-aa8a-e9954c6e345c",
         "29fdcf0b-322f-4b64-8061-661159ea13ed",
         "43e7cf48-cc44-4b53-9d48-a0ab336c801d",
         "0aa328eb-6bac-4a46-9ef6-605f26c3cc3f",
@@ -4338,9 +4499,12 @@
       },
       "type": "tag",
       "events": [
+        "c5eea825-33b5-4d1b-9065-cfe76e233c2f",
         "d60f4d90-131b-434b-879c-14b0cb53f135",
         "c35a628c-7f70-4145-828c-8dbc9da3bc97",
+        "fa28fe2e-537e-46d4-ac8c-833713ba6b00",
         "9a0dd910-6125-4ac2-8ae3-3254f350313f",
+        "d4f537b3-a6a5-4a81-b5b2-21731bcb924a",
         "816e2af8-1cd7-475c-bb5f-870f3a8f518a",
         "6691bcdc-1eac-4f59-9941-2c5e085b9b6d",
         "33273c88-2d49-4c66-a016-99b53b9ed83f",
@@ -4352,6 +4516,7 @@
         "c37635a2-ea62-4eaa-aa27-a2f36ccc431d",
         "20c7d9ad-102e-4d87-88dc-8d39ea292afb",
         "24be7021-7551-4308-8e54-1acf356f154c",
+        "aba2a1db-b572-4d3a-8924-ffc6dfb1ed41",
         "a430ba86-51ea-4888-bbbb-6d6b10fa4af2",
         "5f30beb0-3fe3-4b26-b39b-d944eb999b79",
         "709e50ab-1716-44c7-9f5f-1d35c4398c83",
@@ -4378,7 +4543,7 @@
         "4326261a-4990-44bc-baf4-f7e60b42f0df",
         "7ba63625-dc32-4abb-b762-26b3a319b996",
         "91965f5d-9b8c-4c2b-b850-71098ef26e84",
-        "ccfb55bd-e84d-4778-8f3b-4098ce0f4447",
+        "3f56d9c3-17fd-4030-921e-5a29ecfd2d8a",
         "7688de35-7506-4c51-93da-b38906755599",
         "64345553-90e6-4584-a9b5-84cbce7f9e05",
         "53f85f57-e1f1-4412-8573-a4d78cacb770",
@@ -4450,5 +4615,5 @@
       ]
     }
   ],
-  "createdAt": 1752922751424
+  "createdAt": 1752925412423
 }
