@@ -1525,6 +1525,18 @@
       }
     },
     {
+      "id": "f8b6ba36-a32b-45ca-9dbb-bdf28c7e4ca3",
+      "date": "291-03",
+      "title": {
+        "zhCN": "八王之乱爆发",
+        "enUS": "Rebellion of the Eight Princes Breaks Out"
+      },
+      "description": {
+        "zhCN": "西晋惠帝时期，以贾南风专权为导火索，诸王为争夺中央权力而相互攻伐，历时十六年，严重削弱了西晋统治，导致国力衰退。",
+        "enUS": "During Emperor Hui's reign in Western Jin, ignited by Empress Jia Nanfeng's usurpation of power, various princes fought each other for central authority. Lasting sixteen years, this severely weakened Western Jin rule and led to national decline."
+      }
+    },
+    {
       "id": "ebba0184-8b10-4377-a4ac-881531233a56",
       "date": "293",
       "title": {
@@ -1561,6 +1573,30 @@
       }
     },
     {
+      "id": "281e2246-141a-48c2-8273-44576862a2ca",
+      "date": "304-07",
+      "title": {
+        "zhCN": "刘渊建汉，五胡乱华开端",
+        "enUS": "Liu Yuan Establishes Han, Beginning of the Five Barbarians Uprising"
+      },
+      "description": {
+        "zhCN": "南匈奴贵族刘渊在晋末八王之乱之际起兵，自称汉王，建立汉赵（后称前赵），标志着北方少数民族内迁与中原王朝冲突的加剧。",
+        "enUS": "Liu Yuan, a noble of the Southern Xiongnu, raised an army during the Rebellion of the Eight Princes in late Jin, proclaiming himself King of Han and establishing Han Zhao (later Former Zhao), marking the intensification of conflicts between northern ethnic minorities and the Central Plains dynasty."
+      }
+    },
+    {
+      "id": "a3609fe1-e964-4cb7-bd60-2a4d3778b221",
+      "date": "311-06",
+      "title": {
+        "zhCN": "永嘉之乱，西晋灭亡",
+        "enUS": "Yongjia Rebellion, Western Jin Falls"
+      },
+      "description": {
+        "zhCN": "匈奴刘曜攻陷洛阳，俘虏晋怀帝，造成“永嘉之乱”，西晋灭亡，北方陷入长期的胡汉对立和分裂割据。",
+        "enUS": "Liu Yao of the Xiongnu captured Luoyang and imprisoned Emperor Huai of Jin, leading to the 'Yongjia Rebellion.' The Western Jin fell, and the North descended into a long period of ethnic conflict and fragmentation."
+      }
+    },
+    {
       "id": "b82376f1-0fd3-458f-9f2a-ed742a252d21",
       "date": "312",
       "title": {
@@ -1586,14 +1622,14 @@
     },
     {
       "id": "52649893-718d-499c-b65f-a8181b863a89",
-      "date": "317-03",
+      "date": "317-03-20",
       "title": {
-        "zhCN": "司马睿建康称帝建东晋",
-        "enUS": "Sima Rui Establishes Eastern Jin in Jiankang"
+        "zhCN": "司马睿建东晋",
+        "enUS": "Sima Rui Establishes Eastern Jin"
       },
       "description": {
-        "zhCN": "西晋宗室琅琊王司马睿在南渡世族与江东豪强支持下，于建康（今江苏南京）称晋王，次年正式称帝，重建晋朝政权，史称东晋。此举标志着西晋法统在江南的延续，北方则陷入十六国割据局面。",
-        "enUS": "Sima Rui, a royal clansman of the Western Jin, proclaimed himself King of Jin in Jiankang (modern Nanjing, Jiangsu) with the support of southern gentry clans. He formally ascended the throne the following year, reestablishing the Jin dynasty, historically known as the Eastern Jin. This marked the continuation of Jin legitimacy in southern China, while the north descended into the Sixteen Kingdoms era."
+        "zhCN": "西晋灭亡后，琅琊王司马睿在江南建康（今南京）称帝，建立东晋，偏安江南，与北方胡人政权长期对峙。",
+        "enUS": "After the fall of Western Jin, Sima Rui, King of Langya, proclaimed himself emperor in Jiankang (present-day Nanjing) in Jiangnan, establishing the Eastern Jin Dynasty. It settled in the South, facing a long standoff with northern nomadic regimes."
       }
     },
     {
@@ -1609,6 +1645,18 @@
       }
     },
     {
+      "id": "dfacc380-a383-47f7-8fa0-4d5b38f6525e",
+      "date": "347-03",
+      "title": {
+        "zhCN": "桓温北伐收复成都",
+        "enUS": "Huan Wen's Northern Expedition Recaptures Chengdu"
+      },
+      "description": {
+        "zhCN": "东晋权臣桓温率军北伐，成功收复了被成汉占据的成都，展现了东晋北伐的力量，但未能彻底恢复中原。",
+        "enUS": "Huan Wen, a powerful official of Eastern Jin, led a northern expedition and successfully recaptured Chengdu, which had been occupied by Cheng Han. This demonstrated the Eastern Jin's military strength in the North, but it failed to fully restore the Central Plains."
+      }
+    },
+    {
       "id": "106d0d44-bfe0-4296-aaf1-a29234492b0c",
       "date": "378",
       "title": {
@@ -1618,6 +1666,42 @@
       "description": {
         "zhCN": "哥特人在阿德里安堡大败罗马军队，瓦伦斯皇帝阵亡，此战役被认为是罗马帝国衰落的转折点。",
         "enUS": "The Goths decisively defeated the Roman army at Adrianople, and Emperor Valens was killed. This battle is considered a turning point in the decline of the Roman Empire."
+      }
+    },
+    {
+      "id": "1fb5fe94-917e-4b8f-be9a-cab9bdb9ce4c",
+      "date": "379",
+      "title": {
+        "zhCN": "《搜神记》成书",
+        "enUS": "Completion of Sou Shen Ji (In Search of the Supernatural)"
+      },
+      "description": {
+        "zhCN": "东晋干宝编撰的志怪小说集《搜神记》成书，收录了大量神仙鬼怪故事，反映了魏晋南北朝时期民间信仰和文化特色。",
+        "enUS": "Gan Bao's collection of supernatural tales, Sou Shen Ji, was compiled during the Eastern Jin. It contains numerous stories of gods, spirits, and demons, reflecting the folk beliefs and cultural characteristics of the Wei, Jin, Northern and Southern Dynasties period."
+      }
+    },
+    {
+      "id": "12b44e78-211a-4a33-8650-97621e31aaf7",
+      "date": "383-11",
+      "title": {
+        "zhCN": "淝水之战",
+        "enUS": "Battle of Feishui"
+      },
+      "description": {
+        "zhCN": "前秦苻坚率百万大军南下企图灭东晋，被谢玄、谢安率领的晋军以少胜多击败，保全了东晋半壁江山，奠定南北朝对峙局面。",
+        "enUS": "Fu Jian of Former Qin led a million-strong army south, attempting to destroy Eastern Jin. He was defeated by the Jin army led by Xie Xuan and Xie An, who, though outnumbered, won a decisive victory. This preserved the Eastern Jin and established the North-South division."
+      }
+    },
+    {
+      "id": "9bf13d81-3eb9-41e6-8df0-dd5d0f4fc74f",
+      "date": "386",
+      "title": {
+        "zhCN": "拓跋珪建立北魏",
+        "enUS": "Tuoba Gui Establishes Northern Wei"
+      },
+      "description": {
+        "zhCN": "鲜卑族拓跋珪在代北称王，建立北魏，逐渐统一北方，为后来北朝的建立和发展奠定了基础。",
+        "enUS": "Tuoba Gui, of the Xianbei ethnic group, proclaimed himself king in Daibei and established the Northern Wei Dynasty. He gradually unified the North, laying the foundation for the later establishment and development of the Northern Dynasties."
       }
     },
     {
@@ -1669,6 +1753,18 @@
       }
     },
     {
+      "id": "54d9fc8d-b714-479b-9d9e-11699c8f9122",
+      "date": "409-02",
+      "title": {
+        "zhCN": "刘裕攻灭南燕",
+        "enUS": "Liu Yu Conquers Southern Yan"
+      },
+      "description": {
+        "zhCN": "刘裕率东晋北伐军攻灭南燕，这是东晋北伐取得的重要胜利，也提升了刘裕的政治和军事声望。",
+        "enUS": "Liu Yu led the Eastern Jin Northern Expeditionary army to conquer Southern Yan. This was an important victory for the Eastern Jin's northern campaigns and enhanced Liu Yu's political and military prestige."
+      }
+    },
+    {
       "id": "feaaecf8-34b8-4bff-bf38-b434a8936f8b",
       "date": "410-08-24",
       "title": {
@@ -1681,15 +1777,27 @@
       }
     },
     {
+      "id": "720826f6-bc12-4d95-aadf-7328858f552c",
+      "date": "416-08",
+      "title": {
+        "zhCN": "刘裕攻灭后秦",
+        "enUS": "Liu Yu Conquers Later Qin"
+      },
+      "description": {
+        "zhCN": "刘裕率大军北伐，攻陷长安，灭亡后秦，短暂收复关中和洛阳，达到了东晋北伐的最高成就。",
+        "enUS": "Liu Yu led a large army on a Northern Expedition, capturing Chang'an and destroying Later Qin. This briefly recovered Guanzhong and Luoyang, marking the highest achievement of Eastern Jin's northern campaigns."
+      }
+    },
+    {
       "id": "d3e56a25-a6ce-493e-b42e-8be3944a6b5c",
       "date": "420-06",
       "title": {
-        "zhCN": "晋恭帝禅位于刘裕",
-        "enUS": "Emperor Gong of Jin Abdicates to Liu Yu"
+        "zhCN": "刘裕代晋建宋，南朝开始",
+        "enUS": "Liu Yu Usurps Jin and Establishes Song, Beginning of Southern Dynasties"
       },
       "description": {
-        "zhCN": "晋恭帝司马德文在建康（今江苏南京）被迫将帝位禅让于宋王刘裕。刘裕改国号为宋，追尊其父刘翘为孝穆皇帝，东晋灭亡，南朝宋建立。",
-        "enUS": "Emperor Gong of Jin was forced to abdicate the throne to Liu Yu, King of Song, in Jiankang (modern Nanjing, Jiangsu). Liu Yu established the Song dynasty, posthumously honoring his father Liu Qiao as Emperor Xiaomu, marking the end of the Eastern Jin and the beginning of the Liu Song dynasty."
+        "zhCN": "东晋大将刘裕废黜晋恭帝司马德文，自立为帝，建立刘宋王朝，定都建康，标志着东晋的灭亡，开启了中国历史上南北朝时期的序幕。",
+        "enUS": "Liu Yu, a prominent general of the Eastern Jin, deposed Emperor Gong of Jin, Sima Dewen, and established himself as emperor, creating the Liu Song Dynasty with its capital in Jiankang. This marked the fall of the Eastern Jin and the beginning of the Northern and Southern Dynasties period in Chinese history."
       }
     },
     {
@@ -1717,6 +1825,18 @@
       }
     },
     {
+      "id": "b4e2ad6f-a696-4dfd-9f21-7a8b03d0974b",
+      "date": "439-10",
+      "title": {
+        "zhCN": "北魏统一北方",
+        "enUS": "Northern Wei Unifies the North"
+      },
+      "description": {
+        "zhCN": "北魏太武帝拓跋焘率军攻灭北凉，至此北魏统一北方，结束了十六国分裂割据的局面，形成了与南方刘宋对峙的格局。",
+        "enUS": "Emperor Taiwu of Northern Wei, Tuoba Tao, led his army to conquer Northern Liang, thus unifying the North under Northern Wei. This ended the Sixteen Kingdoms' fragmentation and established a standoff with the Southern Liu Song Dynasty."
+      }
+    },
+    {
       "id": "982d5693-5307-4057-b466-e18b93b22912",
       "date": "449",
       "title": {
@@ -1741,6 +1861,18 @@
       }
     },
     {
+      "id": "32f7a9cc-7e39-41f1-9bc5-a76fc4b3dbbb",
+      "date": "471-08",
+      "title": {
+        "zhCN": "北魏孝文帝改革开始",
+        "enUS": "Northern Wei Emperor Xiaowen's Reforms Begin"
+      },
+      "description": {
+        "zhCN": "北魏孝文帝拓跋宏亲政后，推行汉化改革，包括迁都洛阳、改汉姓、说汉话、穿汉服等，促进了民族融合，加强了中央集权。",
+        "enUS": "After Emperor Xiaowen of Northern Wei, Tuoba Hong, took personal control of the government, he implemented sinicization reforms, including moving the capital to Luoyang, adopting Han surnames, speaking Han language, and wearing Han clothing. This promoted ethnic integration and strengthened central authority."
+      }
+    },
+    {
       "id": "74622d71-8eac-4c8b-8aa4-6572abfdf287",
       "date": "476-09-04",
       "title": {
@@ -1753,51 +1885,87 @@
       }
     },
     {
-      "id": "32169099-fe7d-43b8-91aa-548bb94c429e",
-      "date": "479-04",
+      "id": "2e69114e-0754-4f45-bc44-eebffc0495f5",
+      "date": "494-10",
       "title": {
-        "zhCN": "宋顺帝禅位于萧道成",
-        "enUS": "Emperor Shun of Song Abdicates to Xiao Daocheng"
+        "zhCN": "北魏孝文帝迁都洛阳",
+        "enUS": "Northern Wei Emperor Xiaowen Moves Capital to Luoyang"
       },
       "description": {
-        "zhCN": "宋顺帝刘准在建康（今江苏南京）被迫将帝位禅让于齐王萧道成。萧道成改国号为齐，追尊其父萧承之为宣皇帝，刘宋灭亡，南齐建立。",
-        "enUS": "Emperor Shun of Song was forced to abdicate the throne to Xiao Daocheng, King of Qi, in Jiankang (modern Nanjing, Jiangsu). Xiao Daocheng established the Qi dynasty, posthumously honoring his father Xiao Chengzhi as Emperor Xuan, marking the end of the Liu Song dynasty and the beginning of the Southern Qi."
+        "zhCN": "北魏孝文帝为深化汉化改革，将都城从平城（今山西大同）迁至洛阳，此举加速了鲜卑族与汉族的融合。",
+        "enUS": "To deepen sinicization reforms, Emperor Xiaowen of Northern Wei moved the capital from Pingcheng (present-day Datong, Shanxi) to Luoyang, accelerating the integration of the Xianbei and Han ethnic groups."
       }
     },
     {
       "id": "937881d6-a178-4490-a9e3-910d342890cf",
-      "date": "502-04",
+      "date": "547-02",
       "title": {
-        "zhCN": "齐和帝禅位于萧衍",
-        "enUS": "Emperor He of Qi Abdicates to Xiao Yan"
+        "zhCN": "东魏与西魏分裂",
+        "enUS": "Eastern Wei and Western Wei Split"
       },
       "description": {
-        "zhCN": "齐和帝萧宝融在建康（今江苏南京）被迫将帝位禅让于梁王萧衍。萧衍改国号为梁，追尊其父萧顺之为太祖文皇帝，南齐灭亡，南朝梁建立。",
-        "enUS": "Emperor He of Qi was forced to abdicate the throne to Xiao Yan, King of Liang, in Jiankang (modern Nanjing, Jiangsu). Xiao Yan established the Liang dynasty, posthumously honoring his father Xiao Shunzhi as Emperor Wen, marking the end of the Southern Qi and the beginning of the Liang dynasty."
+        "zhCN": "北魏权臣高欢与宇文泰斗争，导致北魏分裂为东魏和西魏，南北朝时期进入东魏、西魏与南朝梁对峙的新阶段。",
+        "enUS": "The struggle between powerful Northern Wei officials Gao Huan and Yuwen Tai led to the split of Northern Wei into Eastern Wei and Western Wei, initiating a new phase of the Northern and Southern Dynasties with Eastern Wei, Western Wei, and Southern Liang in a standoff."
+      }
+    },
+    {
+      "id": "1fd1541c-10c1-4cce-90f0-af100beee505",
+      "date": "550-05",
+      "title": {
+        "zhCN": "高洋建立北齐",
+        "enUS": "Gao Yang Establishes Northern Qi"
+      },
+      "description": {
+        "zhCN": "东魏权臣高欢之子高洋废黜东魏孝静帝，自立为帝，建立北齐王朝，取代东魏，继续与西魏对峙。",
+        "enUS": "Gao Yang, son of powerful Eastern Wei official Gao Huan, deposed Emperor Xiaojing of Eastern Wei and established himself as emperor, creating the Northern Qi Dynasty, replacing Eastern Wei, and continuing to confront Western Wei."
+      }
+    },
+    {
+      "id": "3d64ca7b-97ea-4959-892d-4c79cd3fa4ef",
+      "date": "557-01",
+      "title": {
+        "zhCN": "宇文觉建立北周",
+        "enUS": "Yuwen Jue Establishes Northern Zhou"
+      },
+      "description": {
+        "zhCN": "西魏权臣宇文泰之子宇文觉废黜西魏恭帝，自立为帝，建立北周王朝，取代西魏，与北齐并立。",
+        "enUS": "Yuwen Jue, son of powerful Western Wei official Yuwen Tai, deposed Emperor Gong of Western Wei and established himself as emperor, creating the Northern Zhou Dynasty, replacing Western Wei, and standing alongside Northern Qi."
+      }
+    },
+    {
+      "id": "d9c5d6de-7d54-4373-86c3-a3572ba69f6a",
+      "date": "577-01",
+      "title": {
+        "zhCN": "北周灭北齐",
+        "enUS": "Northern Zhou Conquers Northern Qi"
+      },
+      "description": {
+        "zhCN": "北周武帝宇文邕率军攻灭北齐，统一了北方，结束了北齐与北周长期对峙的局面，为隋朝统一全国奠定基础。",
+        "enUS": "Emperor Wu of Northern Zhou, Yuwen Yong, led his army to conquer Northern Qi, unifying the North. This ended the long standoff between Northern Qi and Northern Zhou and laid the foundation for the Sui Dynasty's unification of China."
       }
     },
     {
       "id": "180fa80c-964e-4ca4-89ed-79200b08f5d0",
-      "date": "557-10",
+      "date": "581-03-04",
       "title": {
-        "zhCN": "梁敬帝禅位于陈霸先",
-        "enUS": "Emperor Jing of Liang Abdicates to Chen Baxian"
+        "zhCN": "杨坚受禅建隋，隋朝建立",
+        "enUS": "Yang Jian Receives Abdication, Establishes Sui Dynasty"
       },
       "description": {
-        "zhCN": "梁敬帝萧方智在建康（今江苏南京）被迫将帝位禅让于陈王陈霸先。陈霸先改国号为陈，追尊其父陈文赞为景皇帝，南朝梁灭亡，南朝陈建立。",
-        "enUS": "Emperor Jing of Liang was forced to abdicate the throne to Chen Baxian, King of Chen, in Jiankang (modern Nanjing, Jiangsu). Chen Baxian established the Chen dynasty, posthumously honoring his father Chen Wenzan as Emperor Jing, marking the end of the Liang dynasty and the beginning of the Chen dynasty."
+        "zhCN": "北周外戚杨坚代周建隋，称帝建立隋朝，史称隋文帝。",
+        "enUS": "Yang Jian, an imperial relative of Northern Zhou, usurped Zhou and established the Sui Dynasty, proclaiming himself Emperor Wen of Sui."
       }
     },
     {
       "id": "05c36f67-3060-43f7-aca6-35abe52827d6",
-      "date": "589-01",
+      "date": "589-01-20",
       "title": {
-        "zhCN": "隋军攻陷建康俘陈后主",
-        "enUS": "Sui Army Captures Jiankang and Emperor Chen of Chen"
+        "zhCN": "隋灭陈之战，全国统一",
+        "enUS": "Sui Conquers Chen, National Reunification"
       },
       "description": {
-        "zhCN": "隋朝晋王杨广统率五十一万大军分八路南征。隋将韩擒虎率精兵夜渡采石矶，贺若弼突破京口防线，两军会师建康（今江苏南京）。陈后主陈叔宝拒纳守城良策，隋军攻破台城，陈叔宝藏身枯井被俘，南朝陈灭亡，隋朝完成中国统一。",
-        "enUS": "The Sui prince Yang Guang led a 518,000-strong army in eight divisions to invade the south. General Han Qinhu crossed the Yangtze at night via Caishiji, while He Ruobi broke through the Jingkou defense line. Their forces converged on Jiankang (modern Nanjing, Jiangsu). Emperor Chen Shubao ignored defensive proposals; the Sui army breached the palace, captured Chen Shubao hiding in a dry well, and ended the Chen dynasty, completing China's reunification."
+        "zhCN": "隋文帝杨坚派晋王杨广率大军南下，攻灭南朝陈，结束了南北朝长达270余年的分裂局面，实现了中国的大一统。",
+        "enUS": "Emperor Wen of Sui, Yang Jian, dispatched Prince Yang Guang to lead a large army south, conquering the Southern Chen Dynasty. This ended over 270 years of division during the Northern and Southern Dynasties and achieved China's reunification."
       }
     },
     {
@@ -1813,6 +1981,30 @@
       }
     },
     {
+      "id": "6c839b34-ec8c-40e1-928d-3b05b2e21065",
+      "date": "605",
+      "title": {
+        "zhCN": "隋炀帝开凿大运河",
+        "enUS": "Emperor Yang of Sui Digs the Grand Canal"
+      },
+      "description": {
+        "zhCN": "隋炀帝杨广征发大量民力，开凿和修缮以洛阳为中心，连接南北的隋朝大运河，沟通了南北经济文化交流，但也加重了人民负担。",
+        "enUS": "Emperor Yang of Sui, Yang Guang, mobilized vast labor to dig and repair the Sui Grand Canal, centered in Luoyang and connecting north and south. This facilitated economic and cultural exchange between north and south but also burdened the populace."
+      }
+    },
+    {
+      "id": "4b5d16ea-54c8-4e57-aad7-543b7cbe0932",
+      "date": "612-03",
+      "title": {
+        "zhCN": "隋炀帝第一次征高句丽",
+        "enUS": "Emperor Yang of Sui's First Expedition Against Goguryeo"
+      },
+      "description": {
+        "zhCN": "隋炀帝为扩大疆域和树立威望，首次大规模征讨高句丽，但因准备不足和高句丽顽强抵抗而失败，耗费巨大。",
+        "enUS": "Emperor Yang of Sui, seeking to expand territory and establish prestige, launched his first large-scale expedition against Goguryeo. However, it failed due to insufficient preparation and Goguryeo's staunch resistance, incurring enormous costs."
+      }
+    },
+    {
       "id": "070ed013-c678-4756-8864-685a7cd6d309",
       "date": "618-05",
       "title": {
@@ -1822,6 +2014,66 @@
       "description": {
         "zhCN": "隋恭帝杨侑在长安（今陕西西安）被迫将帝位禅让于唐王李渊。李渊改国号为唐，追尊其父李昞为世祖元皇帝，隋朝灭亡，唐朝建立。",
         "enUS": "Emperor Gong of Sui was forced to abdicate the throne to Li Yuan, King of Tang, in Chang'an (modern Xi'an, Shaanxi). Li Yuan established the Tang dynasty, posthumously honoring his father Li Bing as Emperor Yuan, marking the end of the Sui dynasty and the beginning of the Tang dynasty."
+      }
+    },
+    {
+      "id": "3cc80f87-56e6-4f0e-ab60-3d3131df6e4b",
+      "date": "618-06-18",
+      "title": {
+        "zhCN": "李渊建唐",
+        "enUS": "Li Yuan Establishes Tang Dynasty"
+      },
+      "description": {
+        "zhCN": "隋末农民起义风起云涌，太原留守李渊趁势起兵，攻占长安，废隋恭帝，建立唐朝，史称唐高祖，开启了唐朝盛世。",
+        "enUS": "Amidst widespread peasant uprisings in the late Sui Dynasty, Li Yuan, garrison commander of Taiyuan, seized the opportunity to raise an army, capture Chang'an, depose Emperor Gong of Sui, and establish the Tang Dynasty, known historically as Emperor Gaozu of Tang, ushering in the prosperous Tang era."
+      }
+    },
+    {
+      "id": "81816bc2-31a4-4fa9-a092-66f575d60b71",
+      "date": "626-07-02",
+      "title": {
+        "zhCN": "玄武门之变",
+        "enUS": "Xuanwu Gate Incident"
+      },
+      "description": {
+        "zhCN": "秦王李世民在玄武门发动政变，杀死太子李建成和齐王李元吉，迫使唐高祖李渊退位，李世民登基为帝，史称唐太宗。",
+        "enUS": "Li Shimin, Prince of Qin, launched a coup at Xuanwu Gate, killing Crown Prince Li Jiancheng and Prince Li Yuanji. He then forced Emperor Gaozu Li Yuan to abdicate, and Li Shimin ascended the throne as Emperor Taizong."
+      }
+    },
+    {
+      "id": "15bec099-d393-45cd-9d66-10770d1dee94",
+      "date": "627-01",
+      "title": {
+        "zhCN": "贞观之治开启",
+        "enUS": "Reign of Zhenguan Begins"
+      },
+      "description": {
+        "zhCN": "唐太宗李世民在位期间，励精图治，政治清明，经济发展，文化繁荣，社会安定，史称“贞观之治”，为唐朝盛世奠定基础。",
+        "enUS": "During Emperor Taizong Li Shimin's reign, he worked diligently, resulting in clear governance, economic development, cultural prosperity, and social stability. This period, known as the 'Reign of Zhenguan,' laid the foundation for the Tang Dynasty's golden age."
+      }
+    },
+    {
+      "id": "6716ef83-25a7-4e11-8447-ea45d9627120",
+      "date": "629-07",
+      "title": {
+        "zhCN": "玄奘西行求法",
+        "enUS": "Xuanzang's Journey to the West for Buddhist Scriptures"
+      },
+      "description": {
+        "zhCN": "唐代僧人玄奘从长安出发，西行前往天竺（印度）求取佛经，历时十七年，带回大量佛经并翻译，对佛教在中国传播影响深远。",
+        "enUS": "Xuanzang, a Tang Dynasty monk, departed from Chang'an on a journey to Tianzhu (India) to seek Buddhist scriptures. He spent seventeen years there, bringing back numerous scriptures and translating them, profoundly influencing the spread of Buddhism in China."
+      }
+    },
+    {
+      "id": "9d7ec549-19b5-49ba-a07b-2fe98e70a824",
+      "date": "641",
+      "title": {
+        "zhCN": "文成公主入藏",
+        "enUS": "Princess Wencheng Enters Tibet"
+      },
+      "description": {
+        "zhCN": "唐太宗将宗室女文成公主嫁与吐蕃赞普松赞干布，带去先进的文化和生产技术，促进了汉藏民族间的交流与融合。",
+        "enUS": "Emperor Taizong of Tang married Princess Wencheng, a woman of the imperial clan, to Songtsen Gampo, the King of Tibet. She brought advanced culture and production techniques, promoting exchange and integration between the Han and Tibetan peoples."
       }
     },
     {
@@ -1837,6 +2089,54 @@
       }
     },
     {
+      "id": "f4c002e9-d460-425e-a4c5-9850a8263578",
+      "date": "660",
+      "title": {
+        "zhCN": "高宗灭百济",
+        "enUS": "Gaozong Conquers Baekje"
+      },
+      "description": {
+        "zhCN": "唐高宗联合新罗攻灭百济，打破了朝鲜半岛三国鼎立的局面，加强了唐朝在东北亚地区的影响力。",
+        "enUS": "Emperor Gaozong of Tang allied with Silla to conquer Baekje, breaking the tripartite division of the Korean Peninsula and strengthening Tang Dynasty's influence in Northeast Asia."
+      }
+    },
+    {
+      "id": "f06d4af8-941f-4c0c-8874-96c95d3fc36c",
+      "date": "668",
+      "title": {
+        "zhCN": "唐朝灭高句丽",
+        "enUS": "Tang Dynasty Conquers Goguryeo"
+      },
+      "description": {
+        "zhCN": "唐高宗联合新罗攻灭高句丽，彻底结束了朝鲜半岛的战乱局面，唐朝版图达到极盛。",
+        "enUS": "Emperor Gaozong of Tang allied with Silla to conquer Goguryeo, completely ending the state of war on the Korean Peninsula and bringing the Tang Dynasty's territory to its greatest extent."
+      }
+    },
+    {
+      "id": "0c5892ff-f383-4d1a-bd66-3068b8b8bb61",
+      "date": "690-10-16",
+      "title": {
+        "zhCN": "武则天称帝",
+        "enUS": "Wu Zetian Proclaims Empress"
+      },
+      "description": {
+        "zhCN": "武则天废唐睿宗，自立为帝，改国号为周，是中国历史上唯一一位正统女皇帝，其统治推动了社会和政治变革。",
+        "enUS": "Wu Zetian deposed Emperor Ruizong of Tang and established herself as empress, changing the dynastic name to Zhou. She was the only legitimate female emperor in Chinese history, and her rule brought about social and political changes."
+      }
+    },
+    {
+      "id": "6d059293-e682-42b0-a0c1-22828a294855",
+      "date": "705-02-22",
+      "title": {
+        "zhCN": "神龙政变",
+        "enUS": "Shenlong Coup"
+      },
+      "description": {
+        "zhCN": "张柬之等大臣发动政变，逼迫武则天退位，迎唐中宗复位，唐朝复辟，结束了武周王朝的统治。",
+        "enUS": "Ministers like Zhang Jianzhi launched a coup, forcing Wu Zetian to abdicate and restoring Emperor Zhongzong of Tang, thus ending the Wu Zhou Dynasty and restoring the Tang."
+      }
+    },
+    {
       "id": "2ca0aeb7-def4-4209-9709-9cb3e85fa165",
       "date": "710",
       "title": {
@@ -1846,6 +2146,90 @@
       "description": {
         "zhCN": "元明天皇将都城从藤原京迁至平城京（今奈良市），开启奈良时代。",
         "enUS": "Empress Genmei moved the capital from Fujiwara-kyō to Heijō-kyō (modern Nara), marking the start of the Nara period."
+      }
+    },
+    {
+      "id": "d8aa88d4-8da9-478f-bc5a-59311fc06fd5",
+      "date": "713-09-08",
+      "title": {
+        "zhCN": "开元盛世开启",
+        "enUS": "Kaiyuan Era of Prosperity Begins"
+      },
+      "description": {
+        "zhCN": "唐玄宗李隆基亲政后，任用贤能，励精图治，使唐朝进入经济、文化、政治的鼎盛时期，史称“开元盛世”。",
+        "enUS": "After Emperor Xuanzong Li Longji took personal control of the government, he employed capable officials and diligently governed, leading the Tang Dynasty into its golden age of economic, cultural, and political prosperity, known as the 'Kaiyuan Era of Prosperity'."
+      }
+    },
+    {
+      "id": "fba24e01-dca9-4bd6-8a1c-0596a4d1efc1",
+      "date": "751-07",
+      "title": {
+        "zhCN": "怛罗斯之战",
+        "enUS": "Battle of Talas"
+      },
+      "description": {
+        "zhCN": "唐朝与阿拉伯帝国在中亚怛罗斯展开激战，唐军战败，此战影响深远，促使中国造纸术等技术西传。",
+        "enUS": "The Tang Dynasty and the Abbasid Caliphate engaged in a fierce battle at Talas in Central Asia. The Tang army was defeated, but this battle had far-reaching effects, leading to the westward transmission of Chinese papermaking and other technologies."
+      }
+    },
+    {
+      "id": "fd4d8180-fb21-4803-b3cb-383696fa81c6",
+      "date": "755-12-16",
+      "title": {
+        "zhCN": "安史之乱爆发",
+        "enUS": "An Lushan Rebellion Breaks Out"
+      },
+      "description": {
+        "zhCN": "节度使安禄山、史思明发动叛乱，攻陷洛阳、长安，持续八年，严重削弱了唐朝国力，是唐朝由盛转衰的转折点。",
+        "enUS": "An Lushan and Shi Siming, jiedushi (military governors), launched a rebellion, capturing Luoyang and Chang'an. Lasting eight years, it severely weakened the Tang Dynasty's national strength and marked the turning point from prosperity to decline."
+      }
+    },
+    {
+      "id": "15c9f417-cccb-4f93-baa3-fdc5219b2f63",
+      "date": "763-02",
+      "title": {
+        "zhCN": "安史之乱平定",
+        "enUS": "An Lushan Rebellion Suppressed"
+      },
+      "description": {
+        "zhCN": "叛乱持续八年，最终在唐军和回纥援军的共同努力下被平定，但唐朝中央权威受到极大削弱，藩镇割据局面形成。",
+        "enUS": "The rebellion lasted eight years and was finally suppressed by the joint efforts of Tang forces and Uighur reinforcements. However, the central authority of the Tang Dynasty was greatly weakened, and the phenomenon of warlordism emerged."
+      }
+    },
+    {
+      "id": "f031420b-0f60-45e1-92a3-305854d36f98",
+      "date": "805",
+      "title": {
+        "zhCN": "永贞革新",
+        "enUS": "Yongzhen Reform"
+      },
+      "description": {
+        "zhCN": "唐顺宗即位后，王叔文、柳宗元等推行改革，打击宦官和藩镇势力，但仅进行八个月即失败，未能挽救唐朝衰势。",
+        "enUS": "After Emperor Shunzong ascended the throne, Wang Shuwen, Liu Zongyuan, and others initiated reforms to curb eunuch and provincial warlord power. However, it failed after only eight months, unable to reverse the Tang Dynasty's decline."
+      }
+    },
+    {
+      "id": "55f290bd-c253-429e-a012-a2d4a592c2c8",
+      "date": "840",
+      "title": {
+        "zhCN": "会昌法难",
+        "enUS": "Huichang Suppression of Buddhism"
+      },
+      "description": {
+        "zhCN": "唐武宗在位期间，下令大规模拆毁寺庙，强迫僧尼还俗，没收寺产，旨在打击佛教势力，充实国库，史称“会昌法难”。",
+        "enUS": "During Emperor Wuzong's reign, a large-scale suppression of Buddhism occurred, involving the destruction of temples, forced laicization of monks and nuns, and confiscation of monastic property. This event, known as the 'Huichang Suppression of Buddhism,' aimed to curb Buddhist influence and replenish the state treasury."
+      }
+    },
+    {
+      "id": "32169099-fe7d-43b8-91aa-548bb94c429e",
+      "date": "875-06",
+      "title": {
+        "zhCN": "黄巢起义爆发",
+        "enUS": "Huang Chao Rebellion Breaks Out"
+      },
+      "description": {
+        "zhCN": "唐末，因连年灾荒和政治腐败，黄巢率领农民发动大规模起义，攻陷长安，建立大齐政权，彻底动摇了唐朝统治。",
+        "enUS": "In the late Tang Dynasty, due to successive years of famine and political corruption, Huang Chao led a large-scale peasant uprising, capturing Chang'an and establishing the Great Qi regime, thoroughly shaking the Tang Dynasty's rule."
       }
     },
     {
@@ -1862,50 +2246,50 @@
     },
     {
       "id": "809dd8aa-ca14-47a3-8f7c-d242806aac18",
-      "date": "907-04",
+      "date": "907",
       "title": {
-        "zhCN": "唐哀帝禅位于朱温",
-        "enUS": "Emperor Ai of Tang Abdicates to Zhu Wen"
+        "zhCN": "朱温代唐",
+        "enUS": "Zhu Wen Usurps Tang"
       },
       "description": {
-        "zhCN": "唐哀帝李柷在朱温胁迫下于洛阳禅让帝位。朱温改国号为梁，史称后梁，自立为梁太祖，改元开平，定都开封（今河南开封），唐朝灭亡，五代十国时期开始。",
-        "enUS": "Emperor Ai of Tang was forced to abdicate to Zhu Wen in Luoyang. Zhu Wen established the Liang dynasty (Later Liang), proclaimed himself Emperor Taizu, changed the era to Kaiping, and set the capital at Kaifeng (modern Henan), marking the end of the Tang dynasty and the beginning of the Five Dynasties and Ten Kingdoms period."
+        "zhCN": "藩镇朱温废唐哀帝，自立为帝，建立后梁，标志着唐朝的彻底灭亡，中国进入五代十国大分裂时期。",
+        "enUS": "Zhu Wen, a provincial warlord, deposed Emperor Ai of Tang and established himself as emperor, creating the Later Liang Dynasty. This marked the complete fall of the Tang Dynasty and the beginning of China's Five Dynasties and Ten Kingdoms period of great division."
       }
     },
     {
       "id": "7e180f55-0788-4064-8701-f099f148c728",
-      "date": "923-10",
+      "date": "923",
       "title": {
-        "zhCN": "后唐灭后梁之战",
-        "enUS": "Later Tang's Conquest of Later Liang"
+        "zhCN": "李存勖灭后梁建后唐",
+        "enUS": "Li Cunxu Conquers Later Liang and Establishes Later Tang"
       },
       "description": {
-        "zhCN": "后唐庄宗李存勖率军攻破后梁都城开封。梁末帝朱友贞命部将皇甫麟将其杀死后自刎，后梁灭亡。李存勖定都洛阳，国号唐，史称后唐，五代进入后唐时期。",
-        "enUS": "Emperor Zhuangzong of Later Tang, Li Cunxu, captured the Later Liang capital Kaifeng. Emperor Mo of Liang ordered his general Huangfu Lin to kill him before committing suicide, marking the fall of Later Liang. Li Cunxu established the Tang dynasty (Later Tang) with its capital in Luoyang, initiating the Later Tang phase of the Five Dynasties period."
+        "zhCN": "晋王李存勖攻灭后梁，建立后唐，定都洛阳，成为五代时期第一个由沙陀族建立的王朝。",
+        "enUS": "Li Cunxu, King of Jin, conquered Later Liang and established Later Tang, with its capital in Luoyang. It became the first dynasty established by the Shatuo Turks during the Five Dynasties period."
       }
     },
     {
       "id": "15e7155f-8202-4d60-bb59-a7c1aad4c588",
-      "date": "936-11",
+      "date": "938",
       "title": {
-        "zhCN": "石敬瑭割地称臣灭后唐",
-        "enUS": "Shi Jingtang Overthrows Later Tang by Ceding Territory to Khitan"
+        "zhCN": "石敬瑭割让幽云十六州",
+        "enUS": "Shi Jingtang Cedes the Sixteen Prefectures of Yan and Yun"
       },
       "description": {
-        "zhCN": "后唐河东节度使石敬瑭勾结契丹，以割让幽云十六州、称臣称儿为条件，借契丹军攻陷洛阳。末帝李从珂携传国玉玺自焚于玄武楼，后唐灭亡。石敬瑭受契丹册封为帝，国号晋，史称后晋，定都开封。",
-        "enUS": "Shi Jingtang, military governor of Hedong under Later Tang, colluded with the Khitan. By ceding the Sixteen Prefectures (Yanyun), acknowledging Khitan suzerainty, and addressing Emperor Taizong of Liao as 'Father Emperor', he secured Khitan military support. Emperor Mo of Later Tang, Li Congke, committed suicide by fire in Xuanwu Tower with the imperial seal. Shi Jingtang was then enthroned by the Khitan, establishing the Jin dynasty (Later Jin) with its capital at Kaifeng."
+        "zhCN": "后唐节度使石敬瑭为借契丹之力建立后晋，向契丹割让幽云十六州，此举为北方边患埋下祸根，影响此后三百年中国北方防御。",
+        "enUS": "Shi Jingtang, a jiedushi of Later Tang, ceded the Sixteen Prefectures of Yan and Yun to the Khitans in exchange for their support to establish Later Jin. This act sowed the seeds of northern border troubles, affecting China's northern defense for the next three centuries."
       }
     },
     {
       "id": "aca0af71-97a5-4228-ae5f-e6f8ac89112f",
-      "date": "947-02",
+      "date": "947",
       "title": {
-        "zhCN": "刘知远太原称帝建后汉",
-        "enUS": "Liu Zhiyuan Proclaims Himself Emperor of Later Han in Taiyuan"
+        "zhCN": "契丹灭后晋，建立辽朝",
+        "enUS": "Khitan Conquers Later Jin, Establishes Liao Dynasty"
       },
       "description": {
-        "zhCN": "河东节度使刘知远在太原称帝，沿用后晋天福年号。同年六月契丹北撤后，刘知远率军入主开封，改国号为汉，史称后汉，后晋灭亡，中原进入后汉时期。",
-        "enUS": "Liu Zhiyuan, military governor of Hedong, proclaimed himself emperor in Taiyuan, retaining the Later Jin era name. In June, after the Khitan withdrawal, Liu Zhiyuan led his army into Kaifeng, established the Han dynasty (Later Han), marking the end of Later Jin and the beginning of Later Han rule in Central China."
+        "zhCN": "契丹攻灭后晋，将国号改为大辽，正式建立辽朝，统治北方，与中原王朝长期对峙。",
+        "enUS": "The Khitan conquered Later Jin, changed their dynastic name to Great Liao, and formally established the Liao Dynasty, ruling the North and engaging in a long standoff with the Central Plains dynasties."
       }
     },
     {
@@ -1916,13 +2300,13 @@
         "enUS": "Chanzhou Mutiny and the Founding of Later Zhou"
       },
       "description": {
-        "zhCN": "后汉大将郭威在澶州（今河南濮阳）被将士拥立为帝，黄袍加身。郭威率军返京，迫后汉李太后下诏禅位，改国号为周，史称后周，后汉灭亡。",
-        "enUS": "The Later Han general Guo Wei was proclaimed emperor by his troops at Chanzhou (modern Puyang, Henan), who draped him in a yellow robe. Guo Wei marched back to the capital, forced Empress Dowager Li to issue an abdication edict, established the Zhou dynasty (Later Zhou), marking the end of Later Han."
+        "zhCN": "后汉大将郭威在澶州（今河南濮阳）被将士拥立为帝，黄袍加身。郭威率军返京，迫后汉李太后下诏禅位，改国号为周，史称后周，后汉灭亡。后周是五代最后一个中原王朝。",
+        "enUS": "The Later Han general Guo Wei was proclaimed emperor by his troops at Chanzhou (modern Puyang, Henan), who draped him in a yellow robe. Guo Wei marched back to the capital, forced Empress Dowager Li to issue an abdication edict, established the Zhou dynasty (Later Zhou), marking the end of Later Han. Later Zhou is the last Central Plains dynasty of the Five Dynasties."
       }
     },
     {
       "id": "2ee56df9-741f-4b87-a820-fdca663811f8",
-      "date": "960-01",
+      "date": "960",
       "title": {
         "zhCN": "陈桥兵变与宋朝建立",
         "enUS": "Chenqiao Mutiny and the Founding of the Song Dynasty"
@@ -1930,6 +2314,54 @@
       "description": {
         "zhCN": "后周禁军统帅赵匡胤借抵御契丹之名率军北上，行至陈桥驿（今河南封丘）时被将士拥立为帝，黄袍加身。赵匡胤回师开封，迫后周恭帝柴宗训禅位，改国号为宋，定都开封，后周灭亡，五代十国时期结束。",
         "enUS": "Zhao Kuangyin, commander of the Later Zhou imperial guards, led troops north under the pretext of resisting the Khitan invasion. At Chenqiao Post (modern Fengqiu, Henan), he was proclaimed emperor by his troops and draped in a yellow robe. Returning to Kaifeng, he forced Emperor Gong of Later Zhou to abdicate, established the Song dynasty with its capital at Kaifeng, marking the end of Later Zhou and the conclusion of the Five Dynasties and Ten Kingdoms period."
+      }
+    },
+    {
+      "id": "33e97695-546a-48ae-b0b8-d44a22296462",
+      "date": "961",
+      "title": {
+        "zhCN": "杯酒释兵权",
+        "enUS": "Relinquishing Military Power Over a Cup of Wine"
+      },
+      "description": {
+        "zhCN": "宋太祖赵匡胤通过巧妙的方式，解除了高级将领的兵权，加强了中央集权，避免了藩镇割据的重演。",
+        "enUS": "Emperor Taizu Zhao Kuangyin skillfully relieved his senior generals of their military power, strengthening central authority and preventing the recurrence of regional warlordism."
+      }
+    },
+    {
+      "id": "572f1ae1-a64a-4dec-8d4a-be0df44417db",
+      "date": "979",
+      "title": {
+        "zhCN": "宋太宗攻灭北汉",
+        "enUS": "Emperor Taizong of Song Conquers Northern Han"
+      },
+      "description": {
+        "zhCN": "宋太宗赵光义率军攻灭北汉，结束了五代十国的分裂局面，除幽云十六州外，初步实现了中国大部的统一。",
+        "enUS": "Emperor Taizong Zhao Guangyi of Song led his army to conquer Northern Han, ending the division of the Five Dynasties and Ten Kingdoms period. Except for the Sixteen Prefectures of Yan and Yun, most of China was initially unified."
+      }
+    },
+    {
+      "id": "738a31af-68a1-44f5-8423-db1910934690",
+      "date": "986",
+      "title": {
+        "zhCN": "雍熙北伐",
+        "enUS": "Yongxi Northern Expedition"
+      },
+      "description": {
+        "zhCN": "宋太宗发动的旨在收复幽云十六州的北伐战争，初期有所进展，但最终惨败，此后宋朝对辽采取守势。",
+        "enUS": "Emperor Taizong of Song launched a Northern Expedition aiming to recover the Sixteen Prefectures of Yan and Yun. Although initially successful, it ultimately ended in a crushing defeat, leading the Song Dynasty to adopt a defensive stance against the Liao thereafter."
+      }
+    },
+    {
+      "id": "48f60ee8-0e8d-49aa-9673-5a54f3064e0c",
+      "date": "1004-01-24",
+      "title": {
+        "zhCN": "澶渊之盟",
+        "enUS": "Treaty of Chanyuan"
+      },
+      "description": {
+        "zhCN": "辽圣宗率军南下，宋真宗御驾亲征，双方在澶州达成和议，宋辽以兄弟之国相称，宋岁贡，维持了百年和平，但宋朝军事上处于劣势。",
+        "enUS": "Emperor Shengzong of Liao led his army south, and Emperor Zhenzong of Song personally led the imperial army. Both sides reached a peace agreement at Chanyuan, establishing a fraternal relationship between Song and Liao, with Song paying annual tribute. This maintained a century of peace, though the Song Dynasty remained militarily inferior."
       }
     },
     {
@@ -1942,6 +2374,18 @@
       "description": {
         "zhCN": "丹麦国王克努特击败盎格鲁-撒克逊军队，兼任英格兰国王，建立北海帝国。",
         "enUS": "Danish King Cnut defeated Anglo-Saxon forces and became King of England, founding the North Sea Empire."
+      }
+    },
+    {
+      "id": "14cb65f0-8bdb-44b3-b065-de5783cfecb4",
+      "date": "1043",
+      "title": {
+        "zhCN": "庆历新政",
+        "enUS": "Qingli Reforms"
+      },
+      "description": {
+        "zhCN": "宋仁宗时期，范仲淹、富弼等人推行改革，旨在整顿吏治、强化武备等，因守旧派反对而失败，但开启了北宋改革的先河。",
+        "enUS": "During Emperor Renzong's reign, Fan Zhongyan, Fu Bi, and others implemented reforms aimed at rectifying administration and strengthening military preparedness. They ultimately failed due to conservative opposition but initiated the trend of reforms in the Northern Song Dynasty."
       }
     },
     {
@@ -1966,6 +2410,66 @@
       "description": {
         "zhCN": "诺曼底公爵威廉在威斯敏斯特教堂加冕为英格兰国王。",
         "enUS": "Duke William of Normandy was crowned King of England at Westminster Abbey."
+      }
+    },
+    {
+      "id": "ea919ce0-2451-43f5-a7a3-44f26501d39a",
+      "date": "1069",
+      "title": {
+        "zhCN": "王安石变法开始",
+        "enUS": "Wang Anshi's Reforms Begin"
+      },
+      "description": {
+        "zhCN": "宋神宗任用王安石为宰相，推行青苗法、募役法、市易法等一系列改革，旨在富国强兵，但因阻力重重，最终未能彻底成功。",
+        "enUS": "Emperor Shenzong appointed Wang Anshi as chancellor, implementing a series of reforms such as the Green Sprouts Act, Service Exemption Act, and Market Exchange Act, aimed at enriching the state and strengthening the military. However, due to strong opposition, these reforms ultimately did not fully succeed."
+      }
+    },
+    {
+      "id": "2af782aa-ac94-4302-be5e-dd95db1f2925",
+      "date": "1119",
+      "title": {
+        "zhCN": "宣和画院的鼎盛",
+        "enUS": "Peak of Xuanhe Painting Academy"
+      },
+      "description": {
+        "zhCN": "宋徽宗时期，宣和画院汇聚了大量优秀画家，画风精湛，成为中国绘画史上的一座高峰，徽宗本人也以瘦金体书法和绘画闻名。",
+        "enUS": "During Emperor Huizong's reign, the Xuanhe Painting Academy gathered a large number of outstanding painters, whose exquisite style marked a peak in Chinese painting history. Huizong himself was renowned for his 'Slender Gold' calligraphy and painting."
+      }
+    },
+    {
+      "id": "ea7076c0-fc46-48b3-aa6c-2df52b28fd54",
+      "date": "1126-11",
+      "title": {
+        "zhCN": "靖康之变",
+        "enUS": "Jingkang Incident"
+      },
+      "description": {
+        "zhCN": "金兵攻陷北宋都城开封，俘虏宋徽宗、宋钦宗父子及大量皇室成员、大臣，北宋灭亡，标志着宋朝历史的分水岭。",
+        "enUS": "The Jurchen army captured Kaifeng, the capital of the Northern Song Dynasty, taking Emperor Huizong, Emperor Qinzong, and a large number of imperial family members and officials captive. This marked the fall of the Northern Song Dynasty and was a watershed moment in Song history."
+      }
+    },
+    {
+      "id": "7ac78835-1af8-4393-a786-dda6688b9815",
+      "date": "1127-06-12",
+      "title": {
+        "zhCN": "康王赵构称帝，建立南宋",
+        "enUS": "Prince Kang Zhao Gou Proclaims Emperor, Establishes Southern Song Dynasty"
+      },
+      "description": {
+        "zhCN": "靖康之变后，宋徽宗第九子赵构在南京应天府（今河南商丘）即位，建立南宋，定都临安（今杭州），偏安江南。",
+        "enUS": "After the Jingkang Incident, Zhao Gou, the ninth son of Emperor Huizong, ascended the throne in Nanjing Yingfu (present-day Shangqiu, Henan), establishing the Southern Song Dynasty. Its capital was Lin'an (present-day Hangzhou), where it remained in the south."
+      }
+    },
+    {
+      "id": "5db9851b-f175-496d-bcda-a74cef643601",
+      "date": "1142",
+      "title": {
+        "zhCN": "绍兴和议",
+        "enUS": "Treaty of Shaoxing"
+      },
+      "description": {
+        "zhCN": "南宋与金朝达成和议，宋向金称臣，割地赔款，岳飞等主战派将领被害，虽换来短暂和平，但也加深了民族矛盾。",
+        "enUS": "The Southern Song and Jin dynasties reached a peace agreement. Song became a vassal of Jin, ceded territory, and paid indemnities. Pro-war generals like Yue Fei were killed. While this brought a brief period of peace, it also intensified ethnic tensions."
       }
     },
     {
@@ -2005,6 +2509,18 @@
       }
     },
     {
+      "id": "1ed064a3-42fd-49db-b6db-56b62ca33dc0",
+      "date": "1206",
+      "title": {
+        "zhCN": "成吉思汗统一蒙古",
+        "enUS": "Genghis Khan Unifies the Mongols"
+      },
+      "description": {
+        "zhCN": "铁木真统一蒙古各部，被推举为成吉思汗，建立大蒙古国，开始对周边国家进行大规模征伐，包括对南宋的威胁。",
+        "enUS": "Temüjin unified the Mongol tribes and was proclaimed Genghis Khan, establishing the Great Mongol Empire. He began large-scale conquests of neighboring states, including posing a threat to the Southern Song Dynasty."
+      }
+    },
+    {
       "id": "73b6804d-755d-4afc-8c10-a4e67f6b0c72",
       "date": "1215-06-15",
       "title": {
@@ -2014,6 +2530,42 @@
       "description": {
         "zhCN": "英格兰国王约翰在兰尼米德与贵族签署《大宪章》，规定国王需遵守法律。",
         "enUS": "King John signed the Magna Carta at Runnymede, limiting royal power by law."
+      }
+    },
+    {
+      "id": "c84d8406-aaf7-4262-8dcf-547b29ce3939",
+      "date": "1234-02",
+      "title": {
+        "zhCN": "蒙宋联军灭金",
+        "enUS": "Mongol-Song Alliance Conquers Jin"
+      },
+      "description": {
+        "zhCN": "南宋与蒙古达成协议，共同攻灭金朝。金朝虽被消灭，但也使南宋面临蒙古的直接威胁，最终被蒙古所灭。",
+        "enUS": "The Southern Song and Mongol empires allied to jointly conquer the Jin Dynasty. Although the Jin Dynasty was destroyed, this also brought the Southern Song under direct threat from the Mongols, eventually leading to its demise at Mongol hands."
+      }
+    },
+    {
+      "id": "a3306b15-0eb4-4f16-8f67-0f56989a075e",
+      "date": "1258-02-10",
+      "title": {
+        "zhCN": "旭烈兀攻陷巴格达，阿拔斯王朝灭亡",
+        "enUS": "Hulagu Captures Baghdad, Abbasid Caliphate Falls"
+      },
+      "description": {
+        "zhCN": "蒙古帝国旭烈兀率军攻陷巴格达，灭亡了伊斯兰世界的中心阿拔斯王朝，对中东历史和世界文明进程影响巨大。",
+        "enUS": "Hulagu Khan of the Mongol Empire captured Baghdad, bringing an end to the Abbasid Caliphate, the center of the Islamic world. This had a profound impact on Middle Eastern history and the course of world civilization."
+      }
+    },
+    {
+      "id": "87806c06-623a-4e8e-8acb-c77a95bbe69c",
+      "date": "1271",
+      "title": {
+        "zhCN": "忽必烈建立元朝",
+        "enUS": "Kublai Khan Establishes Yuan Dynasty"
+      },
+      "description": {
+        "zhCN": "蒙古大汗忽必烈在大都（今北京）建立元朝，改蒙古国号为元，标志着一个多民族统一王朝的建立，并继续对南宋用兵。",
+        "enUS": "Kublai Khan, the Great Khan of the Mongols, established the Yuan Dynasty in Dadu (present-day Beijing), changing the Mongol dynastic name to Yuan. This marked the establishment of a multi-ethnic unified dynasty and its continued military campaigns against the Southern Song."
       }
     },
     {
@@ -2029,15 +2581,63 @@
       }
     },
     {
+      "id": "8b99b814-dd6a-4ff1-ab40-ce19fd730347",
+      "date": "1276",
+      "title": {
+        "zhCN": "元军攻陷临安，俘虏宋恭帝",
+        "enUS": "Yuan Army Captures Lin'an, Emperor Gong of Song Captured"
+      },
+      "description": {
+        "zhCN": "元军攻陷南宋都城临安，宋恭帝赵㬎出降，标志着南宋王朝的实际灭亡，但残余势力仍在抵抗。",
+        "enUS": "The Yuan army captured Lin'an, the capital of the Southern Song Dynasty. Emperor Gong of Song, Zhao Xian, surrendered, marking the de facto fall of the Southern Song Dynasty, though remnant forces continued to resist."
+      }
+    },
+    {
       "id": "cdea6a7c-bc38-4f59-b96d-38682904fd46",
       "date": "1279-03",
       "title": {
-        "zhCN": "崖山海战与宋朝覆灭",
-        "enUS": "Battle of Yashan and the Fall of the Song Dynasty"
+        "zhCN": "崖山海战，南宋灭亡",
+        "enUS": "Battle of Yamen, Southern Song Falls"
       },
       "description": {
-        "zhCN": "元军与宋军在崖山海域决战。宋军溃败，丞相陆秀夫背负八岁的宋末帝赵昺投海殉国，随行十万军民相继跳海，南宋灭亡。元世祖忽必烈统一全国，建立元朝，终结自唐末以来近四百年的分裂局面。",
-        "enUS": "The Yuan and Song forces clashed in the Battle of Yashan. After the Song army collapsed, Prime Minister Lu Xiufu carried the eight-year-old Emperor Zhao Bing on his back and leaped into the sea to die for his country. Approximately 100,000 soldiers and civilians followed suit, marking the fall of the Southern Song. Kublai Khan unified China and established the Yuan dynasty, ending nearly four centuries of fragmentation since the late Tang Dynasty."
+        "zhCN": "元朝军队与南宋残余势力在广东崖山进行最后一场大规模海战，宋军大败，陆秀夫抱少帝赵昺投海，南宋彻底灭亡。",
+        "enUS": "The Yuan Dynasty army and the remnant forces of the Southern Song engaged in their final large-scale naval battle at Yamen in Guangdong. The Song army suffered a crushing defeat, and Lu Xiufu embraced the young Emperor Zhao Bing and jumped into the sea, marking the complete fall of the Southern Song Dynasty."
+      }
+    },
+    {
+      "id": "7982cf59-9edf-459e-bc39-d48a995e8d1d",
+      "date": "1294-02-18",
+      "title": {
+        "zhCN": "忽必烈去世",
+        "enUS": "Death of Kublai Khan"
+      },
+      "description": {
+        "zhCN": "元世祖忽必烈去世，其后继者在政治、经济上出现诸多问题，元朝开始走向衰落。",
+        "enUS": "Kublai Khan, the founder of the Yuan Dynasty, passed away. His successors faced numerous political and economic challenges, marking the beginning of the Yuan Dynasty's decline."
+      }
+    },
+    {
+      "id": "9ead4741-48d0-457a-9f33-df70b1f56ea4",
+      "date": "1313",
+      "title": {
+        "zhCN": "恢复科举制度",
+        "enUS": "Restoration of the Imperial Examination System"
+      },
+      "description": {
+        "zhCN": "元仁宗恢复因元太祖和忽必烈曾废除的科举制度，以儒家经典为主要考试内容，对稳定统治和文化传承起到一定作用。",
+        "enUS": "Emperor Renzong of Yuan restored the imperial examination system, which had been abolished by Emperor Taizu and Kublai Khan. With Confucian classics as the main examination content, it played a role in stabilizing governance and cultural inheritance."
+      }
+    },
+    {
+      "id": "f5a491cc-f868-41b7-977b-072d04e7dd0d",
+      "date": "1333-07-19",
+      "title": {
+        "zhCN": "元顺帝登基",
+        "enUS": "Emperor Shun of Yuan Ascends the Throne"
+      },
+      "description": {
+        "zhCN": "元顺帝妥懽帖睦尔登基，他是元朝的末代皇帝，其在位期间元朝爆发了大规模的农民起义。",
+        "enUS": "Toghon Temür, Emperor Shun of Yuan, ascended the throne. He was the last emperor of the Yuan Dynasty, during whose reign large-scale peasant uprisings erupted."
       }
     },
     {
@@ -2077,6 +2677,18 @@
       }
     },
     {
+      "id": "4a3ad232-d63d-412e-8744-dabf18acfcd2",
+      "date": "1351-05-28",
+      "title": {
+        "zhCN": "红巾军起义爆发",
+        "enUS": "Red Turban Rebellion Breaks Out"
+      },
+      "description": {
+        "zhCN": "元末，黄河泛滥，政府强征民夫治河，引发刘福通、韩山童等领导的红巾军起义，拉开了元末农民大起义的序幕。",
+        "enUS": "In the late Yuan Dynasty, the Yellow River overflowed, and the government conscripted laborers for flood control, triggering the Red Turban Rebellion led by Liu Futong, Han Shantong, and others. This marked the beginning of the great peasant uprisings at the end of the Yuan Dynasty."
+      }
+    },
+    {
       "id": "df85b720-1d1c-42e1-b115-9f59975a613f",
       "date": "1368",
       "title": {
@@ -2086,6 +2698,66 @@
       "description": {
         "zhCN": "正月，朱元璋在应天府（今南京）称帝，国号大明，年号洪武。同年八月，明军攻占元大都（今北京），元顺帝北逃上都，元朝在中原的统治结束，明朝正式建立。",
         "enUS": "In January, Zhu Yuanzhang proclaimed himself emperor in Yingtian Prefecture (modern Nanjing), establishing the Ming dynasty. By August of the same year, Ming forces captured the Yuan capital Dadu (modern Beijing), forcing Emperor Toghon Temür to flee north to Shangdu. This marked the end of Yuan rule in Central China and the formal rise of the Ming dynasty."
+      }
+    },
+    {
+      "id": "5e8acf9e-c47d-4e51-9740-63399db44a9c",
+      "date": "1368-01-23",
+      "title": {
+        "zhCN": "朱元璋称帝",
+        "enUS": "Zhu Yuanzhang Proclaims Emperor"
+      },
+      "description": {
+        "zhCN": "在元末农民起义中脱颖而出的朱元璋，在应天（今南京）称帝，建立明朝，史称明太祖，开启了明朝的统治。",
+        "enUS": "Zhu Yuanzhang, who emerged victorious from the peasant uprisings at the end of the Yuan Dynasty, proclaimed himself emperor in Yingtian (present-day Nanjing), establishing the Ming Dynasty, known historically as Emperor Taizu of Ming, and initiating the Ming Dynasty's rule."
+      }
+    },
+    {
+      "id": "772009c2-56a1-442a-8c28-9b196d12fcc4",
+      "date": "1368-09-14",
+      "title": {
+        "zhCN": "明军攻陷大都，元朝灭亡",
+        "enUS": "Ming Army Captures Dadu, Yuan Dynasty Falls"
+      },
+      "description": {
+        "zhCN": "明朝大将徐达率军攻入元朝都城大都，元顺帝北逃，元朝在中原的统治结束，标志着元朝的彻底灭亡。",
+        "enUS": "Xu Da, a prominent general of the Ming Dynasty, led his army into Dadu, the Yuan capital. Emperor Shun of Yuan fled north, ending the Yuan Dynasty's rule in the Central Plains and marking its complete collapse."
+      }
+    },
+    {
+      "id": "f1146b8f-723c-4d71-9152-b0d439e7f048",
+      "date": "1405-07-11",
+      "title": {
+        "zhCN": "郑和下西洋开始",
+        "enUS": "Zheng He's Voyages to the Western Oceans Begin"
+      },
+      "description": {
+        "zhCN": "明成祖朱棣派宦官郑和率庞大船队七次远航西洋，最远到达非洲东海岸，展现了明朝强大的航海技术和国力，促进了海外交流。",
+        "enUS": "Emperor Yongle of Ming dispatched the eunuch Zheng He to lead a massive fleet on seven voyages to the 'Western Oceans,' reaching as far as the East African coast. These expeditions demonstrated the Ming Dynasty's powerful navigational technology and national strength, promoting overseas exchange."
+      }
+    },
+    {
+      "id": "3d950b9b-cfd9-4e94-8f66-a8d7ddcecd34",
+      "date": "1421",
+      "title": {
+        "zhCN": "明成祖迁都北京",
+        "enUS": "Emperor Yongle Moves Capital to Beijing"
+      },
+      "description": {
+        "zhCN": "明成祖朱棣将都城从南京迁至北京，并大规模营建北京城和紫禁城，此举巩固了北方边防，也提升了北京的政治地位。",
+        "enUS": "Emperor Yongle Zhu Di moved the capital from Nanjing to Beijing and extensively constructed Beijing City and the Forbidden City. This move strengthened northern defenses and elevated Beijing's political status."
+      }
+    },
+    {
+      "id": "e116ae0c-6369-40ef-b9af-c5eb6a47dfeb",
+      "date": "1449-09-01",
+      "title": {
+        "zhCN": "土木堡之变",
+        "enUS": "Tumu Crisis"
+      },
+      "description": {
+        "zhCN": "明英宗朱祁镇在宦官王振的怂恿下亲征瓦剌，结果在土木堡被瓦剌军大败并被俘，严重打击了明朝国力。",
+        "enUS": "Emperor Yingzong Zhu Qizhen, instigated by the eunuch Wang Zhen, personally led a campaign against the Oirat Mongols. He suffered a devastating defeat at Tumu Fortress and was captured, severely impacting the Ming Dynasty's national strength."
       }
     },
     {
@@ -2137,6 +2809,18 @@
       }
     },
     {
+      "id": "309441a6-42a9-45c3-a472-03d51342c3c1",
+      "date": "1550-09-20",
+      "title": {
+        "zhCN": "庚戌之变",
+        "enUS": "Gengxu Incident"
+      },
+      "description": {
+        "zhCN": "瓦剌俺答汗率军大举进犯明朝京畿地区，兵临北京城下，虽然最终退兵，但暴露了明朝边防的虚弱。",
+        "enUS": "Altan Khan of the Oirat Mongols led a large invasion force into the Ming capital region, reaching the walls of Beijing. Although they eventually withdrew, this exposed the weakness of Ming's border defenses."
+      }
+    },
+    {
       "id": "7ae25b0c-7655-4767-b49e-72f524ed32b4",
       "date": "1558-11-17",
       "title": {
@@ -2146,6 +2830,18 @@
       "description": {
         "zhCN": "亨利八世之女伊丽莎白·都铎在威斯敏斯特教堂加冕为英格兰女王。",
         "enUS": "Elizabeth Tudor, daughter of Henry VIII, was crowned Queen of England at Westminster Abbey."
+      }
+    },
+    {
+      "id": "a9315a83-a8b6-4be8-bebc-daa638624a23",
+      "date": "1567",
+      "title": {
+        "zhCN": "隆庆开海",
+        "enUS": "Longqing Opening of the Sea"
+      },
+      "description": {
+        "zhCN": "明穆宗隆庆皇帝开放福建漳州月港，允许民间合法出海贸易，部分解除海禁，促进了海外贸易和白银流入，缓解了倭寇问题。",
+        "enUS": "Emperor Muzong Longqing opened Yuegang port in Zhangzhou, Fujian, allowing legal private overseas trade. This partial lifting of the maritime ban boosted overseas trade and silver inflow, and helped alleviate the Wokou (Japanese pirate) problem."
       }
     },
     {
@@ -2170,6 +2866,18 @@
       "description": {
         "zhCN": "英格兰海军在英吉利海峡与西班牙无敌舰队交战。",
         "enUS": "The English navy engaged the Spanish Armada in the Channel."
+      }
+    },
+    {
+      "id": "5279c60d-3026-4fea-a540-bf676a0be4c5",
+      "date": "1592-05-23",
+      "title": {
+        "zhCN": "万历援朝战争（朝鲜壬辰倭乱）",
+        "enUS": "Wanli Korean War (Imjin War)"
+      },
+      "description": {
+        "zhCN": "明朝派兵援救朝鲜，抵抗日本丰臣秀吉的入侵，历时七年，最终击退日军，巩固了中朝关系，但耗费巨大。",
+        "enUS": "The Ming Dynasty dispatched troops to aid Korea against the Japanese invasion led by Toyotomi Hideyoshi. Lasting seven years, the war ultimately repelled the Japanese, solidified Sino-Korean relations, but incurred immense costs."
       }
     },
     {
@@ -2209,6 +2917,42 @@
       }
     },
     {
+      "id": "cc7dc3e8-eb1e-4b20-8839-73497d9a0bbd",
+      "date": "1619-04",
+      "title": {
+        "zhCN": "萨尔浒之战",
+        "enUS": "Battle of Sarhū"
+      },
+      "description": {
+        "zhCN": "明朝与后金（后来的清朝）在萨尔浒（今辽宁抚顺东）进行的战略决战，明军大败，标志着明朝在辽东防御上的全面劣势，后金崛起。",
+        "enUS": "A decisive strategic battle between the Ming Dynasty and Later Jin (later the Qing Dynasty) at Sarhū (present-day eastern Fushun, Liaoning). The Ming army suffered a crushing defeat, marking the Ming Dynasty's complete military inferiority in Liaodong and the rise of Later Jin."
+      }
+    },
+    {
+      "id": "fbc87880-725c-485a-89bd-28f2a4ab6f00",
+      "date": "1624-08",
+      "title": {
+        "zhCN": "荷兰殖民者侵占台湾",
+        "enUS": "Dutch Colonists Occupy Taiwan"
+      },
+      "description": {
+        "zhCN": "荷兰东印度公司在台湾南部建立热兰遮城，开始对台湾的殖民统治，对明朝海防和海洋权益构成威胁。",
+        "enUS": "The Dutch East India Company established Fort Zeelandia in southern Taiwan, beginning its colonial rule over Taiwan, posing a threat to the Ming Dynasty's coastal defense and maritime interests."
+      }
+    },
+    {
+      "id": "2ab76e29-7290-409e-8a1e-f8c6557d5cd9",
+      "date": "1636-04",
+      "title": {
+        "zhCN": "皇太极称帝，改国号为清",
+        "enUS": "Hong Taiji Proclaims Emperor, Changes Dynastic Name to Qing"
+      },
+      "description": {
+        "zhCN": "后金汗皇太极在盛京称帝，改国号为大清，标志着清朝的正式建立，为清军入关取代明朝奠定基础。",
+        "enUS": "Hong Taiji, Khan of Later Jin, proclaimed himself emperor in Shengjing, changing the dynastic name to Great Qing. This marked the formal establishment of the Qing Dynasty, laying the groundwork for the Qing army's entry into China proper and replacement of the Ming."
+      }
+    },
+    {
       "id": "d3258331-de22-43ae-92c4-79e95315173a",
       "date": "1639",
       "title": {
@@ -2222,14 +2966,26 @@
     },
     {
       "id": "e299dbfd-5e89-4abc-9f79-88ced545404f",
-      "date": "1644",
+      "date": "1644-04-25",
       "title": {
-        "zhCN": "大顺灭明与清军入关",
-        "enUS": "Li Zicheng Overthrows Ming and Qing Conquest"
+        "zhCN": "李自成攻陷北京",
+        "enUS": "Li Zicheng Captures Beijing"
       },
       "description": {
-        "zhCN": "三月，李自成率大顺军攻占北京，崇祯帝自缢，明朝灭亡。同年四月，明将吴三桂降清，引清军入关击败大顺军。五月，清军占领北京，十月顺治帝迁都北京，清朝确立全国统治，大顺政权瓦解。",
-        "enUS": "In March 1644, Li Zicheng's Shun army captured Beijing, prompting the Chongzhen Emperor to commit suicide and ending the Ming dynasty. In April, Ming general Wu Sangui surrendered to the Qing, leading to the Qing army's entry through Shanhaiguan. By October, the Qing Shunzhi Emperor moved the capital to Beijing, establishing Qing rule over China while the Shun regime collapsed."
+        "zhCN": "李自成领导的农民起义军攻陷明朝都城北京，崇祯帝朱由检在煤山自缢，标志着明朝在中原统治的终结。",
+        "enUS": "Li Zicheng's peasant rebel army captured Beijing, the Ming capital. Emperor Chongzhen Zhu Youjian hanged himself on Coal Hill, marking the end of Ming rule in the Central Plains."
+      }
+    },
+    {
+      "id": "675b9ada-98d9-4002-ad25-9bc84c6b9545",
+      "date": "1644-06-05",
+      "title": {
+        "zhCN": "清军入关",
+        "enUS": "Qing Army Enters Shanhai Pass"
+      },
+      "description": {
+        "zhCN": "明朝辽东总兵吴三桂降清，引清军入关，与李自成大顺军交战，清军趁势入主中原。",
+        "enUS": "Wu Sangui, the Ming general in charge of Liaodong, surrendered to the Qing and invited the Qing army through Shanhai Pass. They engaged Li Zicheng's Shun army, and the Qing forces seized the opportunity to enter the Central Plains."
       }
     },
     {
@@ -2245,6 +3001,54 @@
       }
     },
     {
+      "id": "7c886cca-ed7c-4f7f-b719-e87fd9c08a14",
+      "date": "1661-02-03",
+      "title": {
+        "zhCN": "永历帝被俘",
+        "enUS": "Yongli Emperor Captured"
+      },
+      "description": {
+        "zhCN": "南明永历帝朱由榔在缅甸被吴三桂追击俘虏，南明最后一个有较大影响力的政权瓦解，明朝残余势力加速消亡。",
+        "enUS": "The Southern Ming Yongli Emperor Zhu Youlang was pursued and captured by Wu Sangui in Myanmar. The last influential regime of Southern Ming disintegrated, and the remaining Ming forces rapidly declined."
+      }
+    },
+    {
+      "id": "b056a720-84e8-4e58-9149-ee96c228e07a",
+      "date": "1662-02-08",
+      "title": {
+        "zhCN": "郑成功收复台湾",
+        "enUS": "Zheng Chenggong Recovers Taiwan"
+      },
+      "description": {
+        "zhCN": "明末抗清将领郑成功率军渡海攻打台湾，迫使荷兰殖民者投降，收复台湾，使台湾回归中国。",
+        "enUS": "Zheng Chenggong, a Ming general who resisted the Qing, led his army across the sea to attack Taiwan, forcing the Dutch colonists to surrender and recovering Taiwan, thus bringing it back under Chinese rule."
+      }
+    },
+    {
+      "id": "420750e8-8781-478e-b28e-00e40ea3f189",
+      "date": "1681-12",
+      "title": {
+        "zhCN": "三藩之乱平定",
+        "enUS": "Rebellion of the Three Feudatories Suppressed"
+      },
+      "description": {
+        "zhCN": "康熙帝果断决策削藩，引发吴三桂等三藩叛乱，清朝历时八年平定，巩固了中央集权，加强了对西南地区的控制。",
+        "enUS": "Emperor Kangxi's decisive decision to reduce the power of feudal lords triggered the Rebellion of the Three Feudatories led by Wu Sangui and others. It took eight years for the Qing Dynasty to suppress it, consolidating central authority and strengthening control over the southwestern regions."
+      }
+    },
+    {
+      "id": "4c1aa6c3-18c0-4579-8d1c-0feadef1fd31",
+      "date": "1683-07",
+      "title": {
+        "zhCN": "清朝统一台湾",
+        "enUS": "Qing Dynasty Unifies Taiwan"
+      },
+      "description": {
+        "zhCN": "康熙帝派施琅率军攻打台湾郑氏政权，迫使其投降，将台湾纳入清朝版图，标志着清朝统一全国的完成。",
+        "enUS": "Emperor Kangxi dispatched Shi Lang to lead an army against the Zheng regime in Taiwan, forcing them to surrender and incorporating Taiwan into the Qing Dynasty's territory, marking the completion of the Qing Dynasty's unification of the nation."
+      }
+    },
+    {
       "id": "8d049654-24a7-498c-ac3f-c47ad2fb557c",
       "date": "1688-11",
       "title": {
@@ -2254,6 +3058,66 @@
       "description": {
         "zhCN": "荷兰执政威廉三世率军登陆托贝，接受议会邀请取代詹姆斯二世。",
         "enUS": "William of Orange landed at Torbay with an army, accepting Parliament's invitation to replace James II."
+      }
+    },
+    {
+      "id": "f8251e5a-2d68-498f-b91d-01b267646831",
+      "date": "1689-09-07",
+      "title": {
+        "zhCN": "中俄《尼布楚条约》签订",
+        "enUS": "Sino-Russian Treaty of Nerchinsk Signed"
+      },
+      "description": {
+        "zhCN": "清朝与沙皇俄国签订条约，划定中俄东段边界，这是中国历史上第一个与西方国家签订的国际条约。",
+        "enUS": "The Qing Dynasty and Tsarist Russia signed a treaty, demarcating the eastern section of the Sino-Russian border. This was the first international treaty signed by China with a Western power in its history."
+      }
+    },
+    {
+      "id": "d2661752-0c39-4eb3-8798-e9acf1c72298",
+      "date": "1720",
+      "title": {
+        "zhCN": "清军入藏，设立驻藏大臣",
+        "enUS": "Qing Army Enters Tibet, Resident Commissioner Appointed in Tibet"
+      },
+      "description": {
+        "zhCN": "清军进入西藏，驱逐准噶尔势力，清朝开始在西藏设立驻藏大臣，加强对西藏的管辖。",
+        "enUS": "The Qing army entered Tibet, expelling the Dzungar forces. The Qing Dynasty began to establish Resident Commissioners in Tibet, strengthening its administration over Tibet."
+      }
+    },
+    {
+      "id": "d329258f-c55f-4c4e-b9a1-2044bae8eeb5",
+      "date": "1757",
+      "title": {
+        "zhCN": "乾隆帝实行“一口通商”",
+        "enUS": "Emperor Qianlong Implements the 'One Port Trade' Policy"
+      },
+      "description": {
+        "zhCN": "清乾隆帝谕令外国商船只能在广州一口进行贸易，实行严格的对外贸易管理，标志着清朝闭关锁国政策的强化。",
+        "enUS": "Emperor Qianlong of Qing decreed that foreign merchant ships could only conduct trade at Guangzhou port, implementing strict foreign trade management and marking the strengthening of the Qing Dynasty's closed-door policy."
+      }
+    },
+    {
+      "id": "919c0103-c577-43da-ae08-40afb8588073",
+      "date": "1793-09-14",
+      "title": {
+        "zhCN": "马戛尔尼访华",
+        "enUS": "Macartney Embassy to China"
+      },
+      "description": {
+        "zhCN": "英国马戛尔尼勋爵率使团访华，企图打开中国市场，乾隆帝拒绝其要求，体现了清朝对外交往的保守和对世界形势的判断失误。",
+        "enUS": "Lord Macartney led a British embassy to China, attempting to open the Chinese market. Emperor Qianlong rejected their demands, reflecting the Qing Dynasty's conservative foreign policy and misjudgment of the global situation."
+      }
+    },
+    {
+      "id": "99e1e885-b258-4bc7-a0f3-56488d369d46",
+      "date": "1839-06-03",
+      "title": {
+        "zhCN": "虎门销烟",
+        "enUS": "Humen Opium Destruction"
+      },
+      "description": {
+        "zhCN": "钦差大臣林则徐在广东虎门集中销毁鸦片，显示了中国禁烟的决心，但也成为英国发动鸦片战争的导火索。",
+        "enUS": "Imperial Commissioner Lin Zexu publicly destroyed opium at Humen, Guangdong, demonstrating China's determination to ban opium but also becoming the fuse for Britain to launch the Opium War."
       }
     },
     {
@@ -2371,22 +3235,94 @@
         "836a24d2-ecbe-436a-bca6-61a9dd16cb8d",
         "0d7bea6e-7f66-4244-a6ed-5371ec5f388a",
         "1c9b4559-b6d2-4c69-8923-e26435ff8178",
+        "f8b6ba36-a32b-45ca-9dbb-bdf28c7e4ca3",
+        "281e2246-141a-48c2-8273-44576862a2ca",
+        "a3609fe1-e964-4cb7-bd60-2a4d3778b221",
         "52649893-718d-499c-b65f-a8181b863a89",
+        "dfacc380-a383-47f7-8fa0-4d5b38f6525e",
+        "1fb5fe94-917e-4b8f-be9a-cab9bdb9ce4c",
+        "12b44e78-211a-4a33-8650-97621e31aaf7",
+        "9bf13d81-3eb9-41e6-8df0-dd5d0f4fc74f",
+        "54d9fc8d-b714-479b-9d9e-11699c8f9122",
+        "720826f6-bc12-4d95-aadf-7328858f552c",
         "d3e56a25-a6ce-493e-b42e-8be3944a6b5c",
-        "32169099-fe7d-43b8-91aa-548bb94c429e",
+        "b4e2ad6f-a696-4dfd-9f21-7a8b03d0974b",
+        "32f7a9cc-7e39-41f1-9bc5-a76fc4b3dbbb",
+        "2e69114e-0754-4f45-bc44-eebffc0495f5",
         "937881d6-a178-4490-a9e3-910d342890cf",
+        "1fd1541c-10c1-4cce-90f0-af100beee505",
+        "3d64ca7b-97ea-4959-892d-4c79cd3fa4ef",
+        "d9c5d6de-7d54-4373-86c3-a3572ba69f6a",
         "180fa80c-964e-4ca4-89ed-79200b08f5d0",
         "05c36f67-3060-43f7-aca6-35abe52827d6",
+        "6c839b34-ec8c-40e1-928d-3b05b2e21065",
+        "4b5d16ea-54c8-4e57-aad7-543b7cbe0932",
         "070ed013-c678-4756-8864-685a7cd6d309",
+        "3cc80f87-56e6-4f0e-ab60-3d3131df6e4b",
+        "81816bc2-31a4-4fa9-a092-66f575d60b71",
+        "15bec099-d393-45cd-9d66-10770d1dee94",
+        "6716ef83-25a7-4e11-8447-ea45d9627120",
+        "9d7ec549-19b5-49ba-a07b-2fe98e70a824",
+        "f4c002e9-d460-425e-a4c5-9850a8263578",
+        "f06d4af8-941f-4c0c-8874-96c95d3fc36c",
+        "0c5892ff-f383-4d1a-bd66-3068b8b8bb61",
+        "6d059293-e682-42b0-a0c1-22828a294855",
+        "d8aa88d4-8da9-478f-bc5a-59311fc06fd5",
+        "fba24e01-dca9-4bd6-8a1c-0596a4d1efc1",
+        "fd4d8180-fb21-4803-b3cb-383696fa81c6",
+        "15c9f417-cccb-4f93-baa3-fdc5219b2f63",
+        "f031420b-0f60-45e1-92a3-305854d36f98",
+        "55f290bd-c253-429e-a012-a2d4a592c2c8",
+        "32169099-fe7d-43b8-91aa-548bb94c429e",
         "809dd8aa-ca14-47a3-8f7c-d242806aac18",
         "7e180f55-0788-4064-8701-f099f148c728",
         "15e7155f-8202-4d60-bb59-a7c1aad4c588",
         "aca0af71-97a5-4228-ae5f-e6f8ac89112f",
         "cb1f6851-b279-4226-befb-9a762e96f475",
         "2ee56df9-741f-4b87-a820-fdca663811f8",
+        "33e97695-546a-48ae-b0b8-d44a22296462",
+        "572f1ae1-a64a-4dec-8d4a-be0df44417db",
+        "738a31af-68a1-44f5-8423-db1910934690",
+        "48f60ee8-0e8d-49aa-9673-5a54f3064e0c",
+        "14cb65f0-8bdb-44b3-b065-de5783cfecb4",
+        "ea919ce0-2451-43f5-a7a3-44f26501d39a",
+        "2af782aa-ac94-4302-be5e-dd95db1f2925",
+        "ea7076c0-fc46-48b3-aa6c-2df52b28fd54",
+        "7ac78835-1af8-4393-a786-dda6688b9815",
+        "5db9851b-f175-496d-bcda-a74cef643601",
+        "1ed064a3-42fd-49db-b6db-56b62ca33dc0",
+        "c84d8406-aaf7-4262-8dcf-547b29ce3939",
+        "a3306b15-0eb4-4f16-8f67-0f56989a075e",
+        "87806c06-623a-4e8e-8acb-c77a95bbe69c",
+        "8b99b814-dd6a-4ff1-ab40-ce19fd730347",
         "cdea6a7c-bc38-4f59-b96d-38682904fd46",
+        "7982cf59-9edf-459e-bc39-d48a995e8d1d",
+        "9ead4741-48d0-457a-9f33-df70b1f56ea4",
+        "f5a491cc-f868-41b7-977b-072d04e7dd0d",
+        "4a3ad232-d63d-412e-8744-dabf18acfcd2",
         "df85b720-1d1c-42e1-b115-9f59975a613f",
-        "e299dbfd-5e89-4abc-9f79-88ced545404f"
+        "5e8acf9e-c47d-4e51-9740-63399db44a9c",
+        "772009c2-56a1-442a-8c28-9b196d12fcc4",
+        "f1146b8f-723c-4d71-9152-b0d439e7f048",
+        "3d950b9b-cfd9-4e94-8f66-a8d7ddcecd34",
+        "e116ae0c-6369-40ef-b9af-c5eb6a47dfeb",
+        "309441a6-42a9-45c3-a472-03d51342c3c1",
+        "a9315a83-a8b6-4be8-bebc-daa638624a23",
+        "5279c60d-3026-4fea-a540-bf676a0be4c5",
+        "cc7dc3e8-eb1e-4b20-8839-73497d9a0bbd",
+        "fbc87880-725c-485a-89bd-28f2a4ab6f00",
+        "2ab76e29-7290-409e-8a1e-f8c6557d5cd9",
+        "e299dbfd-5e89-4abc-9f79-88ced545404f",
+        "675b9ada-98d9-4002-ad25-9bc84c6b9545",
+        "7c886cca-ed7c-4f7f-b719-e87fd9c08a14",
+        "b056a720-84e8-4e58-9149-ee96c228e07a",
+        "420750e8-8781-478e-b28e-00e40ea3f189",
+        "4c1aa6c3-18c0-4579-8d1c-0feadef1fd31",
+        "f8251e5a-2d68-498f-b91d-01b267646831",
+        "d2661752-0c39-4eb3-8798-e9acf1c72298",
+        "d329258f-c55f-4c4e-b9a1-2044bae8eeb5",
+        "919c0103-c577-43da-ae08-40afb8588073",
+        "99e1e885-b258-4bc7-a0f3-56488d369d46"
       ]
     },
     {
@@ -2403,35 +3339,21 @@
       "type": "tag",
       "events": [
         "836a24d2-ecbe-436a-bca6-61a9dd16cb8d",
-        "52649893-718d-499c-b65f-a8181b863a89",
         "6c2b54d8-c67e-4f4e-87b6-7056f3e27fdd",
-        "d3e56a25-a6ce-493e-b42e-8be3944a6b5c",
-        "32169099-fe7d-43b8-91aa-548bb94c429e",
-        "937881d6-a178-4490-a9e3-910d342890cf",
-        "180fa80c-964e-4ca4-89ed-79200b08f5d0",
-        "05c36f67-3060-43f7-aca6-35abe52827d6",
         "33e473bb-a605-439e-81f4-2bb54393d5e9",
         "070ed013-c678-4756-8864-685a7cd6d309",
         "14dfbcb1-03d7-42ea-92b3-e9ae38338fcc",
-        "809dd8aa-ca14-47a3-8f7c-d242806aac18",
-        "7e180f55-0788-4064-8701-f099f148c728",
-        "15e7155f-8202-4d60-bb59-a7c1aad4c588",
-        "aca0af71-97a5-4228-ae5f-e6f8ac89112f",
-        "cb1f6851-b279-4226-befb-9a762e96f475",
-        "2ee56df9-741f-4b87-a820-fdca663811f8",
         "15eae448-cff7-47c1-a190-0c7ec75738f9",
         "870b05d0-864b-46cd-b7e5-a77e78351c12",
         "9d67dcd2-eed5-4a9d-a3f4-b5de26cdab54",
         "921f3a62-dd17-4afa-b03d-27a791837d64",
         "efd73933-ff03-4f0f-9ae5-5e86665febf0",
-        "cdea6a7c-bc38-4f59-b96d-38682904fd46",
         "369421ca-677b-4673-af05-db32539abeed",
         "df85b720-1d1c-42e1-b115-9f59975a613f",
         "9fca6f73-e6c5-4804-a042-8c3198e576f5",
         "25439028-0415-4d03-bb2f-5fc32e4a316a",
         "4e41ea0b-7c2a-4730-9d3a-c58f642af58c",
         "8aaac846-dd3d-42b8-9b6b-38e09f716d31",
-        "e299dbfd-5e89-4abc-9f79-88ced545404f",
         "62af453b-4640-463c-bedf-6bb200199920",
         "49c4cfbd-63f1-477e-bbc6-1e1e7e2dd162",
         "37b5756b-05f6-4832-92b2-16f4e9b2de39"
@@ -2462,6 +3384,7 @@
         "369421ca-677b-4673-af05-db32539abeed",
         "98936a94-bf4a-483e-a151-3436857573db",
         "25439028-0415-4d03-bb2f-5fc32e4a316a",
+        "5279c60d-3026-4fea-a540-bf676a0be4c5",
         "4e41ea0b-7c2a-4730-9d3a-c58f642af58c",
         "8aaac846-dd3d-42b8-9b6b-38e09f716d31",
         "d3258331-de22-43ae-92c4-79e95315173a",
@@ -2709,7 +3632,10 @@
         "enUS": "7th century CE (rise of Islam) to 13th century CE (Mongol invasions), originating in the Arabian Peninsula, it expanded into a vast empire spanning Asia, Africa, and Europe, achieving remarkable advancements in science, art, and philosophy."
       },
       "type": "tag",
-      "events": []
+      "events": [
+        "fba24e01-dca9-4bd6-8a1c-0596a4d1efc1",
+        "a3306b15-0eb4-4f16-8f67-0f56989a075e"
+      ]
     },
     {
       "id": "527d12d7-5340-413f-ac22-ac662e07a950",
@@ -2867,7 +3793,15 @@
         "d9af4790-850b-4e82-8f83-2982180ebe11",
         "6d0f43a9-775d-46e3-b4da-033de2a9bda9",
         "41cf7676-135e-4f24-b2f4-6ebde6a91dea",
-        "4eb52cab-2782-424c-8ac4-bd5f887fd273"
+        "1fb5fe94-917e-4b8f-be9a-cab9bdb9ce4c",
+        "4eb52cab-2782-424c-8ac4-bd5f887fd273",
+        "32f7a9cc-7e39-41f1-9bc5-a76fc4b3dbbb",
+        "6716ef83-25a7-4e11-8447-ea45d9627120",
+        "9d7ec549-19b5-49ba-a07b-2fe98e70a824",
+        "d8aa88d4-8da9-478f-bc5a-59311fc06fd5",
+        "55f290bd-c253-429e-a012-a2d4a592c2c8",
+        "2af782aa-ac94-4302-be5e-dd95db1f2925",
+        "9ead4741-48d0-457a-9f33-df70b1f56ea4"
       ]
     },
     {
@@ -2957,6 +3891,7 @@
         "fbeb7172-6b2d-41ff-906c-9195158c5760",
         "53c41312-5798-4fec-81bf-669ac719ad9b",
         "74bcf978-475e-404c-ade6-7b8f4e1e083b",
+        "04d49d1a-11f3-4d03-91e7-5343ad47c212",
         "db42e376-2eff-4509-b080-e07293269782",
         "9d1bf61f-3647-4067-8951-743718334eea",
         "580ce038-b290-44fa-8ca7-5664836c44bc",
@@ -2966,14 +3901,96 @@
         "7e1622b9-71b4-4e4e-ae07-33ac9a346f79",
         "704f0e13-1846-44b5-93be-d59035cadad5",
         "1c9b4559-b6d2-4c69-8923-e26435ff8178",
+        "f8b6ba36-a32b-45ca-9dbb-bdf28c7e4ca3",
         "ebba0184-8b10-4377-a4ac-881531233a56",
         "cd8a5197-e583-4bbb-892d-c8b8dd3974e6",
+        "281e2246-141a-48c2-8273-44576862a2ca",
+        "a3609fe1-e964-4cb7-bd60-2a4d3778b221",
         "41cf7676-135e-4f24-b2f4-6ebde6a91dea",
+        "52649893-718d-499c-b65f-a8181b863a89",
         "ce285691-52f6-4bb0-b884-d4a64787dfc2",
+        "dfacc380-a383-47f7-8fa0-4d5b38f6525e",
+        "12b44e78-211a-4a33-8650-97621e31aaf7",
+        "9bf13d81-3eb9-41e6-8df0-dd5d0f4fc74f",
         "4eb52cab-2782-424c-8ac4-bd5f887fd273",
         "7d106719-f025-4e29-a490-45d826a8855b",
+        "54d9fc8d-b714-479b-9d9e-11699c8f9122",
+        "720826f6-bc12-4d95-aadf-7328858f552c",
+        "d3e56a25-a6ce-493e-b42e-8be3944a6b5c",
         "6b9e3acd-522e-441c-be6e-0a482ffdf97b",
-        "74622d71-8eac-4c8b-8aa4-6572abfdf287"
+        "b4e2ad6f-a696-4dfd-9f21-7a8b03d0974b",
+        "32f7a9cc-7e39-41f1-9bc5-a76fc4b3dbbb",
+        "74622d71-8eac-4c8b-8aa4-6572abfdf287",
+        "2e69114e-0754-4f45-bc44-eebffc0495f5",
+        "937881d6-a178-4490-a9e3-910d342890cf",
+        "1fd1541c-10c1-4cce-90f0-af100beee505",
+        "3d64ca7b-97ea-4959-892d-4c79cd3fa4ef",
+        "d9c5d6de-7d54-4373-86c3-a3572ba69f6a",
+        "180fa80c-964e-4ca4-89ed-79200b08f5d0",
+        "05c36f67-3060-43f7-aca6-35abe52827d6",
+        "6c839b34-ec8c-40e1-928d-3b05b2e21065",
+        "4b5d16ea-54c8-4e57-aad7-543b7cbe0932",
+        "3cc80f87-56e6-4f0e-ab60-3d3131df6e4b",
+        "81816bc2-31a4-4fa9-a092-66f575d60b71",
+        "15bec099-d393-45cd-9d66-10770d1dee94",
+        "f4c002e9-d460-425e-a4c5-9850a8263578",
+        "f06d4af8-941f-4c0c-8874-96c95d3fc36c",
+        "0c5892ff-f383-4d1a-bd66-3068b8b8bb61",
+        "6d059293-e682-42b0-a0c1-22828a294855",
+        "d8aa88d4-8da9-478f-bc5a-59311fc06fd5",
+        "fba24e01-dca9-4bd6-8a1c-0596a4d1efc1",
+        "fd4d8180-fb21-4803-b3cb-383696fa81c6",
+        "15c9f417-cccb-4f93-baa3-fdc5219b2f63",
+        "f031420b-0f60-45e1-92a3-305854d36f98",
+        "55f290bd-c253-429e-a012-a2d4a592c2c8",
+        "32169099-fe7d-43b8-91aa-548bb94c429e",
+        "809dd8aa-ca14-47a3-8f7c-d242806aac18",
+        "7e180f55-0788-4064-8701-f099f148c728",
+        "15e7155f-8202-4d60-bb59-a7c1aad4c588",
+        "aca0af71-97a5-4228-ae5f-e6f8ac89112f",
+        "cb1f6851-b279-4226-befb-9a762e96f475",
+        "2ee56df9-741f-4b87-a820-fdca663811f8",
+        "33e97695-546a-48ae-b0b8-d44a22296462",
+        "572f1ae1-a64a-4dec-8d4a-be0df44417db",
+        "738a31af-68a1-44f5-8423-db1910934690",
+        "48f60ee8-0e8d-49aa-9673-5a54f3064e0c",
+        "14cb65f0-8bdb-44b3-b065-de5783cfecb4",
+        "ea919ce0-2451-43f5-a7a3-44f26501d39a",
+        "ea7076c0-fc46-48b3-aa6c-2df52b28fd54",
+        "7ac78835-1af8-4393-a786-dda6688b9815",
+        "5db9851b-f175-496d-bcda-a74cef643601",
+        "1ed064a3-42fd-49db-b6db-56b62ca33dc0",
+        "c84d8406-aaf7-4262-8dcf-547b29ce3939",
+        "a3306b15-0eb4-4f16-8f67-0f56989a075e",
+        "87806c06-623a-4e8e-8acb-c77a95bbe69c",
+        "8b99b814-dd6a-4ff1-ab40-ce19fd730347",
+        "cdea6a7c-bc38-4f59-b96d-38682904fd46",
+        "7982cf59-9edf-459e-bc39-d48a995e8d1d",
+        "9ead4741-48d0-457a-9f33-df70b1f56ea4",
+        "f5a491cc-f868-41b7-977b-072d04e7dd0d",
+        "4a3ad232-d63d-412e-8744-dabf18acfcd2",
+        "5e8acf9e-c47d-4e51-9740-63399db44a9c",
+        "772009c2-56a1-442a-8c28-9b196d12fcc4",
+        "f1146b8f-723c-4d71-9152-b0d439e7f048",
+        "3d950b9b-cfd9-4e94-8f66-a8d7ddcecd34",
+        "e116ae0c-6369-40ef-b9af-c5eb6a47dfeb",
+        "309441a6-42a9-45c3-a472-03d51342c3c1",
+        "a9315a83-a8b6-4be8-bebc-daa638624a23",
+        "5279c60d-3026-4fea-a540-bf676a0be4c5",
+        "cc7dc3e8-eb1e-4b20-8839-73497d9a0bbd",
+        "fbc87880-725c-485a-89bd-28f2a4ab6f00",
+        "2ab76e29-7290-409e-8a1e-f8c6557d5cd9",
+        "e299dbfd-5e89-4abc-9f79-88ced545404f",
+        "675b9ada-98d9-4002-ad25-9bc84c6b9545",
+        "7c886cca-ed7c-4f7f-b719-e87fd9c08a14",
+        "b056a720-84e8-4e58-9149-ee96c228e07a",
+        "420750e8-8781-478e-b28e-00e40ea3f189",
+        "4c1aa6c3-18c0-4579-8d1c-0feadef1fd31",
+        "f8251e5a-2d68-498f-b91d-01b267646831",
+        "d2661752-0c39-4eb3-8798-e9acf1c72298",
+        "d329258f-c55f-4c4e-b9a1-2044bae8eeb5",
+        "919c0103-c577-43da-ae08-40afb8588073",
+        "99e1e885-b258-4bc7-a0f3-56488d369d46"
       ]
     },
     {
@@ -2995,7 +4012,12 @@
         "134ebc61-85a8-496e-b408-86c5ef72101f",
         "07aa6e25-b7a0-4cfb-8d0e-0c125fa006e3",
         "0aa328eb-6bac-4a46-9ef6-605f26c3cc3f",
-        "b483c34c-a127-4a4e-8136-27c70b661623"
+        "b483c34c-a127-4a4e-8136-27c70b661623",
+        "6716ef83-25a7-4e11-8447-ea45d9627120",
+        "a3306b15-0eb4-4f16-8f67-0f56989a075e",
+        "f1146b8f-723c-4d71-9152-b0d439e7f048",
+        "a9315a83-a8b6-4be8-bebc-daa638624a23",
+        "b056a720-84e8-4e58-9149-ee96c228e07a"
       ]
     },
     {
@@ -3031,7 +4053,8 @@
         "0752a6e8-4f45-42ec-9f90-020ac6e3adce",
         "264cfa5c-2c84-4be3-bfc8-564c41258c74",
         "11f13d86-2b5b-4117-8e1a-92cf2dad5b5c",
-        "cd8a5197-e583-4bbb-892d-c8b8dd3974e6"
+        "cd8a5197-e583-4bbb-892d-c8b8dd3974e6",
+        "6c839b34-ec8c-40e1-928d-3b05b2e21065"
       ]
     },
     {
@@ -3101,21 +4124,56 @@
         "4a0a1fa7-9f8f-4213-80bd-85e59f22a123",
         "19b644d3-8216-4fb1-b856-2ca94d14759d",
         "53c41312-5798-4fec-81bf-669ac719ad9b",
-        "04d49d1a-11f3-4d03-91e7-5343ad47c212",
         "499a21f5-f6d7-4350-929b-481f2e70f714",
         "7e1622b9-71b4-4e4e-ae07-33ac9a346f79",
         "704f0e13-1846-44b5-93be-d59035cadad5",
         "1c9b4559-b6d2-4c69-8923-e26435ff8178",
+        "f8b6ba36-a32b-45ca-9dbb-bdf28c7e4ca3",
         "6d0f43a9-775d-46e3-b4da-033de2a9bda9",
+        "281e2246-141a-48c2-8273-44576862a2ca",
+        "a3609fe1-e964-4cb7-bd60-2a4d3778b221",
         "b82376f1-0fd3-458f-9f2a-ed742a252d21",
+        "dfacc380-a383-47f7-8fa0-4d5b38f6525e",
         "106d0d44-bfe0-4296-aaf1-a29234492b0c",
+        "12b44e78-211a-4a33-8650-97621e31aaf7",
         "5edf415b-567a-473b-8f2a-6260d90716f5",
+        "54d9fc8d-b714-479b-9d9e-11699c8f9122",
         "feaaecf8-34b8-4bff-bf38-b434a8936f8b",
+        "720826f6-bc12-4d95-aadf-7328858f552c",
         "2f7f2e08-2921-40b3-ad60-20dba6482b15",
         "6b9e3acd-522e-441c-be6e-0a482ffdf97b",
-        "1fc57dfd-8108-41a4-845c-8d606c3e62f0"
+        "b4e2ad6f-a696-4dfd-9f21-7a8b03d0974b",
+        "1fc57dfd-8108-41a4-845c-8d606c3e62f0",
+        "937881d6-a178-4490-a9e3-910d342890cf",
+        "d9c5d6de-7d54-4373-86c3-a3572ba69f6a",
+        "05c36f67-3060-43f7-aca6-35abe52827d6",
+        "4b5d16ea-54c8-4e57-aad7-543b7cbe0932",
+        "f4c002e9-d460-425e-a4c5-9850a8263578",
+        "f06d4af8-941f-4c0c-8874-96c95d3fc36c",
+        "fba24e01-dca9-4bd6-8a1c-0596a4d1efc1",
+        "fd4d8180-fb21-4803-b3cb-383696fa81c6",
+        "32169099-fe7d-43b8-91aa-548bb94c429e",
+        "7e180f55-0788-4064-8701-f099f148c728",
+        "aca0af71-97a5-4228-ae5f-e6f8ac89112f",
+        "572f1ae1-a64a-4dec-8d4a-be0df44417db",
+        "738a31af-68a1-44f5-8423-db1910934690",
+        "ea7076c0-fc46-48b3-aa6c-2df52b28fd54",
+        "c84d8406-aaf7-4262-8dcf-547b29ce3939",
+        "a3306b15-0eb4-4f16-8f67-0f56989a075e",
+        "8b99b814-dd6a-4ff1-ab40-ce19fd730347",
+        "cdea6a7c-bc38-4f59-b96d-38682904fd46",
+        "4a3ad232-d63d-412e-8744-dabf18acfcd2",
+        "772009c2-56a1-442a-8c28-9b196d12fcc4",
+        "e116ae0c-6369-40ef-b9af-c5eb6a47dfeb",
+        "309441a6-42a9-45c3-a472-03d51342c3c1",
+        "5279c60d-3026-4fea-a540-bf676a0be4c5",
+        "cc7dc3e8-eb1e-4b20-8839-73497d9a0bbd",
+        "fbc87880-725c-485a-89bd-28f2a4ab6f00",
+        "e299dbfd-5e89-4abc-9f79-88ced545404f",
+        "675b9ada-98d9-4002-ad25-9bc84c6b9545",
+        "420750e8-8781-478e-b28e-00e40ea3f189"
       ]
     }
   ],
-  "createdAt": 1752844696947
+  "createdAt": 1752900507954
 }
