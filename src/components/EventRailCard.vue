@@ -2,17 +2,20 @@
   <n-card
     size="small"
     content-style="padding-bottom: 0;"
-    :hoverable="true"
-    @mouseenter="hoverEventStore.startHovering(event)"
-    @mouseleave="hoverEventStore.stopHovering()"
+    :style="shouldApplyStyle ? emphasizedEventStyle : {}"
+    @mouseenter="handleMouseEnter"
+    @mouseleave="handleMouseLeave"
   >
     <template #header>
-      <n-h6 @click="toggleExpand">{{ event.date.toString() }}</n-h6>
+      <n-h6 @click="toggleExpand">
+        {{ event.date.toString() }}
+        <n-tag v-if="yearDiffText" size="tiny" :color="yearDiffColor">{{ yearDiffText }}</n-tag>
+      </n-h6>
       <n-h5 @click="toggleExpand">{{ getLocalizedText(event.title) }}</n-h5>
     </template>
     <n-p v-if="isExpanded">{{ getLocalizedText(event.description) }}</n-p>
     <template #footer v-if="isExpanded">
-      <div class="tags-container" :class="{ 'tag-pool-active': dragTagStore.isDragging }">
+      <div class="tags-container">
         <!-- 人物标签 -->
         <div v-if="event.participants.length > 0" class="tag-group">
           <icon-tag
@@ -38,21 +41,49 @@
 import type { RuntimeEvent } from '@/types/runtime'
 import { getLocalizedText } from '@/utils/localization'
 import { NCard, NP, NH5, NH6 } from 'naive-ui'
-import { ref } from 'vue'
+import { ref, computed } from 'vue'
 import IconTag from './IconTag.vue'
 import { Edit20Regular } from '@vicons/fluent'
-import { NIcon } from 'naive-ui'
-import { useDragTagStore } from '@/stores/dragTagStore'
+import { NIcon, useThemeVars, NTag } from 'naive-ui'
 import { useDrawerStore } from '@/stores/drawerStore'
 import { useHoverEventStore } from '@/stores/hoverEventStore'
+import { useI18n } from 'vue-i18n'
 
-const { event } = defineProps<{
+const { t } = useI18n()
+
+const { event, isEmphasized = false } = defineProps<{
   event: RuntimeEvent
+  isEmphasized?: boolean
 }>()
 
-const dragTagStore = useDragTagStore()
-
 const hoverEventStore = useHoverEventStore()
+
+const themeVars = useThemeVars()
+
+const isHovered = ref(false)
+
+const emphasizedEventStyle = computed(() => ({
+  position: 'sticky',
+  top: '0',
+  bottom: '0',
+  zIndex: 10,
+  boxShadow: `0 4px 12px rgba(0, 0, 0, 0.15)`,
+  border: `1px solid ${themeVars.value.scrollbarColorHover}`,
+  backgroundColor: themeVars.value.cardColor,
+}))
+
+// 当卡片被强调或悬浮时应用样式
+const shouldApplyStyle = computed(() => isEmphasized || isHovered.value)
+
+const handleMouseEnter = () => {
+  isHovered.value = true
+  hoverEventStore.startHovering(event)
+}
+
+const handleMouseLeave = () => {
+  isHovered.value = false
+  hoverEventStore.stopHovering()
+}
 
 const isExpanded = ref(false)
 
@@ -65,6 +96,25 @@ const drawerStore = useDrawerStore()
 const handleEdit = () => {
   drawerStore.openEventDrawer(event)
 }
+
+const yearDiffNumber = computed(() => {
+  if (isHovered.value || !isEmphasized || !hoverEventStore.hoveringEvent) return 0 // No need to calculate if not hovered or emphasized
+  const hoveringYear = hoverEventStore.hoveringEvent.date.year
+  const eventYear = event.date.year
+  return eventYear - hoveringYear
+})
+
+const yearDiffText = computed(() => {
+  if (isHovered.value || !isEmphasized || !hoverEventStore.hoveringEvent) return '' // No need to calculate if not hovered or emphasized
+  return `${yearDiffNumber.value < 0 ? t('event.yearDiff', { count: yearDiffNumber.value }) : '+' + t('event.yearDiff', { count: yearDiffNumber.value })}`
+})
+
+const yearDiffColor = computed(() => {
+  if (isHovered.value || !isEmphasized || !hoverEventStore.hoveringEvent) return {}
+  return yearDiffNumber.value < 0
+    ? { color: 'darkred', textColor: 'white' }
+    : { color: 'blue', textColor: 'white' }
+})
 </script>
 
 <style scoped>
@@ -89,9 +139,5 @@ const handleEdit = () => {
 }
 .button {
   cursor: pointer;
-}
-
-.tag-pool-active {
-  background-color: rgba(0, 128, 255, 0.1);
 }
 </style>

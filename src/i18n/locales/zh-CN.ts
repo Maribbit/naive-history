@@ -40,6 +40,7 @@ export default {
     tags: '标签',
     create_event: '创建事件',
     edit_event: '编辑事件',
+    yearDiff: '{count} 年',
   },
   exportPanel: {
     title: '导出数据',

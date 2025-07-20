@@ -40,6 +40,7 @@ export default {
     tags: 'Tags',
     create_event: 'Create Event',
     edit_event: 'Edit Event',
+    yearDiff: '{count} year | {count} years',
   },
   exportPanel: {
     title: 'Export Data',

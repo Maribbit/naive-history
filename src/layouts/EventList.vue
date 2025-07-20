@@ -101,7 +101,7 @@
           stroke-width="0.5"
         />
       </svg>
-      <n-scrollbar>
+      <n-scrollbar style="height: 100%">
         <div class="event-list-content">
           <n-spin :show="loading">
             <div class="events-container">
@@ -109,6 +109,7 @@
                 v-for="(event, index) in events"
                 :key="event.id"
                 :event="event"
+                :is-emphasized="emphasizedEventIndices.has(index)"
                 :ref="(el) => registerEventCard(el, index)"
               />
             </div>
@@ -171,13 +172,17 @@ const svgHeight = useElementHeight(timelineSvg)
 // 全局时间轴store
 const globalTimelineStore = useGlobalTimelineStore()
 
+const isHoveringRail = ref(false)
+
 // 悬浮处理方法
 const handleMouseEnter = () => {
   globalTimelineStore.setHoveredRail(props.railId)
+  isHoveringRail.value = true
 }
 
 const handleMouseLeave = () => {
   globalTimelineStore.setHoveredRail(null)
+  isHoveringRail.value = false
 }
 
 const eventsDateList = computed(() => {
@@ -275,6 +280,71 @@ const hoveringEventEarliestPadding = computed(() => {
     : fuzzyDateOptionsToDate(hoveringEvent.value?.date.getEarliestPaddingOptions()).valueOf()
 })
 
+// 找到hoveringEvent应该插入的位置，并标记最接近的事件为emphasized
+const emphasizedEventIndices = computed(() => {
+  if (isHoveringRail.value || !hoveringEvent.value || props.events.length === 0) {
+    return new Set<number>()
+  }
+
+  const hoveringTimestamp = fuzzyDateOptionsToDate(
+    hoveringEvent.value.date.getEarliestPaddingOptions(),
+  ).valueOf()
+
+  // 二分查找插入位置 - 找到第一个时间戳 >= hoveringTimestamp 的位置
+  let left = 0
+  let right = props.events.length
+
+  while (left < right) {
+    const mid = Math.floor((left + right) / 2)
+    const midTimestamp = fuzzyDateOptionsToDate(
+      props.events[mid].date.getEarliestPaddingOptions(),
+    ).valueOf()
+
+    if (midTimestamp < hoveringTimestamp) {
+      left = mid + 1
+    } else {
+      right = mid
+    }
+  }
+
+  // left 现在是 hoveringEvent 应该插入的位置
+  const insertPosition = left
+  const stickyIndices = new Set<number>()
+
+  // 比较前一个和后一个事件，选择距离更近的一个
+  let closestIndex = -1
+
+  if (insertPosition === 0) {
+    // 插入到最开头，选择第一个事件（如果存在）
+    if (props.events.length > 0) {
+      closestIndex = 0
+    }
+  } else if (insertPosition === props.events.length) {
+    // 插入到最末尾，选择最后一个事件
+    closestIndex = props.events.length - 1
+  } else {
+    // 比较前一个和后一个事件的距离
+    const prevEventTimestamp = fuzzyDateOptionsToDate(
+      props.events[insertPosition - 1].date.getEarliestPaddingOptions(),
+    ).valueOf()
+    const nextEventTimestamp = fuzzyDateOptionsToDate(
+      props.events[insertPosition].date.getEarliestPaddingOptions(),
+    ).valueOf()
+
+    const prevDistance = Math.abs(hoveringTimestamp - prevEventTimestamp)
+    const nextDistance = Math.abs(hoveringTimestamp - nextEventTimestamp)
+
+    // 选择距离更近的事件
+    closestIndex = prevDistance <= nextDistance ? insertPosition - 1 : insertPosition
+  }
+
+  if (closestIndex >= 0) {
+    stickyIndices.add(closestIndex)
+  }
+
+  return stickyIndices
+})
+
 const themeVars = useThemeVars()
 
 const railEditing = ref(false)
@@ -355,7 +425,6 @@ const onTagDroppedHeader = (event: DragEvent) => {
 
 .event-list-content {
   flex: 1;
-  overflow: hidden;
   padding: 16px 16px 16px 6px;
 }
 
@@ -363,7 +432,7 @@ const onTagDroppedHeader = (event: DragEvent) => {
   flex: 1;
   display: flex;
   align-items: stretch;
-  overflow: hidden;
+  height: 0; /* 让flex子元素撑满父元素 */
 }
 
 .timeline-svg {
@@ -374,7 +443,6 @@ const onTagDroppedHeader = (event: DragEvent) => {
 .events-container {
   display: flex;
   flex-direction: column;
-  gap: 10px;
 }
 
 .tag-pool {
