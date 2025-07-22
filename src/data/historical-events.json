@@ -2773,6 +2773,30 @@
       }
     },
     {
+      "id": "d71a3d0d-c35d-42a0-968f-e853a36c7d8f",
+      "date": "711-04",
+      "title": {
+        "zhCN": "塔里克·本·齐亚德登陆伊比利亚半岛",
+        "enUS": "Tariq ibn Ziyad Lands on the Iberian Peninsula"
+      },
+      "description": {
+        "zhCN": "穆斯林柏柏尔将领塔里克·本·齐亚德率军渡过直布罗陀海峡，开始对西哥特王国统治下的伊比利亚半岛进行征服，开启了安达卢斯的历史。",
+        "enUS": "Muslim Berber general Tariq ibn Ziyad led his army across the Strait of Gibraltar, beginning the conquest of the Iberian Peninsula under Visigothic rule and initiating the history of Al-Andalus."
+      }
+    },
+    {
+      "id": "ba97be5b-3d3a-4953-a08b-8fe0fd748e99",
+      "date": "712-06",
+      "title": {
+        "zhCN": "穆萨·本·努赛尔征服伊比利亚半岛",
+        "enUS": "Musa ibn Nusayr Conquers the Iberian Peninsula"
+      },
+      "description": {
+        "zhCN": "北非总督穆萨·本·努赛尔率大军增援塔里克，两人合作在数年内完成了对伊比利亚半岛大部分地区的征服。",
+        "enUS": "Musa ibn Nusayr, the governor of North Africa, led a large army to reinforce Tariq. Together, they completed the conquest of most of the Iberian Peninsula within a few years."
+      }
+    },
+    {
       "id": "d8aa88d4-8da9-478f-bc5a-59311fc06fd5",
       "date": "713-09-08",
       "title": {
@@ -2782,6 +2806,102 @@
       "description": {
         "zhCN": "唐玄宗李隆基亲政后，任用贤能，励精图治，使唐朝进入经济、文化、政治的鼎盛时期，史称“开元盛世”。",
         "enUS": "After Emperor Xuanzong Li Longji took personal control of the government, he employed capable officials and diligently governed, leading the Tang Dynasty into its golden age of economic, cultural, and political prosperity, known as the 'Kaiyuan Era of Prosperity'."
+      }
+    },
+    {
+      "id": "17943fc2-1448-4718-b6e4-2f19a701c455",
+      "date": "717-08-15",
+      "title": {
+        "zhCN": "第二次阿拉伯人围攻君士坦丁堡",
+        "enUS": "Second Arab Siege of Constantinople"
+      },
+      "description": {
+        "zhCN": "穆斯林阿拉伯人对君士坦丁堡发动第二次大规模围攻，但在利奥三世皇帝的领导和“希腊火”的有效使用下，拜占庭成功守卫了首都。",
+        "enUS": "Muslim Arabs launched a second major siege of Constantinople, but under the leadership of Emperor Leo III and the effective use of 'Greek Fire,' Byzantium successfully defended its capital."
+      }
+    },
+    {
+      "id": "ca45b10b-ac01-469e-a4b8-e07cad66445c",
+      "date": "718",
+      "title": {
+        "zhCN": "查理·马特成为法兰克宫相",
+        "enUS": "Charles Martel Becomes Mayor of the Palace"
+      },
+      "description": {
+        "zhCN": "查理·马特巩固了作为法兰克王国宫相的权力，他统一了法兰克地区，并为加洛林王朝的崛起奠定了基础。",
+        "enUS": "Charles Martel consolidated his power as Mayor of the Palace of the Frankish Kingdom. He unified the Frankish territories and laid the groundwork for the rise of the Carolingian dynasty."
+      }
+    },
+    {
+      "id": "438d8045-5427-4efd-82fe-e46f05815100",
+      "date": "718-08-15",
+      "title": {
+        "zhCN": "伊苏利亚王朝建立",
+        "enUS": "Isaurian Dynasty Established"
+      },
+      "description": {
+        "zhCN": "利奥三世登基，开创了伊苏利亚王朝，他结束了帝国的混乱时期，并通过军事和行政改革稳定了帝国。",
+        "enUS": "Leo III ascended to the throne, establishing the Isaurian Dynasty. He ended a period of imperial chaos and stabilized the empire through military and administrative reforms."
+      }
+    },
+    {
+      "id": "10f53acb-cffb-4d9d-bc5f-44402086b2c0",
+      "date": "726",
+      "title": {
+        "zhCN": "圣像破坏运动开始",
+        "enUS": "Iconoclasm Begins"
+      },
+      "description": {
+        "zhCN": "利奥三世颁布敕令禁止崇拜圣像，引发了持续一个多世纪的圣像破坏运动，导致帝国社会和宗教的巨大动荡。",
+        "enUS": "Leo III issued an edict prohibiting the veneration of icons, sparking the Iconoclastic movement that lasted over a century and caused significant social and religious turmoil within the empire."
+      }
+    },
+    {
+      "id": "adde50d1-dbcb-4627-83c4-7e20b3f61b65",
+      "date": "732-10",
+      "title": {
+        "zhCN": "普瓦捷战役（图尔战役）",
+        "enUS": "Battle of Poitiers (Battle of Tours)"
+      },
+      "description": {
+        "zhCN": "法兰克王国宫相查理·马特在普瓦捷击败了伍麦叶王朝的穆斯林军队，阻止了其向欧洲西部的进一步扩张。",
+        "enUS": "Charles Martel, Mayor of the Palace of the Frankish Kingdom, defeated the Umayyad Muslim army at Poitiers, halting their further expansion into Western Europe."
+      }
+    },
+    {
+      "id": "5a6b7f5c-0316-467f-bd3a-86f23d581d33",
+      "date": "740-05-29",
+      "title": {
+        "zhCN": "阿克罗伊农战役",
+        "enUS": "Battle of Akroinon"
+      },
+      "description": {
+        "zhCN": "利奥三世的儿子君士坦丁五世在小亚细亚击败了阿拉伯军队，遏制了阿拉伯人对安纳托利亚的进一步入侵。",
+        "enUS": "Constantine V, son of Leo III, defeated the Arab army in Asia Minor, halting further Arab incursions into Anatolia."
+      }
+    },
+    {
+      "id": "448bc269-e836-4756-97a8-7ab7bbff1c0c",
+      "date": "750",
+      "title": {
+        "zhCN": "阿拔斯王朝建立",
+        "enUS": "Abbasid Dynasty Established"
+      },
+      "description": {
+        "zhCN": "阿拔斯革命推翻了伍麦叶王朝，阿拔斯王朝建立，标志着伊斯兰哈里发国从阿拉伯中心向更具普世性的发展。",
+        "enUS": "The Abbasid Revolution overthrew the Umayyad Dynasty, establishing the Abbasid Caliphate and marking a shift in the Islamic Caliphate from an Arab-centric focus to a more universal one."
+      }
+    },
+    {
+      "id": "2bea2c14-02ec-4637-99a9-980466d6a7b8",
+      "date": "751",
+      "title": {
+        "zhCN": "拉文纳总督区陷落",
+        "enUS": "Exarchate of Ravenna Falls"
+      },
+      "description": {
+        "zhCN": "伦巴第人攻陷拉文纳，标志着拜占庭帝国在意大利中部最后一个重要行政区的丧失，加强了教皇在意大利的世俗权力。",
+        "enUS": "The Lombards captured Ravenna, marking the loss of the last significant Byzantine administrative center in central Italy and strengthening the Pope's secular authority in Italy."
       }
     },
     {
@@ -2797,6 +2917,30 @@
       }
     },
     {
+      "id": "6cc481ac-e1a0-4cdf-915b-897cca26fc3f",
+      "date": "751-11",
+      "title": {
+        "zhCN": "丕平加冕为法兰克国王",
+        "enUS": "Pepin Crowned King of the Franks"
+      },
+      "description": {
+        "zhCN": "矮子丕平在教皇支持下废黜墨洛温王朝末代国王，自立为法兰克国王，开创了加洛林王朝。",
+        "enUS": "Pepin the Short, with papal support, deposed the last Merovingian king and crowned himself King of the Franks, initiating the Carolingian dynasty."
+      }
+    },
+    {
+      "id": "d8535f32-8173-4764-9aed-780b46923eaa",
+      "date": "754",
+      "title": {
+        "zhCN": "丕平献土",
+        "enUS": "Donation of Pepin"
+      },
+      "description": {
+        "zhCN": "法兰克国王丕平将意大利中部拉文纳等地区赠予教皇，为教皇国的建立奠定了基础，强化了教皇的世俗权力。",
+        "enUS": "Frankish King Pepin granted the Exarchate of Ravenna and other territories in central Italy to the Pope, laying the foundation for the Papal States and strengthening the Pope's temporal power."
+      }
+    },
+    {
       "id": "fd4d8180-fb21-4803-b3cb-383696fa81c6",
       "date": "755-12-16",
       "title": {
@@ -2806,6 +2950,30 @@
       "description": {
         "zhCN": "节度使安禄山、史思明发动叛乱，攻陷洛阳、长安，持续八年，严重削弱了唐朝国力，是唐朝由盛转衰的转折点。",
         "enUS": "An Lushan and Shi Siming, jiedushi (military governors), launched a rebellion, capturing Luoyang and Chang'an. Lasting eight years, it severely weakened the Tang Dynasty's national strength and marked the turning point from prosperity to decline."
+      }
+    },
+    {
+      "id": "61cd9072-ef17-418a-96e0-455d7183235d",
+      "date": "756",
+      "title": {
+        "zhCN": "科尔多瓦埃米尔国建立",
+        "enUS": "Emirate of Cordoba Established"
+      },
+      "description": {
+        "zhCN": "伍麦叶王朝幸存者阿卜杜勒-拉赫曼一世在伊比利亚半岛建立了独立的科尔多瓦埃米尔国，与东方阿拔斯王朝对立。",
+        "enUS": "Abd al-Rahman I, a surviving member of the Umayyad dynasty, established the independent Emirate of Cordoba in the Iberian Peninsula, in opposition to the Abbasid Caliphate in the East."
+      }
+    },
+    {
+      "id": "a268f1c5-804f-450b-9c74-eb037158b107",
+      "date": "762",
+      "title": {
+        "zhCN": "巴格达城建立",
+        "enUS": "City of Baghdad Founded"
+      },
+      "description": {
+        "zhCN": "阿拔斯王朝哈里发曼苏尔下令修建新都巴格达，这座城市很快成为伊斯兰世界的政治、文化和学术中心。",
+        "enUS": "Abbasid Caliph Al-Mansur ordered the construction of a new capital, Baghdad, which quickly became the political, cultural, and intellectual center of the Islamic world."
       }
     },
     {
@@ -2821,6 +2989,126 @@
       }
     },
     {
+      "id": "99eed2d8-9561-441b-b23f-4c38763fc9e5",
+      "date": "768",
+      "title": {
+        "zhCN": "查理曼即位法兰克国王",
+        "enUS": "Charlemagne Ascends to Frankish Throne"
+      },
+      "description": {
+        "zhCN": "查理曼继承法兰克国王位，在其统治下，法兰克王国达到鼎盛，成为西欧的主导力量，开启了“加洛林文艺复兴”。",
+        "enUS": "Charlemagne inherited the Frankish throne. Under his rule, the Frankish Kingdom reached its zenith, becoming the dominant power in Western Europe and initiating the 'Carolingian Renaissance'."
+      }
+    },
+    {
+      "id": "da58ef59-bf91-4953-afcc-5812803f5442",
+      "date": "782",
+      "title": {
+        "zhCN": "萨克森战争与维尔登大屠杀",
+        "enUS": "Saxon Wars and Massacre of Verden"
+      },
+      "description": {
+        "zhCN": "查理曼对萨克森人进行长期征服战争，并在维尔登进行大规模屠杀，强制萨克森人皈依基督教。",
+        "enUS": "Charlemagne waged a long war of conquest against the Saxons and carried out a large-scale massacre at Verden, forcing the Saxons to convert to Christianity."
+      }
+    },
+    {
+      "id": "ce3c53c0-0cc8-4887-b2a5-808484c20f46",
+      "date": "786",
+      "title": {
+        "zhCN": "哈伦·拉希德即位",
+        "enUS": "Accession of Harun al-Rashid"
+      },
+      "description": {
+        "zhCN": "哈伦·拉希德成为阿拔斯王朝哈里发，其统治时期被视为阿拔斯王朝的黄金时代，文化和科学发展达到顶峰。",
+        "enUS": "Harun al-Rashid became the Abbasid Caliph. His reign is considered the golden age of the Abbasid Caliphate, during which culture and science reached their peak."
+      }
+    },
+    {
+      "id": "6146410f-6409-42da-94a5-eeee2d86d07d",
+      "date": "787",
+      "title": {
+        "zhCN": "第二次尼西亚公会议召开",
+        "enUS": "Second Council of Nicaea Convenes"
+      },
+      "description": {
+        "zhCN": "在伊琳娜女皇的主持下，此次大公会议恢复了圣像的敬拜，暂时结束了第一次圣像破坏运动。",
+        "enUS": "Presided over by Empress Irene, this ecumenical council restored the veneration of icons, temporarily ending the first period of Iconoclasm."
+      }
+    },
+    {
+      "id": "f9eb6154-9346-48d1-bdb6-9ad4ffecbf8f",
+      "date": "793-06-08",
+      "title": {
+        "zhCN": "林迪斯法恩修道院被维京人劫掠",
+        "enUS": "Lindisfarne Monastery Raided by Vikings"
+      },
+      "description": {
+        "zhCN": "维京人首次大规模袭击英格兰林迪斯法恩修道院，标志着维京时代的开始，对欧洲造成深远影响。",
+        "enUS": "Vikings launched their first major raid on Lindisfarne Monastery in England, marking the beginning of the Viking Age and profoundly impacting Europe."
+      }
+    },
+    {
+      "id": "c0cdf688-07a5-4dff-b4c9-b32041dfebbc",
+      "date": "797",
+      "title": {
+        "zhCN": "伊琳娜女皇废黜君士坦丁六世并统治",
+        "enUS": "Empress Irene Deposes and Rules over Constantine VI"
+      },
+      "description": {
+        "zhCN": "伊琳娜女皇废黜并致盲了自己的儿子君士坦丁六世，独自掌握了皇权，成为拜占庭帝国唯一的女皇。",
+        "enUS": "Empress Irene deposed and blinded her son Constantine VI, seizing sole imperial power and becoming the only female empress of the Byzantine Empire."
+      }
+    },
+    {
+      "id": "c9c10c07-9663-4f63-99fd-ff43036bf263",
+      "date": "799",
+      "title": {
+        "zhCN": "教皇利奥三世被罗马贵族袭击",
+        "enUS": "Pope Leo III Attacked by Roman Nobles"
+      },
+      "description": {
+        "zhCN": "教皇利奥三世在罗马遭到反对派贵族袭击并寻求查理曼保护，为查理曼加冕罗马皇帝奠定基础。",
+        "enUS": "Pope Leo III was attacked by opposing nobles in Rome and sought protection from Charlemagne, laying the groundwork for Charlemagne's coronation as Roman Emperor."
+      }
+    },
+    {
+      "id": "cbcb403c-9c39-4294-9db8-e7dad2ab6f96",
+      "date": "800",
+      "title": {
+        "zhCN": "阿格拉布王朝在北非建立",
+        "enUS": "Aghlabid Dynasty Established in North Africa"
+      },
+      "description": {
+        "zhCN": "阿拔斯王朝哈里发授权伊卜拉欣·伊本·阿格拉布在伊夫起亚（今突尼斯）建立半独立的阿格拉布王朝，该王朝成为地中海地区的重要海军力量。",
+        "enUS": "The Abbasid Caliph authorized Ibrahim ibn al-Aghlab to establish the semi-independent Aghlabid dynasty in Ifriqiya (modern Tunisia), which became a significant naval power in the Mediterranean region."
+      }
+    },
+    {
+      "id": "1b939de2-d23e-478b-a9c1-e80f44bdb5b0",
+      "date": "800-12-25",
+      "title": {
+        "zhCN": "查理曼加冕为罗马皇帝",
+        "enUS": "Charlemagne Crowned Roman Emperor"
+      },
+      "description": {
+        "zhCN": "教皇利奥三世在罗马圣彼得大教堂为法兰克国王查理曼加冕为“罗马人的皇帝”，标志着西欧罗马帝国概念的复兴。",
+        "enUS": "Pope Leo III crowned Charlemagne, King of the Franks, as 'Emperor of the Romans' in St. Peter's Basilica in Rome, marking the revival of the concept of a Roman Empire in Western Europe."
+      }
+    },
+    {
+      "id": "f91b9904-06d8-40e1-8c98-d8c69aa95cd7",
+      "date": "802-10-31",
+      "title": {
+        "zhCN": "伊琳娜女皇被废黜",
+        "enUS": "Empress Irene Deposed"
+      },
+      "description": {
+        "zhCN": "伊琳娜女皇被其财政大臣尼基弗鲁斯一世废黜，结束了伊苏利亚王朝的统治，帝国进入了尼基弗鲁斯王朝时期。",
+        "enUS": "Empress Irene was deposed by her finance minister Nikephoros I, ending the Isaurian dynasty and ushering in the Nikephorian dynasty for the empire."
+      }
+    },
+    {
       "id": "f031420b-0f60-45e1-92a3-305854d36f98",
       "date": "805",
       "title": {
@@ -2833,6 +3121,78 @@
       }
     },
     {
+      "id": "84727fd4-ba54-4959-99cb-f09dfc714031",
+      "date": "811-07-26",
+      "title": {
+        "zhCN": "普利斯卡战役与尼基弗鲁斯一世之死",
+        "enUS": "Battle of Pliska and Death of Nikephoros I"
+      },
+      "description": {
+        "zhCN": "拜占庭皇帝尼基弗鲁斯一世在与保加利亚人的普利斯卡战役中阵亡，这是罗马皇帝首次在战场上阵亡，对帝国士气打击巨大。",
+        "enUS": "Byzantine Emperor Nikephoros I was killed in the Battle of Pliska against the Bulgarians, marking the first time a Roman emperor died in battle and a significant blow to imperial morale."
+      }
+    },
+    {
+      "id": "0ec1e14b-77de-49ef-a16b-a44fc15edd8b",
+      "date": "813",
+      "title": {
+        "zhCN": "“智者之家”在巴格达兴盛",
+        "enUS": "House of Wisdom Flourishes in Baghdad"
+      },
+      "description": {
+        "zhCN": "在哈里发马蒙统治时期，“智者之家”在巴格达达到顶峰，成为一个重要的学术翻译和研究中心，推动了伊斯兰世界的科学和哲学发展。",
+        "enUS": "Under the reign of Caliph al-Ma'mun, the House of Wisdom reached its peak in Baghdad, becoming a crucial center for academic translation and research, promoting scientific and philosophical advancements in the Islamic world."
+      }
+    },
+    {
+      "id": "abc99f42-6fff-4e9a-8899-5804c1b8bb9f",
+      "date": "814-01-28",
+      "title": {
+        "zhCN": "查理曼去世",
+        "enUS": "Death of Charlemagne"
+      },
+      "description": {
+        "zhCN": "查理曼大帝去世，他生前统一了西欧大部分地区，建立了庞大的加洛林帝国，对欧洲历史进程产生深远影响。",
+        "enUS": "Charlemagne died, having unified much of Western Europe and established a vast Carolingian Empire, profoundly influencing the course of European history."
+      }
+    },
+    {
+      "id": "e288e975-129e-4e98-b297-434c4e51aa0e",
+      "date": "824",
+      "title": {
+        "zhCN": "克里特岛被阿拉伯人征服",
+        "enUS": "Conquest of Crete by Arabs"
+      },
+      "description": {
+        "zhCN": "一群来自安达卢斯的阿拉伯流亡者征服了拜占庭帝国控制的克里特岛，并在岛上建立了埃米尔国，成为地中海东部的海盗基地。",
+        "enUS": "A group of Arab exiles from Al-Andalus conquered the Byzantine-controlled island of Crete, establishing an emirate there that became a pirate base in the Eastern Mediterranean."
+      }
+    },
+    {
+      "id": "f06a3c13-23b7-4afe-83c1-c9b9709c651c",
+      "date": "827-06",
+      "title": {
+        "zhCN": "阿格拉布王朝入侵西西里岛",
+        "enUS": "Aghlabid Invasion of Sicily"
+      },
+      "description": {
+        "zhCN": "阿格拉布王朝军队入侵拜占庭控制的西西里岛，开始了长达数十年的征服过程，最终导致西西里岛被纳入伊斯兰世界。",
+        "enUS": "Aghlabid forces invaded Byzantine-controlled Sicily, beginning a decades-long conquest that eventually led to Sicily's incorporation into theamic world."
+      }
+    },
+    {
+      "id": "f55d9196-e98a-42df-b1f9-5395a1443455",
+      "date": "836",
+      "title": {
+        "zhCN": "萨迈拉成为阿拔斯王朝新首都",
+        "enUS": "Samarra Becomes New Abbasid Capital"
+      },
+      "description": {
+        "zhCN": "哈里发穆阿台绥姆将阿拔斯王朝首都迁至萨迈拉，这座新城以其宏伟的建筑和庞大的军队驻扎而闻名。",
+        "enUS": "Caliph al-Mu'tasim moved the Abbasid capital to Samarra, a new city renowned for its grand architecture and large military garrisons."
+      }
+    },
+    {
       "id": "55f290bd-c253-429e-a012-a2d4a592c2c8",
       "date": "840",
       "title": {
@@ -2842,6 +3202,102 @@
       "description": {
         "zhCN": "唐武宗在位期间，下令大规模拆毁寺庙，强迫僧尼还俗，没收寺产，旨在打击佛教势力，充实国库，史称“会昌法难”。",
         "enUS": "During Emperor Wuzong's reign, a large-scale suppression of Buddhism occurred, involving the destruction of temples, forced laicization of monks and nuns, and confiscation of monastic property. This event, known as the 'Huichang Suppression of Buddhism,' aimed to curb Buddhist influence and replenish the state treasury."
+      }
+    },
+    {
+      "id": "6b8d887d-921c-4119-a1f8-949d797344ec",
+      "date": "843-03-11",
+      "title": {
+        "zhCN": "圣像崇拜恢复（正教胜利）",
+        "enUS": "Restoration of Icon Veneration (Triumph of Orthodoxy)"
+      },
+      "description": {
+        "zhCN": "摄政皇后狄奥多拉和牧首墨托狄乌斯一世最终恢复了圣像崇拜，结束了第二次圣像破坏运动，这一天成为东正教的重要节日。",
+        "enUS": "Regent Empress Theodora and Patriarch Methodius I finally restored the veneration of icons, ending the second period of Iconoclasm, and this day became an important feast day for Orthodox Christianity."
+      }
+    },
+    {
+      "id": "47fe0fc5-734c-4763-b18a-d43994cebd03",
+      "date": "843-08",
+      "title": {
+        "zhCN": "凡尔登条约签订",
+        "enUS": "Treaty of Verdun Signed"
+      },
+      "description": {
+        "zhCN": "查理曼的三个孙子签订《凡尔登条约》，将加洛林帝国分裂为西法兰克、中法兰克和东法兰克王国，奠定了现代欧洲国家格局的雏形。",
+        "enUS": "Charlemagne's three grandsons signed the Treaty of Verdun, dividing the Carolingian Empire into West Francia, Middle Francia, and East Francia, laying the groundwork for the modern European state system."
+      }
+    },
+    {
+      "id": "bd051591-93b1-4399-a0b2-3df722cf99cb",
+      "date": "851",
+      "title": {
+        "zhCN": "维京人劫掠伦敦和坎特伯雷",
+        "enUS": "Vikings Raid London and Canterbury"
+      },
+      "description": {
+        "zhCN": "维京海盗大规模入侵英格兰，劫掠了伦敦和坎特伯雷等重要城市，对盎格鲁-撒克逊诸王国构成严重威胁。",
+        "enUS": "Viking raiders launched large-scale invasions of England, plundering important cities like London and Canterbury, posing a serious threat to the Anglo-Saxon kingdoms."
+      }
+    },
+    {
+      "id": "8067a3c5-5882-496f-bf53-f5f05e5733c8",
+      "date": "862",
+      "title": {
+        "zhCN": "留里克在诺夫哥罗德建立罗斯王国",
+        "enUS": "Rurik Establishes Rus' Kingdom in Novgorod"
+      },
+      "description": {
+        "zhCN": "根据传统记载，瓦兰吉人留里克在诺夫哥罗德建立罗斯公国，标志着早期罗斯国家的形成和斯拉夫-维京文化融合的开始。",
+        "enUS": "According to tradition, the Varangian Rurik established the Rus' principality in Novgorod, marking the formation of early Rus' states and the beginning of the Slav-Viking cultural synthesis."
+      }
+    },
+    {
+      "id": "2dd34cdd-a9f2-491b-a12d-7124e1db83b2",
+      "date": "863-09-03",
+      "title": {
+        "zhCN": "拉拉卡翁战役",
+        "enUS": "Battle of Lalakaon"
+      },
+      "description": {
+        "zhCN": "拜占庭军队在小亚细亚的拉拉卡翁战役中决定性地击败了阿拉伯迈利泰内埃米尔国的军队，极大地削弱了阿拉伯人在该地区的军事力量。",
+        "enUS": "The Byzantine army decisively defeated the forces of the Emirate of Melitene at the Battle of Lalakaon in Asia Minor, significantly weakening Arab military power in the region."
+      }
+    },
+    {
+      "id": "763903fc-5162-4c12-b726-c41b52af817d",
+      "date": "868",
+      "title": {
+        "zhCN": "艾哈迈德·伊本·图伦在埃及建立图伦王朝",
+        "enUS": "Ahmad ibn Tulun Establishes Tulunid Dynasty in Egypt"
+      },
+      "description": {
+        "zhCN": "阿拔斯王朝任命的埃及总督艾哈迈德·伊本·图伦利用巴格达中央政府的衰落，在埃及建立半独立的图伦王朝。",
+        "enUS": "Ahmad ibn Tulun, the Abbasid-appointed governor of Egypt, took advantage of the weakening central government in Baghdad to establish the semi-independent Tulunid dynasty in Egypt."
+      }
+    },
+    {
+      "id": "9740667c-540a-4647-ad22-e9e2dfb5d64c",
+      "date": "871",
+      "title": {
+        "zhCN": "阿尔弗雷德大帝成为威塞克斯国王",
+        "enUS": "Alfred the Great Becomes King of Wessex"
+      },
+      "description": {
+        "zhCN": "阿尔弗雷德大帝在与维京人的长期斗争中表现出色，成为威塞克斯国王，并逐步统一了英格兰，被视为英格兰的奠基人之一。",
+        "enUS": "Alfred the Great distinguished himself in prolonged struggles against the Vikings, becoming King of Wessex and gradually unifying England, regarded as one of the founders of England."
+      }
+    },
+    {
+      "id": "304f31e7-ecc1-4160-9efb-0cbd6d3935f9",
+      "date": "875",
+      "title": {
+        "zhCN": "萨曼王朝在河中地区建立",
+        "enUS": "Samanid Dynasty Established in Transoxiana"
+      },
+      "description": {
+        "zhCN": "萨曼家族在河中地区（中亚）建立独立的萨曼王朝，成为波斯文化和伊斯兰学术的重要中心。",
+        "enUS": "The Samanid family established the independent Samanid dynasty in Transoxiana (Central Asia), which became an important center for Persian culture and Islamic scholarship."
       }
     },
     {
@@ -2866,6 +3322,54 @@
       "description": {
         "zhCN": "威塞克斯国王阿尔弗雷德在爱丁顿战役中击败丹麦维京军队，签订《韦德莫尔条约》，确立丹麦法区与英格兰分治。",
         "enUS": "King Alfred of Wessex defeated the Danish Vikings at the Battle of Edington, resulting in the Treaty of Wedmore that partitioned England between Anglo-Saxons and Danes."
+      }
+    },
+    {
+      "id": "5c35de48-2c2b-4f63-9188-df40252ef7bd",
+      "date": "878",
+      "title": {
+        "zhCN": "埃丁顿战役与威塞克斯的胜利",
+        "enUS": "Battle of Edington and Wessex Victory"
+      },
+      "description": {
+        "zhCN": "阿尔弗雷德大帝在埃丁顿战役中决定性地击败了维京大军，迫使维京领袖古思伦接受洗礼并签订《威德莫尔条约》。",
+        "enUS": "Alfred the Great decisively defeated the Great Heathen Army at the Battle of Edington, forcing Viking leader Guthrum to be baptized and sign the Treaty of Wedmore."
+      }
+    },
+    {
+      "id": "50dea355-0002-4e6d-bdea-366d6759c0ba",
+      "date": "886-09-03",
+      "title": {
+        "zhCN": "巴西尔一世修订法律",
+        "enUS": "Basil I Revises Laws"
+      },
+      "description": {
+        "zhCN": "巴西尔一世发起对查士丁尼《民法大全》的修订和简化，形成了《巴西利卡法典》，成为拜占庭帝国后期重要的法律基础。",
+        "enUS": "Basil I initiated the revision and simplification of Justinian's Corpus Juris Civilis, forming the Basilica, which became an important legal foundation for the later Byzantine Empire."
+      }
+    },
+    {
+      "id": "50c780ad-06e9-4013-b162-1ae74986a200",
+      "date": "888",
+      "title": {
+        "zhCN": "加洛林帝国解体",
+        "enUS": "Disintegration of the Carolingian Empire"
+      },
+      "description": {
+        "zhCN": "胖子查理被废黜后，加洛林帝国彻底分裂为数个独立的王国，标志着查理曼帝国作为一个统一实体的终结。",
+        "enUS": "After the deposition of Charles the Fat, the Carolingian Empire completely fragmented into several independent kingdoms, marking the end of Charlemagne's empire as a unified entity."
+      }
+    },
+    {
+      "id": "53ad92fb-0985-4bcf-9f09-5ae0053f4df4",
+      "date": "892",
+      "title": {
+        "zhCN": "哈里发穆阿台迪德将首都迁回巴格达",
+        "enUS": "Caliph Al-Mu'tadid Moves Capital Back to Baghdad"
+      },
+      "description": {
+        "zhCN": "在萨迈拉经历了一段不稳定时期后，哈里发穆阿台迪德将阿拔斯王朝的首都迁回巴格达，试图恢复中央政府的权威。",
+        "enUS": "After a period of instability in Samarra, Caliph al-Mu'tadid moved the Abbasid capital back to Baghdad, attempting to restore the central government's authority."
       }
     },
     {
@@ -4500,7 +5004,21 @@
         "bfaf89c6-5303-42bc-8706-bc743f3457b9",
         "eb9bfeb5-a267-4aed-bff4-df309fcb2944",
         "6db0b224-8d21-464a-a036-de6c671303ba",
-        "8025279e-ec36-4639-8ee6-a523d64dc5ab"
+        "8025279e-ec36-4639-8ee6-a523d64dc5ab",
+        "17943fc2-1448-4718-b6e4-2f19a701c455",
+        "438d8045-5427-4efd-82fe-e46f05815100",
+        "10f53acb-cffb-4d9d-bc5f-44402086b2c0",
+        "5a6b7f5c-0316-467f-bd3a-86f23d581d33",
+        "2bea2c14-02ec-4637-99a9-980466d6a7b8",
+        "6146410f-6409-42da-94a5-eeee2d86d07d",
+        "c0cdf688-07a5-4dff-b4c9-b32041dfebbc",
+        "f91b9904-06d8-40e1-8c98-d8c69aa95cd7",
+        "84727fd4-ba54-4959-99cb-f09dfc714031",
+        "e288e975-129e-4e98-b297-434c4e51aa0e",
+        "f06a3c13-23b7-4afe-83c1-c9b9709c651c",
+        "6b8d887d-921c-4119-a1f8-949d797344ec",
+        "2dd34cdd-a9f2-491b-a12d-7124e1db83b2",
+        "50dea355-0002-4e6d-bdea-366d6759c0ba"
       ]
     },
     {
@@ -4530,7 +5048,25 @@
         "6db0b224-8d21-464a-a036-de6c671303ba",
         "3e459020-3216-4c5d-b032-d6364144d73e",
         "8025279e-ec36-4639-8ee6-a523d64dc5ab",
+        "d71a3d0d-c35d-42a0-968f-e853a36c7d8f",
+        "ba97be5b-3d3a-4953-a08b-8fe0fd748e99",
+        "17943fc2-1448-4718-b6e4-2f19a701c455",
+        "adde50d1-dbcb-4627-83c4-7e20b3f61b65",
+        "5a6b7f5c-0316-467f-bd3a-86f23d581d33",
+        "448bc269-e836-4756-97a8-7ab7bbff1c0c",
         "fba24e01-dca9-4bd6-8a1c-0596a4d1efc1",
+        "61cd9072-ef17-418a-96e0-455d7183235d",
+        "a268f1c5-804f-450b-9c74-eb037158b107",
+        "ce3c53c0-0cc8-4887-b2a5-808484c20f46",
+        "cbcb403c-9c39-4294-9db8-e7dad2ab6f96",
+        "0ec1e14b-77de-49ef-a16b-a44fc15edd8b",
+        "e288e975-129e-4e98-b297-434c4e51aa0e",
+        "f06a3c13-23b7-4afe-83c1-c9b9709c651c",
+        "f55d9196-e98a-42df-b1f9-5395a1443455",
+        "2dd34cdd-a9f2-491b-a12d-7124e1db83b2",
+        "763903fc-5162-4c12-b726-c41b52af817d",
+        "304f31e7-ecc1-4160-9efb-0cbd6d3935f9",
+        "53ad92fb-0985-4bcf-9f09-5ae0053f4df4",
         "a3306b15-0eb4-4f16-8f67-0f56989a075e"
       ]
     },
@@ -4650,7 +5186,25 @@
         "623c045d-8511-42ff-a155-bced4011960c",
         "a9dcc33d-d130-4e01-a0da-0b76c594c3f6",
         "834de1d3-565b-4654-b683-35c79f0c1acb",
-        "f7b3ec1a-bc1a-4081-a3b8-125251f89bdd"
+        "f7b3ec1a-bc1a-4081-a3b8-125251f89bdd",
+        "d71a3d0d-c35d-42a0-968f-e853a36c7d8f",
+        "ba97be5b-3d3a-4953-a08b-8fe0fd748e99",
+        "ca45b10b-ac01-469e-a4b8-e07cad66445c",
+        "adde50d1-dbcb-4627-83c4-7e20b3f61b65",
+        "6cc481ac-e1a0-4cdf-915b-897cca26fc3f",
+        "d8535f32-8173-4764-9aed-780b46923eaa",
+        "99eed2d8-9561-441b-b23f-4c38763fc9e5",
+        "da58ef59-bf91-4953-afcc-5812803f5442",
+        "f9eb6154-9346-48d1-bdb6-9ad4ffecbf8f",
+        "c9c10c07-9663-4f63-99fd-ff43036bf263",
+        "1b939de2-d23e-478b-a9c1-e80f44bdb5b0",
+        "abc99f42-6fff-4e9a-8899-5804c1b8bb9f",
+        "47fe0fc5-734c-4763-b18a-d43994cebd03",
+        "bd051591-93b1-4399-a0b2-3df722cf99cb",
+        "8067a3c5-5882-496f-bf53-f5f05e5733c8",
+        "9740667c-540a-4647-ad22-e9e2dfb5d64c",
+        "5c35de48-2c2b-4f63-9188-df40252ef7bd",
+        "50c780ad-06e9-4013-b162-1ae74986a200"
       ]
     },
     {
@@ -4733,7 +5287,17 @@
         "d6233835-1355-4e73-bc85-3145badcba82",
         "f7b3ec1a-bc1a-4081-a3b8-125251f89bdd",
         "d8aa88d4-8da9-478f-bc5a-59311fc06fd5",
+        "10f53acb-cffb-4d9d-bc5f-44402086b2c0",
+        "d8535f32-8173-4764-9aed-780b46923eaa",
+        "a268f1c5-804f-450b-9c74-eb037158b107",
+        "99eed2d8-9561-441b-b23f-4c38763fc9e5",
+        "ce3c53c0-0cc8-4887-b2a5-808484c20f46",
+        "6146410f-6409-42da-94a5-eeee2d86d07d",
+        "1b939de2-d23e-478b-a9c1-e80f44bdb5b0",
+        "0ec1e14b-77de-49ef-a16b-a44fc15edd8b",
         "55f290bd-c253-429e-a012-a2d4a592c2c8",
+        "6b8d887d-921c-4119-a1f8-949d797344ec",
+        "304f31e7-ecc1-4160-9efb-0cbd6d3935f9",
         "2af782aa-ac94-4302-be5e-dd95db1f2925",
         "9ead4741-48d0-457a-9f33-df70b1f56ea4",
         "5c224853-89f4-4f14-8fbd-191ee4cc0b44",
@@ -4914,13 +5478,53 @@
         "0c5892ff-f383-4d1a-bd66-3068b8b8bb61",
         "8025279e-ec36-4639-8ee6-a523d64dc5ab",
         "6d059293-e682-42b0-a0c1-22828a294855",
+        "d71a3d0d-c35d-42a0-968f-e853a36c7d8f",
+        "ba97be5b-3d3a-4953-a08b-8fe0fd748e99",
         "d8aa88d4-8da9-478f-bc5a-59311fc06fd5",
+        "17943fc2-1448-4718-b6e4-2f19a701c455",
+        "ca45b10b-ac01-469e-a4b8-e07cad66445c",
+        "438d8045-5427-4efd-82fe-e46f05815100",
+        "10f53acb-cffb-4d9d-bc5f-44402086b2c0",
+        "adde50d1-dbcb-4627-83c4-7e20b3f61b65",
+        "5a6b7f5c-0316-467f-bd3a-86f23d581d33",
+        "448bc269-e836-4756-97a8-7ab7bbff1c0c",
+        "2bea2c14-02ec-4637-99a9-980466d6a7b8",
         "fba24e01-dca9-4bd6-8a1c-0596a4d1efc1",
+        "6cc481ac-e1a0-4cdf-915b-897cca26fc3f",
+        "d8535f32-8173-4764-9aed-780b46923eaa",
         "fd4d8180-fb21-4803-b3cb-383696fa81c6",
+        "61cd9072-ef17-418a-96e0-455d7183235d",
+        "a268f1c5-804f-450b-9c74-eb037158b107",
         "15c9f417-cccb-4f93-baa3-fdc5219b2f63",
+        "99eed2d8-9561-441b-b23f-4c38763fc9e5",
+        "da58ef59-bf91-4953-afcc-5812803f5442",
+        "ce3c53c0-0cc8-4887-b2a5-808484c20f46",
+        "6146410f-6409-42da-94a5-eeee2d86d07d",
+        "c0cdf688-07a5-4dff-b4c9-b32041dfebbc",
+        "c9c10c07-9663-4f63-99fd-ff43036bf263",
+        "cbcb403c-9c39-4294-9db8-e7dad2ab6f96",
+        "1b939de2-d23e-478b-a9c1-e80f44bdb5b0",
+        "f91b9904-06d8-40e1-8c98-d8c69aa95cd7",
         "f031420b-0f60-45e1-92a3-305854d36f98",
+        "84727fd4-ba54-4959-99cb-f09dfc714031",
+        "abc99f42-6fff-4e9a-8899-5804c1b8bb9f",
+        "e288e975-129e-4e98-b297-434c4e51aa0e",
+        "f06a3c13-23b7-4afe-83c1-c9b9709c651c",
+        "f55d9196-e98a-42df-b1f9-5395a1443455",
         "55f290bd-c253-429e-a012-a2d4a592c2c8",
+        "6b8d887d-921c-4119-a1f8-949d797344ec",
+        "47fe0fc5-734c-4763-b18a-d43994cebd03",
+        "bd051591-93b1-4399-a0b2-3df722cf99cb",
+        "8067a3c5-5882-496f-bf53-f5f05e5733c8",
+        "2dd34cdd-a9f2-491b-a12d-7124e1db83b2",
+        "763903fc-5162-4c12-b726-c41b52af817d",
+        "9740667c-540a-4647-ad22-e9e2dfb5d64c",
+        "304f31e7-ecc1-4160-9efb-0cbd6d3935f9",
         "32169099-fe7d-43b8-91aa-548bb94c429e",
+        "5c35de48-2c2b-4f63-9188-df40252ef7bd",
+        "50dea355-0002-4e6d-bdea-366d6759c0ba",
+        "50c780ad-06e9-4013-b162-1ae74986a200",
+        "53ad92fb-0985-4bcf-9f09-5ae0053f4df4",
         "809dd8aa-ca14-47a3-8f7c-d242806aac18",
         "7e180f55-0788-4064-8701-f099f148c728",
         "15e7155f-8202-4d60-bb59-a7c1aad4c588",
@@ -5012,6 +5616,9 @@
         "3770d6f1-a53c-4a8f-9c7b-a901b283b4fe",
         "a34c750b-477d-45d0-bc28-6b1e26a3a28b",
         "6716ef83-25a7-4e11-8447-ea45d9627120",
+        "d71a3d0d-c35d-42a0-968f-e853a36c7d8f",
+        "f9eb6154-9346-48d1-bdb6-9ad4ffecbf8f",
+        "0ec1e14b-77de-49ef-a16b-a44fc15edd8b",
         "a3306b15-0eb4-4f16-8f67-0f56989a075e",
         "f1146b8f-723c-4d71-9152-b0d439e7f048",
         "a9315a83-a8b6-4be8-bebc-daa638624a23",
@@ -5058,7 +5665,8 @@
         "0381ef34-57ba-4ec3-a229-14adeb192363",
         "3770d6f1-a53c-4a8f-9c7b-a901b283b4fe",
         "6c839b34-ec8c-40e1-928d-3b05b2e21065",
-        "6db0b224-8d21-464a-a036-de6c671303ba"
+        "6db0b224-8d21-464a-a036-de6c671303ba",
+        "a268f1c5-804f-450b-9c74-eb037158b107"
       ]
     },
     {
@@ -5173,9 +5781,19 @@
         "6db0b224-8d21-464a-a036-de6c671303ba",
         "3e459020-3216-4c5d-b032-d6364144d73e",
         "8025279e-ec36-4639-8ee6-a523d64dc5ab",
+        "ba97be5b-3d3a-4953-a08b-8fe0fd748e99",
+        "17943fc2-1448-4718-b6e4-2f19a701c455",
+        "adde50d1-dbcb-4627-83c4-7e20b3f61b65",
         "fba24e01-dca9-4bd6-8a1c-0596a4d1efc1",
         "fd4d8180-fb21-4803-b3cb-383696fa81c6",
+        "da58ef59-bf91-4953-afcc-5812803f5442",
+        "f9eb6154-9346-48d1-bdb6-9ad4ffecbf8f",
+        "84727fd4-ba54-4959-99cb-f09dfc714031",
+        "e288e975-129e-4e98-b297-434c4e51aa0e",
+        "f06a3c13-23b7-4afe-83c1-c9b9709c651c",
+        "bd051591-93b1-4399-a0b2-3df722cf99cb",
         "32169099-fe7d-43b8-91aa-548bb94c429e",
+        "5c35de48-2c2b-4f63-9188-df40252ef7bd",
         "7e180f55-0788-4064-8701-f099f148c728",
         "aca0af71-97a5-4228-ae5f-e6f8ac89112f",
         "572f1ae1-a64a-4dec-8d4a-be0df44417db",
@@ -5228,5 +5846,5 @@
       ]
     }
   ],
-  "createdAt": 1753157106682
+  "createdAt": 1753161360809
 }
