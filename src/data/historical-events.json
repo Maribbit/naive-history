@@ -1981,6 +1981,18 @@
       }
     },
     {
+      "id": "406f79f9-2ac4-4bf9-b1ae-af87f267aead",
+      "date": "440",
+      "title": {
+        "zhCN": "狄奥多西法典编纂",
+        "enUS": "Theodosian Code Compiled"
+      },
+      "description": {
+        "zhCN": "东罗马帝国皇帝狄奥多西二世下令编纂的罗马法典，收集整理了罗马帝国自君士坦丁大帝以来颁布的各项法律。",
+        "enUS": "A Roman law code compiled by order of Eastern Roman Emperor Theodosius II, collecting and organizing various laws issued by the Roman Empire since Constantine the Great."
+      }
+    },
+    {
       "id": "982d5693-5307-4057-b466-e18b93b22912",
       "date": "449",
       "title": {
@@ -2041,6 +2053,102 @@
       }
     },
     {
+      "id": "16e56f38-31c6-4a0f-8221-1c48c47f93fa",
+      "date": "496",
+      "title": {
+        "zhCN": "法兰克国王克洛维皈依基督教",
+        "enUS": "Conversion of Clovis I to Christianity"
+      },
+      "description": {
+        "zhCN": "法兰克国王克洛维一世在兰斯受洗，皈依罗马天主教。此举巩固了法兰克王国与罗马教会的关系，为法兰克人日后在西欧的崛起奠定基础。",
+        "enUS": "Clovis I, King of the Franks, was baptized in Reims, converting to Roman Catholicism. This solidified the relationship between the Frankish Kingdom and the Roman Church, laying the groundwork for the Franks' future rise in Western Europe."
+      }
+    },
+    {
+      "id": "9cd8337b-2471-4b10-81fb-1a78d85c16f8",
+      "date": "507",
+      "title": {
+        "zhCN": "武耶战役",
+        "enUS": "Battle of Vouillé"
+      },
+      "description": {
+        "zhCN": "法兰克国王克洛维一世在武耶战役中击败西哥特人，巩固了法兰克人在高卢的统治，并推动了法兰克王国的扩张。",
+        "enUS": "Frankish King Clovis I defeated the Visigoths at the Battle of Vouillé, solidifying Frankish rule in Gaul and promoting the expansion of the Frankish kingdom."
+      }
+    },
+    {
+      "id": "5e87f9a7-4389-4aff-a632-56412eb3cddc",
+      "date": "529",
+      "title": {
+        "zhCN": "查士丁尼法典编纂启动",
+        "enUS": "Beginning of Justinian Code Compilation"
+      },
+      "description": {
+        "zhCN": "拜占庭皇帝查士丁尼一世下令编纂《民法大全》（即查士丁尼法典），系统整理和修订了罗马法，对后世欧洲的法律体系产生了深远影响。",
+        "enUS": "Byzantine Emperor Justinian I ordered the compilation of the Corpus Juris Civilis (Justinian Code), a systematic collection and revision of Roman law that profoundly influenced later European legal systems."
+      }
+    },
+    {
+      "id": "c8f29d99-62c5-494f-933e-faee54eb1065",
+      "date": "531",
+      "title": {
+        "zhCN": "库思老一世即位",
+        "enUS": "Accession of Khosrow I"
+      },
+      "description": {
+        "zhCN": "库思老一世（阿努什尔万）继承萨珊波斯王位，其统治时期被认为是萨珊波斯帝国的黄金时代，进行了一系列改革。",
+        "enUS": "Khosrow I (Anushirvan) ascended to the Sasanian Persian throne. His reign is considered the golden age of the Sasanian Persian Empire, during which he carried out a series of reforms."
+      }
+    },
+    {
+      "id": "309eea1a-386f-484b-b00b-a195d9870c62",
+      "date": "532",
+      "title": {
+        "zhCN": "尼卡暴动",
+        "enUS": "Nika Riots"
+      },
+      "description": {
+        "zhCN": "君士坦丁堡爆发了影响广泛的尼卡暴动，对查士丁尼一世的统治构成严峻挑战，暴乱最终被残酷镇压，展现了皇权的强大。",
+        "enUS": "The widespread Nika Riots erupted in Constantinople, posing a severe challenge to the rule of Justinian I. The rebellion was ultimately brutally suppressed, demonstrating the emperor's power."
+      }
+    },
+    {
+      "id": "0381ef34-57ba-4ec3-a229-14adeb192363",
+      "date": "537-12-27",
+      "title": {
+        "zhCN": "圣索菲亚大教堂落成",
+        "enUS": "Hagia Sophia Consecrated"
+      },
+      "description": {
+        "zhCN": "位于君士坦丁堡的圣索菲亚大教堂竣工并举行落成典礼，其宏伟的建筑和独特的穹顶技术代表了拜占庭艺术和建筑的巅峰。",
+        "enUS": "The Hagia Sophia in Constantinople was completed and consecrated. Its grand architecture and unique dome technology represented the pinnacle of Byzantine art and architecture."
+      }
+    },
+    {
+      "id": "b2a2b245-6113-4cb8-94d5-008e2e83f4d4",
+      "date": "540",
+      "title": {
+        "zhCN": "安条克被萨珊波斯攻陷",
+        "enUS": "Antioch Sacked by Sasanian Persians"
+      },
+      "description": {
+        "zhCN": "萨珊波斯军队在库思老一世率领下攻陷并洗劫了拜占庭帝国的重要城市安条克，对东罗马帝国造成打击。",
+        "enUS": "Sasanian Persian forces, led by Khosrow I, captured and sacked Antioch, an important city of the Byzantine Empire, striking a blow to the Eastern Roman Empire."
+      }
+    },
+    {
+      "id": "99c0dc08-d22a-449f-bc00-ee753e517f8d",
+      "date": "541",
+      "title": {
+        "zhCN": "查士丁尼瘟疫爆发",
+        "enUS": "Outbreak of Justinian Plague"
+      },
+      "description": {
+        "zhCN": "起源于埃及的鼠疫蔓延至拜占庭帝国，导致人口锐减，对欧洲和近东的社会经济造成了严重破坏，是人类历史上最早的大规模鼠疫之一。",
+        "enUS": "A plague originating in Egypt spread to the Byzantine Empire, causing massive population decline and severe socio-economic devastation in Europe and the Near East, becoming one of the earliest widespread plague pandemics in human history."
+      }
+    },
+    {
       "id": "937881d6-a178-4490-a9e3-910d342890cf",
       "date": "547-02",
       "title": {
@@ -2050,6 +2158,18 @@
       "description": {
         "zhCN": "北魏权臣高欢与宇文泰斗争，导致北魏分裂为东魏和西魏，南北朝时期进入东魏、西魏与南朝梁对峙的新阶段。",
         "enUS": "The struggle between powerful Northern Wei officials Gao Huan and Yuwen Tai led to the split of Northern Wei into Eastern Wei and Western Wei, initiating a new phase of the Northern and Southern Dynasties with Eastern Wei, Western Wei, and Southern Liang in a standoff."
+      }
+    },
+    {
+      "id": "3770d6f1-a53c-4a8f-9c7b-a901b283b4fe",
+      "date": "550",
+      "title": {
+        "zhCN": "丝绸走私引入拜占庭",
+        "enUS": "Silk Smuggling Introduced to Byzantium"
+      },
+      "description": {
+        "zhCN": "传说有僧侣将蚕种和养蚕技术从中国成功走私到拜占庭帝国，打破了中国对丝绸生产的垄断。",
+        "enUS": "Legend says that monks successfully smuggled silkworm eggs and sericulture technology from China to the Byzantine Empire, breaking China's monopoly on silk production."
       }
     },
     {
@@ -2065,6 +2185,18 @@
       }
     },
     {
+      "id": "33cf507b-4e6e-4650-88e9-7350b8b04f5d",
+      "date": "552",
+      "title": {
+        "zhCN": "巴斯塔加罗伦战役",
+        "enUS": "Battle of Busta Gallorum"
+      },
+      "description": {
+        "zhCN": "拜占庭将领纳尔塞斯在巴斯塔加罗伦战役中击败东哥特国王托提拉，此战役成为哥特战争的转折点，标志着拜占庭帝国对意大利的重新征服进入收官阶段。",
+        "enUS": "Byzantine general Narses defeated the Ostrogothic king Totila at the Battle of Busta Gallorum. This battle was a turning point in the Gothic War, marking the final phase of the Byzantine re-conquest of Italy."
+      }
+    },
+    {
       "id": "3d64ca7b-97ea-4959-892d-4c79cd3fa4ef",
       "date": "557-01",
       "title": {
@@ -2074,6 +2206,18 @@
       "description": {
         "zhCN": "西魏权臣宇文泰之子宇文觉废黜西魏恭帝，自立为帝，建立北周王朝，取代西魏，与北齐并立。",
         "enUS": "Yuwen Jue, son of powerful Western Wei official Yuwen Tai, deposed Emperor Gong of Western Wei and established himself as emperor, creating the Northern Zhou Dynasty, replacing Western Wei, and standing alongside Northern Qi."
+      }
+    },
+    {
+      "id": "e8d11606-178e-4756-a763-30071574d2f9",
+      "date": "568",
+      "title": {
+        "zhCN": "伦巴底人入侵意大利",
+        "enUS": "Lombard Invasion of Italy"
+      },
+      "description": {
+        "zhCN": "伦巴底人在阿尔博因的带领下入侵意大利，建立伦巴底王国，使得意大利半岛陷入分裂，并改变了当地的政治和族群格局。",
+        "enUS": "The Lombards, led by Alboin, invaded Italy and established the Lombard Kingdom. This fragmented the Italian peninsula and altered its political and ethnic landscape."
       }
     },
     {
@@ -2101,6 +2245,18 @@
       }
     },
     {
+      "id": "52e8919d-b165-42e0-b659-2c9c29371565",
+      "date": "589",
+      "title": {
+        "zhCN": "西哥特王国皈依天主教",
+        "enUS": "Visigothic Kingdom Converts to Catholicism"
+      },
+      "description": {
+        "zhCN": "西哥特国王雷卡雷德一世放弃阿里乌教派，皈依尼西亚基督教，标志着伊比利亚半岛在宗教上与罗马教廷的整合。",
+        "enUS": "Visigothic King Reccared I renounced Arianism and converted to Nicene Christianity, marking the religious integration of the Iberian Peninsula with the Roman Papacy."
+      }
+    },
+    {
       "id": "05c36f67-3060-43f7-aca6-35abe52827d6",
       "date": "589-01-20",
       "title": {
@@ -2110,6 +2266,30 @@
       "description": {
         "zhCN": "隋文帝杨坚派晋王杨广率大军南下，攻灭南朝陈，结束了南北朝长达270余年的分裂局面，实现了中国的大一统。",
         "enUS": "Emperor Wen of Sui, Yang Jian, dispatched Prince Yang Guang to lead a large army south, conquering the Southern Chen Dynasty. This ended over 270 years of division during the Northern and Southern Dynasties and achieved China's reunification."
+      }
+    },
+    {
+      "id": "96327fec-1e41-4a5e-a7cc-0e7687f884ec",
+      "date": "590",
+      "title": {
+        "zhCN": "巴赫拉姆·乔宾叛乱",
+        "enUS": "Rebellion of Bahram Chobin"
+      },
+      "description": {
+        "zhCN": "萨珊波斯将军巴赫拉姆·乔宾发动叛乱，一度废黜国王，导致萨珊波斯内乱和与拜占庭帝国的暂时和平。",
+        "enUS": "Sasanian Persian general Bahram Chobin launched a rebellion, temporarily deposing the king and leading to internal strife in Sasanian Persia and a temporary peace with the Byzantine Empire."
+      }
+    },
+    {
+      "id": "6605fa22-0799-4023-a3f6-b05d8d599507",
+      "date": "590-09-03",
+      "title": {
+        "zhCN": "格列高利一世就任教皇",
+        "enUS": "Gregory I Becomes Pope"
+      },
+      "description": {
+        "zhCN": "格列高利一世当选罗马主教，他加强了教皇的世俗权力，并在教会改革、传教和文化保存方面发挥了关键作用，巩固了教皇在中世纪西欧的地位。",
+        "enUS": "Gregory I was elected Bishop of Rome. He strengthened the pope's temporal power and played a crucial role in church reform, missionary work, and cultural preservation, solidifying the papacy's position in medieval Western Europe."
       }
     },
     {
@@ -2125,6 +2305,30 @@
       }
     },
     {
+      "id": "a34c750b-477d-45d0-bc28-6b1e26a3a28b",
+      "date": "597",
+      "title": {
+        "zhCN": "圣奥古斯丁抵达英格兰传教",
+        "enUS": "Saint Augustine Arrives in England for Missionary Work"
+      },
+      "description": {
+        "zhCN": "教皇格里高利一世派遣圣奥古斯丁前往盎格鲁-撒克逊人的英格兰传教，开启了英格兰基督教化的重要进程。",
+        "enUS": "Pope Gregory I sent Saint Augustine to evangelize Anglo-Saxon England, initiating a significant process of Christianization in England."
+      }
+    },
+    {
+      "id": "9c2aeb66-04a7-4ea7-888d-b25575b830df",
+      "date": "602",
+      "title": {
+        "zhCN": "拜占庭-萨珊战争爆发",
+        "enUS": "Byzantine-Sasanian War Begins"
+      },
+      "description": {
+        "zhCN": "拜占庭帝国与萨珊波斯之间爆发了一场旷日持久的战争，双方为争夺近东霸权，耗费巨大资源，对两国国力造成严重削弱。",
+        "enUS": "A prolonged war erupted between the Byzantine Empire and Sasanian Persia. Both sides expended immense resources in their struggle for dominance in the Near East, severely weakening their respective empires."
+      }
+    },
+    {
       "id": "6c839b34-ec8c-40e1-928d-3b05b2e21065",
       "date": "605",
       "title": {
@@ -2137,6 +2341,30 @@
       }
     },
     {
+      "id": "1c203d25-692f-4fc2-ab80-eecd31d3af5a",
+      "date": "610",
+      "title": {
+        "zhCN": "赫拉克利乌斯登基",
+        "enUS": "Heraclius Ascends to the Throne"
+      },
+      "description": {
+        "zhCN": "赫拉克利乌斯从非洲起兵，推翻了不得人心的福卡斯皇帝，登基后他改革军事和行政体制，力挽狂澜抵抗波斯入侵。",
+        "enUS": "Heraclius launched an expedition from Africa, overthrowing the unpopular Emperor Phocas. Upon his ascension, he reformed the military and administrative systems, turning the tide against the Persian invasion."
+      }
+    },
+    {
+      "id": "b5886188-89b1-4657-b930-c72aa8450cc5",
+      "date": "610",
+      "title": {
+        "zhCN": "穆罕默德开始接受启示",
+        "enUS": "Muhammad Begins Receiving Revelations"
+      },
+      "description": {
+        "zhCN": "先知穆罕默德在麦加城外的希拉洞穴中，开始接受来自真主安拉的启示，标志着伊斯兰教的开端。",
+        "enUS": "The Prophet Muhammad began receiving revelations from Allah in the Cave of Hira outside Mecca, marking the beginning of Islam."
+      }
+    },
+    {
       "id": "4b5d16ea-54c8-4e57-aad7-543b7cbe0932",
       "date": "612-03",
       "title": {
@@ -2146,6 +2374,18 @@
       "description": {
         "zhCN": "隋炀帝为扩大疆域和树立威望，首次大规模征讨高句丽，但因准备不足和高句丽顽强抵抗而失败，耗费巨大。",
         "enUS": "Emperor Yang of Sui, seeking to expand territory and establish prestige, launched his first large-scale expedition against Goguryeo. However, it failed due to insufficient preparation and Goguryeo's staunch resistance, incurring enormous costs."
+      }
+    },
+    {
+      "id": "c6765222-3b60-40a3-a98e-88e6cd9f1384",
+      "date": "613",
+      "title": {
+        "zhCN": "法兰克王国《巴黎敕令》颁布",
+        "enUS": "Edict of Paris Issued in Frankish Kingdom"
+      },
+      "description": {
+        "zhCN": "法兰克国王克洛塔尔二世颁布《巴黎敕令》，赋予贵族更多权力，削弱王权，为后来宫相崛起和墨洛温王朝衰落埋下伏笔。",
+        "enUS": "Frankish King Chlothar II issued the Edict of Paris, granting more power to the nobility and weakening royal authority, foreshadowing the rise of the Mayors of the Palace and the decline of the Merovingian dynasty."
       }
     },
     {
@@ -2173,6 +2413,18 @@
       }
     },
     {
+      "id": "728e4a02-4d70-4901-a6bd-caedfe657f81",
+      "date": "622-09-24",
+      "title": {
+        "zhCN": "希吉拉（出走麦地那）",
+        "enUS": "Hegira (Migration to Medina)"
+      },
+      "description": {
+        "zhCN": "穆罕默德及其追随者因受迫害从麦加迁徙到麦地那（雅特里布），标志着伊斯兰历的元年，是伊斯兰教发展的重要转折点。",
+        "enUS": "Muhammad and his followers migrated from Mecca to Medina (Yathrib) due to persecution, marking the beginning of the Islamic calendar and a crucial turning point in the development of Islam."
+      }
+    },
+    {
       "id": "81816bc2-31a4-4fa9-a092-66f575d60b71",
       "date": "626-07-02",
       "title": {
@@ -2197,6 +2449,30 @@
       }
     },
     {
+      "id": "5f832991-05d3-4e03-9cca-31794b093c31",
+      "date": "627-12-12",
+      "title": {
+        "zhCN": "尼尼微战役",
+        "enUS": "Battle of Nineveh"
+      },
+      "description": {
+        "zhCN": "赫拉克利乌斯率领拜占庭军队在尼尼微大败萨珊波斯军队，直接导致萨珊国王库思老二世被废黜和波斯帝国的衰落。",
+        "enUS": "Heraclius led the Byzantine army to a decisive victory over the Sasanian Persian forces at Nineveh, directly leading to the deposition of Sasanian King Khosrow II and the decline of the Persian Empire."
+      }
+    },
+    {
+      "id": "1f471065-748d-47d3-ab77-2a6b48dde56c",
+      "date": "629",
+      "title": {
+        "zhCN": "达戈贝尔特一世统一法兰克王国",
+        "enUS": "Dagobert I Unifies the Frankish Kingdom"
+      },
+      "description": {
+        "zhCN": "达戈贝尔特一世短暂地统一了分裂的法兰克王国，他是墨洛温王朝最后一位拥有实权的君主。",
+        "enUS": "Dagobert I briefly unified the fragmented Frankish Kingdom, becoming the last Merovingian monarch with effective power."
+      }
+    },
+    {
       "id": "6716ef83-25a7-4e11-8447-ea45d9627120",
       "date": "629-07",
       "title": {
@@ -2206,6 +2482,78 @@
       "description": {
         "zhCN": "唐代僧人玄奘从长安出发，西行前往天竺（印度）求取佛经，历时十七年，带回大量佛经并翻译，对佛教在中国传播影响深远。",
         "enUS": "Xuanzang, a Tang Dynasty monk, departed from Chang'an on a journey to Tianzhu (India) to seek Buddhist scriptures. He spent seventeen years there, bringing back numerous scriptures and translating them, profoundly influencing the spread of Buddhism in China."
+      }
+    },
+    {
+      "id": "988a078b-477e-4eff-91b5-b83decf743ea",
+      "date": "630-01",
+      "title": {
+        "zhCN": "麦加被穆斯林征服",
+        "enUS": "Mecca Conquered by Muslims"
+      },
+      "description": {
+        "zhCN": "穆罕默德率领穆斯林军队和平进入麦加，拆除了克尔白中的偶像，标志着伊斯兰教在阿拉伯半岛的统治地位确立。",
+        "enUS": "Muhammad led the Muslim army peacefully into Mecca, dismantling the idols in the Kaaba, marking the establishment of Islamic dominance in the Arabian Peninsula."
+      }
+    },
+    {
+      "id": "b00eaae8-91e9-43d6-b3fa-c5c9a96be0a8",
+      "date": "632-06-08",
+      "title": {
+        "zhCN": "穆罕默德去世与四大哈里发时期开始",
+        "enUS": "Death of Muhammad and Beginning of the Rashidun Caliphate"
+      },
+      "description": {
+        "zhCN": "先知穆罕默德去世，阿布·伯克尔被推选为首任哈里发，开启了伊斯兰教的四大哈里发时期和对外扩张的序幕。",
+        "enUS": "The Prophet Muhammad died, and Abu Bakr was elected as the first Caliph, beginning the Rashidun Caliphate period of Islam and the prelude to its outward expansion."
+      }
+    },
+    {
+      "id": "623c045d-8511-42ff-a155-bced4011960c",
+      "date": "633",
+      "title": {
+        "zhCN": "第四次托莱多公会议召开",
+        "enUS": "Fourth Council of Toledo Convenes"
+      },
+      "description": {
+        "zhCN": "西哥特王国在托莱多召开重要宗教会议，规定了国王必须誓言维护天主教信仰，强化了教会与国家的关系。",
+        "enUS": "The Visigothic Kingdom held an important religious council in Toledo, stipulating that the king must swear to uphold the Catholic faith, strengthening the relationship between church and state."
+      }
+    },
+    {
+      "id": "b0d7c6f4-9c13-40dc-b375-85f0759d483c",
+      "date": "636-08",
+      "title": {
+        "zhCN": "亚尔穆克战役",
+        "enUS": "Battle of Yarmouk"
+      },
+      "description": {
+        "zhCN": "新兴的阿拉伯穆斯林军队在亚尔穆克战役中决定性地击败拜占庭军队，导致拜占庭永久失去了对叙利亚和巴勒斯坦的控制。",
+        "enUS": "The nascent Arab Muslim army decisively defeated the Byzantine forces at the Battle of Yarmouk, leading to Byzantium's permanent loss of control over Syria and Palestine."
+      }
+    },
+    {
+      "id": "fd382b0f-4a5c-42c0-bc82-54ae35b77bbd",
+      "date": "637",
+      "title": {
+        "zhCN": "卡迪西亚战役",
+        "enUS": "Battle of Qadisiyyah"
+      },
+      "description": {
+        "zhCN": "阿拉伯穆斯林军队在卡迪西亚战役中击败萨珊波斯军队，取得决定性胜利，为穆斯林征服美索不达米亚和波斯打开了道路。",
+        "enUS": "The Arab Muslim army decisively defeated the Sasanian Persian forces at the Battle of Qadisiyyah, opening the way for the Muslim conquest of Mesopotamia and Persia."
+      }
+    },
+    {
+      "id": "bfaf89c6-5303-42bc-8706-bc743f3457b9",
+      "date": "639",
+      "title": {
+        "zhCN": "穆斯林征服埃及",
+        "enUS": "Muslim Conquest of Egypt"
+      },
+      "description": {
+        "zhCN": "阿姆鲁·本·阿斯率领的阿拉伯穆斯林军队开始征服拜占庭统治下的埃及，逐渐将其纳入哈里发国版图。",
+        "enUS": "The Arab Muslim army, led by Amr ibn al-As, began the conquest of Byzantine-ruled Egypt, gradually incorporating it into the Caliphate."
       }
     },
     {
@@ -2221,6 +2569,30 @@
       }
     },
     {
+      "id": "eb9bfeb5-a267-4aed-bff4-df309fcb2944",
+      "date": "641",
+      "title": {
+        "zhCN": "赫拉克利乌斯去世与帝国领土丧失",
+        "enUS": "Death of Heraclius and Imperial Territorial Losses"
+      },
+      "description": {
+        "zhCN": "赫拉克利乌斯皇帝去世，其继任者面临着阿拉伯人迅速扩张的严峻挑战，帝国在数年内失去了埃及、北非等核心省份。",
+        "enUS": "Emperor Heraclius died, and his successors faced the severe challenge of rapid Arab expansion, with the empire losing core provinces like Egypt and North Africa within a few years."
+      }
+    },
+    {
+      "id": "6b018db6-7d8a-4c4a-848a-fbac0a578463",
+      "date": "642",
+      "title": {
+        "zhCN": "纳哈万德战役",
+        "enUS": "Battle of Nahavand"
+      },
+      "description": {
+        "zhCN": "穆斯林军队在纳哈万德战役中再次大败萨珊波斯军队，此役被认为是波斯征服的“胜利之胜利”，加速了萨珊王朝的灭亡。",
+        "enUS": "Muslim forces decisively defeated the Sasanian Persian army again at the Battle of Nahavand. This battle is considered the 'Victory of Victories' for the Persian conquest, accelerating the fall of the Sasanian dynasty."
+      }
+    },
+    {
       "id": "14dfbcb1-03d7-42ea-92b3-e9ae38338fcc",
       "date": "645",
       "title": {
@@ -2230,6 +2602,42 @@
       "description": {
         "zhCN": "中大兄皇子与中臣镰足发动政变诛杀苏我入鹿，孝德天皇即位并推行大化改新，藤原氏（中臣镰足后裔）逐渐掌权。",
         "enUS": "Prince Naka no Ōe and Nakatomi no Kamatari assassinated Soga no Iruka, leading to Emperor Kōtoku's enthronement and the Taika Reforms, while the Fujiwara clan (descendants of Kamatari) rose to power."
+      }
+    },
+    {
+      "id": "2e01182d-2eda-4f7a-b332-d7c10bcc1f1a",
+      "date": "651",
+      "title": {
+        "zhCN": "《古兰经》定本完成",
+        "enUS": "Compilation of the Standard Qur'an Completed"
+      },
+      "description": {
+        "zhCN": "在第三任哈里发奥斯曼的领导下，伊斯兰教的圣典《古兰经》的最终定本完成，统一了各地的诵读版本。",
+        "enUS": "Under the leadership of the third Caliph Uthman, the final standardized version of the Qur'an, the holy book of Islam, was completed, unifying various regional recitations."
+      }
+    },
+    {
+      "id": "3d630529-fa29-474e-be74-211c0dfaf16c",
+      "date": "651",
+      "title": {
+        "zhCN": "伊嗣俟三世被杀与萨珊王朝灭亡",
+        "enUS": "Death of Yazdegerd III and Fall of the Sasanian Dynasty"
+      },
+      "description": {
+        "zhCN": "萨珊末代国王伊嗣俟三世在逃亡途中被杀，标志着萨珊波斯王朝的彻底灭亡，波斯从此被纳入伊斯兰哈里发国的统治之下。",
+        "enUS": "The last Sasanian king, Yazdegerd III, was killed while fleeing, marking the complete collapse of the Sasanian Persian dynasty and the incorporation of Persia under the rule of the Islamic Caliphate."
+      }
+    },
+    {
+      "id": "a9dcc33d-d130-4e01-a0da-0b76c594c3f6",
+      "date": "654",
+      "title": {
+        "zhCN": "西哥特法典颁布",
+        "enUS": "Visigothic Code Issued"
+      },
+      "description": {
+        "zhCN": "西哥特国王雷塞斯文特颁布了《西哥特法典》，取代了罗马法和日耳曼习惯法，对伊比利亚半岛的法律体系产生深远影响。",
+        "enUS": "Visigothic King Recceswinth issued the Visigothic Code, replacing Roman law and Germanic customary law, profoundly influencing the legal system of the Iberian Peninsula."
       }
     },
     {
@@ -2245,6 +2653,18 @@
       }
     },
     {
+      "id": "d6233835-1355-4e73-bc85-3145badcba82",
+      "date": "661",
+      "title": {
+        "zhCN": "什叶派与逊尼派分裂的开端",
+        "enUS": "Beginning of the Sunni-Shia Divide"
+      },
+      "description": {
+        "zhCN": "阿里·本·阿比·塔利卜遇刺身亡，标志着四大哈里发时期的结束，并导致了伊斯兰教逊尼派和什叶派之间持续至今的分裂。",
+        "enUS": "The assassination of Ali ibn Abi Talib marked the end of the Rashidun Caliphate and led to the enduring split between Sunni and Shia Islam."
+      }
+    },
+    {
       "id": "f06d4af8-941f-4c0c-8874-96c95d3fc36c",
       "date": "668",
       "title": {
@@ -2257,6 +2677,54 @@
       }
     },
     {
+      "id": "6db0b224-8d21-464a-a036-de6c671303ba",
+      "date": "674",
+      "title": {
+        "zhCN": "第一次阿拉伯人围攻君士坦丁堡",
+        "enUS": "First Arab Siege of Constantinople"
+      },
+      "description": {
+        "zhCN": "阿拉伯乌迈耶王朝舰队首次大规模围攻君士坦丁堡，但拜占庭凭借“希腊火”的运用成功抵御了进攻。",
+        "enUS": "The Umayyad Caliphate's fleet launched its first major siege of Constantinople, but Byzantium successfully repelled the attack with the use of 'Greek fire'."
+      }
+    },
+    {
+      "id": "3e459020-3216-4c5d-b032-d6364144d73e",
+      "date": "680-10-10",
+      "title": {
+        "zhCN": "卡尔巴拉战役",
+        "enUS": "Battle of Karbala"
+      },
+      "description": {
+        "zhCN": "穆罕默德外孙侯赛因·本·阿里在卡尔巴拉被乌迈耶王朝军队杀害，这一事件成为什叶派伊斯兰教最重要的悲剧性事件。",
+        "enUS": "Husayn ibn Ali, grandson of Muhammad, was killed by Umayyad forces at Karbala. This event became the most significant tragic event in Shia Islam."
+      }
+    },
+    {
+      "id": "834de1d3-565b-4654-b683-35c79f0c1acb",
+      "date": "687",
+      "title": {
+        "zhCN": "赫斯塔尔的丕平统一法兰克宫相职权\"",
+        "enUS": "Pepin of Herstal Unifies Frankish Mayorships of the Palace"
+      },
+      "description": {
+        "zhCN": "赫斯塔尔的丕平在特尔特里战役获胜后，统一了奥斯特拉西亚和内乌斯特里亚的宫相职权，为加洛林王朝的崛起奠定基础。",
+        "enUS": "Pepin of Herstal unified the mayoralties of the palace in Austrasia and Neustria after his victory at the Battle of Tertry, laying the groundwork for the rise of the Carolingian dynasty."
+      }
+    },
+    {
+      "id": "f7b3ec1a-bc1a-4081-a3b8-125251f89bdd",
+      "date": "690",
+      "title": {
+        "zhCN": "《林迪斯法恩福音书》开始创作",
+        "enUS": "Creation of the Lindisfarne Gospels Begins"
+      },
+      "description": {
+        "zhCN": "这部著名的泥金手抄本福音书在英格兰东北部的林迪斯法恩修道院开始创作，是盎格鲁-撒克逊艺术的杰出代表。",
+        "enUS": "This famous illuminated manuscript of the Gospels began to be created at Lindisfarne Priory in Northeast England, representing an outstanding example of Anglo-Saxon art."
+      }
+    },
+    {
       "id": "0c5892ff-f383-4d1a-bd66-3068b8b8bb61",
       "date": "690-10-16",
       "title": {
@@ -2266,6 +2734,18 @@
       "description": {
         "zhCN": "武则天废唐睿宗，自立为帝，改国号为周，是中国历史上唯一一位正统女皇帝，其统治推动了社会和政治变革。",
         "enUS": "Wu Zetian deposed Emperor Ruizong of Tang and established herself as empress, changing the dynastic name to Zhou. She was the only legitimate female emperor in Chinese history, and her rule brought about social and political changes."
+      }
+    },
+    {
+      "id": "8025279e-ec36-4639-8ee6-a523d64dc5ab",
+      "date": "698",
+      "title": {
+        "zhCN": "迦太基陷落",
+        "enUS": "Fall of Carthage"
+      },
+      "description": {
+        "zhCN": "阿拉伯军队攻陷拜占庭在北非的最后一个主要据点迦太基，标志着拜占庭帝国彻底丧失北非领土。",
+        "enUS": "Arab forces captured Carthage, the last major Byzantine stronghold in North Africa, marking the complete loss of Byzantine territory in North Africa."
       }
     },
     {
@@ -3634,6 +4114,7 @@
         "32f7a9cc-7e39-41f1-9bc5-a76fc4b3dbbb",
         "2e69114e-0754-4f45-bc44-eebffc0495f5",
         "937881d6-a178-4490-a9e3-910d342890cf",
+        "3770d6f1-a53c-4a8f-9c7b-a901b283b4fe",
         "1fd1541c-10c1-4cce-90f0-af100beee505",
         "3d64ca7b-97ea-4959-892d-4c79cd3fa4ef",
         "d9c5d6de-7d54-4373-86c3-a3572ba69f6a",
@@ -4003,7 +4484,24 @@
         "enUS": "330 CE (founding of Constantinople) to 1453 CE (fall of Constantinople), the continuation of the Roman Empire in the East, centered in Constantinople, blending Roman politics, Greek culture, and Christian faith."
       },
       "type": "tag",
-      "events": []
+      "events": [
+        "ce285691-52f6-4bb0-b884-d4a64787dfc2",
+        "406f79f9-2ac4-4bf9-b1ae-af87f267aead",
+        "5e87f9a7-4389-4aff-a632-56412eb3cddc",
+        "309eea1a-386f-484b-b00b-a195d9870c62",
+        "0381ef34-57ba-4ec3-a229-14adeb192363",
+        "99c0dc08-d22a-449f-bc00-ee753e517f8d",
+        "3770d6f1-a53c-4a8f-9c7b-a901b283b4fe",
+        "33cf507b-4e6e-4650-88e9-7350b8b04f5d",
+        "9c2aeb66-04a7-4ea7-888d-b25575b830df",
+        "1c203d25-692f-4fc2-ab80-eecd31d3af5a",
+        "5f832991-05d3-4e03-9cca-31794b093c31",
+        "b0d7c6f4-9c13-40dc-b375-85f0759d483c",
+        "bfaf89c6-5303-42bc-8706-bc743f3457b9",
+        "eb9bfeb5-a267-4aed-bff4-df309fcb2944",
+        "6db0b224-8d21-464a-a036-de6c671303ba",
+        "8025279e-ec36-4639-8ee6-a523d64dc5ab"
+      ]
     },
     {
       "id": "396ad2ed-8476-4f32-a919-a67330cfdd36",
@@ -4018,6 +4516,20 @@
       },
       "type": "tag",
       "events": [
+        "b5886188-89b1-4657-b930-c72aa8450cc5",
+        "728e4a02-4d70-4901-a6bd-caedfe657f81",
+        "988a078b-477e-4eff-91b5-b83decf743ea",
+        "b00eaae8-91e9-43d6-b3fa-c5c9a96be0a8",
+        "b0d7c6f4-9c13-40dc-b375-85f0759d483c",
+        "fd382b0f-4a5c-42c0-bc82-54ae35b77bbd",
+        "bfaf89c6-5303-42bc-8706-bc743f3457b9",
+        "6b018db6-7d8a-4c4a-848a-fbac0a578463",
+        "2e01182d-2eda-4f7a-b332-d7c10bcc1f1a",
+        "3d630529-fa29-474e-be74-211c0dfaf16c",
+        "d6233835-1355-4e73-bc85-3145badcba82",
+        "6db0b224-8d21-464a-a036-de6c671303ba",
+        "3e459020-3216-4c5d-b032-d6364144d73e",
+        "8025279e-ec36-4639-8ee6-a523d64dc5ab",
         "fba24e01-dca9-4bd6-8a1c-0596a4d1efc1",
         "a3306b15-0eb4-4f16-8f67-0f56989a075e"
       ]
@@ -4125,7 +4637,21 @@
         "enUS": "Circa 476 CE (fall of Western Roman Empire) to late 15th century (Renaissance), European society was centered around feudalism and Christianity (Catholic Church), experiencing the Dark Ages, Carolingian Renaissance, and late medieval transformations."
       },
       "type": "tag",
-      "events": []
+      "events": [
+        "16e56f38-31c6-4a0f-8221-1c48c47f93fa",
+        "9cd8337b-2471-4b10-81fb-1a78d85c16f8",
+        "33cf507b-4e6e-4650-88e9-7350b8b04f5d",
+        "e8d11606-178e-4756-a763-30071574d2f9",
+        "52e8919d-b165-42e0-b659-2c9c29371565",
+        "6605fa22-0799-4023-a3f6-b05d8d599507",
+        "a34c750b-477d-45d0-bc28-6b1e26a3a28b",
+        "c6765222-3b60-40a3-a98e-88e6cd9f1384",
+        "1f471065-748d-47d3-ab77-2a6b48dde56c",
+        "623c045d-8511-42ff-a155-bced4011960c",
+        "a9dcc33d-d130-4e01-a0da-0b76c594c3f6",
+        "834de1d3-565b-4654-b683-35c79f0c1acb",
+        "f7b3ec1a-bc1a-4081-a3b8-125251f89bdd"
+      ]
     },
     {
       "id": "3e612af6-74ef-4ca2-87fd-6be51019c1ec",
@@ -4192,8 +4718,20 @@
         "1fb5fe94-917e-4b8f-be9a-cab9bdb9ce4c",
         "4eb52cab-2782-424c-8ac4-bd5f887fd273",
         "32f7a9cc-7e39-41f1-9bc5-a76fc4b3dbbb",
+        "16e56f38-31c6-4a0f-8221-1c48c47f93fa",
+        "5e87f9a7-4389-4aff-a632-56412eb3cddc",
+        "0381ef34-57ba-4ec3-a229-14adeb192363",
+        "52e8919d-b165-42e0-b659-2c9c29371565",
+        "6605fa22-0799-4023-a3f6-b05d8d599507",
+        "a34c750b-477d-45d0-bc28-6b1e26a3a28b",
+        "b5886188-89b1-4657-b930-c72aa8450cc5",
+        "728e4a02-4d70-4901-a6bd-caedfe657f81",
         "6716ef83-25a7-4e11-8447-ea45d9627120",
+        "623c045d-8511-42ff-a155-bced4011960c",
         "9d7ec549-19b5-49ba-a07b-2fe98e70a824",
+        "2e01182d-2eda-4f7a-b332-d7c10bcc1f1a",
+        "d6233835-1355-4e73-bc85-3145badcba82",
+        "f7b3ec1a-bc1a-4081-a3b8-125251f89bdd",
         "d8aa88d4-8da9-478f-bc5a-59311fc06fd5",
         "55f290bd-c253-429e-a012-a2d4a592c2c8",
         "2af782aa-ac94-4302-be5e-dd95db1f2925",
@@ -4326,23 +4864,55 @@
         "d3e56a25-a6ce-493e-b42e-8be3944a6b5c",
         "6b9e3acd-522e-441c-be6e-0a482ffdf97b",
         "b4e2ad6f-a696-4dfd-9f21-7a8b03d0974b",
+        "406f79f9-2ac4-4bf9-b1ae-af87f267aead",
         "32f7a9cc-7e39-41f1-9bc5-a76fc4b3dbbb",
         "74622d71-8eac-4c8b-8aa4-6572abfdf287",
         "2e69114e-0754-4f45-bc44-eebffc0495f5",
+        "16e56f38-31c6-4a0f-8221-1c48c47f93fa",
+        "9cd8337b-2471-4b10-81fb-1a78d85c16f8",
+        "5e87f9a7-4389-4aff-a632-56412eb3cddc",
+        "c8f29d99-62c5-494f-933e-faee54eb1065",
+        "309eea1a-386f-484b-b00b-a195d9870c62",
+        "99c0dc08-d22a-449f-bc00-ee753e517f8d",
         "937881d6-a178-4490-a9e3-910d342890cf",
         "1fd1541c-10c1-4cce-90f0-af100beee505",
+        "33cf507b-4e6e-4650-88e9-7350b8b04f5d",
         "3d64ca7b-97ea-4959-892d-4c79cd3fa4ef",
+        "e8d11606-178e-4756-a763-30071574d2f9",
         "d9c5d6de-7d54-4373-86c3-a3572ba69f6a",
         "180fa80c-964e-4ca4-89ed-79200b08f5d0",
+        "52e8919d-b165-42e0-b659-2c9c29371565",
         "05c36f67-3060-43f7-aca6-35abe52827d6",
+        "96327fec-1e41-4a5e-a7cc-0e7687f884ec",
+        "6605fa22-0799-4023-a3f6-b05d8d599507",
+        "9c2aeb66-04a7-4ea7-888d-b25575b830df",
         "6c839b34-ec8c-40e1-928d-3b05b2e21065",
+        "1c203d25-692f-4fc2-ab80-eecd31d3af5a",
         "4b5d16ea-54c8-4e57-aad7-543b7cbe0932",
+        "c6765222-3b60-40a3-a98e-88e6cd9f1384",
         "3cc80f87-56e6-4f0e-ab60-3d3131df6e4b",
+        "728e4a02-4d70-4901-a6bd-caedfe657f81",
         "81816bc2-31a4-4fa9-a092-66f575d60b71",
         "15bec099-d393-45cd-9d66-10770d1dee94",
+        "5f832991-05d3-4e03-9cca-31794b093c31",
+        "1f471065-748d-47d3-ab77-2a6b48dde56c",
+        "988a078b-477e-4eff-91b5-b83decf743ea",
+        "b00eaae8-91e9-43d6-b3fa-c5c9a96be0a8",
+        "623c045d-8511-42ff-a155-bced4011960c",
+        "b0d7c6f4-9c13-40dc-b375-85f0759d483c",
+        "fd382b0f-4a5c-42c0-bc82-54ae35b77bbd",
+        "bfaf89c6-5303-42bc-8706-bc743f3457b9",
+        "eb9bfeb5-a267-4aed-bff4-df309fcb2944",
+        "6b018db6-7d8a-4c4a-848a-fbac0a578463",
+        "3d630529-fa29-474e-be74-211c0dfaf16c",
+        "a9dcc33d-d130-4e01-a0da-0b76c594c3f6",
         "f4c002e9-d460-425e-a4c5-9850a8263578",
+        "d6233835-1355-4e73-bc85-3145badcba82",
         "f06d4af8-941f-4c0c-8874-96c95d3fc36c",
+        "3e459020-3216-4c5d-b032-d6364144d73e",
+        "834de1d3-565b-4654-b683-35c79f0c1acb",
         "0c5892ff-f383-4d1a-bd66-3068b8b8bb61",
+        "8025279e-ec36-4639-8ee6-a523d64dc5ab",
         "6d059293-e682-42b0-a0c1-22828a294855",
         "d8aa88d4-8da9-478f-bc5a-59311fc06fd5",
         "fba24e01-dca9-4bd6-8a1c-0596a4d1efc1",
@@ -4439,6 +5009,8 @@
         "07aa6e25-b7a0-4cfb-8d0e-0c125fa006e3",
         "0aa328eb-6bac-4a46-9ef6-605f26c3cc3f",
         "b483c34c-a127-4a4e-8136-27c70b661623",
+        "3770d6f1-a53c-4a8f-9c7b-a901b283b4fe",
+        "a34c750b-477d-45d0-bc28-6b1e26a3a28b",
         "6716ef83-25a7-4e11-8447-ea45d9627120",
         "a3306b15-0eb4-4f16-8f67-0f56989a075e",
         "f1146b8f-723c-4d71-9152-b0d439e7f048",
@@ -4483,7 +5055,10 @@
         "264cfa5c-2c84-4be3-bfc8-564c41258c74",
         "11f13d86-2b5b-4117-8e1a-92cf2dad5b5c",
         "cd8a5197-e583-4bbb-892d-c8b8dd3974e6",
-        "6c839b34-ec8c-40e1-928d-3b05b2e21065"
+        "0381ef34-57ba-4ec3-a229-14adeb192363",
+        "3770d6f1-a53c-4a8f-9c7b-a901b283b4fe",
+        "6c839b34-ec8c-40e1-928d-3b05b2e21065",
+        "6db0b224-8d21-464a-a036-de6c671303ba"
       ]
     },
     {
@@ -4577,12 +5152,27 @@
         "6b9e3acd-522e-441c-be6e-0a482ffdf97b",
         "b4e2ad6f-a696-4dfd-9f21-7a8b03d0974b",
         "1fc57dfd-8108-41a4-845c-8d606c3e62f0",
+        "309eea1a-386f-484b-b00b-a195d9870c62",
+        "b2a2b245-6113-4cb8-94d5-008e2e83f4d4",
+        "99c0dc08-d22a-449f-bc00-ee753e517f8d",
         "937881d6-a178-4490-a9e3-910d342890cf",
+        "33cf507b-4e6e-4650-88e9-7350b8b04f5d",
+        "e8d11606-178e-4756-a763-30071574d2f9",
         "d9c5d6de-7d54-4373-86c3-a3572ba69f6a",
         "05c36f67-3060-43f7-aca6-35abe52827d6",
+        "96327fec-1e41-4a5e-a7cc-0e7687f884ec",
+        "9c2aeb66-04a7-4ea7-888d-b25575b830df",
         "4b5d16ea-54c8-4e57-aad7-543b7cbe0932",
+        "5f832991-05d3-4e03-9cca-31794b093c31",
+        "b0d7c6f4-9c13-40dc-b375-85f0759d483c",
+        "fd382b0f-4a5c-42c0-bc82-54ae35b77bbd",
+        "bfaf89c6-5303-42bc-8706-bc743f3457b9",
+        "6b018db6-7d8a-4c4a-848a-fbac0a578463",
         "f4c002e9-d460-425e-a4c5-9850a8263578",
         "f06d4af8-941f-4c0c-8874-96c95d3fc36c",
+        "6db0b224-8d21-464a-a036-de6c671303ba",
+        "3e459020-3216-4c5d-b032-d6364144d73e",
+        "8025279e-ec36-4639-8ee6-a523d64dc5ab",
         "fba24e01-dca9-4bd6-8a1c-0596a4d1efc1",
         "fd4d8180-fb21-4803-b3cb-383696fa81c6",
         "32169099-fe7d-43b8-91aa-548bb94c429e",
@@ -4613,7 +5203,30 @@
         "45fd0679-362f-4f51-be4a-3213b44cdd03",
         "f8a7d5b4-6a45-44dd-9106-c12b718cd9a4"
       ]
+    },
+    {
+      "id": "7555d1a4-83a9-4de8-975b-9740a257a27a",
+      "name": {
+        "zhCN": "波斯文明",
+        "enUS": "Persian Civilization"
+      },
+      "color": "#5B00A6",
+      "description": {
+        "zhCN": "约公元前550年（阿契美尼德王朝建立）至公元651年（萨珊王朝灭亡），起源于伊朗高原，建立了横跨欧亚非的庞大帝国，以其包容的统治、发达的行政体系和独特艺术风格闻名。",
+        "enUS": "Circa 550 BCE (founding of Achaemenid Empire) to 651 CE (fall of Sasanian Empire), originating on the Iranian Plateau, it established vast empires across Eurasia and Africa, known for its inclusive rule, advanced administrative system, and unique artistic style."
+      },
+      "type": "tag",
+      "events": [
+        "c8f29d99-62c5-494f-933e-faee54eb1065",
+        "b2a2b245-6113-4cb8-94d5-008e2e83f4d4",
+        "96327fec-1e41-4a5e-a7cc-0e7687f884ec",
+        "9c2aeb66-04a7-4ea7-888d-b25575b830df",
+        "5f832991-05d3-4e03-9cca-31794b093c31",
+        "fd382b0f-4a5c-42c0-bc82-54ae35b77bbd",
+        "6b018db6-7d8a-4c4a-848a-fbac0a578463",
+        "3d630529-fa29-474e-be74-211c0dfaf16c"
+      ]
     }
   ],
-  "createdAt": 1752929974417
+  "createdAt": 1753157106682
 }
