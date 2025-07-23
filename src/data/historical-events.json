@@ -3385,6 +3385,54 @@
       }
     },
     {
+      "id": "0c814a8b-0199-432c-a0e9-21a401a516b4",
+      "date": "907",
+      "title": {
+        "zhCN": "奥列格进攻君士坦丁堡",
+        "enUS": "Oleg's Attack on Constantinople"
+      },
+      "description": {
+        "zhCN": "基辅罗斯的奥列格大公率领大批维京人和斯拉夫人围攻君士坦丁堡，最终通过签订贸易条约而撤退，展示了罗斯人在黑海地区的实力。",
+        "enUS": "Grand Prince Oleg of Kiev Rus' led a large force of Vikings and Slavs to besiege Constantinople, eventually withdrawing after signing a trade treaty, demonstrating Rus' power in the Black Sea region."
+      }
+    },
+    {
+      "id": "2d619ea9-31dc-4005-be37-1ccfc032d692",
+      "date": "909-01-05",
+      "title": {
+        "zhCN": "法蒂玛王朝在北非建立",
+        "enUS": "Fatimid Dynasty Established in North Africa"
+      },
+      "description": {
+        "zhCN": "什叶派伊斯玛仪派的法蒂玛王朝在北非伊夫起亚建立，挑战了阿拔斯王朝在伊斯兰世界的权威，并逐步向东扩张。",
+        "enUS": "The Ismaili Shia Fatimid dynasty was established in Ifriqiya (North Africa), challenging the Abbasid Caliphate's authority in the Islamic world and gradually expanding eastward."
+      }
+    },
+    {
+      "id": "697a5eeb-31a1-40d3-8f97-b78b798671f9",
+      "date": "911",
+      "title": {
+        "zhCN": "西法兰克国王查理三世授予维京人诺曼底",
+        "enUS": "King Charles III of West Francia Grants Normandy to Vikings"
+      },
+      "description": {
+        "zhCN": "西法兰克国王查理三世（“糊涂查理”）与维京首领罗洛签订《圣克莱尔施埃普特条约》，授予其在诺曼底地区建立封地，最终形成了强大的诺曼底公国。",
+        "enUS": "King Charles III of West Francia ('Charles the Simple') signed the Treaty of Saint-Clair-sur-Epte with Viking chieftain Rollo, granting him land to establish a fiefdom in Normandy, which eventually led to the powerful Duchy of Normandy."
+      }
+    },
+    {
+      "id": "3a59a275-228f-4579-9bc3-c176c8d6f5e6",
+      "date": "913",
+      "title": {
+        "zhCN": "西美昂一世围攻君士坦丁堡",
+        "enUS": "Simeon I's Siege of Constantinople"
+      },
+      "description": {
+        "zhCN": "保加利亚沙皇西美昂一世在拜占庭内部权力斗争之际，多次围攻君士坦丁堡，寻求获得皇帝头衔，给帝国带来巨大压力。",
+        "enUS": "Bulgarian Tsar Simeon I repeatedly besieged Constantinople amidst Byzantine internal power struggles, seeking to gain the imperial title and putting immense pressure on the empire."
+      }
+    },
+    {
       "id": "7e180f55-0788-4064-8701-f099f148c728",
       "date": "923",
       "title": {
@@ -3397,6 +3445,54 @@
       }
     },
     {
+      "id": "79773752-99bd-440d-ae74-2b70a60051a8",
+      "date": "925",
+      "title": {
+        "zhCN": "克罗地亚王国建立",
+        "enUS": "Kingdom of Croatia Established"
+      },
+      "description": {
+        "zhCN": "托米斯拉夫大公被加冕为克罗地亚国王，标志着第一个统一的克罗地亚王国的建立。",
+        "enUS": "Duke Tomislav was crowned King of Croatia, marking the establishment of the first unified Kingdom of Croatia."
+      }
+    },
+    {
+      "id": "525b72bb-62bd-463a-891b-aa17fe92d773",
+      "date": "927",
+      "title": {
+        "zhCN": "保加利亚西美昂一世去世",
+        "enUS": "Death of Simeon I of Bulgaria"
+      },
+      "description": {
+        "zhCN": "保加利亚沙皇西美昂一世去世，其继承人与拜占庭帝国签订和平条约，结束了保加利亚与拜占庭之间多年的战争状态。",
+        "enUS": "Bulgarian Tsar Simeon I died, and his successor signed a peace treaty with the Byzantine Empire, ending years of war between Bulgaria and Byzantium."
+      }
+    },
+    {
+      "id": "5f14a74f-1ef3-4e3f-ba00-52c43804e17a",
+      "date": "929-01-16",
+      "title": {
+        "zhCN": "科尔多瓦埃米尔国升级为哈里发国",
+        "enUS": "Emirate of Cordoba Elevates to Caliphate"
+      },
+      "description": {
+        "zhCN": "科尔多瓦埃米尔阿卜杜勒-拉赫曼三世宣布自己为哈里发，使得伊比利亚半岛的穆斯林政权正式与阿拔斯王朝和法蒂玛王朝鼎足而立。",
+        "enUS": "Abd al-Rahman III, Emir of Cordoba, declared himself Caliph, formally elevating the Muslim rule in the Iberian Peninsula to a caliphate, standing as a rival to the Abbasids and Fatimids."
+      }
+    },
+    {
+      "id": "a4122606-a116-4cea-8c39-f79903997041",
+      "date": "936-08-07",
+      "title": {
+        "zhCN": "奥托一世即位德意志国王",
+        "enUS": "Otto I Ascends to German Throne"
+      },
+      "description": {
+        "zhCN": "奥托一世继承其父亨利一世成为德意志国王，他通过军事胜利和教会支持巩固王权，并为日后建立神圣罗马帝国奠定基础。",
+        "enUS": "Otto I succeeded his father Henry I as King of Germany. He consolidated royal power through military victories and Church support, laying the groundwork for the future Holy Roman Empire."
+      }
+    },
+    {
       "id": "15e7155f-8202-4d60-bb59-a7c1aad4c588",
       "date": "938",
       "title": {
@@ -3406,6 +3502,30 @@
       "description": {
         "zhCN": "后唐节度使石敬瑭为借契丹之力建立后晋，向契丹割让幽云十六州，此举为北方边患埋下祸根，影响此后三百年中国北方防御。",
         "enUS": "Shi Jingtang, a jiedushi of Later Tang, ceded the Sixteen Prefectures of Yan and Yun to the Khitans in exchange for their support to establish Later Jin. This act sowed the seeds of northern border troubles, affecting China's northern defense for the next three centuries."
+      }
+    },
+    {
+      "id": "b02ec428-189c-4208-aaf4-7bdda920230a",
+      "date": "941",
+      "title": {
+        "zhCN": "伊戈尔进攻君士坦丁堡",
+        "enUS": "Igor's Attack on Constantinople"
+      },
+      "description": {
+        "zhCN": "基辅罗斯的伊戈尔大公再次率舰队进攻君士坦丁堡，拜占庭海军再次运用“希腊火”成功击退了罗斯人的进攻。",
+        "enUS": "Grand Prince Igor of Kiev Rus' once again led a fleet to attack Constantinople, and the Byzantine navy successfully repelled the Rus' attack by employing 'Greek fire' again."
+      }
+    },
+    {
+      "id": "05198205-3d27-460d-9996-4ce017d27412",
+      "date": "945",
+      "title": {
+        "zhCN": "白益王朝控制巴格达",
+        "enUS": "Buyid Dynasty Controls Baghdad"
+      },
+      "description": {
+        "zhCN": "波斯的什叶派白益王朝军队进入巴格达，控制了阿拔斯哈里发，使其成为白益王朝的傀儡，标志着阿拔斯哈里发实权的丧失。",
+        "enUS": "The Persian Shia Buyid dynasty's army entered Baghdad, gaining control over the Abbasid Caliph and rendering him a puppet, marking the loss of effective power by the Abbasid Caliphate."
       }
     },
     {
@@ -3433,6 +3553,18 @@
       }
     },
     {
+      "id": "9bc225f0-b131-49e4-b841-eca08dd68c06",
+      "date": "955-08-10",
+      "title": {
+        "zhCN": "莱希菲尔德战役",
+        "enUS": "Battle of Lechfeld"
+      },
+      "description": {
+        "zhCN": "奥托一世率领的德意志军队在莱希菲尔德战役中决定性地击败了马扎尔人（匈牙利人），结束了其对西欧长达数十年的劫掠。",
+        "enUS": "Otto I's German army decisively defeated the Magyars (Hungarians) at the Battle of Lechfeld, ending their decades-long raids into Western Europe."
+      }
+    },
+    {
       "id": "2ee56df9-741f-4b87-a820-fdca663811f8",
       "date": "960",
       "title": {
@@ -3457,6 +3589,90 @@
       }
     },
     {
+      "id": "991ac1ad-dc6f-4e4c-a8b0-4de6988161ad",
+      "date": "961-03-07",
+      "title": {
+        "zhCN": "拜占庭收复克里特岛",
+        "enUS": "Byzantine's Recapture of Crete"
+      },
+      "description": {
+        "zhCN": "尼基弗鲁斯·福卡斯将军率领拜占庭大军，经过长期围攻，成功从阿拉伯人手中收复了战略要地克里特岛。",
+        "enUS": "General Nikephoros Phokas led a large Byzantine army to successfully recapture the strategically important island of Crete from the Arabs after a prolonged siege."
+      }
+    },
+    {
+      "id": "9edf15ee-5772-499c-9742-ffa4396734a9",
+      "date": "962-02-02",
+      "title": {
+        "zhCN": "奥托一世加冕神圣罗马帝国皇帝",
+        "enUS": "Otto I Crowned Holy Roman Emperor"
+      },
+      "description": {
+        "zhCN": "教皇约翰十二世在罗马为奥托一世加冕为“罗马人的皇帝”，标志着神圣罗马帝国的正式建立，并开创了德意志民族在欧洲的长期主导地位。",
+        "enUS": "Pope John XII crowned Otto I 'Emperor of the Romans' in Rome, marking the official establishment of the Holy Roman Empire and initiating a long period of German dominance in Europe."
+      }
+    },
+    {
+      "id": "bd629de2-638b-47e6-b918-1f40b6da1947",
+      "date": "965",
+      "title": {
+        "zhCN": "拜占庭收复塞浦路斯",
+        "enUS": "Byzantine‘s Recapture of Cyprus"
+      },
+      "description": {
+        "zhCN": "拜占庭帝国从阿拉伯人手中完全收复了塞浦路斯岛，结束了该岛长期的阿拉伯-拜占庭共同管理局面。",
+        "enUS": "The Byzantine Empire fully recaptured the island of Cyprus from the Arabs, ending the island's long period of joint Arab-Byzantine administration."
+      }
+    },
+    {
+      "id": "e045f49f-e3e5-4f73-81a0-32ae105b7a45",
+      "date": "969",
+      "title": {
+        "zhCN": "拜占庭收复安条克",
+        "enUS": "Byzantine's Recapture of Antioch"
+      },
+      "description": {
+        "zhCN": "拜占庭帝国军队在约翰一世·齐米斯基斯皇帝的指挥下，从阿拉伯人手中收复了重要的城市安条克，极大地扩张了帝国在东方的版图。",
+        "enUS": "Byzantine imperial forces, under the command of Emperor John I Tzimiskes, recaptured the important city of Antioch from the Arabs, greatly expanding the empire's territory in the East."
+      }
+    },
+    {
+      "id": "137bee96-4c9d-4515-bea1-e7e1b2250df9",
+      "date": "969-07",
+      "title": {
+        "zhCN": "法蒂玛王朝征服埃及",
+        "enUS": "Fatimid Conquest of Egypt"
+      },
+      "description": {
+        "zhCN": "法蒂玛王朝军队在焦哈尔将军的带领下征服了埃及，推翻了伊赫什德王朝，并将开罗定为新首都。",
+        "enUS": "The Fatimid army, led by General Jawhar, conquered Egypt, overthrowing the Ikhshidid dynasty and establishing Cairo as their new capital."
+      }
+    },
+    {
+      "id": "f2e6b461-5313-4d0d-ac9d-56c137f6147f",
+      "date": "972",
+      "title": {
+        "zhCN": "爱资哈尔大学建立",
+        "enUS": "Al-Azhar University Founded"
+      },
+      "description": {
+        "zhCN": "法蒂玛王朝在开罗建立了爱资哈尔清真寺和大学，该机构成为伊斯兰世界最重要的学术和宗教中心之一，尤其侧重于什叶派学说。",
+        "enUS": "The Fatimid dynasty founded Al-Azhar Mosque and University in Cairo. This institution became one of the most important academic and religious centers in the Islamic world, with a particular focus on Shia doctrines."
+      }
+    },
+    {
+      "id": "3123bc00-10ef-4883-8019-143fd148dc2d",
+      "date": "976",
+      "title": {
+        "zhCN": "巴西尔二世即位",
+        "enUS": "Accession of Basil II"
+      },
+      "description": {
+        "zhCN": "巴西尔二世正式亲政，他通过强硬的军事政策和内政改革，使拜占庭帝国达到了中世纪盛期的顶峰，被称为“保加利亚屠夫”。",
+        "enUS": "Basil II officially began his personal rule. Through aggressive military policies and internal reforms, he brought the Byzantine Empire to its medieval zenith, earning the epithet 'Bulgar-Slayer'."
+      }
+    },
+    {
       "id": "572f1ae1-a64a-4dec-8d4a-be0df44417db",
       "date": "979",
       "title": {
@@ -3478,6 +3694,42 @@
       "description": {
         "zhCN": "宋太宗发动的旨在收复幽云十六州的北伐战争，初期有所进展，但最终惨败，此后宋朝对辽采取守势。",
         "enUS": "Emperor Taizong of Song launched a Northern Expedition aiming to recover the Sixteen Prefectures of Yan and Yun. Although initially successful, it ultimately ended in a crushing defeat, leading the Song Dynasty to adopt a defensive stance against the Liao thereafter."
+      }
+    },
+    {
+      "id": "1f70585d-723d-46c5-9c20-018bd7804dbb",
+      "date": "987-07-03",
+      "title": {
+        "zhCN": "雨果·卡佩建立卡佩王朝",
+        "enUS": "Hugh Capet Establishes Capetian Dynasty"
+      },
+      "description": {
+        "zhCN": "西法兰克王国贵族推选巴黎伯爵雨果·卡佩为国王，开创了卡佩王朝，这是法兰西王国历史上的重要转折点。",
+        "enUS": "The nobility of West Francia elected Hugh Capet, Count of Paris, as king, establishing the Capetian dynasty, a significant turning point in the history of the Kingdom of France."
+      }
+    },
+    {
+      "id": "8f881068-3247-4ddb-96a7-53a6868ba7b2",
+      "date": "988",
+      "title": {
+        "zhCN": "基辅罗斯接受基督教",
+        "enUS": "Kievan Rus' Adopts Christianity"
+      },
+      "description": {
+        "zhCN": "基辅罗斯大公弗拉基米尔一世接受拜占庭东正教并强制罗斯人民皈依基督教，这深刻影响了俄罗斯、乌克兰和白俄罗斯的文化和宗教。",
+        "enUS": "Grand Prince Vladimir I of Kievan Rus' adopted Byzantine Orthodox Christianity and forcibly converted the Rus' people, profoundly influencing the culture and religion of Russia, Ukraine, and Belarus."
+      }
+    },
+    {
+      "id": "8ed70812-4325-4a18-9395-95b53ecb822c",
+      "date": "998",
+      "title": {
+        "zhCN": "伽色尼王朝崛起",
+        "enUS": "Ghaznavid Dynasty Rises"
+      },
+      "description": {
+        "zhCN": "突厥奴隶将领塞布克特勤之子马哈茂德在阿富汗建立了伽色尼王朝，该王朝成为重要的军事强权，并向印度次大陆扩张。",
+        "enUS": "Mahmud, son of the Turkic slave general Sebuktigin, established the Ghaznavid dynasty in Afghanistan. This dynasty became a significant military power and expanded into the Indian subcontinent."
       }
     },
     {
@@ -5018,7 +5270,15 @@
         "f06a3c13-23b7-4afe-83c1-c9b9709c651c",
         "6b8d887d-921c-4119-a1f8-949d797344ec",
         "2dd34cdd-a9f2-491b-a12d-7124e1db83b2",
-        "50dea355-0002-4e6d-bdea-366d6759c0ba"
+        "50dea355-0002-4e6d-bdea-366d6759c0ba",
+        "0c814a8b-0199-432c-a0e9-21a401a516b4",
+        "3a59a275-228f-4579-9bc3-c176c8d6f5e6",
+        "525b72bb-62bd-463a-891b-aa17fe92d773",
+        "b02ec428-189c-4208-aaf4-7bdda920230a",
+        "991ac1ad-dc6f-4e4c-a8b0-4de6988161ad",
+        "bd629de2-638b-47e6-b918-1f40b6da1947",
+        "e045f49f-e3e5-4f73-81a0-32ae105b7a45",
+        "3123bc00-10ef-4883-8019-143fd148dc2d"
       ]
     },
     {
@@ -5067,6 +5327,15 @@
         "763903fc-5162-4c12-b726-c41b52af817d",
         "304f31e7-ecc1-4160-9efb-0cbd6d3935f9",
         "53ad92fb-0985-4bcf-9f09-5ae0053f4df4",
+        "2d619ea9-31dc-4005-be37-1ccfc032d692",
+        "5f14a74f-1ef3-4e3f-ba00-52c43804e17a",
+        "05198205-3d27-460d-9996-4ce017d27412",
+        "991ac1ad-dc6f-4e4c-a8b0-4de6988161ad",
+        "bd629de2-638b-47e6-b918-1f40b6da1947",
+        "e045f49f-e3e5-4f73-81a0-32ae105b7a45",
+        "137bee96-4c9d-4515-bea1-e7e1b2250df9",
+        "f2e6b461-5313-4d0d-ac9d-56c137f6147f",
+        "8ed70812-4325-4a18-9395-95b53ecb822c",
         "a3306b15-0eb4-4f16-8f67-0f56989a075e"
       ]
     },
@@ -5204,7 +5473,14 @@
         "8067a3c5-5882-496f-bf53-f5f05e5733c8",
         "9740667c-540a-4647-ad22-e9e2dfb5d64c",
         "5c35de48-2c2b-4f63-9188-df40252ef7bd",
-        "50c780ad-06e9-4013-b162-1ae74986a200"
+        "50c780ad-06e9-4013-b162-1ae74986a200",
+        "697a5eeb-31a1-40d3-8f97-b78b798671f9",
+        "79773752-99bd-440d-ae74-2b70a60051a8",
+        "a4122606-a116-4cea-8c39-f79903997041",
+        "9bc225f0-b131-49e4-b841-eca08dd68c06",
+        "9edf15ee-5772-499c-9742-ffa4396734a9",
+        "1f70585d-723d-46c5-9c20-018bd7804dbb",
+        "8f881068-3247-4ddb-96a7-53a6868ba7b2"
       ]
     },
     {
@@ -5298,6 +5574,9 @@
         "55f290bd-c253-429e-a012-a2d4a592c2c8",
         "6b8d887d-921c-4119-a1f8-949d797344ec",
         "304f31e7-ecc1-4160-9efb-0cbd6d3935f9",
+        "9edf15ee-5772-499c-9742-ffa4396734a9",
+        "f2e6b461-5313-4d0d-ac9d-56c137f6147f",
+        "8f881068-3247-4ddb-96a7-53a6868ba7b2",
         "2af782aa-ac94-4302-be5e-dd95db1f2925",
         "9ead4741-48d0-457a-9f33-df70b1f56ea4",
         "5c224853-89f4-4f14-8fbd-191ee4cc0b44",
@@ -5526,14 +5805,33 @@
         "50c780ad-06e9-4013-b162-1ae74986a200",
         "53ad92fb-0985-4bcf-9f09-5ae0053f4df4",
         "809dd8aa-ca14-47a3-8f7c-d242806aac18",
+        "0c814a8b-0199-432c-a0e9-21a401a516b4",
+        "2d619ea9-31dc-4005-be37-1ccfc032d692",
+        "697a5eeb-31a1-40d3-8f97-b78b798671f9",
+        "3a59a275-228f-4579-9bc3-c176c8d6f5e6",
         "7e180f55-0788-4064-8701-f099f148c728",
+        "79773752-99bd-440d-ae74-2b70a60051a8",
+        "525b72bb-62bd-463a-891b-aa17fe92d773",
+        "5f14a74f-1ef3-4e3f-ba00-52c43804e17a",
+        "a4122606-a116-4cea-8c39-f79903997041",
         "15e7155f-8202-4d60-bb59-a7c1aad4c588",
+        "05198205-3d27-460d-9996-4ce017d27412",
         "aca0af71-97a5-4228-ae5f-e6f8ac89112f",
         "cb1f6851-b279-4226-befb-9a762e96f475",
+        "9bc225f0-b131-49e4-b841-eca08dd68c06",
         "2ee56df9-741f-4b87-a820-fdca663811f8",
         "33e97695-546a-48ae-b0b8-d44a22296462",
+        "991ac1ad-dc6f-4e4c-a8b0-4de6988161ad",
+        "9edf15ee-5772-499c-9742-ffa4396734a9",
+        "bd629de2-638b-47e6-b918-1f40b6da1947",
+        "e045f49f-e3e5-4f73-81a0-32ae105b7a45",
+        "137bee96-4c9d-4515-bea1-e7e1b2250df9",
+        "3123bc00-10ef-4883-8019-143fd148dc2d",
         "572f1ae1-a64a-4dec-8d4a-be0df44417db",
         "738a31af-68a1-44f5-8423-db1910934690",
+        "1f70585d-723d-46c5-9c20-018bd7804dbb",
+        "8f881068-3247-4ddb-96a7-53a6868ba7b2",
+        "8ed70812-4325-4a18-9395-95b53ecb822c",
         "48f60ee8-0e8d-49aa-9673-5a54f3064e0c",
         "14cb65f0-8bdb-44b3-b065-de5783cfecb4",
         "ea919ce0-2451-43f5-a7a3-44f26501d39a",
@@ -5666,7 +5964,8 @@
         "3770d6f1-a53c-4a8f-9c7b-a901b283b4fe",
         "6c839b34-ec8c-40e1-928d-3b05b2e21065",
         "6db0b224-8d21-464a-a036-de6c671303ba",
-        "a268f1c5-804f-450b-9c74-eb037158b107"
+        "a268f1c5-804f-450b-9c74-eb037158b107",
+        "f2e6b461-5313-4d0d-ac9d-56c137f6147f"
       ]
     },
     {
@@ -5794,8 +6093,14 @@
         "bd051591-93b1-4399-a0b2-3df722cf99cb",
         "32169099-fe7d-43b8-91aa-548bb94c429e",
         "5c35de48-2c2b-4f63-9188-df40252ef7bd",
+        "0c814a8b-0199-432c-a0e9-21a401a516b4",
+        "3a59a275-228f-4579-9bc3-c176c8d6f5e6",
         "7e180f55-0788-4064-8701-f099f148c728",
+        "b02ec428-189c-4208-aaf4-7bdda920230a",
         "aca0af71-97a5-4228-ae5f-e6f8ac89112f",
+        "9bc225f0-b131-49e4-b841-eca08dd68c06",
+        "991ac1ad-dc6f-4e4c-a8b0-4de6988161ad",
+        "e045f49f-e3e5-4f73-81a0-32ae105b7a45",
         "572f1ae1-a64a-4dec-8d4a-be0df44417db",
         "738a31af-68a1-44f5-8423-db1910934690",
         "ea7076c0-fc46-48b3-aa6c-2df52b28fd54",
@@ -5846,5 +6151,5 @@
       ]
     }
   ],
-  "createdAt": 1753161360809
+  "createdAt": 1753250222022
 }
