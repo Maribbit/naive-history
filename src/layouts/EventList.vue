@@ -272,7 +272,7 @@ const visibleEventRanges = computed(() => {
 
 const hoverEventStore = useHoverEventStore()
 
-const { hoveringEvent } = storeToRefs(hoverEventStore)
+const { hoveringEvent, isSyncHovering } = storeToRefs(hoverEventStore)
 
 const hoveringEventEarliestPadding = computed(() => {
   return !hoveringEvent.value
@@ -282,7 +282,12 @@ const hoveringEventEarliestPadding = computed(() => {
 
 // 找到hoveringEvent应该插入的位置，并标记最接近的事件为emphasized
 const emphasizedEventIndices = computed(() => {
-  if (isHoveringRail.value || !hoveringEvent.value || props.events.length === 0) {
+  if (
+    isHoveringRail.value ||
+    !hoveringEvent.value ||
+    !isSyncHovering.value ||
+    props.events.length === 0
+  ) {
     return new Set<number>()
   }
 

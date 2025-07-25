@@ -10,6 +10,16 @@
       <n-h6 @click="toggleExpand">
         {{ event.date.toString() }}
         <n-tag v-if="yearDiffText" size="tiny" :color="yearDiffColor">{{ yearDiffText }}</n-tag>
+        <n-button
+          v-if="isHovered"
+          tertiary
+          size="tiny"
+          class="synchronize-button"
+          @mouseenter="handleSyncMouseEnter"
+          @mouseleave="handleSyncMouseLeave"
+        >
+          {{ t('event.synchronize') }}
+        </n-button>
       </n-h6>
       <n-h5 @click="toggleExpand">{{ getLocalizedText(event.title) }}</n-h5>
     </template>
@@ -44,7 +54,7 @@ import { NCard, NP, NH5, NH6 } from 'naive-ui'
 import { ref, computed } from 'vue'
 import IconTag from './IconTag.vue'
 import { Edit20Regular } from '@vicons/fluent'
-import { NIcon, useThemeVars, NTag } from 'naive-ui'
+import { NIcon, useThemeVars, NTag, NButton } from 'naive-ui'
 import { useDrawerStore } from '@/stores/drawerStore'
 import { useHoverEventStore } from '@/stores/hoverEventStore'
 import { useI18n } from 'vue-i18n'
@@ -61,6 +71,8 @@ const hoverEventStore = useHoverEventStore()
 const themeVars = useThemeVars()
 
 const isHovered = ref(false)
+
+const isSyncHovered = ref(false)
 
 const emphasizedEventStyle = computed(() => ({
   position: 'sticky',
@@ -83,6 +95,16 @@ const handleMouseEnter = () => {
 const handleMouseLeave = () => {
   isHovered.value = false
   hoverEventStore.stopHovering()
+}
+
+const handleSyncMouseEnter = () => {
+  isSyncHovered.value = true
+  hoverEventStore.startSyncHovering()
+}
+
+const handleSyncMouseLeave = () => {
+  isSyncHovered.value = false
+  hoverEventStore.stopSyncHovering()
 }
 
 const isExpanded = ref(false)

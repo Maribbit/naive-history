@@ -41,6 +41,7 @@ export default {
     create_event: 'Create Event',
     edit_event: 'Edit Event',
     yearDiff: '{count} year | {count} years',
+    synchronize: 'Sync',
   },
   exportPanel: {
     title: 'Export Data',

@@ -41,6 +41,7 @@ export default {
     create_event: '创建事件',
     edit_event: '编辑事件',
     yearDiff: '{count} 年',
+    synchronize: '同步',
   },
   exportPanel: {
     title: '导出数据',
