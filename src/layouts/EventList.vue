@@ -109,7 +109,8 @@
                 v-for="(event, index) in events"
                 :key="event.id"
                 :event="event"
-                :is-emphasized="emphasizedEventIndices.has(index)"
+                :is-emphasized="index === emphasizedEventIndex"
+                :is-sticky="!isScrolling && index === emphasizedEventIndex"
                 :ref="(el) => registerEventCard(el, index)"
               />
             </div>
@@ -128,7 +129,7 @@ import { useThemeVars } from 'naive-ui'
 import EventRailCard from '@/components/EventRailCard.vue'
 import { useHoverEventStore } from '@/stores/hoverEventStore'
 import { storeToRefs } from 'pinia'
-import { computed, ref, onMounted } from 'vue'
+import { computed, ref, onMounted, watch, nextTick } from 'vue'
 import { fuzzyDateOptionsToDate } from '@/utils/date-util'
 import { useElementHeight } from '@/composables/useElementSize'
 import { useIntersectionObserver } from '@/composables/useIntersectionObserver'
@@ -224,11 +225,17 @@ const { visibleIndices, observe, refreshObserver } = useIntersectionObserver({
 // 存储待观察的元素队列
 const pendingElements = ref<Array<{ element: Element; index: number }>>([])
 
+// 存储事件卡片的引用，用于滚动
+const eventCardElements = ref<Map<number, Element>>(new Map())
+
 const registerEventCard = (el: Element | { $el: Element } | null, index: number) => {
   if (el) {
     // 处理Vue组件实例或DOM元素
     const element = '$el' in el ? el.$el : el
     if (element instanceof Element) {
+      // 存储元素引用用于滚动
+      eventCardElements.value.set(index, element)
+
       // 尝试立即观察，如果观察器还未准备好，则加入队列（这可能发生在新添加列表的时候）
       if (!observe(element, index)) {
         pendingElements.value.push({ element, index })
@@ -272,7 +279,8 @@ const visibleEventRanges = computed(() => {
 
 const hoverEventStore = useHoverEventStore()
 
-const { hoveringEvent, isSyncHovering } = storeToRefs(hoverEventStore)
+const { hoveringEvent, isSyncHovering, shouldScrollToEvent, isScrolling } =
+  storeToRefs(hoverEventStore)
 
 const hoveringEventEarliestPadding = computed(() => {
   return !hoveringEvent.value
@@ -281,14 +289,14 @@ const hoveringEventEarliestPadding = computed(() => {
 })
 
 // 找到hoveringEvent应该插入的位置，并标记最接近的事件为emphasized
-const emphasizedEventIndices = computed(() => {
+const emphasizedEventIndex = computed(() => {
   if (
     isHoveringRail.value ||
     !hoveringEvent.value ||
     !isSyncHovering.value ||
     props.events.length === 0
   ) {
-    return new Set<number>()
+    return -1
   }
 
   const hoveringTimestamp = fuzzyDateOptionsToDate(
@@ -314,7 +322,6 @@ const emphasizedEventIndices = computed(() => {
 
   // left 现在是 hoveringEvent 应该插入的位置
   const insertPosition = left
-  const stickyIndices = new Set<number>()
 
   // 比较前一个和后一个事件，选择距离更近的一个
   let closestIndex = -1
@@ -343,11 +350,40 @@ const emphasizedEventIndices = computed(() => {
     closestIndex = prevDistance <= nextDistance ? insertPosition - 1 : insertPosition
   }
 
-  if (closestIndex >= 0) {
-    stickyIndices.add(closestIndex)
-  }
+  return closestIndex
+})
 
-  return stickyIndices
+// 滚动到强调的事件
+const scrollToEmphasizedEvent = async () => {
+  if (emphasizedEventIndex.value >= 0) {
+    const targetElement = eventCardElements.value.get(emphasizedEventIndex.value)
+    if (targetElement) {
+      // 设置滚动状态，禁用 sticky
+      hoverEventStore.setScrolling(true)
+
+      // 等待一帧确保样式更新
+      await nextTick()
+
+      // 滚动到元素
+      targetElement.scrollIntoView({
+        behavior: 'smooth',
+        block: 'center',
+      })
+
+      // 滚动完成后恢复 sticky 状态
+      setTimeout(() => {
+        hoverEventStore.setScrolling(false)
+      }, 500) // 给滚动动画足够的时间
+    }
+  }
+}
+
+// 监听滚动触发信号
+watch(shouldScrollToEvent, async (newValue) => {
+  if (newValue) {
+    await scrollToEmphasizedEvent()
+    hoverEventStore.resetScrollToEvent()
+  }
 })
 
 const themeVars = useThemeVars()

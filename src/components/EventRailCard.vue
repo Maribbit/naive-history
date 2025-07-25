@@ -17,6 +17,7 @@
           class="synchronize-button"
           @mouseenter="handleSyncMouseEnter"
           @mouseleave="handleSyncMouseLeave"
+          @click.stop="handleSyncClick"
         >
           {{ t('event.synchronize') }}
         </n-button>
@@ -61,9 +62,14 @@ import { useI18n } from 'vue-i18n'
 
 const { t } = useI18n()
 
-const { event, isEmphasized = false } = defineProps<{
+const {
+  event,
+  isEmphasized = false,
+  isSticky = false,
+} = defineProps<{
   event: RuntimeEvent
   isEmphasized?: boolean
+  isSticky?: boolean
 }>()
 
 const hoverEventStore = useHoverEventStore()
@@ -75,7 +81,7 @@ const isHovered = ref(false)
 const isSyncHovered = ref(false)
 
 const emphasizedEventStyle = computed(() => ({
-  position: 'sticky',
+  position: isSticky ? 'sticky' : 'static',
   top: '0',
   bottom: '0',
   zIndex: 10,
@@ -105,6 +111,10 @@ const handleSyncMouseEnter = () => {
 const handleSyncMouseLeave = () => {
   isSyncHovered.value = false
   hoverEventStore.stopSyncHovering()
+}
+
+const handleSyncClick = () => {
+  hoverEventStore.triggerScrollToEvent()
 }
 
 const isExpanded = ref(false)
