@@ -59,6 +59,7 @@ import { NIcon, useThemeVars, NTag, NButton } from 'naive-ui'
 import { useDrawerStore } from '@/stores/drawerStore'
 import { useHoverEventStore } from '@/stores/hoverEventStore'
 import { useI18n } from 'vue-i18n'
+import { calculateYearOpacity } from '@/utils/color'
 
 const { t } = useI18n()
 
@@ -145,9 +146,18 @@ const yearDiffText = computed(() => {
 const yearDiffColor = computed(() => {
   if (isHovered.value || !hoverEventStore.hoveringEvent || !hoverEventStore.isSyncHovering)
     return {}
+
+  const absYearDiff = Math.abs(yearDiffNumber.value)
+  const opacity = calculateYearOpacity(absYearDiff, 250, 0.65)
+
+  // Convert opacity to hex (2 digits)
+  const opacityHex = Math.round(opacity * 255)
+    .toString(16)
+    .padStart(2, '0')
+
   return yearDiffNumber.value < 0
-    ? { color: '#8B451355', textColor: 'white' } // Muted brown instead of dark red
-    : { color: '#4682B455', textColor: 'white' } // Steel blue instead of bright blue
+    ? { color: `#8B4513${opacityHex}`, textColor: 'white', borderColor: 'transparent' }
+    : { color: `#4682B4${opacityHex}`, textColor: 'white', borderColor: 'transparent' }
 })
 </script>
 

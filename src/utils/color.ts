@@ -68,3 +68,43 @@ export function generateTagColorObject(baseColor: string | undefined): {
     textColor: getOptimalTextColor(baseColor),
   }
 }
+
+/**
+ * Calculate opacity based on year difference with logarithmic scaling
+ *
+ * Why logarithmic scaling?
+ * - Human perception of differences is logarithmic (Weber-Fechner law)
+ * - We want big visual changes for small year differences (1 vs 10 years)
+ * - But smaller visual changes for large year differences (1000 vs 1100 years)
+ *
+ * @param yearDiff - Absolute year difference (0 to maxRange)
+ * @param maxRange - Maximum year range (default: 250)
+ * @param maxOpacityReduction - How much opacity to reduce at maximum (0-1, default: 0.65)
+ * @returns opacity value between (1 - maxOpacityReduction) and 1
+ */
+export function calculateYearOpacity(
+  yearDiff: number,
+  maxRange: number = 250,
+  maxOpacityReduction: number = 0.65,
+): number {
+  // Step 1: Normalize to 0-1 range
+  // Example: 50 years / 250 max = 0.2
+  const normalizedDiff = Math.min(yearDiff / maxRange, 1)
+
+  // Step 2: Apply logarithmic scaling
+  // log(1 + x*9) creates a curve where:
+  // - Small inputs (0-0.1) have steep slope (big visual changes)
+  // - Large inputs (0.9-1.0) have gentle slope (small visual changes)
+  // The "9" makes the curve steeper - larger values = more dramatic curve
+  const logScale = Math.log(1 + normalizedDiff * 9) / Math.log(10)
+
+  // Step 3: Convert to opacity
+  // Start at 1 (fully opaque) and reduce by (logScale * maxOpacityReduction)
+  // Example results with maxRange=250, maxOpacityReduction=0.65:
+  // - 0 years → opacity 1.0 (100%)
+  // - 25 years → opacity ~0.85 (85%)
+  // - 50 years → opacity ~0.75 (75%)
+  // - 125 years → opacity ~0.55 (55%)
+  // - 250 years → opacity ~0.35 (35%)
+  return 1 - logScale * maxOpacityReduction
+}
