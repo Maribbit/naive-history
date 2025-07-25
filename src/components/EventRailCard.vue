@@ -130,22 +130,24 @@ const handleEdit = () => {
 }
 
 const yearDiffNumber = computed(() => {
-  if (isHovered.value || !isEmphasized || !hoverEventStore.hoveringEvent) return 0 // No need to calculate if not hovered or emphasized
+  if (isHovered.value || !hoverEventStore.hoveringEvent || !hoverEventStore.isSyncHovering) return 0 // No need to calculate if not hovered or emphasized
   const hoveringYear = hoverEventStore.hoveringEvent.date.year
   const eventYear = event.date.year
   return eventYear - hoveringYear
 })
 
 const yearDiffText = computed(() => {
-  if (isHovered.value || !isEmphasized || !hoverEventStore.hoveringEvent) return '' // No need to calculate if not hovered or emphasized
-  return `${yearDiffNumber.value < 0 ? t('event.yearDiff', { count: yearDiffNumber.value }) : '+' + t('event.yearDiff', { count: yearDiffNumber.value })}`
+  if (isHovered.value || !hoverEventStore.hoveringEvent || !hoverEventStore.isSyncHovering)
+    return '' // No need to calculate if not hovered or emphasized
+  return `${yearDiffNumber.value < 0 ? yearDiffNumber.value : '+' + yearDiffNumber.value}`
 })
 
 const yearDiffColor = computed(() => {
-  if (isHovered.value || !isEmphasized || !hoverEventStore.hoveringEvent) return {}
+  if (isHovered.value || !hoverEventStore.hoveringEvent || !hoverEventStore.isSyncHovering)
+    return {}
   return yearDiffNumber.value < 0
-    ? { color: 'darkred', textColor: 'white' }
-    : { color: 'blue', textColor: 'white' }
+    ? { color: '#8B451355', textColor: 'white' } // Muted brown instead of dark red
+    : { color: '#4682B455', textColor: 'white' } // Steel blue instead of bright blue
 })
 </script>
 
