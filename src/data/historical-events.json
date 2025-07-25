@@ -4009,6 +4009,30 @@
       }
     },
     {
+      "id": "ec2d02c0-7080-42c9-9aeb-0705e0aacc16",
+      "date": "1120",
+      "title": {
+        "zhCN": "伊本·图费勒出生",
+        "enUS": "Birth of Ibn Tufail"
+      },
+      "description": {
+        "zhCN": "著名阿拉伯安达卢斯哲学家、小说家、医生伊本·图费勒出生，他撰写了哲学小说《哈义·本·叶格赞》，对欧洲启蒙思想产生了一定影响。",
+        "enUS": "The renowned Arab-Andalusian philosopher, novelist, and physician Ibn Tufail was born. He authored the philosophical novel 'Hayy ibn Yaqdhan,' which had some influence on European Enlightenment thought."
+      }
+    },
+    {
+      "id": "9a1914a3-0fcb-4a8a-ad39-316ea65d945f",
+      "date": "1122-09-23",
+      "title": {
+        "zhCN": "《沃尔姆斯宗教协定》签订",
+        "enUS": "Concordat of Worms Signed"
+      },
+      "description": {
+        "zhCN": "神圣罗马帝国皇帝亨利五世与教皇卡利克斯特二世签订协议，结束了长期以来的叙任权之争，规定了世俗君主和教会在主教叙任上的权限。",
+        "enUS": "Holy Roman Emperor Henry V and Pope Callixtus II signed an agreement, ending the long-standing Investiture Controversy by defining the powers of secular rulers and the Church in appointing bishops."
+      }
+    },
+    {
       "id": "ea7076c0-fc46-48b3-aa6c-2df52b28fd54",
       "date": "1126-11",
       "title": {
@@ -4033,6 +4057,30 @@
       }
     },
     {
+      "id": "eaafd6f7-acc7-4c1c-8c3a-50dc0b58f263",
+      "date": "1130",
+      "title": {
+        "zhCN": "西西里王国建立",
+        "enUS": "Kingdom of Sicily Established"
+      },
+      "description": {
+        "zhCN": "诺曼人鲁杰罗二世将西西里伯国和意大利南部的诺曼领地合并，建立了西西里王国，融合了诺曼、拜占庭和阿拉伯文化。",
+        "enUS": "Roger II, a Norman, merged the County of Sicily with his Norman territories in Southern Italy to establish the Kingdom of Sicily, blending Norman, Byzantine, and Arab cultures."
+      }
+    },
+    {
+      "id": "51283acf-21ad-42cb-8110-46bb72e8b4a9",
+      "date": "1140",
+      "title": {
+        "zhCN": "格拉提安《教会法汇要》完成",
+        "enUS": "Gratian's Decretum Completed"
+      },
+      "description": {
+        "zhCN": "博洛尼亚大学的修士格拉提安编纂了《教会法汇要》，系统整理了教会法，成为中世纪欧洲法学教育和实践的基础。",
+        "enUS": "Gratian, a monk from the University of Bologna, compiled the Decretum, systematically organizing canon law and establishing it as a foundational text for legal education and practice in medieval Europe."
+      }
+    },
+    {
       "id": "5db9851b-f175-496d-bcda-a74cef643601",
       "date": "1142",
       "title": {
@@ -4042,6 +4090,42 @@
       "description": {
         "zhCN": "南宋与金朝达成和议，宋向金称臣，割地赔款，岳飞等主战派将领被害，虽换来短暂和平，但也加深了民族矛盾。",
         "enUS": "The Southern Song and Jin dynasties reached a peace agreement. Song became a vassal of Jin, ceded territory, and paid indemnities. Pro-war generals like Yue Fei were killed. While this brought a brief period of peace, it also intensified ethnic tensions."
+      }
+    },
+    {
+      "id": "ad03a4dd-f377-4696-bcad-5ea2dbfd6e77",
+      "date": "1144-12-23",
+      "title": {
+        "zhCN": "埃德萨伯国陷落",
+        "enUS": "Fall of the County of Edessa"
+      },
+      "description": {
+        "zhCN": "伊马德丁·赞吉率领的穆斯林军队攻陷十字军建立的埃德萨伯国，引发了第二次十字军东征。",
+        "enUS": "The Muslim army led by Imad ad-Din Zengi captured the Crusader County of Edessa, triggering the Second Crusade."
+      }
+    },
+    {
+      "id": "3561735e-1caa-42fd-a73f-f7456b80a56a",
+      "date": "1147-06",
+      "title": {
+        "zhCN": "第二次十字军东征开始",
+        "enUS": "Second Crusade Begins"
+      },
+      "description": {
+        "zhCN": "在埃德萨伯国陷落后，教皇尤金三世和圣伯纳德号召发起了第二次十字军东征，由法国国王路易七世和德意志国王康拉德三世率领。",
+        "enUS": "After the fall of the County of Edessa, Pope Eugene III and Bernard of Clairvaux called for the Second Crusade, led by King Louis VII of France and King Conrad III of Germany."
+      }
+    },
+    {
+      "id": "ecc04499-117a-46be-9cb8-fbfd9d86725d",
+      "date": "1147-10",
+      "title": {
+        "zhCN": "第二次十字军东征途经拜占庭",
+        "enUS": "Second Crusade Passes Through Byzantium"
+      },
+      "description": {
+        "zhCN": "第二次十字军的军队途经拜占庭帝国前往圣地，其混乱的行为和与拜占庭皇帝曼努埃尔一世的摩擦加剧了东西方之间的不信任。",
+        "enUS": "The armies of the Second Crusade passed through the Byzantine Empire on their way to the Holy Land. Their disorderly conduct and friction with Byzantine Emperor Manuel I intensified distrust between East and West."
       }
     },
     {
@@ -4057,6 +4141,54 @@
       }
     },
     {
+      "id": "cb0a9220-17d0-4134-bb2f-7b6738f78697",
+      "date": "1169-03",
+      "title": {
+        "zhCN": "萨拉丁占领埃及",
+        "enUS": "Saladin Occupies Egypt"
+      },
+      "description": {
+        "zhCN": "萨拉丁（萨拉赫丁·尤素福·伊本·艾优布）率领军队进入埃及，并逐渐控制了法蒂玛王朝的政权。",
+        "enUS": "Saladin (Salah ad-Din Yusuf ibn Ayyub) led his army into Egypt and gradually gained control of the Fatimid dynasty's government."
+      }
+    },
+    {
+      "id": "e1aafba1-6865-481d-95a4-31c42496c5c4",
+      "date": "1171-09-17",
+      "title": {
+        "zhCN": "法蒂玛王朝灭亡",
+        "enUS": "Fall of the Fatimid Dynasty"
+      },
+      "description": {
+        "zhCN": "萨拉丁废黜了法蒂玛王朝的最后一位哈里发，并宣布效忠阿拔斯哈里发，标志着法蒂玛王朝的正式终结和阿尤布王朝的建立。",
+        "enUS": "Saladin deposed the last Fatimid Caliph and declared allegiance to the Abbasid Caliph, marking the official end of the Fatimid dynasty and the establishment of the Ayyubid dynasty."
+      }
+    },
+    {
+      "id": "5db1add0-077e-433b-a007-427c75f46a5f",
+      "date": "1176-09-17",
+      "title": {
+        "zhCN": "密列奥塞法隆战役",
+        "enUS": "Battle of Myriokephalon"
+      },
+      "description": {
+        "zhCN": "曼努埃尔一世率领的拜占庭军队在密列奥塞法隆被塞尔柱罗姆苏丹国军队击败，此战终结了拜占庭收复小亚细亚内陆的希望，是帝国走向衰落的重要标志。",
+        "enUS": "The Byzantine army, led by Manuel I, was defeated by the Seljuk Sultanate of Rum at the Battle of Myriokephalon. This battle ended Byzantine hopes of reconquering inland Asia Minor and was a significant marker of the empire's decline."
+      }
+    },
+    {
+      "id": "61a6f7a8-69f0-4516-b3e5-f0fe7d7c7339",
+      "date": "1182",
+      "title": {
+        "zhCN": "拉丁人大屠杀",
+        "enUS": "Massacre of the Latins"
+      },
+      "description": {
+        "zhCN": "君士坦丁堡爆发针对西方拉丁商人的大规模排外屠杀，反映了拜占庭民众对西方日益增长的仇恨和经济不满，加剧了东西方的隔阂。",
+        "enUS": "A large-scale xenophobic massacre targeting Western Latin merchants erupted in Constantinople, reflecting the growing hatred and economic discontent of the Byzantine populace towards the West, deepening the divide between East and West."
+      }
+    },
+    {
       "id": "921f3a62-dd17-4afa-b03d-27a791837d64",
       "date": "1185",
       "title": {
@@ -4066,6 +4198,66 @@
       "description": {
         "zhCN": "源义经在坛之浦海战中歼灭平氏，幼帝安德天皇投海，源赖朝成为实际统治者。",
         "enUS": "Minamoto no Yoshitsune destroyed the Taira clan in the naval battle of Dan-no-ura, where child Emperor Antoku drowned, leaving Minamoto no Yoritomo as de facto ruler."
+      }
+    },
+    {
+      "id": "ef749f49-4fd8-43d3-b739-c604d4185b19",
+      "date": "1185",
+      "title": {
+        "zhCN": "保加利亚第二帝国建立",
+        "enUS": "Second Bulgarian Empire Established"
+      },
+      "description": {
+        "zhCN": "由于拜占庭帝国的衰弱和内乱，保加利亚爆发起义，建立了独立的保加利亚第二帝国，重新获得巴尔干地区的控制权。",
+        "enUS": "Due to the decline and internal strife of the Byzantine Empire, a rebellion erupted in Bulgaria, leading to the establishment of the independent Second Bulgarian Empire, regaining control over the Balkan region."
+      }
+    },
+    {
+      "id": "e353ef74-2db5-4afa-ad96-a254c105e356",
+      "date": "1185-09-11",
+      "title": {
+        "zhCN": "安德洛尼卡一世·科穆宁被废黜与处决",
+        "enUS": "Andronikos I Komnenos Deposed and Executed"
+      },
+      "description": {
+        "zhCN": "安德洛尼卡一世因其暴政和残忍而遭到民众反抗并被废黜处决，标志着科穆宁王朝的结束，帝国陷入混乱。",
+        "enUS": "Andronikos I was overthrown and executed by popular revolt due to his tyranny and cruelty, marking the end of the Komnenian dynasty and plunging the empire into chaos."
+      }
+    },
+    {
+      "id": "1527738a-72ad-4492-a86e-167105c16260",
+      "date": "1187-07-04",
+      "title": {
+        "zhCN": "哈丁战役",
+        "enUS": "Battle of Hattin"
+      },
+      "description": {
+        "zhCN": "萨拉丁率领的穆斯林军队在哈丁战役中决定性地击败十字军，几乎歼灭了耶路撒冷王国的全部兵力。",
+        "enUS": "Saladin's Muslim army decisively defeated the Crusader forces at the Battle of Hattin, virtually annihilating the entire military strength of the Kingdom of Jerusalem."
+      }
+    },
+    {
+      "id": "091bf408-c1eb-4669-8d40-bea70dd0e50b",
+      "date": "1187-10-02",
+      "title": {
+        "zhCN": "耶路撒冷被萨拉丁收复",
+        "enUS": "Jerusalem Recaptured by Saladin"
+      },
+      "description": {
+        "zhCN": "萨拉丁在哈丁战役胜利后，兵不血刃地收复了耶路撒冷，结束了十字军对该城88年的统治，引发了第三次十字军东征。",
+        "enUS": "After his victory at the Battle of Hattin, Saladin recaptured Jerusalem without bloodshed, ending 88 years of Crusader rule over the city and triggering the Third Crusade."
+      }
+    },
+    {
+      "id": "08768824-4b8f-4813-9ed1-9f1ef7ae7dd3",
+      "date": "1189-05",
+      "title": {
+        "zhCN": "第三次十字军东征开始",
+        "enUS": "Third Crusade Begins"
+      },
+      "description": {
+        "zhCN": "为响应萨拉丁对耶路撒冷的收复，欧洲主要君主（腓特烈一世、理查一世、腓力二世）发起了第三次十字军东征。",
+        "enUS": "In response to Saladin's recapture of Jerusalem, major European monarchs (Frederick I, Richard I, Philip II) launched the Third Crusade."
       }
     },
     {
@@ -5478,7 +5670,12 @@
         "10d7cae4-6aec-4740-b854-b4d767cdbc89",
         "501545b2-ed77-41c0-8c77-a940d67626c8",
         "aae99f7f-798a-49f2-8c4b-8bb7cd42f360",
-        "6d5e7067-e00b-47d6-bab8-0d3df7dca8a6"
+        "6d5e7067-e00b-47d6-bab8-0d3df7dca8a6",
+        "ecc04499-117a-46be-9cb8-fbfd9d86725d",
+        "5db1add0-077e-433b-a007-427c75f46a5f",
+        "61a6f7a8-69f0-4516-b3e5-f0fe7d7c7339",
+        "ef749f49-4fd8-43d3-b739-c604d4185b19",
+        "e353ef74-2db5-4afa-ad96-a254c105e356"
       ]
     },
     {
@@ -5539,8 +5736,13 @@
         "cfd9dd6f-5422-425d-b2c4-46ea492b88cd",
         "7209d149-d3d7-44a2-abed-9e5d267e465f",
         "42ae247e-1902-43ce-b886-00c4be30c11a",
-        "6d5e7067-e00b-47d6-bab8-0d3df7dca8a6",
         "ffb08446-0792-4731-bedb-2aaf530a7f74",
+        "ec2d02c0-7080-42c9-9aeb-0705e0aacc16",
+        "ad03a4dd-f377-4696-bcad-5ea2dbfd6e77",
+        "cb0a9220-17d0-4134-bb2f-7b6738f78697",
+        "e1aafba1-6865-481d-95a4-31c42496c5c4",
+        "1527738a-72ad-4492-a86e-167105c16260",
+        "091bf408-c1eb-4669-8d40-bea70dd0e50b",
         "a3306b15-0eb4-4f16-8f67-0f56989a075e"
       ]
     },
@@ -5690,7 +5892,14 @@
         "dc48a688-08d8-4268-84fe-6533f33fd8af",
         "1b40acf6-e396-49e6-bb02-3661b3a951dd",
         "6d5e7067-e00b-47d6-bab8-0d3df7dca8a6",
-        "610977d0-776d-4fe2-869a-845918322433"
+        "610977d0-776d-4fe2-869a-845918322433",
+        "9a1914a3-0fcb-4a8a-ad39-316ea65d945f",
+        "eaafd6f7-acc7-4c1c-8c3a-50dc0b58f263",
+        "51283acf-21ad-42cb-8110-46bb72e8b4a9",
+        "ad03a4dd-f377-4696-bcad-5ea2dbfd6e77",
+        "3561735e-1caa-42fd-a73f-f7456b80a56a",
+        "091bf408-c1eb-4669-8d40-bea70dd0e50b",
+        "08768824-4b8f-4813-9ed1-9f1ef7ae7dd3"
       ]
     },
     {
@@ -5792,6 +6001,10 @@
         "dc48a688-08d8-4268-84fe-6533f33fd8af",
         "610977d0-776d-4fe2-869a-845918322433",
         "2af782aa-ac94-4302-be5e-dd95db1f2925",
+        "ec2d02c0-7080-42c9-9aeb-0705e0aacc16",
+        "9a1914a3-0fcb-4a8a-ad39-316ea65d945f",
+        "eaafd6f7-acc7-4c1c-8c3a-50dc0b58f263",
+        "51283acf-21ad-42cb-8110-46bb72e8b4a9",
         "9ead4741-48d0-457a-9f33-df70b1f56ea4",
         "5c224853-89f4-4f14-8fbd-191ee4cc0b44",
         "08bff2ca-1e11-4abf-a9b4-e74dfcb3f06d"
@@ -6064,9 +6277,23 @@
         "6d5e7067-e00b-47d6-bab8-0d3df7dca8a6",
         "610977d0-776d-4fe2-869a-845918322433",
         "ffb08446-0792-4731-bedb-2aaf530a7f74",
+        "9a1914a3-0fcb-4a8a-ad39-316ea65d945f",
         "ea7076c0-fc46-48b3-aa6c-2df52b28fd54",
         "7ac78835-1af8-4393-a786-dda6688b9815",
+        "eaafd6f7-acc7-4c1c-8c3a-50dc0b58f263",
         "5db9851b-f175-496d-bcda-a74cef643601",
+        "ad03a4dd-f377-4696-bcad-5ea2dbfd6e77",
+        "3561735e-1caa-42fd-a73f-f7456b80a56a",
+        "ecc04499-117a-46be-9cb8-fbfd9d86725d",
+        "cb0a9220-17d0-4134-bb2f-7b6738f78697",
+        "e1aafba1-6865-481d-95a4-31c42496c5c4",
+        "5db1add0-077e-433b-a007-427c75f46a5f",
+        "61a6f7a8-69f0-4516-b3e5-f0fe7d7c7339",
+        "ef749f49-4fd8-43d3-b739-c604d4185b19",
+        "e353ef74-2db5-4afa-ad96-a254c105e356",
+        "1527738a-72ad-4492-a86e-167105c16260",
+        "091bf408-c1eb-4669-8d40-bea70dd0e50b",
+        "08768824-4b8f-4813-9ed1-9f1ef7ae7dd3",
         "1ed064a3-42fd-49db-b6db-56b62ca33dc0",
         "c84d8406-aaf7-4262-8dcf-547b29ce3939",
         "a3306b15-0eb4-4f16-8f67-0f56989a075e",
@@ -6195,7 +6422,9 @@
         "6db0b224-8d21-464a-a036-de6c671303ba",
         "a268f1c5-804f-450b-9c74-eb037158b107",
         "f2e6b461-5313-4d0d-ac9d-56c137f6147f",
-        "1b40acf6-e396-49e6-bb02-3661b3a951dd"
+        "1b40acf6-e396-49e6-bb02-3661b3a951dd",
+        "42ae247e-1902-43ce-b886-00c4be30c11a",
+        "51283acf-21ad-42cb-8110-46bb72e8b4a9"
       ]
     },
     {
@@ -6339,6 +6568,11 @@
         "aae99f7f-798a-49f2-8c4b-8bb7cd42f360",
         "ffb08446-0792-4731-bedb-2aaf530a7f74",
         "ea7076c0-fc46-48b3-aa6c-2df52b28fd54",
+        "ad03a4dd-f377-4696-bcad-5ea2dbfd6e77",
+        "5db1add0-077e-433b-a007-427c75f46a5f",
+        "61a6f7a8-69f0-4516-b3e5-f0fe7d7c7339",
+        "e353ef74-2db5-4afa-ad96-a254c105e356",
+        "1527738a-72ad-4492-a86e-167105c16260",
         "c84d8406-aaf7-4262-8dcf-547b29ce3939",
         "a3306b15-0eb4-4f16-8f67-0f56989a075e",
         "8b99b814-dd6a-4ff1-ab40-ce19fd730347",
@@ -6386,5 +6620,5 @@
       ]
     }
   ],
-  "createdAt": 1753430127997
+  "createdAt": 1753455489361
 }
