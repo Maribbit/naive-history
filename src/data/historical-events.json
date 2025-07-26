@@ -4465,6 +4465,18 @@
       }
     },
     {
+      "id": "0cb9d901-79fc-483b-ac16-31823b104cdb",
+      "date": "1260-09-03",
+      "title": {
+        "zhCN": "艾因贾鲁特战役",
+        "enUS": "Battle of Ain Jalut"
+      },
+      "description": {
+        "zhCN": "埃及马穆鲁克军队在艾因贾鲁特战役中击败了蒙古军队，这是蒙古西征以来首次重大失败，阻止了蒙古人进一步向非洲和中东扩张。",
+        "enUS": "The Egyptian Mamluk army defeated the Mongol forces at the Battle of Ain Jalut. This was the first major defeat for the Mongols since their westward expansion, halting their further advance into Africa and the Middle East."
+      }
+    },
+    {
       "id": "ea039ea8-e903-4546-b479-83989ae2e14c",
       "date": "1261",
       "title": {
@@ -4537,6 +4549,18 @@
       }
     },
     {
+      "id": "3c4358a3-50b8-4361-b096-eee6a0fd3ef2",
+      "date": "1291-05-18",
+      "title": {
+        "zhCN": "阿卡城陷落",
+        "enUS": "Fall of Acre"
+      },
+      "description": {
+        "zhCN": "马穆鲁克军队攻陷十字军在黎凡特的最后一个主要据点阿卡城，标志着十字军在圣地统治的彻底终结。",
+        "enUS": "The Mamluk army captured Acre, the last major Crusader stronghold in the Levant, marking the definitive end of Crusader rule in the Holy Land."
+      }
+    },
+    {
       "id": "7982cf59-9edf-459e-bc39-d48a995e8d1d",
       "date": "1294-02-18",
       "title": {
@@ -4549,6 +4573,30 @@
       }
     },
     {
+      "id": "4b393c2e-c74f-49f9-95b1-6939f8d82a45",
+      "date": "1299",
+      "title": {
+        "zhCN": "奥斯曼帝国建立",
+        "enUS": "Ottoman Empire Established"
+      },
+      "description": {
+        "zhCN": "奥斯曼一世在安纳托利亚西北部建立了奥斯曼贝伊国，标志着奥斯曼帝国的肇始，该国将逐步崛起为横跨欧亚非的大帝国。",
+        "enUS": "Osman I established the Ottoman Beylik in northwestern Anatolia, marking the beginning of the Ottoman Empire, which would gradually rise to become a vast empire spanning Europe, Asia, and Africa."
+      }
+    },
+    {
+      "id": "1033f1ce-f51c-4fc9-9824-de3d1dc6405c",
+      "date": "1309-03-09",
+      "title": {
+        "zhCN": "教廷迁往阿维尼翁（阿维尼翁之囚）",
+        "enUS": "Papacy Moves to Avignon (Avignon Papacy)"
+      },
+      "description": {
+        "zhCN": "教皇克莱门特五世在法王腓力四世的压力下将教廷迁至法国阿维尼翁，开始了持续近70年的“阿维尼翁之囚”时期，削弱了教皇的普世权威。",
+        "enUS": "Under pressure from French King Philip IV, Pope Clement V moved the Papacy to Avignon, France, beginning nearly 70 years of the 'Avignon Papacy,' which weakened the Pope's universal authority."
+      }
+    },
+    {
       "id": "9ead4741-48d0-457a-9f33-df70b1f56ea4",
       "date": "1313",
       "title": {
@@ -4558,6 +4606,30 @@
       "description": {
         "zhCN": "元仁宗恢复因元太祖和忽必烈曾废除的科举制度，以儒家经典为主要考试内容，对稳定统治和文化传承起到一定作用。",
         "enUS": "Emperor Renzong of Yuan restored the imperial examination system, which had been abolished by Emperor Taizu and Kublai Khan. With Confucian classics as the main examination content, it played a role in stabilizing governance and cultural inheritance."
+      }
+    },
+    {
+      "id": "cf193fee-535c-460c-a4b6-d8fe515582c5",
+      "date": "1321",
+      "title": {
+        "zhCN": "安德洛尼卡内战",
+        "enUS": "Andronikos Civil War"
+      },
+      "description": {
+        "zhCN": "拜占庭帝国爆发祖孙两代安德洛尼卡皇帝之间的内战，严重削弱了帝国的国力，并为塞尔维亚和奥斯曼土耳其的扩张创造了机会。",
+        "enUS": "A civil war erupted within the Byzantine Empire between Emperor Andronikos II Palaiologos and his grandson Andronikos III Palaiologos. This conflict severely weakened the empire, creating opportunities for the expansion of Serbia and the Ottoman Turks."
+      }
+    },
+    {
+      "id": "d31aa147-4da5-4b93-b702-9ae7a2c0c2c9",
+      "date": "1326",
+      "title": {
+        "zhCN": "奥斯曼帝国迁都布尔萨",
+        "enUS": "Ottoman Empire Moves Capital to Bursa"
+      },
+      "description": {
+        "zhCN": "奥斯曼一世之子奥尔汗一世攻陷拜占庭重镇布尔萨，并将其定为奥斯曼帝国的首个重要首都，标志着奥斯曼国家实力的进一步增强。",
+        "enUS": "Orhan I, son of Osman I, captured the important Byzantine city of Bursa and made it the Ottoman Empire's first significant capital, marking a further strengthening of the Ottoman state."
       }
     },
     {
@@ -4597,6 +4669,54 @@
       }
     },
     {
+      "id": "a183b8e5-f649-4269-b149-91618fb63814",
+      "date": "1337-11-01",
+      "title": {
+        "zhCN": "英法百年战争爆发",
+        "enUS": "Hundred Years' War Begins"
+      },
+      "description": {
+        "zhCN": "英格兰国王爱德华三世要求继承法国王位，导致英格兰和法兰西之间爆发了长达百年的战争，对两国社会和政治格局产生深远影响。",
+        "enUS": "King Edward III of England claimed the French throne, leading to the Hundred Years' War between England and France, which profoundly impacted the social and political structures of both nations."
+      }
+    },
+    {
+      "id": "6b522bfd-8cda-4a45-82f7-10e552b50c3a",
+      "date": "1341",
+      "title": {
+        "zhCN": "第二次帕里奥洛格斯内战",
+        "enUS": "Second Palaiologan Civil War"
+      },
+      "description": {
+        "zhCN": "约翰六世·坎塔库泽努斯与约翰五世·帕里奥洛格斯之间爆发第二次内战，双方都引入外国势力（包括奥斯曼土耳其人）参战，进一步加速了帝国的崩溃。",
+        "enUS": "A second civil war erupted between John VI Kantakouzenos and John V Palaiologos. Both sides involved foreign powers, including the Ottoman Turks, further accelerating the empire's collapse."
+      }
+    },
+    {
+      "id": "2de2386a-dc84-4b5c-9819-e98f7275e89b",
+      "date": "1347",
+      "title": {
+        "zhCN": "黑死病传入拜占庭",
+        "enUS": "Black Death Reaches Byzantium"
+      },
+      "description": {
+        "zhCN": "毁灭性的黑死病席卷欧洲，也传入拜占庭帝国，导致人口锐减和社会秩序进一步瓦解。",
+        "enUS": "The devastating Black Death swept across Europe and reached the Byzantine Empire, leading to a drastic population decline and further disintegration of social order."
+      }
+    },
+    {
+      "id": "ddcd804b-2cb2-47d1-a61a-e3a179ede279",
+      "date": "1347",
+      "title": {
+        "zhCN": "黑死病传入欧洲",
+        "enUS": "Black Death Reaches Europe"
+      },
+      "description": {
+        "zhCN": "毁灭性的黑死病（鼠疫）通过商船传入欧洲，导致欧洲人口锐减约三分之一到二分之一，对社会、经济和文化产生巨大冲击。",
+        "enUS": "The devastating Black Death (bubonic plague) arrived in Europe via merchant ships, causing a reduction of roughly one-third to one-half of Europe's population and immense impacts on society, economy, and culture."
+      }
+    },
+    {
       "id": "907fab48-e1af-448e-b2af-19d60a041fea",
       "date": "1348",
       "title": {
@@ -4618,6 +4738,42 @@
       "description": {
         "zhCN": "元末，黄河泛滥，政府强征民夫治河，引发刘福通、韩山童等领导的红巾军起义，拉开了元末农民大起义的序幕。",
         "enUS": "In the late Yuan Dynasty, the Yellow River overflowed, and the government conscripted laborers for flood control, triggering the Red Turban Rebellion led by Liu Futong, Han Shantong, and others. This marked the beginning of the great peasant uprisings at the end of the Yuan Dynasty."
+      }
+    },
+    {
+      "id": "9508af33-dbb4-4746-bae1-2d9c59d98a06",
+      "date": "1354",
+      "title": {
+        "zhCN": "盖利博卢地震与奥斯曼土耳其登陆欧洲",
+        "enUS": "Gallipoli Earthquake and Ottoman Landing in Europe"
+      },
+      "description": {
+        "zhCN": "盖利博卢发生地震，震毁了该地的拜占庭防御工事。奥斯曼土耳其人趁机占领了这座战略要地，在欧洲建立了第一个永久立足点，开始了对巴尔干的征服。",
+        "enUS": "An earthquake struck Gallipoli, destroying its Byzantine fortifications. The Ottoman Turks seized the opportunity to occupy this strategic location, establishing their first permanent foothold in Europe and beginning their conquest of the Balkans."
+      }
+    },
+    {
+      "id": "91752821-bf31-478a-9d8d-fa6c1a8ebb95",
+      "date": "1356-09-19",
+      "title": {
+        "zhCN": "普瓦捷战役",
+        "enUS": "Battle of Poitiers"
+      },
+      "description": {
+        "zhCN": "英格兰军队在“黑太子”爱德华的指挥下，在普瓦捷战役中大败法军，俘虏了法国国王约翰二世，进一步打击了法国的国力。",
+        "enUS": "The English army, under the command of Edward the 'Black Prince,' decisively defeated the French forces at the Battle of Poitiers, capturing King John II of France and further crippling France's national power."
+      }
+    },
+    {
+      "id": "35d6bc50-05fa-43db-80be-184559979b91",
+      "date": "1359",
+      "title": {
+        "zhCN": "穆拉德一世即位奥斯曼苏丹",
+        "enUS": "Murad I Ascends as Ottoman Sultan"
+      },
+      "description": {
+        "zhCN": "穆拉德一世即位奥斯曼苏丹，他继续奥斯曼帝国的扩张政策，建立近卫军，并开始向巴尔干半岛推进。",
+        "enUS": "Murad I ascended as Ottoman Sultan. He continued the Ottoman Empire's expansionist policies, established the Janissaries, and began advancing into the Balkan Peninsula."
       }
     },
     {
@@ -4657,6 +4813,102 @@
       }
     },
     {
+      "id": "f60025dd-4d19-4558-bdd2-33378dcbca6d",
+      "date": "1370",
+      "title": {
+        "zhCN": "帖木儿帝国建立",
+        "enUS": "Timurid Empire Established"
+      },
+      "description": {
+        "zhCN": "帖木儿在中亚建立了帖木儿帝国，他自称是成吉思汗的继承者，并展开大规模军事征服，对伊斯兰世界和周边地区产生深远影响。",
+        "enUS": "Timur established the Timurid Empire in Central Asia. Claiming to be a descendant of Genghis Khan, he embarked on vast military conquests, profoundly impacting the Islamic world and surrounding regions."
+      }
+    },
+    {
+      "id": "4c2b225b-26f4-4227-aa24-45c09db17036",
+      "date": "1373",
+      "title": {
+        "zhCN": "拜占庭帝国成为奥斯曼附庸",
+        "enUS": "Byzantine Empire Becomes Ottoman Vassal"
+      },
+      "description": {
+        "zhCN": "拜占庭皇帝约翰五世·帕里奥洛格斯被迫向奥斯曼苏丹穆拉德一世称臣纳贡，标志着拜占庭帝国彻底沦为奥斯曼帝国的附庸国。",
+        "enUS": "Byzantine Emperor John V Palaiologos was forced to become a vassal of Ottoman Sultan Murad I, marking the complete subjugation of the Byzantine Empire to the Ottoman Empire."
+      }
+    },
+    {
+      "id": "6ced8b5f-cf97-4c8f-b7cc-d098af310a79",
+      "date": "1378-09-20",
+      "title": {
+        "zhCN": "西方大分裂开始",
+        "enUS": "Western Schism Begins"
+      },
+      "description": {
+        "zhCN": "罗马和阿维尼翁同时选出教皇，导致西方教会出现两位甚至三位教皇并立的局面，严重损害了教皇的权威和教会的统一性。",
+        "enUS": "The simultaneous election of popes in Rome and Avignon led to a period with two, and at times three, competing popes in the Western Church, severely damaging papal authority and the unity of the Church."
+      }
+    },
+    {
+      "id": "f47f6c6c-577a-4f09-b1f6-5e8a14dfee53",
+      "date": "1381",
+      "title": {
+        "zhCN": "英格兰农民起义（瓦特·泰勒起义）",
+        "enUS": "Peasants' Revolt (Wat Tyler's Rebellion) in England"
+      },
+      "description": {
+        "zhCN": "因黑死病后的劳动力短缺、高税收和封建压迫，英格兰爆发大规模农民起义，虽被镇压但动摇了传统封建制度。",
+        "enUS": "Fueled by post-Black Death labor shortages, high taxes, and feudal oppression, a large-scale peasant revolt erupted in England. Though suppressed, it shook the foundations of the traditional feudal system."
+      }
+    },
+    {
+      "id": "5117ca52-24cd-4ae2-9b6f-4cf08d137ef6",
+      "date": "1389-06-15",
+      "title": {
+        "zhCN": "科索沃战役",
+        "enUS": "Battle of Kosovo"
+      },
+      "description": {
+        "zhCN": "奥斯曼帝国在科索沃战役中击败了塞尔维亚和波斯尼亚联军，进一步巩固了其在巴尔干半岛的统治，穆拉德一世在此役中阵亡。",
+        "enUS": "The Ottoman Empire defeated the combined forces of Serbia and Bosnia at the Battle of Kosovo, further solidifying its rule in the Balkan Peninsula. Murad I died in this battle."
+      }
+    },
+    {
+      "id": "c7ff05c7-2e5e-4e93-880c-586e58f47aa9",
+      "date": "1396-09-25",
+      "title": {
+        "zhCN": "尼科波利斯战役",
+        "enUS": "Battle of Nicopolis"
+      },
+      "description": {
+        "zhCN": "奥斯曼苏丹巴耶济德一世在尼科波利斯战役中大败由匈牙利、法兰西等国组成的十字军，巩固了奥斯曼帝国在巴尔干的霸权。",
+        "enUS": "Ottoman Sultan Bayezid I decisively defeated the Crusader army, composed of forces from Hungary, France, and other nations, at the Battle of Nicopolis, solidifying the Ottoman Empire's hegemony in the Balkans."
+      }
+    },
+    {
+      "id": "69470f97-49f4-4371-b1c8-05c0964b1afe",
+      "date": "1397",
+      "title": {
+        "zhCN": "卡尔马联盟成立",
+        "enUS": "Kalmar Union Formed"
+      },
+      "description": {
+        "zhCN": "丹麦、挪威和瑞典（包括芬兰）在丹麦女王玛格丽特一世的推动下，通过《卡尔马联盟条约》联合为一个共主邦联，维持了100多年的稳定。",
+        "enUS": "Denmark, Norway, and Sweden (including Finland), instigated by Queen Margaret I of Denmark, united under the Treaty of Kalmar to form a personal union that maintained stability for over a century."
+      }
+    },
+    {
+      "id": "20e0be12-5952-4c18-8d60-a67d4a2aa038",
+      "date": "1402-07-28",
+      "title": {
+        "zhCN": "安卡拉战役与拜占庭短暂复苏",
+        "enUS": "Battle of Ankara and Brief Byzantine Resurgence"
+      },
+      "description": {
+        "zhCN": "帖木儿帝国在安卡拉战役中击败并俘虏了奥斯曼苏丹巴耶济德一世，导致奥斯曼帝国陷入“大空位期”，为拜占庭帝国提供了短暂的喘息和复苏机会。",
+        "enUS": "The Timurid Empire defeated and captured Ottoman Sultan Bayezid I at the Battle of Ankara, plunging the Ottoman Empire into the 'Ottoman Interregnum' and offering the Byzantine Empire a brief respite and opportunity for resurgence."
+      }
+    },
+    {
       "id": "f1146b8f-723c-4d71-9152-b0d439e7f048",
       "date": "1405-07-11",
       "title": {
@@ -4666,6 +4918,42 @@
       "description": {
         "zhCN": "明成祖朱棣派宦官郑和率庞大船队七次远航西洋，最远到达非洲东海岸，展现了明朝强大的航海技术和国力，促进了海外交流。",
         "enUS": "Emperor Yongle of Ming dispatched the eunuch Zheng He to lead a massive fleet on seven voyages to the 'Western Oceans,' reaching as far as the East African coast. These expeditions demonstrated the Ming Dynasty's powerful navigational technology and national strength, promoting overseas exchange."
+      }
+    },
+    {
+      "id": "8d02009c-0fe1-49d8-afc7-b71c82cc0978",
+      "date": "1410-07-15",
+      "title": {
+        "zhCN": "格伦瓦德战役（坦能堡战役）",
+        "enUS": "Battle of Grunwald (Battle of Tannenberg)"
+      },
+      "description": {
+        "zhCN": "波兰-立陶宛联军在格伦瓦德战役中对条顿骑士团取得决定性胜利，此役削弱了条顿骑士团的势力，并巩固了波兰-立陶宛在东欧的地位。",
+        "enUS": "The Polish-Lithuanian allied forces achieved a decisive victory over the Teutonic Knights at the Battle of Grunwald, weakening the Teutonic Order's power and consolidating Polish-Lithuanian influence in Eastern Europe."
+      }
+    },
+    {
+      "id": "3f70f288-c576-4e63-be3a-c1616b82f98c",
+      "date": "1415-10-25",
+      "title": {
+        "zhCN": "阿金库尔战役",
+        "enUS": "Battle of Agincourt"
+      },
+      "description": {
+        "zhCN": "英格兰国王亨利五世率领的军队在阿金库尔战役中以少胜多，大败法军，重创法国贵族阶层，进一步加剧了百年战争的进程。",
+        "enUS": "The English army, led by King Henry V, achieved a decisive victory against a larger French force at the Battle of Agincourt, inflicting heavy losses on the French nobility and further escalating the Hundred Years' War."
+      }
+    },
+    {
+      "id": "1eb146e7-f4ea-4dfe-8542-d2bb2ce4ef1a",
+      "date": "1417-11-11",
+      "title": {
+        "zhCN": "康斯坦茨大公会议结束西方大分裂",
+        "enUS": "Council of Constance Ends Western Schism"
+      },
+      "description": {
+        "zhCN": "康斯坦茨大公会议选举马丁五世为唯一教皇，结束了长达数十年的西方教会大分裂，恢复了教廷的统一。",
+        "enUS": "The Council of Constance elected Martin V as the sole Pope, ending the decades-long Western Schism and restoring unity to the Papacy."
       }
     },
     {
@@ -4681,6 +4969,66 @@
       }
     },
     {
+      "id": "200177fe-13bf-4fff-a64e-423a1a3580be",
+      "date": "1429-05-08",
+      "title": {
+        "zhCN": "奥尔良之围解除",
+        "enUS": "Siege of Orléans Lifted"
+      },
+      "description": {
+        "zhCN": "圣女贞德在奥尔良之围中率法军击败英军，解除了奥尔良的围困，扭转了百年战争的局势，成为法国民族认同的重要象征。",
+        "enUS": "Joan of Arc led the French army to victory against the English at the Siege of Orléans, lifting the siege and turning the tide of the Hundred Years' War. She became a significant symbol of French national identity."
+      }
+    },
+    {
+      "id": "16d6af93-774f-4f61-8df5-b77ccc7bf95c",
+      "date": "1430",
+      "title": {
+        "zhCN": "塞萨洛尼基陷落",
+        "enUS": "Fall of Thessaloniki"
+      },
+      "description": {
+        "zhCN": "奥斯曼帝国从威尼斯人手中夺取了拜占庭的第二大城市塞萨洛尼基，这是拜占庭帝国失去的重要经济和文化中心。",
+        "enUS": "The Ottoman Empire captured Thessaloniki, Byzantium's second-largest city, from the Venetians. This was a significant economic and cultural center lost by the Byzantine Empire."
+      }
+    },
+    {
+      "id": "0ee1df64-b117-4d93-a799-7a02c547ad26",
+      "date": "1439-07-06",
+      "title": {
+        "zhCN": "佛罗伦萨大公会议",
+        "enUS": "Council of Florence"
+      },
+      "description": {
+        "zhCN": "拜占庭皇帝约翰八世·帕里奥洛格斯和君士坦丁堡牧首约瑟夫二世出席了佛罗伦萨大公会议，试图与罗马天主教会达成统一，以换取西方对奥斯曼威胁的军事援助，但其成果在拜占庭国内遭到普遍抵制。",
+        "enUS": "Byzantine Emperor John VIII Palaiologos and Patriarch Joseph II of Constantinople attended the Council of Florence, attempting to achieve union with the Roman Catholic Church in exchange for Western military aid against the Ottoman threat. However, its outcomes faced widespread resistance within Byzantium."
+      }
+    },
+    {
+      "id": "4cac5d1f-3969-48a9-b160-e2a626410daf",
+      "date": "1444-11-10",
+      "title": {
+        "zhCN": "瓦尔纳战役",
+        "enUS": "Battle of Varna"
+      },
+      "description": {
+        "zhCN": "奥斯曼帝国苏丹穆拉德二世在瓦尔纳战役中彻底击败了由波兰、匈牙利等国组成的十字军，巩固了奥斯曼在巴尔干半岛的统治，并为日后攻占君士坦丁堡扫清了障碍。",
+        "enUS": "Ottoman Sultan Murad II decisively defeated the Crusader army, composed of forces from Poland, Hungary, and other nations, at the Battle of Varna, solidifying Ottoman rule in the Balkan Peninsula and clearing the way for the future conquest of Constantinople."
+      }
+    },
+    {
+      "id": "6420b2f2-341c-406a-a14e-ae01aa5ae129",
+      "date": "1448-10-31",
+      "title": {
+        "zhCN": "君士坦丁十一世即位",
+        "enUS": "Constantine XI Ascends to Throne"
+      },
+      "description": {
+        "zhCN": "君士坦丁十一世·帕里奥洛格斯即位，成为拜占庭帝国的末代皇帝。他致力于保卫君士坦丁堡，直至最后牺牲。",
+        "enUS": "Constantine XI Palaiologos ascended to the throne, becoming the last emperor of the Byzantine Empire. He dedicated himself to defending Constantinople until his final sacrifice."
+      }
+    },
+    {
       "id": "e116ae0c-6369-40ef-b9af-c5eb6a47dfeb",
       "date": "1449-09-01",
       "title": {
@@ -4693,6 +5041,18 @@
       }
     },
     {
+      "id": "9b51ffd9-0ff1-46f0-a147-c72d82dab756",
+      "date": "1453-05-29",
+      "title": {
+        "zhCN": "君士坦丁堡陷落与拜占庭帝国灭亡",
+        "enUS": "Fall of Constantinople and End of the Byzantine Empire"
+      },
+      "description": {
+        "zhCN": "奥斯曼苏丹穆罕默德二世率军攻陷君士坦丁堡，将其定为新首都并改名伊斯坦布尔，标志着延续千年的拜占庭帝国正式灭亡，也常常被视为中世纪的结束。",
+        "enUS": "Ottoman Sultan Mehmed II led his army to capture Constantinople, making it the new capital and renaming it Istanbul. marking the official end of the thousand-year-old Byzantine Empire and often considered the end of the Middle Ages."
+      }
+    },
+    {
       "id": "b79670f8-2e40-4bf8-8c6e-63f3a51e4137",
       "date": "1455",
       "title": {
@@ -4702,6 +5062,18 @@
       "description": {
         "zhCN": "约克家族与兰开斯特家族在圣奥尔本斯首次交战，争夺英格兰王位。",
         "enUS": "The Houses of York and Lancaster fought their first battle at St Albans over the English throne."
+      }
+    },
+    {
+      "id": "700e0ea8-69e2-4f5c-95dd-ca758d8155c9",
+      "date": "1455-05-22",
+      "title": {
+        "zhCN": "玫瑰战争开始",
+        "enUS": "Wars of the Roses Begin"
+      },
+      "description": {
+        "zhCN": "兰开斯特家族和约克家族之间爆发了争夺英格兰王位的内战，即玫瑰战争，给英格兰社会带来长期动荡。",
+        "enUS": "The Wars of the Roses, a civil war for the English throne between the Houses of Lancaster and York, began, bringing long-term instability to English society."
       }
     },
     {
@@ -4726,6 +5098,42 @@
       "description": {
         "zhCN": "亨利·都铎在博斯沃思原野战役后加冕为英格兰国王，建立都铎王朝。",
         "enUS": "Henry Tudor was crowned King of England after the Battle of Bosworth Field, founding the Tudor dynasty."
+      }
+    },
+    {
+      "id": "808fad3b-58ed-406d-882b-e0a468ac4eeb",
+      "date": "1485-08-22",
+      "title": {
+        "zhCN": "博斯沃思原野战役与都铎王朝建立",
+        "enUS": "Battle of Bosworth Field and Establishment of Tudor Dynasty"
+      },
+      "description": {
+        "zhCN": "亨利·都铎在博斯沃思原野战役中击败理查三世并加冕为亨利七世，结束了玫瑰战争，开创了都铎王朝在英格兰的统治。",
+        "enUS": "Henry Tudor defeated Richard III at the Battle of Bosworth Field and was crowned Henry VII, ending the Wars of the Roses and establishing the Tudor dynasty's rule in England."
+      }
+    },
+    {
+      "id": "e224b180-3815-4928-b708-2d4949c1c21b",
+      "date": "1492-01-02",
+      "title": {
+        "zhCN": "格拉纳达陷落，收复失地运动结束",
+        "enUS": "Fall of Granada, End of the Reconquista"
+      },
+      "description": {
+        "zhCN": "卡斯蒂利亚和阿拉贡的基督教军队攻陷了伊比利亚半岛上最后的穆斯林王国格拉纳达，标志着长达781年的西班牙收复失地运动（Reconquista）的最终胜利和穆斯林在西欧统治的结束。",
+        "enUS": "The Christian armies of Castile and Aragon captured Granada, the last Muslim kingdom on the Iberian Peninsula, marking the final victory of the 781-year-long Spanish Reconquista and the end of Muslim rule in Western Europe."
+      }
+    },
+    {
+      "id": "785c6706-faf0-45c1-8164-903f5daf4f1e",
+      "date": "1499",
+      "title": {
+        "zhCN": "奥斯曼-威尼斯战争开始",
+        "enUS": "Ottoman–Venetian War Begins"
+      },
+      "description": {
+        "zhCN": "奥斯曼帝国与威尼斯共和国之间爆发系列海上冲突，争夺地中海东部的控制权，体现了奥斯曼帝国在海上的扩张态势。",
+        "enUS": "A series of naval conflicts erupted between the Ottoman Empire and the Republic of Venice, contending for control over the Eastern Mediterranean and demonstrating the Ottoman Empire's expanding maritime power."
       }
     },
     {
@@ -5848,7 +6256,18 @@
         "a580eb8a-def7-4701-9c53-f121195564a9",
         "87f6fa93-4692-4c88-9f79-4148c3dc44ff",
         "ccdcff9d-d6fd-4e73-9a09-5be2e996ea9e",
-        "ea039ea8-e903-4546-b479-83989ae2e14c"
+        "ea039ea8-e903-4546-b479-83989ae2e14c",
+        "cf193fee-535c-460c-a4b6-d8fe515582c5",
+        "d31aa147-4da5-4b93-b702-9ae7a2c0c2c9",
+        "6b522bfd-8cda-4a45-82f7-10e552b50c3a",
+        "2de2386a-dc84-4b5c-9819-e98f7275e89b",
+        "9508af33-dbb4-4746-bae1-2d9c59d98a06",
+        "4c2b225b-26f4-4227-aa24-45c09db17036",
+        "20e0be12-5952-4c18-8d60-a67d4a2aa038",
+        "16d6af93-774f-4f61-8df5-b77ccc7bf95c",
+        "0ee1df64-b117-4d93-a799-7a02c547ad26",
+        "6420b2f2-341c-406a-a14e-ae01aa5ae129",
+        "9b51ffd9-0ff1-46f0-a147-c72d82dab756"
       ]
     },
     {
@@ -5859,8 +6278,8 @@
       },
       "color": "#008000",
       "description": {
-        "zhCN": "公元7世纪（伊斯兰教兴起）至13世纪（蒙古入侵），起源于阿拉伯半岛，通过扩张形成了横跨亚、非、欧的广大帝国，在科学、艺术、哲学等领域取得卓越成就。",
-        "enUS": "7th century CE (rise of Islam) to 13th century CE (Mongol invasions), originating in the Arabian Peninsula, it expanded into a vast empire spanning Asia, Africa, and Europe, achieving remarkable advancements in science, art, and philosophy."
+        "zhCN": "公元7世纪（伊斯兰教兴起）至今，起源于阿拉伯半岛，通过扩张形成了横跨亚、非、欧的广阔文明圈。尽管经历王朝更迭与外部冲击，其以伊斯兰教为核心，在科学、艺术、哲学、文学和建筑等领域持续发展并取得卓越成就。",
+        "enUS": "From the 7th century CE (rise of Islam) to the present day, originating in the Arabian Peninsula, it expanded into a vast civilization spanning Asia, Africa, and Europe. Despite dynastic changes and external impacts, centered on Islam, it continued to develop and achieve excellence in science, art, philosophy, literature, and architecture."
       },
       "type": "tag",
       "events": [
@@ -5918,7 +6337,20 @@
         "091bf408-c1eb-4669-8d40-bea70dd0e50b",
         "db556ec3-cb72-4dd4-8157-cdbc6873302d",
         "44064e69-afa6-483b-a301-8d98e4e50987",
-        "a3306b15-0eb4-4f16-8f67-0f56989a075e"
+        "a3306b15-0eb4-4f16-8f67-0f56989a075e",
+        "0cb9d901-79fc-483b-ac16-31823b104cdb",
+        "3c4358a3-50b8-4361-b096-eee6a0fd3ef2",
+        "4b393c2e-c74f-49f9-95b1-6939f8d82a45",
+        "d31aa147-4da5-4b93-b702-9ae7a2c0c2c9",
+        "35d6bc50-05fa-43db-80be-184559979b91",
+        "f60025dd-4d19-4558-bdd2-33378dcbca6d",
+        "4c2b225b-26f4-4227-aa24-45c09db17036",
+        "5117ca52-24cd-4ae2-9b6f-4cf08d137ef6",
+        "c7ff05c7-2e5e-4e93-880c-586e58f47aa9",
+        "4cac5d1f-3969-48a9-b160-e2a626410daf",
+        "9b51ffd9-0ff1-46f0-a147-c72d82dab756",
+        "e224b180-3815-4928-b708-2d4949c1c21b",
+        "785c6706-faf0-45c1-8164-903f5daf4f1e"
       ]
     },
     {
@@ -6083,7 +6515,24 @@
         "2009fe18-759b-482e-9fda-c3c781393921",
         "4a9596a2-f657-451f-834a-dcc550528949",
         "ff0be242-c000-4915-8500-ef1d9095439e",
-        "33536591-2202-4802-a6b9-29e54874cf34"
+        "33536591-2202-4802-a6b9-29e54874cf34",
+        "3c4358a3-50b8-4361-b096-eee6a0fd3ef2",
+        "1033f1ce-f51c-4fc9-9824-de3d1dc6405c",
+        "a183b8e5-f649-4269-b149-91618fb63814",
+        "ddcd804b-2cb2-47d1-a61a-e3a179ede279",
+        "91752821-bf31-478a-9d8d-fa6c1a8ebb95",
+        "6ced8b5f-cf97-4c8f-b7cc-d098af310a79",
+        "f47f6c6c-577a-4f09-b1f6-5e8a14dfee53",
+        "5117ca52-24cd-4ae2-9b6f-4cf08d137ef6",
+        "c7ff05c7-2e5e-4e93-880c-586e58f47aa9",
+        "69470f97-49f4-4371-b1c8-05c0964b1afe",
+        "8d02009c-0fe1-49d8-afc7-b71c82cc0978",
+        "3f70f288-c576-4e63-be3a-c1616b82f98c",
+        "1eb146e7-f4ea-4dfe-8542-d2bb2ce4ef1a",
+        "200177fe-13bf-4fff-a64e-423a1a3580be",
+        "700e0ea8-69e2-4f5c-95dd-ca758d8155c9",
+        "808fad3b-58ed-406d-882b-e0a468ac4eeb",
+        "e224b180-3815-4928-b708-2d4949c1c21b"
       ]
     },
     {
@@ -6193,7 +6642,10 @@
         "2009fe18-759b-482e-9fda-c3c781393921",
         "4a9596a2-f657-451f-834a-dcc550528949",
         "ff0be242-c000-4915-8500-ef1d9095439e",
+        "1033f1ce-f51c-4fc9-9824-de3d1dc6405c",
         "9ead4741-48d0-457a-9f33-df70b1f56ea4",
+        "6ced8b5f-cf97-4c8f-b7cc-d098af310a79",
+        "1eb146e7-f4ea-4dfe-8542-d2bb2ce4ef1a",
         "5c224853-89f4-4f14-8fbd-191ee4cc0b44",
         "08bff2ca-1e11-4abf-a9b4-e74dfcb3f06d"
       ]
@@ -6500,15 +6952,45 @@
         "8b99b814-dd6a-4ff1-ab40-ce19fd730347",
         "cdea6a7c-bc38-4f59-b96d-38682904fd46",
         "33536591-2202-4802-a6b9-29e54874cf34",
+        "3c4358a3-50b8-4361-b096-eee6a0fd3ef2",
         "7982cf59-9edf-459e-bc39-d48a995e8d1d",
+        "4b393c2e-c74f-49f9-95b1-6939f8d82a45",
+        "1033f1ce-f51c-4fc9-9824-de3d1dc6405c",
         "9ead4741-48d0-457a-9f33-df70b1f56ea4",
+        "cf193fee-535c-460c-a4b6-d8fe515582c5",
+        "d31aa147-4da5-4b93-b702-9ae7a2c0c2c9",
         "f5a491cc-f868-41b7-977b-072d04e7dd0d",
+        "a183b8e5-f649-4269-b149-91618fb63814",
+        "6b522bfd-8cda-4a45-82f7-10e552b50c3a",
         "4a3ad232-d63d-412e-8744-dabf18acfcd2",
+        "9508af33-dbb4-4746-bae1-2d9c59d98a06",
+        "91752821-bf31-478a-9d8d-fa6c1a8ebb95",
+        "35d6bc50-05fa-43db-80be-184559979b91",
         "5e8acf9e-c47d-4e51-9740-63399db44a9c",
         "772009c2-56a1-442a-8c28-9b196d12fcc4",
+        "f60025dd-4d19-4558-bdd2-33378dcbca6d",
+        "4c2b225b-26f4-4227-aa24-45c09db17036",
+        "6ced8b5f-cf97-4c8f-b7cc-d098af310a79",
+        "f47f6c6c-577a-4f09-b1f6-5e8a14dfee53",
+        "5117ca52-24cd-4ae2-9b6f-4cf08d137ef6",
+        "c7ff05c7-2e5e-4e93-880c-586e58f47aa9",
+        "69470f97-49f4-4371-b1c8-05c0964b1afe",
+        "20e0be12-5952-4c18-8d60-a67d4a2aa038",
         "f1146b8f-723c-4d71-9152-b0d439e7f048",
+        "3f70f288-c576-4e63-be3a-c1616b82f98c",
+        "1eb146e7-f4ea-4dfe-8542-d2bb2ce4ef1a",
         "3d950b9b-cfd9-4e94-8f66-a8d7ddcecd34",
+        "200177fe-13bf-4fff-a64e-423a1a3580be",
+        "16d6af93-774f-4f61-8df5-b77ccc7bf95c",
+        "0ee1df64-b117-4d93-a799-7a02c547ad26",
+        "4cac5d1f-3969-48a9-b160-e2a626410daf",
+        "6420b2f2-341c-406a-a14e-ae01aa5ae129",
         "e116ae0c-6369-40ef-b9af-c5eb6a47dfeb",
+        "9b51ffd9-0ff1-46f0-a147-c72d82dab756",
+        "700e0ea8-69e2-4f5c-95dd-ca758d8155c9",
+        "808fad3b-58ed-406d-882b-e0a468ac4eeb",
+        "e224b180-3815-4928-b708-2d4949c1c21b",
+        "785c6706-faf0-45c1-8164-903f5daf4f1e",
         "309441a6-42a9-45c3-a472-03d51342c3c1",
         "a9315a83-a8b6-4be8-bebc-daa638624a23",
         "5279c60d-3026-4fea-a540-bf676a0be4c5",
@@ -6783,12 +7265,32 @@
         "db556ec3-cb72-4dd4-8157-cdbc6873302d",
         "c84d8406-aaf7-4262-8dcf-547b29ce3939",
         "a3306b15-0eb4-4f16-8f67-0f56989a075e",
+        "0cb9d901-79fc-483b-ac16-31823b104cdb",
         "8b99b814-dd6a-4ff1-ab40-ce19fd730347",
         "cdea6a7c-bc38-4f59-b96d-38682904fd46",
         "33536591-2202-4802-a6b9-29e54874cf34",
+        "3c4358a3-50b8-4361-b096-eee6a0fd3ef2",
+        "cf193fee-535c-460c-a4b6-d8fe515582c5",
+        "d31aa147-4da5-4b93-b702-9ae7a2c0c2c9",
+        "a183b8e5-f649-4269-b149-91618fb63814",
+        "6b522bfd-8cda-4a45-82f7-10e552b50c3a",
+        "2de2386a-dc84-4b5c-9819-e98f7275e89b",
+        "ddcd804b-2cb2-47d1-a61a-e3a179ede279",
         "4a3ad232-d63d-412e-8744-dabf18acfcd2",
+        "9508af33-dbb4-4746-bae1-2d9c59d98a06",
+        "91752821-bf31-478a-9d8d-fa6c1a8ebb95",
         "772009c2-56a1-442a-8c28-9b196d12fcc4",
+        "f47f6c6c-577a-4f09-b1f6-5e8a14dfee53",
+        "5117ca52-24cd-4ae2-9b6f-4cf08d137ef6",
+        "c7ff05c7-2e5e-4e93-880c-586e58f47aa9",
+        "8d02009c-0fe1-49d8-afc7-b71c82cc0978",
+        "3f70f288-c576-4e63-be3a-c1616b82f98c",
+        "16d6af93-774f-4f61-8df5-b77ccc7bf95c",
+        "4cac5d1f-3969-48a9-b160-e2a626410daf",
         "e116ae0c-6369-40ef-b9af-c5eb6a47dfeb",
+        "9b51ffd9-0ff1-46f0-a147-c72d82dab756",
+        "700e0ea8-69e2-4f5c-95dd-ca758d8155c9",
+        "e224b180-3815-4928-b708-2d4949c1c21b",
         "309441a6-42a9-45c3-a472-03d51342c3c1",
         "5279c60d-3026-4fea-a540-bf676a0be4c5",
         "cc7dc3e8-eb1e-4b20-8839-73497d9a0bbd",
@@ -6829,5 +7331,5 @@
       ]
     }
   ],
-  "createdAt": 1753510279649
+  "createdAt": 1753515464803
 }
