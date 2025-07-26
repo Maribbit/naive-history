@@ -5005,6 +5005,18 @@
       }
     },
     {
+      "id": "f1fb6eaa-7397-47dc-a088-cc49ac8d64bc",
+      "date": "1440",
+      "title": {
+        "zhCN": "古腾堡发明活字印刷术",
+        "enUS": "Gutenberg Invents the Printing Press with Movable Type"
+      },
+      "description": {
+        "zhCN": "约翰内斯·古腾堡在神圣罗马帝国发明了活字印刷术，这项革命性技术极大地促进了书籍的批量生产和知识的传播，对欧洲的宗教改革、科学发展和文艺复兴产生了深远影响。",
+        "enUS": "Johannes Gutenberg invented the printing press with movable type in the Holy Roman Empire. This revolutionary technology greatly facilitated the mass production of books and the dissemination of knowledge, profoundly impacting the Reformation, scientific advancements, and the Renaissance in Europe."
+      }
+    },
+    {
       "id": "4cac5d1f-3969-48a9-b160-e2a626410daf",
       "date": "1444-11-10",
       "title": {
@@ -5050,6 +5062,18 @@
       "description": {
         "zhCN": "奥斯曼苏丹穆罕默德二世率军攻陷君士坦丁堡，将其定为新首都并改名伊斯坦布尔，标志着延续千年的拜占庭帝国正式灭亡，也常常被视为中世纪的结束。",
         "enUS": "Ottoman Sultan Mehmed II led his army to capture Constantinople, making it the new capital and renaming it Istanbul. marking the official end of the thousand-year-old Byzantine Empire and often considered the end of the Middle Ages."
+      }
+    },
+    {
+      "id": "3a6a6779-b834-4e9b-9fee-ba9af9d8150d",
+      "date": "1453-05-29",
+      "title": {
+        "zhCN": "君士坦丁堡陷落与拜占庭学者西迁",
+        "enUS": "Fall of Constantinople and Migration of Byzantine Scholars to the West"
+      },
+      "description": {
+        "zhCN": "奥斯曼帝国攻陷君士坦丁堡后，大量拜占庭学者携带古典手稿逃往西欧，尤其意大利，为欧洲文艺复兴带来了丰富的希腊文化和古典知识，推动了人文主义研究。",
+        "enUS": "After the Ottoman Empire captured Constantinople, many Byzantine scholars fled to Western Europe, particularly Italy, bringing with them a wealth of Greek culture and classical knowledge in the form of manuscripts. This greatly fueled humanistic studies during the European Renaissance."
       }
     },
     {
@@ -5125,6 +5149,18 @@
       }
     },
     {
+      "id": "d2b9c7eb-af3b-46b5-9646-d96ef5e68bf6",
+      "date": "1492-10-12",
+      "title": {
+        "zhCN": "哥伦布发现新大陆",
+        "enUS": "Columbus Discovers the New World"
+      },
+      "description": {
+        "zhCN": "克里斯托弗·哥伦布在西班牙王室资助下抵达美洲，这一发现开启了“地理大发现”时代，彻底改变了欧洲的世界观和全球贸易格局，也推动了文艺复兴时期的探索精神。",
+        "enUS": "Christopher Columbus, funded by the Spanish monarchy, arrived in the Americas. This discovery inaugurated the 'Age of Discovery,' profoundly transforming Europe's worldview and global trade patterns, and fueling the exploratory spirit of the Renaissance."
+      }
+    },
+    {
       "id": "785c6706-faf0-45c1-8164-903f5daf4f1e",
       "date": "1499",
       "title": {
@@ -5137,6 +5173,114 @@
       }
     },
     {
+      "id": "5961c37c-3c6b-4c7f-ad79-9c21ef4c1303",
+      "date": "1501",
+      "title": {
+        "zhCN": "萨法维王朝在波斯建立",
+        "enUS": "Safavid Dynasty Established in Persia"
+      },
+      "description": {
+        "zhCN": "伊斯玛仪一世建立萨法维王朝，他强制什叶派伊斯兰教为国教，使波斯成为什叶派的堡垒，并与逊尼派奥斯曼帝国长期对抗。",
+        "enUS": "Ismail I established the Safavid Dynasty, making Shia Islam the mandatory state religion. This transformed Persia into a stronghold of Shiism and led to a prolonged rivalry with the Sunni Ottoman Empire."
+      }
+    },
+    {
+      "id": "4a070d60-8ad4-4dae-b4d4-958fa8fa8a42",
+      "date": "1503-08-17",
+      "title": {
+        "zhCN": "利奥十世当选教皇",
+        "enUS": "Leo X Elected Pope"
+      },
+      "description": {
+        "zhCN": "美第奇家族的乔瓦尼·德·美第奇当选教皇利奥十世，他是文艺复兴盛期最重要的教皇之一，大力赞助艺术和科学，但其奢靡和出售赎罪券的行为也直接引发了宗教改革。\"",
+        "enUS": "Giovanni de' Medici of the Medici family was elected Pope Leo X. He was one of the most important popes of the High Renaissance, a great patron of arts and sciences. However, his lavish lifestyle and the sale of indulgences directly fueled the Protestant Reformation."
+      }
+    },
+    {
+      "id": "56138dba-36d5-436d-960c-c55e6935666b",
+      "date": "1514-08-23",
+      "title": {
+        "zhCN": "查尔迪兰战役",
+        "enUS": "Battle of Chaldiran"
+      },
+      "description": {
+        "zhCN": "奥斯曼帝国在查尔迪兰战役中击败了萨法维王朝，遏制了萨法维在安纳托利亚的扩张，并巩固了奥斯曼对东部边境的控制，确定了两大帝国之间的界限。",
+        "enUS": "The Ottoman Empire defeated the Safavid Dynasty at the Battle of Chaldiran, halting Safavid expansion into Anatolia and solidifying Ottoman control over its eastern borders, thus defining the boundaries between the two great empires."
+      }
+    },
+    {
+      "id": "46e8a381-3ea5-4369-94c1-f3c7f698fe0a",
+      "date": "1517",
+      "title": {
+        "zhCN": "奥斯曼帝国征服埃及与马穆鲁克王朝灭亡",
+        "enUS": "Ottoman Conquest of Egypt and Fall of the Mamluk Sultanate"
+      },
+      "description": {
+        "zhCN": "奥斯曼苏丹塞利姆一世征服埃及，推翻了马穆鲁克王朝，将伊斯兰教三大圣城（麦加、麦地那和耶路撒冷）的控制权纳入奥斯曼帝国版图，并宣布自己为哈里发，进一步提升了奥斯曼帝国在伊斯兰世界的领导地位。",
+        "enUS": "Ottoman Sultan Selim I conquered Egypt, overthrowing the Mamluk Sultanate. This brought control of the three holiest cities of Islam (Mecca, Medina, and Jerusalem) under the Ottoman Empire and led Selim to declare himself Caliph, further enhancing the Ottoman Empire's leadership in the Islamic world."
+      }
+    },
+    {
+      "id": "b7443fc8-2a4b-4f12-8787-3246a8b9e53f",
+      "date": "1517-10-31",
+      "title": {
+        "zhCN": "马丁·路德发表《九十五条论纲》",
+        "enUS": "Martin Luther Posts the Ninety-five Theses"
+      },
+      "description": {
+        "zhCN": "马丁·路德在维滕贝格教堂门上贴出《九十五条论纲》，批评赎罪券和教廷腐败，标志着宗教改革的正式开始，对欧洲的宗教、政治和社会结构产生了巨大冲击。",
+        "enUS": "Martin Luther posted his Ninety-five Theses on the door of the Wittenberg Castle Church, criticizing indulgences and papal corruption. This marked the official beginning of the Protestant Reformation, which had a profound impact on Europe's religious, political, and social structures."
+      }
+    },
+    {
+      "id": "2839c391-d8f4-4f44-9b96-747098cd27bc",
+      "date": "1520-09-22",
+      "title": {
+        "zhCN": "苏莱曼大帝即位",
+        "enUS": "Suleiman the Magnificent Ascends to Throne"
+      },
+      "description": {
+        "zhCN": "苏莱曼一世即位奥斯曼苏丹，在其统治下，奥斯曼帝国达到鼎盛时期，在军事、政治、经济和文化方面都取得了辉煌成就。",
+        "enUS": "Suleiman I ascended as Ottoman Sultan. Under his reign, the Ottoman Empire reached its zenith, achieving brilliant success in military, political, economic, and cultural spheres."
+      }
+    },
+    {
+      "id": "bdd3384b-c976-408a-bea7-eb604a13a036",
+      "date": "1526-04-21",
+      "title": {
+        "zhCN": "第一次帕尼帕特战役与莫卧儿帝国建立",
+        "enUS": "First Battle of Panipat and Establishment of the Mughal Empire"
+      },
+      "description": {
+        "zhCN": "帖木儿的后裔巴布尔在第一次帕尼帕特战役中击败德里苏丹国，建立了莫卧儿帝国，将其统治扩展到印度次大陆。",
+        "enUS": "Babur, a descendant of Timur, defeated the Delhi Sultanate at the First Battle of Panipat, establishing the Mughal Empire and extending his rule into the Indian subcontinent."
+      }
+    },
+    {
+      "id": "e2ae1f69-ba18-4e2c-af20-34b70bcfddc6",
+      "date": "1529",
+      "title": {
+        "zhCN": "第一次维也纳之围",
+        "enUS": "First Siege of Vienna"
+      },
+      "description": {
+        "zhCN": "奥斯曼帝国苏莱曼大帝率军围攻哈布斯堡王朝的维也纳，尽管未能攻克，但标志着奥斯曼帝国对中欧的强大威胁达到顶峰。",
+        "enUS": "Suleiman the Magnificent, Sultan of the Ottoman Empire, led his army in a siege of Habsburg Vienna. Although unsuccessful, this marked the peak of the formidable Ottoman threat to Central Europe."
+      }
+    },
+    {
+      "id": "d39e631a-b8de-4a29-91e0-d025b3ef1574",
+      "date": "1532",
+      "title": {
+        "zhCN": "马基雅维利《君主论》出版",
+        "enUS": "Machiavelli's 'The Prince' Published"
+      },
+      "description": {
+        "zhCN": "尼科洛·马基雅维利的政治哲学著作《君主论》在作者去世五年后出版。该书探讨了权术和国家统治的现实，被认为是现代政治学和现实主义思想的开端，反映了文艺复兴时期对世俗权力和人性的重新审视。",
+        "enUS": "Niccolò Machiavelli's political philosophy treatise 'The Prince' was published five years after his death. This book explored statecraft and the realities of governance, and is considered the beginning of modern political science and realist thought, reflecting the Renaissance's re-examination of secular power and human nature."
+      }
+    },
+    {
       "id": "c123ecd7-4a3c-4173-bfe2-148b7d2fa5fe",
       "date": "1534",
       "title": {
@@ -5146,6 +5290,18 @@
       "description": {
         "zhCN": "英格兰议会通过法案，宣布亨利八世为英格兰教会最高领袖。",
         "enUS": "The English Parliament passed the Act of Supremacy, declaring Henry VIII the Supreme Head of the Church of England."
+      }
+    },
+    {
+      "id": "cceeaa52-fa71-48fc-9797-584469e1d1bc",
+      "date": "1543",
+      "title": {
+        "zhCN": "哥白尼《天体运行论》出版",
+        "enUS": "Copernicus' 'De revolutionibus orbium coelestium' Published"
+      },
+      "description": {
+        "zhCN": "尼古拉·哥白尼的《天体运行论》出版，提出了日心说，挑战了托勒密的地心说宇宙模型，标志着科学革命的开端，也体现了文艺复兴时期理性与探索精神的进步。",
+        "enUS": "Nicolaus Copernicus' 'De revolutionibus orbium coelestium' was published, proposing the heliocentric model of the universe and challenging Ptolemy's geocentric model. This marked the beginning of the Scientific Revolution and exemplified the progress of reason and exploratory spirit during the Renaissance."
       }
     },
     {
@@ -5173,6 +5329,18 @@
       }
     },
     {
+      "id": "a8382078-8018-417a-9b4c-58b9594630a9",
+      "date": "1564-04-23",
+      "title": {
+        "zhCN": "莎士比亚出生",
+        "enUS": "Birth of William Shakespeare"
+      },
+      "description": {
+        "zhCN": "英格兰著名剧作家、诗人威廉·莎士比亚出生，其作品代表了文艺复兴时期人文主义文学的巅峰，对英语语言和世界戏剧产生了深远影响。",
+        "enUS": "The renowned English playwright and poet William Shakespeare was born. His works represent the pinnacle of Humanist literature during the Renaissance and have profoundly influenced the English language and world drama."
+      }
+    },
+    {
       "id": "a9315a83-a8b6-4be8-bebc-daa638624a23",
       "date": "1567",
       "title": {
@@ -5182,6 +5350,18 @@
       "description": {
         "zhCN": "明穆宗隆庆皇帝开放福建漳州月港，允许民间合法出海贸易，部分解除海禁，促进了海外贸易和白银流入，缓解了倭寇问题。",
         "enUS": "Emperor Muzong Longqing opened Yuegang port in Zhangzhou, Fujian, allowing legal private overseas trade. This partial lifting of the maritime ban boosted overseas trade and silver inflow, and helped alleviate the Wokou (Japanese pirate) problem."
+      }
+    },
+    {
+      "id": "6d6d7eec-edfd-496b-a415-916b2a91aa29",
+      "date": "1571-10-07",
+      "title": {
+        "zhCN": "勒班陀战役",
+        "enUS": "Battle of Lepanto"
+      },
+      "description": {
+        "zhCN": "神圣同盟（西班牙、威尼斯和教皇国）海军在勒班陀战役中大败奥斯曼帝国舰队，这是奥斯曼帝国海军的首次重大失败，遏制了其在地中海的扩张。",
+        "enUS": "The Holy League navy (Spain, Venice, and the Papal States) decisively defeated the Ottoman Empire's fleet at the Battle of Lepanto. This was the first major defeat for the Ottoman navy, curbing its expansion in the Mediterranean."
       }
     },
     {
@@ -5218,6 +5398,18 @@
       "description": {
         "zhCN": "明朝派兵援救朝鲜，抵抗日本丰臣秀吉的入侵，历时七年，最终击退日军，巩固了中朝关系，但耗费巨大。",
         "enUS": "The Ming Dynasty dispatched troops to aid Korea against the Japanese invasion led by Toyotomi Hideyoshi. Lasting seven years, the war ultimately repelled the Japanese, solidified Sino-Korean relations, but incurred immense costs."
+      }
+    },
+    {
+      "id": "3e6e5fca-4820-4dbb-a1a5-6feb7f35526b",
+      "date": "1598",
+      "title": {
+        "zhCN": "南特敕令颁布",
+        "enUS": "Edict of Nantes Issued"
+      },
+      "description": {
+        "zhCN": "法国国王亨利四世颁布南特敕令，赋予胡格诺派（法国新教徒）在天主教法国的信仰自由，结束了法国宗教战争，标志着法国文艺复兴向更稳定社会阶段的过渡。",
+        "enUS": "King Henry IV of France issued the Edict of Nantes, granting religious freedom to Huguenots (French Protestants) in Catholic France. This ended the French Wars of Religion and marked a transition to a more stable social phase in the French Renaissance."
       }
     },
     {
@@ -6350,7 +6542,14 @@
         "4cac5d1f-3969-48a9-b160-e2a626410daf",
         "9b51ffd9-0ff1-46f0-a147-c72d82dab756",
         "e224b180-3815-4928-b708-2d4949c1c21b",
-        "785c6706-faf0-45c1-8164-903f5daf4f1e"
+        "785c6706-faf0-45c1-8164-903f5daf4f1e",
+        "5961c37c-3c6b-4c7f-ad79-9c21ef4c1303",
+        "56138dba-36d5-436d-960c-c55e6935666b",
+        "46e8a381-3ea5-4369-94c1-f3c7f698fe0a",
+        "2839c391-d8f4-4f44-9b96-747098cd27bc",
+        "bdd3384b-c976-408a-bea7-eb604a13a036",
+        "e2ae1f69-ba18-4e2c-af20-34b70bcfddc6",
+        "6d6d7eec-edfd-496b-a415-916b2a91aa29"
       ]
     },
     {
@@ -6530,9 +6729,8 @@
         "3f70f288-c576-4e63-be3a-c1616b82f98c",
         "1eb146e7-f4ea-4dfe-8542-d2bb2ce4ef1a",
         "200177fe-13bf-4fff-a64e-423a1a3580be",
-        "700e0ea8-69e2-4f5c-95dd-ca758d8155c9",
-        "808fad3b-58ed-406d-882b-e0a468ac4eeb",
-        "e224b180-3815-4928-b708-2d4949c1c21b"
+        "f1fb6eaa-7397-47dc-a088-cc49ac8d64bc",
+        "3a6a6779-b834-4e9b-9fee-ba9af9d8150d"
       ]
     },
     {
@@ -6547,7 +6745,20 @@
         "enUS": "Circa late 15th century (Renaissance) to late 18th century (French Revolution), Europe underwent the Renaissance, Reformation, Age of Discovery, Scientific Revolution, and Enlightenment, with the rise of nation-states laying the groundwork for the modern world."
       },
       "type": "tag",
-      "events": []
+      "events": [
+        "700e0ea8-69e2-4f5c-95dd-ca758d8155c9",
+        "808fad3b-58ed-406d-882b-e0a468ac4eeb",
+        "e224b180-3815-4928-b708-2d4949c1c21b",
+        "d2b9c7eb-af3b-46b5-9646-d96ef5e68bf6",
+        "4a070d60-8ad4-4dae-b4d4-958fa8fa8a42",
+        "b7443fc8-2a4b-4f12-8787-3246a8b9e53f",
+        "e2ae1f69-ba18-4e2c-af20-34b70bcfddc6",
+        "d39e631a-b8de-4a29-91e0-d025b3ef1574",
+        "cceeaa52-fa71-48fc-9797-584469e1d1bc",
+        "a8382078-8018-417a-9b4c-58b9594630a9",
+        "6d6d7eec-edfd-496b-a415-916b2a91aa29",
+        "3e6e5fca-4820-4dbb-a1a5-6feb7f35526b"
+      ]
     },
     {
       "id": "8f050d0a-651a-490a-99d1-6bc029718c14",
@@ -6646,6 +6857,15 @@
         "9ead4741-48d0-457a-9f33-df70b1f56ea4",
         "6ced8b5f-cf97-4c8f-b7cc-d098af310a79",
         "1eb146e7-f4ea-4dfe-8542-d2bb2ce4ef1a",
+        "3a6a6779-b834-4e9b-9fee-ba9af9d8150d",
+        "5961c37c-3c6b-4c7f-ad79-9c21ef4c1303",
+        "4a070d60-8ad4-4dae-b4d4-958fa8fa8a42",
+        "b7443fc8-2a4b-4f12-8787-3246a8b9e53f",
+        "2839c391-d8f4-4f44-9b96-747098cd27bc",
+        "d39e631a-b8de-4a29-91e0-d025b3ef1574",
+        "cceeaa52-fa71-48fc-9797-584469e1d1bc",
+        "a8382078-8018-417a-9b4c-58b9594630a9",
+        "3e6e5fca-4820-4dbb-a1a5-6feb7f35526b",
         "5c224853-89f4-4f14-8fbd-191ee4cc0b44",
         "08bff2ca-1e11-4abf-a9b4-e74dfcb3f06d"
       ]
@@ -6983,17 +7203,30 @@
         "200177fe-13bf-4fff-a64e-423a1a3580be",
         "16d6af93-774f-4f61-8df5-b77ccc7bf95c",
         "0ee1df64-b117-4d93-a799-7a02c547ad26",
+        "f1fb6eaa-7397-47dc-a088-cc49ac8d64bc",
         "4cac5d1f-3969-48a9-b160-e2a626410daf",
         "6420b2f2-341c-406a-a14e-ae01aa5ae129",
         "e116ae0c-6369-40ef-b9af-c5eb6a47dfeb",
         "9b51ffd9-0ff1-46f0-a147-c72d82dab756",
+        "3a6a6779-b834-4e9b-9fee-ba9af9d8150d",
         "700e0ea8-69e2-4f5c-95dd-ca758d8155c9",
         "808fad3b-58ed-406d-882b-e0a468ac4eeb",
         "e224b180-3815-4928-b708-2d4949c1c21b",
+        "d2b9c7eb-af3b-46b5-9646-d96ef5e68bf6",
         "785c6706-faf0-45c1-8164-903f5daf4f1e",
+        "5961c37c-3c6b-4c7f-ad79-9c21ef4c1303",
+        "4a070d60-8ad4-4dae-b4d4-958fa8fa8a42",
+        "56138dba-36d5-436d-960c-c55e6935666b",
+        "46e8a381-3ea5-4369-94c1-f3c7f698fe0a",
+        "b7443fc8-2a4b-4f12-8787-3246a8b9e53f",
+        "2839c391-d8f4-4f44-9b96-747098cd27bc",
+        "bdd3384b-c976-408a-bea7-eb604a13a036",
+        "e2ae1f69-ba18-4e2c-af20-34b70bcfddc6",
         "309441a6-42a9-45c3-a472-03d51342c3c1",
         "a9315a83-a8b6-4be8-bebc-daa638624a23",
+        "6d6d7eec-edfd-496b-a415-916b2a91aa29",
         "5279c60d-3026-4fea-a540-bf676a0be4c5",
+        "3e6e5fca-4820-4dbb-a1a5-6feb7f35526b",
         "cc7dc3e8-eb1e-4b20-8839-73497d9a0bbd",
         "fbc87880-725c-485a-89bd-28f2a4ab6f00",
         "2ab76e29-7290-409e-8a1e-f8c6557d5cd9",
@@ -7057,6 +7290,7 @@
         "0ec1e14b-77de-49ef-a16b-a44fc15edd8b",
         "a3306b15-0eb4-4f16-8f67-0f56989a075e",
         "f1146b8f-723c-4d71-9152-b0d439e7f048",
+        "d2b9c7eb-af3b-46b5-9646-d96ef5e68bf6",
         "a9315a83-a8b6-4be8-bebc-daa638624a23",
         "b056a720-84e8-4e58-9149-ee96c228e07a"
       ]
@@ -7109,7 +7343,10 @@
         "51283acf-21ad-42cb-8110-46bb72e8b4a9",
         "e74e71a0-4c2e-4e8f-a1b4-4fba312e30d7",
         "4a9596a2-f657-451f-834a-dcc550528949",
-        "ff0be242-c000-4915-8500-ef1d9095439e"
+        "ff0be242-c000-4915-8500-ef1d9095439e",
+        "f1fb6eaa-7397-47dc-a088-cc49ac8d64bc",
+        "d39e631a-b8de-4a29-91e0-d025b3ef1574",
+        "cceeaa52-fa71-48fc-9797-584469e1d1bc"
       ]
     },
     {
@@ -7291,7 +7528,10 @@
         "9b51ffd9-0ff1-46f0-a147-c72d82dab756",
         "700e0ea8-69e2-4f5c-95dd-ca758d8155c9",
         "e224b180-3815-4928-b708-2d4949c1c21b",
+        "56138dba-36d5-436d-960c-c55e6935666b",
+        "e2ae1f69-ba18-4e2c-af20-34b70bcfddc6",
         "309441a6-42a9-45c3-a472-03d51342c3c1",
+        "6d6d7eec-edfd-496b-a415-916b2a91aa29",
         "5279c60d-3026-4fea-a540-bf676a0be4c5",
         "cc7dc3e8-eb1e-4b20-8839-73497d9a0bbd",
         "fbc87880-725c-485a-89bd-28f2a4ab6f00",
@@ -7331,5 +7571,5 @@
       ]
     }
   ],
-  "createdAt": 1753515464803
+  "createdAt": 1753537960882
 }
