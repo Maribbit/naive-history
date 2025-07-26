@@ -4273,6 +4273,54 @@
       }
     },
     {
+      "id": "fe6da798-8774-40b2-9682-f351cafc3e70",
+      "date": "1203-07-17",
+      "title": {
+        "zhCN": "第四次十字军攻占君士坦丁堡（首次）",
+        "enUS": "Fourth Crusade Captures Constantinople (First Time)"
+      },
+      "description": {
+        "zhCN": "第四次十字军首次攻破君士坦丁堡，扶持被废黜的伊萨克二世复位，并引发了城内的骚乱和冲突。",
+        "enUS": "The Fourth Crusade first breached Constantinople, reinstating the deposed Isaac II, and triggering unrest and conflict within the city."
+      }
+    },
+    {
+      "id": "a580eb8a-def7-4701-9c53-f121195564a9",
+      "date": "1204-04-13",
+      "title": {
+        "zhCN": "第四次十字军再次攻占君士坦丁堡与拉丁帝国建立",
+        "enUS": "Fourth Crusade Recaptures Constantinople and Establishment of Latin Empire"
+      },
+      "description": {
+        "zhCN": "第四次十字军再次攻占并洗劫君士坦丁堡，随后建立了拉丁帝国，标志着拜占庭帝国暂时灭亡，并在希腊和小亚细亚地区建立了多个流亡政权。",
+        "enUS": "The Fourth Crusade once again captured and plundered Constantinople, subsequently establishing the Latin Empire. This marked the temporary fall of the Byzantine Empire and the formation of several successor states in Greece and Asia Minor."
+      }
+    },
+    {
+      "id": "87f6fa93-4692-4c88-9f79-4148c3dc44ff",
+      "date": "1204-05",
+      "title": {
+        "zhCN": "尼西亚帝国建立",
+        "enUS": "Empire of Nicaea Established"
+      },
+      "description": {
+        "zhCN": "在君士坦丁堡陷落后，拜占庭贵族狄奥多尔·拉斯卡里斯在小亚细亚建立了尼西亚帝国，成为拜占庭复兴的主要继承者。",
+        "enUS": "After the fall of Constantinople, Byzantine nobleman Theodore Laskaris established the Empire of Nicaea in Asia Minor, becoming the primary successor state for Byzantine restoration."
+      }
+    },
+    {
+      "id": "ccdcff9d-d6fd-4e73-9a09-5be2e996ea9e",
+      "date": "1205-04-14",
+      "title": {
+        "zhCN": "阿德里安堡战役",
+        "enUS": "Battle of Adrianople"
+      },
+      "description": {
+        "zhCN": "保加利亚沙皇卡洛扬在阿德里安堡战役中击败了拉丁帝国军队，俘虏了拉丁皇帝鲍德温一世，削弱了拉丁帝国在巴尔干的统治。",
+        "enUS": "Bulgarian Tsar Kaloyan defeated the Latin Empire's army at the Battle of Adrianople, capturing Latin Emperor Baldwin I and weakening Latin rule in the Balkans."
+      }
+    },
+    {
       "id": "1ed064a3-42fd-49db-b6db-56b62ca33dc0",
       "date": "1206",
       "title": {
@@ -4282,6 +4330,18 @@
       "description": {
         "zhCN": "铁木真统一蒙古各部，被推举为成吉思汗，建立大蒙古国，开始对周边国家进行大规模征伐，包括对南宋的威胁。",
         "enUS": "Temüjin unified the Mongol tribes and was proclaimed Genghis Khan, establishing the Great Mongol Empire. He began large-scale conquests of neighboring states, including posing a threat to the Southern Song Dynasty."
+      }
+    },
+    {
+      "id": "b500b815-c496-43ce-8c98-8434ce96f1dc",
+      "date": "1209-07-22",
+      "title": {
+        "zhCN": "阿尔比派十字军东征开始",
+        "enUS": "Albigensian Crusade Begins"
+      },
+      "description": {
+        "zhCN": "教皇英诺森三世发动了针对法国南部阿尔比派（卡特派）异端的十字军东征，导致了持续多年的血腥战争和法国南方文化的衰落。",
+        "enUS": "Pope Innocent III launched a crusade against the Albigensian (Cathar) heresy in Southern France, leading to years of bloody warfare and the decline of Southern French culture."
       }
     },
     {
@@ -4297,6 +4357,54 @@
       }
     },
     {
+      "id": "e74e71a0-4c2e-4e8f-a1b4-4fba312e30d7",
+      "date": "1215-06-15",
+      "title": {
+        "zhCN": "《大宪章》签署",
+        "enUS": "Magna Carta Signed"
+      },
+      "description": {
+        "zhCN": "英格兰国王约翰被迫签署《大宪章》，限制了国王的权力，保障了贵族和自由民的权利，对后世宪政发展产生了深远影响。",
+        "enUS": "King John of England was forced to sign the Magna Carta, which limited the king's power and guaranteed the rights of nobles and freemen, profoundly influencing the development of constitutionalism."
+      }
+    },
+    {
+      "id": "db556ec3-cb72-4dd4-8157-cdbc6873302d",
+      "date": "1219",
+      "title": {
+        "zhCN": "蒙古人入侵花剌子模帝国",
+        "enUS": "Mongol Invasion of the Khwarazmian Empire"
+      },
+      "description": {
+        "zhCN": "蒙古帝国在成吉思汗的领导下入侵中亚强大的花剌子模帝国，造成巨大破坏，为其后续西征中东奠定基础。",
+        "enUS": "The Mongol Empire, under the leadership of Genghis Khan, invaded the powerful Khwarazmian Empire in Central Asia, causing immense destruction and laying the groundwork for their subsequent westward expansion into the Middle East."
+      }
+    },
+    {
+      "id": "3817839b-caac-44ee-8ba8-2768bd8d5e8a",
+      "date": "1223",
+      "title": {
+        "zhCN": "方济各会规获批",
+        "enUS": "Franciscan Rule Approved"
+      },
+      "description": {
+        "zhCN": "教皇霍诺留三世批准了圣方济各制定的方济各会规，方济各会成为中世纪欧洲重要的托钵修会，对社会和宗教生活产生巨大影响。",
+        "enUS": "Pope Honorius III approved the Rule of Saint Francis, establishing the Franciscan Order as a significant mendicant order in medieval Europe, which profoundly influenced social and religious life."
+      }
+    },
+    {
+      "id": "2009fe18-759b-482e-9fda-c3c781393921",
+      "date": "1230",
+      "title": {
+        "zhCN": "条顿骑士团迁至普鲁士",
+        "enUS": "Teutonic Order Moves to Prussia"
+      },
+      "description": {
+        "zhCN": "条顿骑士团将总部迁至普鲁士，开始对当地异教徒进行征服和基督教化，建立了强大的条顿骑士团国。",
+        "enUS": "The Teutonic Order moved its headquarters to Prussia, beginning a conquest and Christianization campaign against the local pagans, establishing a powerful Teutonic Order State."
+      }
+    },
+    {
       "id": "c84d8406-aaf7-4262-8dcf-547b29ce3939",
       "date": "1234-02",
       "title": {
@@ -4309,6 +4417,42 @@
       }
     },
     {
+      "id": "4a9596a2-f657-451f-834a-dcc550528949",
+      "date": "1248-08-15",
+      "title": {
+        "zhCN": "科隆大教堂奠基",
+        "enUS": "Cologne Cathedral Foundation Laid"
+      },
+      "description": {
+        "zhCN": "哥特式建筑的杰作科隆大教堂奠基，其建造持续数百年，是中世纪欧洲艺术和信仰的象征。",
+        "enUS": "The foundation for Cologne Cathedral, a masterpiece of Gothic architecture, was laid. Its construction spanned centuries, symbolizing medieval European art and faith."
+      }
+    },
+    {
+      "id": "44064e69-afa6-483b-a301-8d98e4e50987",
+      "date": "1250",
+      "title": {
+        "zhCN": "马穆鲁克王朝在埃及建立",
+        "enUS": "Mamluk Sultanate Established in Egypt"
+      },
+      "description": {
+        "zhCN": "埃及的马穆鲁克军人推翻了阿尤布王朝，建立了马穆鲁克苏丹国，成为中东地区抵抗蒙古人和十字军的主导力量。",
+        "enUS": "The Mamluk military in Egypt overthrew the Ayyubid dynasty and established the Mamluk Sultanate, becoming the dominant force in the Middle East resisting the Mongols and Crusaders."
+      }
+    },
+    {
+      "id": "ff0be242-c000-4915-8500-ef1d9095439e",
+      "date": "1257",
+      "title": {
+        "zhCN": "索邦学院在巴黎建立",
+        "enUS": "Collège de Sorbonne Founded in Paris"
+      },
+      "description": {
+        "zhCN": "罗贝尔·德·索邦在巴黎建立了索邦学院，最初为神学教育机构，后发展成为著名的巴黎大学，是欧洲最早的大学之一。",
+        "enUS": "Robert de Sorbon founded the Collège de Sorbonne in Paris, initially as a theological institution, which later developed into the renowned University of Paris, one of Europe's earliest universities."
+      }
+    },
+    {
       "id": "a3306b15-0eb4-4f16-8f67-0f56989a075e",
       "date": "1258-02-10",
       "title": {
@@ -4316,8 +4460,20 @@
         "enUS": "Hulagu Captures Baghdad, Abbasid Caliphate Falls"
       },
       "description": {
-        "zhCN": "蒙古帝国旭烈兀率军攻陷巴格达，灭亡了伊斯兰世界的中心阿拔斯王朝，对中东历史和世界文明进程影响巨大。",
-        "enUS": "Hulagu Khan of the Mongol Empire captured Baghdad, bringing an end to the Abbasid Caliphate, the center of the Islamic world. This had a profound impact on Middle Eastern history and the course of world civilization."
+        "zhCN": "蒙古军队在旭烈兀的领导下攻陷并洗劫了巴格达，杀害了末代阿拔斯哈里发，标志着伊斯兰黄金时代的终结和哈里发国作为统一政治实体的灭亡。",
+        "enUS": "The Mongol army, led by Hulagu, captured and plundered Baghdad, killing the last Abbasid Caliph. This marked the end of the Islamic Golden Age and the demise of the Caliphate as a unified political entity."
+      }
+    },
+    {
+      "id": "ea039ea8-e903-4546-b479-83989ae2e14c",
+      "date": "1261",
+      "title": {
+        "zhCN": "米海尔八世收复君士坦丁堡",
+        "enUS": "Michael VIII Recaptures Constantinople"
+      },
+      "description": {
+        "zhCN": "尼西亚帝国皇帝米海尔八世·帕里奥洛格斯兵不血刃地收复君士坦丁堡，重建了拜占庭帝国，但帝国的实力已大不如前。",
+        "enUS": "Emperor Michael VIII Palaiologos of the Nicaean Empire recaptured Constantinople without bloodshed, restoring the Byzantine Empire, though its power was significantly diminished."
       }
     },
     {
@@ -4366,6 +4522,18 @@
       "description": {
         "zhCN": "元朝军队与南宋残余势力在广东崖山进行最后一场大规模海战，宋军大败，陆秀夫抱少帝赵昺投海，南宋彻底灭亡。",
         "enUS": "The Yuan Dynasty army and the remnant forces of the Southern Song engaged in their final large-scale naval battle at Yamen in Guangdong. The Song army suffered a crushing defeat, and Lu Xiufu embraced the young Emperor Zhao Bing and jumped into the sea, marking the complete fall of the Southern Song Dynasty."
+      }
+    },
+    {
+      "id": "33536591-2202-4802-a6b9-29e54874cf34",
+      "date": "1290-07-18",
+      "title": {
+        "zhCN": "英格兰驱逐犹太人",
+        "enUS": "Expulsion of Jews from England"
+      },
+      "description": {
+        "zhCN": "英格兰国王爱德华一世颁布法令，下令驱逐所有犹太人，导致英格兰犹太社区消失数百年，是欧洲反犹主义的早期大规模体现。",
+        "enUS": "King Edward I of England issued a decree expelling all Jews from the country, leading to the disappearance of the Jewish community in England for several centuries and representing an early large-scale manifestation of anti-Semitism in Europe."
       }
     },
     {
@@ -5675,7 +5843,12 @@
         "5db1add0-077e-433b-a007-427c75f46a5f",
         "61a6f7a8-69f0-4516-b3e5-f0fe7d7c7339",
         "ef749f49-4fd8-43d3-b739-c604d4185b19",
-        "e353ef74-2db5-4afa-ad96-a254c105e356"
+        "e353ef74-2db5-4afa-ad96-a254c105e356",
+        "fe6da798-8774-40b2-9682-f351cafc3e70",
+        "a580eb8a-def7-4701-9c53-f121195564a9",
+        "87f6fa93-4692-4c88-9f79-4148c3dc44ff",
+        "ccdcff9d-d6fd-4e73-9a09-5be2e996ea9e",
+        "ea039ea8-e903-4546-b479-83989ae2e14c"
       ]
     },
     {
@@ -5743,6 +5916,8 @@
         "e1aafba1-6865-481d-95a4-31c42496c5c4",
         "1527738a-72ad-4492-a86e-167105c16260",
         "091bf408-c1eb-4669-8d40-bea70dd0e50b",
+        "db556ec3-cb72-4dd4-8157-cdbc6873302d",
+        "44064e69-afa6-483b-a301-8d98e4e50987",
         "a3306b15-0eb4-4f16-8f67-0f56989a075e"
       ]
     },
@@ -5899,7 +6074,16 @@
         "ad03a4dd-f377-4696-bcad-5ea2dbfd6e77",
         "3561735e-1caa-42fd-a73f-f7456b80a56a",
         "091bf408-c1eb-4669-8d40-bea70dd0e50b",
-        "08768824-4b8f-4813-9ed1-9f1ef7ae7dd3"
+        "08768824-4b8f-4813-9ed1-9f1ef7ae7dd3",
+        "fe6da798-8774-40b2-9682-f351cafc3e70",
+        "a580eb8a-def7-4701-9c53-f121195564a9",
+        "b500b815-c496-43ce-8c98-8434ce96f1dc",
+        "e74e71a0-4c2e-4e8f-a1b4-4fba312e30d7",
+        "3817839b-caac-44ee-8ba8-2768bd8d5e8a",
+        "2009fe18-759b-482e-9fda-c3c781393921",
+        "4a9596a2-f657-451f-834a-dcc550528949",
+        "ff0be242-c000-4915-8500-ef1d9095439e",
+        "33536591-2202-4802-a6b9-29e54874cf34"
       ]
     },
     {
@@ -6005,6 +6189,10 @@
         "9a1914a3-0fcb-4a8a-ad39-316ea65d945f",
         "eaafd6f7-acc7-4c1c-8c3a-50dc0b58f263",
         "51283acf-21ad-42cb-8110-46bb72e8b4a9",
+        "3817839b-caac-44ee-8ba8-2768bd8d5e8a",
+        "2009fe18-759b-482e-9fda-c3c781393921",
+        "4a9596a2-f657-451f-834a-dcc550528949",
+        "ff0be242-c000-4915-8500-ef1d9095439e",
         "9ead4741-48d0-457a-9f33-df70b1f56ea4",
         "5c224853-89f4-4f14-8fbd-191ee4cc0b44",
         "08bff2ca-1e11-4abf-a9b4-e74dfcb3f06d"
@@ -6294,12 +6482,24 @@
         "1527738a-72ad-4492-a86e-167105c16260",
         "091bf408-c1eb-4669-8d40-bea70dd0e50b",
         "08768824-4b8f-4813-9ed1-9f1ef7ae7dd3",
+        "fe6da798-8774-40b2-9682-f351cafc3e70",
+        "a580eb8a-def7-4701-9c53-f121195564a9",
+        "87f6fa93-4692-4c88-9f79-4148c3dc44ff",
+        "ccdcff9d-d6fd-4e73-9a09-5be2e996ea9e",
         "1ed064a3-42fd-49db-b6db-56b62ca33dc0",
+        "b500b815-c496-43ce-8c98-8434ce96f1dc",
+        "e74e71a0-4c2e-4e8f-a1b4-4fba312e30d7",
+        "db556ec3-cb72-4dd4-8157-cdbc6873302d",
+        "3817839b-caac-44ee-8ba8-2768bd8d5e8a",
+        "2009fe18-759b-482e-9fda-c3c781393921",
         "c84d8406-aaf7-4262-8dcf-547b29ce3939",
+        "44064e69-afa6-483b-a301-8d98e4e50987",
         "a3306b15-0eb4-4f16-8f67-0f56989a075e",
+        "ea039ea8-e903-4546-b479-83989ae2e14c",
         "87806c06-623a-4e8e-8acb-c77a95bbe69c",
         "8b99b814-dd6a-4ff1-ab40-ce19fd730347",
         "cdea6a7c-bc38-4f59-b96d-38682904fd46",
+        "33536591-2202-4802-a6b9-29e54874cf34",
         "7982cf59-9edf-459e-bc39-d48a995e8d1d",
         "9ead4741-48d0-457a-9f33-df70b1f56ea4",
         "f5a491cc-f868-41b7-977b-072d04e7dd0d",
@@ -6424,7 +6624,10 @@
         "f2e6b461-5313-4d0d-ac9d-56c137f6147f",
         "1b40acf6-e396-49e6-bb02-3661b3a951dd",
         "42ae247e-1902-43ce-b886-00c4be30c11a",
-        "51283acf-21ad-42cb-8110-46bb72e8b4a9"
+        "51283acf-21ad-42cb-8110-46bb72e8b4a9",
+        "e74e71a0-4c2e-4e8f-a1b4-4fba312e30d7",
+        "4a9596a2-f657-451f-834a-dcc550528949",
+        "ff0be242-c000-4915-8500-ef1d9095439e"
       ]
     },
     {
@@ -6573,10 +6776,16 @@
         "61a6f7a8-69f0-4516-b3e5-f0fe7d7c7339",
         "e353ef74-2db5-4afa-ad96-a254c105e356",
         "1527738a-72ad-4492-a86e-167105c16260",
+        "fe6da798-8774-40b2-9682-f351cafc3e70",
+        "a580eb8a-def7-4701-9c53-f121195564a9",
+        "ccdcff9d-d6fd-4e73-9a09-5be2e996ea9e",
+        "b500b815-c496-43ce-8c98-8434ce96f1dc",
+        "db556ec3-cb72-4dd4-8157-cdbc6873302d",
         "c84d8406-aaf7-4262-8dcf-547b29ce3939",
         "a3306b15-0eb4-4f16-8f67-0f56989a075e",
         "8b99b814-dd6a-4ff1-ab40-ce19fd730347",
         "cdea6a7c-bc38-4f59-b96d-38682904fd46",
+        "33536591-2202-4802-a6b9-29e54874cf34",
         "4a3ad232-d63d-412e-8744-dabf18acfcd2",
         "772009c2-56a1-442a-8c28-9b196d12fcc4",
         "e116ae0c-6369-40ef-b9af-c5eb6a47dfeb",
@@ -6620,5 +6829,5 @@
       ]
     }
   ],
-  "createdAt": 1753455489361
+  "createdAt": 1753510279649
 }
