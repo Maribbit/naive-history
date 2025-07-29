@@ -1,17 +1,17 @@
 <script setup lang="ts">
 import { darkTheme } from 'naive-ui'
 import { NConfigProvider, NGlobalStyle, NThemeEditor } from 'naive-ui'
-import { onMounted, ref } from 'vue'
+import { onMounted } from 'vue'
 import RouteLayout from './layouts/RouteLayout.vue'
 import { useEventStore } from '@/stores/eventStore'
+import { useThemeStore } from '@/stores/themeStore'
 
 const eventStore = useEventStore()
+const themeStore = useThemeStore()
 
 onMounted(async () => {
   await eventStore.loadEvents()
 })
-
-const isDark = ref(true)
 const themeOverrides = {
   Typography: {
     headerMargin3: '0',
@@ -43,10 +43,13 @@ const themeOverrides = {
 </script>
 
 <template>
-  <n-config-provider :theme="isDark ? darkTheme : null" :theme-overrides="themeOverrides">
+  <n-config-provider
+    :theme="themeStore.isDark ? darkTheme : null"
+    :theme-overrides="themeOverrides"
+  >
     <n-theme-editor>
       <n-global-style />
-      <RouteLayout v-model:is-dark="isDark" />
+      <RouteLayout />
     </n-theme-editor>
   </n-config-provider>
 </template>

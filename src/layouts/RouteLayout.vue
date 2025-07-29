@@ -20,7 +20,7 @@
           <n-button circle @click="toggleTheme" class="sidebar-btn">
             <template #icon>
               <n-icon>
-                <component :is="isDark ? WeatherSunny16Regular : WeatherMoon16Regular" />
+                <component :is="themeStore.isDark ? WeatherSunny16Regular : WeatherMoon16Regular" />
               </n-icon>
             </template>
           </n-button>
@@ -149,14 +149,9 @@ import TagPanel from '@/components/TagPanel.vue'
 import ExportDataModal from '@/components/ExportDataModal.vue'
 import GlobalTimeline from '@/components/GlobalTimeline.vue'
 import { useDrawerStore } from '@/stores/drawerStore'
+import { useThemeStore } from '@/stores/themeStore'
 
-const props = defineProps<{
-  isDark: boolean
-}>()
-
-const emit = defineEmits<{
-  'update:isDark': [value: boolean]
-}>()
+const themeStore = useThemeStore()
 
 const themeVars = useThemeVars()
 const isPanelMode = ref(false)
@@ -212,7 +207,7 @@ const closePanel = () => {
 }
 
 const toggleTheme = () => {
-  emit('update:isDark', !props.isDark)
+  themeStore.toggleTheme()
 }
 
 const toggleLanguage = () => {
