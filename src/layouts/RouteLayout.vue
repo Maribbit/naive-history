@@ -24,16 +24,16 @@
               </n-icon>
             </template>
           </n-button>
-          <n-button v-if="!isPanelMode" circle @click="openTagPanel" class="sidebar-btn">
+          <n-button
+            circle
+            @click="() => (isPanelMode ? closePanel() : openTagPanel())"
+            class="sidebar-btn"
+          >
             <template #icon>
-              <n-icon>
+              <n-icon v-if="!isPanelMode">
                 <PanelLeft20Regular />
               </n-icon>
-            </template>
-          </n-button>
-          <n-button v-else circle @click="closePanel" class="sidebar-btn">
-            <template #icon>
-              <n-icon>
+              <n-icon v-else>
                 <PanelLeftContract20Filled />
               </n-icon>
             </template>
@@ -100,7 +100,7 @@
             >
               <div class="panel-content">
                 <KeepAlive>
-                  <component :is="currentPanelComponent" @close-panel="closePanel" />
+                  <SidePanel />
                 </KeepAlive>
               </div>
             </div>
@@ -139,13 +139,13 @@ import {
   CalendarAdd20Regular,
 } from '@vicons/fluent'
 import { LanguageOutline } from '@vicons/ionicons5'
-import { ref, watch, computed, provide } from 'vue'
+import { ref, watch, provide } from 'vue'
 import { toggleLanguage as toggleI18nLanguage } from '@/i18n'
 import EditTagDrawer from '@/drawer/EditTagDrawer.vue'
 import EditEventDrawer from '@/drawer/EditEventDrawer.vue'
 
 // 注册所有可能的面板组件
-import TagPanel from '@/components/TagPanel.vue'
+import SidePanel from '@/layouts/SidePanel.vue'
 import ExportDataModal from '@/components/ExportDataModal.vue'
 import GlobalTimeline from '@/components/GlobalTimeline.vue'
 import { useDrawerStore } from '@/stores/drawerStore'
@@ -158,21 +158,8 @@ const isPanelMode = ref(false)
 // 面板尺寸比例，当面板关闭时为0，打开时根据屏幕宽度设置
 const panelSize = ref<number>(0)
 const latestPanelSize = ref<number>(0)
-// 当前激活的面板类型
-const activePanelType = ref<string | null>(null)
 // 导出模态框显示状态
 const showExportModal = ref(false)
-
-// 根据当前激活的面板类型显示对应的组件
-const currentPanelComponent = computed(() => {
-  switch (activePanelType.value) {
-    case 'tag':
-      return TagPanel
-    // 未来可扩展更多面板类型
-    default:
-      return null
-  }
-})
 
 // 监听面板模式变化，更新面板尺寸
 watch(isPanelMode, (newValue) => {
@@ -180,8 +167,6 @@ watch(isPanelMode, (newValue) => {
     panelSize.value = latestPanelSize.value > 0 ? latestPanelSize.value : 0.2
   } else {
     panelSize.value = 0
-    // 如果关闭面板，清除当前激活的面板类型
-    activePanelType.value = null
   }
 })
 
@@ -196,7 +181,6 @@ const handleResize = (size: number) => {
 
 // 打开标签面板
 const openTagPanel = () => {
-  activePanelType.value = 'tag'
   isPanelMode.value = true
 }
 

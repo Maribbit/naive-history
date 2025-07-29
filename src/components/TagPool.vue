@@ -1,22 +1,16 @@
 <template>
-  <div class="tag-panel">
-    <div class="content-container">
-      <n-scrollbar class="tag-scrollbar">
-        <div class="tag-list">
-          <n-empty v-if="!hasAnyTags" :description="t('tag.no_tags')" />
-          <div v-else class="tag-grid">
-            <icon-tag
-              v-for="tag in sortedTags"
-              :key="tag.id"
-              :tag="tag"
-              class="tag-item"
-              :type="tag.type"
-            />
-          </div>
-        </div>
-      </n-scrollbar>
+  <n-scrollbar>
+    <n-empty v-if="!hasAnyTags" :description="t('tag.no_tags')" />
+    <div v-else class="tag-grid">
+      <icon-tag
+        v-for="tag in sortedTags"
+        :key="tag.id"
+        :tag="tag"
+        class="tag-item"
+        :type="tag.type"
+      />
     </div>
-  </div>
+  </n-scrollbar>
 </template>
 
 <script setup lang="ts">
@@ -24,7 +18,7 @@ import { computed } from 'vue'
 import { useTagStore } from '@/stores/tagStore'
 import { useEventStore } from '@/stores/eventStore'
 import { NEmpty, NScrollbar } from 'naive-ui'
-import IconTag from './IconTag.vue'
+import IconTag from '@/components/IconTag.vue'
 import { useI18n } from 'vue-i18n'
 
 const tagStore = useTagStore()
@@ -52,30 +46,6 @@ const hasAnyTags = computed(() => {
 </script>
 
 <style scoped>
-.tag-panel {
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-  overflow: hidden;
-  position: relative;
-}
-
-.content-container {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  overflow: hidden;
-}
-
-.tag-scrollbar {
-  flex: 1;
-  overflow: auto;
-}
-
-.tag-list {
-  height: 100%;
-}
-
 .tag-grid {
   display: flex;
   justify-content: center;
