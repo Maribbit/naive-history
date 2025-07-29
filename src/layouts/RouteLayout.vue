@@ -10,54 +10,78 @@
         }"
       >
         <div class="sidebar-utils">
-          <n-button circle @click="toggleLanguage" class="sidebar-btn">
+          <n-button
+            @click="
+              () => (isPanelMode && panelPage === 'about' ? closePanel() : openTagPanel('about'))
+            "
+            text
+          >
             <template #icon>
-              <n-icon>
-                <component :is="LanguageOutline" />
+              <n-icon v-if="isPanelMode && panelPage === 'about'">
+                <Home20Filled />
               </n-icon>
-            </template>
-          </n-button>
-          <n-button circle @click="toggleTheme" class="sidebar-btn">
-            <template #icon>
-              <n-icon>
-                <component :is="themeStore.isDark ? WeatherSunny16Regular : WeatherMoon16Regular" />
+              <n-icon v-else>
+                <Home20Regular />
               </n-icon>
             </template>
           </n-button>
           <n-button
-            circle
-            @click="() => (isPanelMode ? closePanel() : openTagPanel())"
-            class="sidebar-btn"
+            @click="
+              () =>
+                isPanelMode && panelPage === 'tagPool' ? closePanel() : openTagPanel('tagPool')
+            "
+            text
           >
             <template #icon>
-              <n-icon v-if="!isPanelMode">
-                <PanelLeft20Regular />
+              <n-icon v-if="isPanelMode && panelPage === 'tagPool'">
+                <TagMultiple20Filled />
               </n-icon>
               <n-icon v-else>
+                <TagMultiple20Regular />
+              </n-icon>
+            </template>
+          </n-button>
+          <n-button v-if="isPanelMode" @click="() => closePanel()" text>
+            <template #icon>
+              <n-icon>
                 <PanelLeftContract20Filled />
               </n-icon>
             </template>
           </n-button>
         </div>
         <div class="sidebar-nav">
-          <n-button circle @click="openAddTagDrawer" class="sidebar-btn">
+          <n-button @click="openAddTagDrawer" text>
             <template #icon>
               <n-icon>
                 <BookmarkAdd20Regular />
               </n-icon>
             </template>
           </n-button>
-          <n-button circle @click="openAddEventDrawer" class="sidebar-btn">
+          <n-button @click="openAddEventDrawer" text>
             <template #icon>
               <n-icon>
                 <CalendarAdd20Regular />
               </n-icon>
             </template>
           </n-button>
-          <n-button circle @click="showExportModal = true" class="sidebar-btn">
+          <n-button @click="showExportModal = true" text>
             <template #icon>
               <n-icon>
                 <ArrowDownload20Regular />
+              </n-icon>
+            </template>
+          </n-button>
+          <n-button @click="toggleLanguage" text>
+            <template #icon>
+              <n-icon>
+                <component :is="LanguageOutline" />
+              </n-icon>
+            </template>
+          </n-button>
+          <n-button @click="toggleTheme" text>
+            <template #icon>
+              <n-icon>
+                <component :is="themeStore.isDark ? WeatherSunny16Regular : WeatherMoon16Regular" />
               </n-icon>
             </template>
           </n-button>
@@ -100,7 +124,7 @@
             >
               <div class="panel-content">
                 <KeepAlive>
-                  <SidePanel />
+                  <SidePanel :page="panelPage" />
                 </KeepAlive>
               </div>
             </div>
@@ -133,10 +157,13 @@ import {
   WeatherMoon16Regular,
   WeatherSunny16Regular,
   PanelLeftContract20Filled,
-  PanelLeft20Regular,
   ArrowDownload20Regular,
   BookmarkAdd20Regular,
   CalendarAdd20Regular,
+  Home20Regular,
+  Home20Filled,
+  TagMultiple20Filled,
+  TagMultiple20Regular,
 } from '@vicons/fluent'
 import { LanguageOutline } from '@vicons/ionicons5'
 import { ref, watch, provide } from 'vue'
@@ -158,6 +185,7 @@ const isPanelMode = ref(false)
 // 面板尺寸比例，当面板关闭时为0，打开时根据屏幕宽度设置
 const panelSize = ref<number>(0)
 const latestPanelSize = ref<number>(0)
+const panelPage = ref<'tagPool' | 'about' | undefined>('tagPool')
 // 导出模态框显示状态
 const showExportModal = ref(false)
 
@@ -180,8 +208,9 @@ const handleResize = (size: number) => {
 }
 
 // 打开标签面板
-const openTagPanel = () => {
+const openTagPanel = (page?: 'tagPool' | 'about') => {
   isPanelMode.value = true
+  panelPage.value = page
 }
 
 // 关闭当前面板
@@ -247,8 +276,8 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 2px 0;
-  gap: 4px;
+  padding: 10px 0;
+  gap: 20px;
 }
 
 .sidebar-panel-controls {
@@ -261,15 +290,8 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 2px 0;
-  gap: 4px;
-}
-
-.sidebar-btn {
-  margin: 0;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  padding: 10px 0;
+  gap: 20px;
 }
 
 .content-wrapper {

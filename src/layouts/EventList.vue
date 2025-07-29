@@ -19,6 +19,7 @@
         padding: '1px 0',
         textAlign: 'center',
       }"
+      class="title-block"
     >
       <div class="title-row">
         <n-button text @click="moveRailBackward">
@@ -447,6 +448,11 @@ const onTagDroppedHeader = (event: DragEvent) => {
 </script>
 
 <style scoped>
+.title-block {
+  box-shadow: 0 10px 10px rgba(110, 110, 110, 0.2);
+  z-index: 10;
+}
+
 .title-row {
   display: flex;
   align-items: center;

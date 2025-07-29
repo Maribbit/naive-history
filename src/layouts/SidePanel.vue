@@ -1,23 +1,25 @@
 <template>
   <div class="content-container" ref="contentContainer">
-    <div class="upper-container" v-if="containerWidth > 200">
-      <n-h1>&lt;+-+&gt;</n-h1>
-    </div>
-    <div class="lower-container">
-      <tag-pool />
-    </div>
+    <template v-if="page === 'tagPool'">
+      <TagPool />
+    </template>
+    <template v-else-if="page === 'about'">
+      <AboutPage />
+    </template>
+    <template v-else>
+      <AboutPage />
+    </template>
     <footer>Naive History © 2025</footer>
   </div>
 </template>
 
 <script setup lang="ts">
+import AboutPage from '@/components/AboutPage.vue'
 import TagPool from '@/components/TagPool.vue'
-import { useElementWidth } from '@/composables/useElementSize'
-import { NH1 } from 'naive-ui'
-import { ref } from 'vue'
 
-const contentContainer = ref<HTMLElement>()
-const containerWidth = useElementWidth(contentContainer)
+defineProps<{
+  page?: 'tagPool' | 'about'
+}>()
 </script>
 
 <style scoped>
@@ -25,19 +27,6 @@ const containerWidth = useElementWidth(contentContainer)
   height: 100%;
   display: flex;
   flex-direction: column;
-}
-
-.upper-container {
-  flex: 0 2 auto;
-  min-height: 0;
-  display: flex;
-  justify-content: center;
-  overflow: hidden;
-}
-
-.lower-container {
-  flex: 1 1 auto;
-  min-height: 0;
 }
 
 footer {
