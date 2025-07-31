@@ -235,8 +235,21 @@ const { visibleIndices, observe, refreshObserver } = useIntersectionObserver({
   rootMargin: '0px',
 })
 
-watch(props.events, () => {
+// 用于控制 visibleEventRanges 更新时序的响应式标志
+const observerReady = ref(true)
+
+watch(props.events, async () => {
+  // 标记观察器正在刷新，暂停 visibleEventRanges 的计算
+  observerReady.value = false
+
+  // 刷新观察器
   refreshObserver()
+
+  // 等待下一个 tick 确保所有更新完成
+  await nextTick()
+
+  // 标记观察器已准备好，允许 visibleEventRanges 重新计算
+  observerReady.value = true
 })
 
 // 存储待观察的元素队列
@@ -269,9 +282,20 @@ onMounted(() => {
   })
   pendingElements.value = []
 })
-const visibleEventRanges = computed(() => {
-  if (visibleIndices.value.size === 0 || eventsDateList.value.length === 0) {
-    return []
+
+// 可见事件范围的响应式状态
+const visibleEventRanges = ref<Array<{ y: number; height: number }>>([])
+
+// 计算可见事件范围的函数
+const calculateVisibleEventRanges = () => {
+  // 只有在观察器准备好时才计算可见事件范围
+  if (
+    !observerReady.value ||
+    visibleIndices.value.size === 0 ||
+    eventsDateList.value.length === 0
+  ) {
+    visibleEventRanges.value = []
+    return
   }
 
   // 获取最小和最大的可见索引
@@ -283,16 +307,30 @@ const visibleEventRanges = computed(() => {
   const startEvent = eventsDateList.value[minIndex]
   const endEvent = eventsDateList.value[maxIndex]
 
+  if (!startEvent || !endEvent) {
+    visibleEventRanges.value = []
+    return
+  }
+
   const startY = mapDateToPosition(startEvent.earliestPadding)
   const endY = mapDateToPosition(endEvent.latestPadding)
 
-  return [
+  visibleEventRanges.value = [
     {
       y: Math.min(startY, endY),
       height: Math.abs(endY - startY) + 2, // 添加一点padding
     },
   ]
-})
+}
+
+// 监听影响 visibleEventRanges 的所有依赖
+watch(
+  [observerReady, visibleIndices, eventsDateList, svgHeight],
+  () => {
+    calculateVisibleEventRanges()
+  },
+  { immediate: true, deep: true },
+)
 
 const hoverEventStore = useHoverEventStore()
 
