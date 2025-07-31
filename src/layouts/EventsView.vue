@@ -1,17 +1,34 @@
 <template>
   <div class="container">
     <div class="content">
-      <event-list
-        v-for="rail in allRails"
-        :key="rail.id"
-        :rail-id="rail.id"
-        :events="getRailRelatedEvents(rail)"
-        :title="getRailTitle(rail)"
-        :loading="eventStore.isLoading"
-        :error="eventStore.error"
-        :rail-tags="rail.tags"
-        :tags-relation="rail.tagsRelation"
-      />
+      <template v-for="(rail, index) in allRails" :key="rail.id">
+        <div
+          class="drop-area"
+          :class="{
+            'drop-area-active': dragTagStore.isDragging,
+          }"
+          v-if="index === 0"
+          @dragover.prevent
+          @drop="addRailBefore(rail.id)"
+        ></div>
+        <event-list
+          :rail-id="rail.id"
+          :events="getRailRelatedEvents(rail)"
+          :title="getRailTitle(rail)"
+          :loading="eventStore.isLoading"
+          :error="eventStore.error"
+          :rail-tags="rail.tags"
+          :tags-relation="rail.tagsRelation"
+        />
+        <div
+          class="drop-area"
+          :class="{
+            'drop-area-active': dragTagStore.isDragging,
+          }"
+          @dragover.prevent
+          @drop="addRailAfter(rail.id)"
+        ></div>
+      </template>
     </div>
   </div>
 </template>
@@ -25,6 +42,7 @@ import { useRailStore, type EventRail } from '@/stores/railStore'
 import { getLocalizedText } from '@/utils/localization'
 import { hasTagById } from '@/utils/tag-util'
 import { computed } from 'vue'
+import { useDragTagStore } from '@/stores'
 
 const eventStore = useEventStore()
 const { events, isLoading } = storeToRefs(eventStore)
@@ -67,6 +85,26 @@ const getRailRelatedEvents = (rail: EventRail) => {
 }
 
 const { t } = useI18n()
+
+const dragTagStore = useDragTagStore()
+
+const addRailAfter = (railId: string) => {
+  if (dragTagStore.isDragging && dragTagStore.draggingTag) {
+    railStore.addRailAfter(railId, {
+      tags: [dragTagStore.draggingTag],
+      tagsRelation: 'conjunctive',
+    })
+  }
+}
+
+const addRailBefore = (railId: string) => {
+  if (dragTagStore.isDragging && dragTagStore.draggingTag) {
+    railStore.addRailBefore(railId, {
+      tags: [dragTagStore.draggingTag],
+      tagsRelation: 'conjunctive',
+    })
+  }
+}
 </script>
 
 <style scoped>
@@ -84,6 +122,17 @@ const { t } = useI18n()
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 2%;
+}
+
+.drop-area {
+  width: 2%;
+  min-width: 5px;
+  max-width: 20px;
+  height: 100%;
+  background-color: transparent;
+}
+
+.drop-area-active {
+  background-color: rgba(110, 110, 110, 0.2);
 }
 </style>

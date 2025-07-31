@@ -11,7 +11,7 @@
     :block-scroll="false"
     :show-mask="false"
     @dragover.prevent
-    @drop="onTagDropped"
+    @drop.prevent="onTagDropped"
     to="#main-content"
   >
     <n-drawer-content
@@ -220,13 +220,11 @@ const handleDelete = () => {
   }
 }
 
-const onTagDropped = (event: DragEvent) => {
-  event.preventDefault()
+const onTagDropped = () => {
   const dragTagStore = useDragTagStore()
   const draggingTag = dragTagStore.draggingTag
   if (!draggingTag) return
-
-  if (draggingTag.type === 'tag' && !hasTagById(formModel.tags, draggingTag)) {
+  if (!hasTagById(formModel.tags, draggingTag)) {
     formModel.tags.push(draggingTag)
   }
 }
