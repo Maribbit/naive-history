@@ -6313,6 +6313,18 @@
       }
     },
     {
+      "id": "b3face8a-12a5-417f-abb6-97fb506f0677",
+      "date": "1908",
+      "title": {
+        "zhCN": "青年土耳其党革命",
+        "enUS": "Young Turk Revolution"
+      },
+      "description": {
+        "zhCN": "奥斯曼帝国的改革派官员和知识分子发动革命，迫使苏丹阿卜杜勒-哈米德二世恢复了1876年宪法，标志着奥斯曼帝国走向立宪制和世俗化，但未能阻止帝国的最终解体。",
+        "enUS": "Reformist officials and intellectuals of the Ottoman Empire launched a revolution, forcing Sultan Abdul Hamid II to restore the 1876 constitution. This marked the Ottoman Empire's move toward constitutionalism and secularism, but ultimately failed to prevent its final dissolution."
+      }
+    },
+    {
       "id": "931c70b6-9e36-4e3a-851b-804702ccfdea",
       "date": "1911-10-10",
       "title": {
@@ -6373,6 +6385,30 @@
       }
     },
     {
+      "id": "31af3262-832c-4d9b-8dfd-0fb07808e45e",
+      "date": "1914-07-28",
+      "title": {
+        "zhCN": "第一次世界大战爆发",
+        "enUS": "World War I Begins"
+      },
+      "description": {
+        "zhCN": "奥匈帝国向塞尔维亚宣战，引发了欧洲列强之间的军事联盟连锁反应，导致第一次世界大战爆发，这场战争造成了空前的人员伤亡和财产损失，从根本上改变了欧洲的政治格局。",
+        "enUS": "Austria-Hungary declared war on Serbia, triggering a chain reaction of military alliances among European powers and leading to the outbreak of World War I. This war resulted in unprecedented casualties and destruction, fundamentally altering Europe's political landscape."
+      }
+    },
+    {
+      "id": "99282239-031c-402f-a77f-904c4d66cefa",
+      "date": "1914-10-29",
+      "title": {
+        "zhCN": "奥斯曼帝国加入第一次世界大战",
+        "enUS": "Ottoman Empire Enters World War I"
+      },
+      "description": {
+        "zhCN": "奥斯曼帝国与德意志帝国结盟，加入了第一次世界大战。战争期间，帝国经历了严重的军事挫折和内部动荡，最终导致其战败和解体。",
+        "enUS": "The Ottoman Empire allied with the German Empire and entered World War I. During the war, the empire suffered severe military setbacks and internal turmoil, ultimately leading to its defeat and dissolution."
+      }
+    },
+    {
       "id": "18bf8c9e-9710-4d77-b79b-4d8425c1958f",
       "date": "1915-01-08",
       "title": {
@@ -6409,6 +6445,30 @@
       }
     },
     {
+      "id": "fcee0841-411d-4aaf-92d0-f4811ed21d08",
+      "date": "1917-11-07",
+      "title": {
+        "zhCN": "俄国十月革命",
+        "enUS": "October Revolution in Russia"
+      },
+      "description": {
+        "zhCN": "弗拉基米尔·列宁领导的布尔什维克党在俄国发动武装起义，推翻了临时政府，建立了世界上第一个社会主义国家。",
+        "enUS": "The Bolshevik Party, led by Vladimir Lenin, launched an armed uprising in Russia, overthrowing the Provisional Government and establishing the world's first socialist state."
+      }
+    },
+    {
+      "id": "546b06a8-bfb8-4679-8dd0-596aeb890089",
+      "date": "1918-11-11",
+      "title": {
+        "zhCN": "第一次世界大战结束",
+        "enUS": "End of World War I"
+      },
+      "description": {
+        "zhCN": "德国与协约国签订停战协定，标志着第一次世界大战的正式结束。战后，奥匈帝国、俄罗斯帝国和奥斯曼帝国解体，欧洲多国建立了新的民族国家。",
+        "enUS": "Germany signed an armistice with the Allied Powers, marking the official end of World War I. In the aftermath of the war, the Austro-Hungarian, Russian, and Ottoman Empires were dissolved, and new nation-states were formed across Europe."
+      }
+    },
+    {
       "id": "08bff2ca-1e11-4abf-a9b4-e74dfcb3f06d",
       "date": "1919-05-04",
       "title": {
@@ -6419,9 +6479,236 @@
         "zhCN": "巴黎和会中国外交失败引发学生、工人、市民等大规模示威游行，反对帝国主义和封建主义，标志着中国新民主主义革命的开端。",
         "enUS": "The failure of Chinese diplomacy at the Paris Peace Conference triggered large-scale demonstrations by students, workers, and citizens, protesting against imperialism and feudalism. This marked the beginning of China's New Democratic Revolution."
       }
+    },
+    {
+      "id": "acf71c54-b371-4aec-9655-994995d96204",
+      "date": "1924-03-03",
+      "title": {
+        "zhCN": "土耳其废除哈里发制度",
+        "enUS": "Turkey Abolishes the Caliphate"
+      },
+      "description": {
+        "zhCN": "土耳其大国民议会在凯末尔的领导下，废除了哈里发制度，彻底终结了延续千年的哈里发传统，标志着土耳其成为一个世俗化共和国。",
+        "enUS": "Under the leadership of Mustafa Kemal Atatürk, the Turkish Grand National Assembly abolished the Caliphate, bringing an end to the centuries-old tradition and marking Turkey's transformation into a secular republic."
+      }
+    },
+    {
+      "id": "2d927334-be11-4d01-b8f9-03f17c142ac9",
+      "date": "1929-10-29",
+      "title": {
+        "zhCN": "华尔街股灾与大萧条开始",
+        "enUS": "Wall Street Crash and Start of the Great Depression"
+      },
+      "description": {
+        "zhCN": "美国华尔街股市崩盘，引发全球性经济大萧条。这场危机导致欧洲多国经济崩溃、失业率飙升，加剧了社会动荡和政治极端主义的崛起。",
+        "enUS": "The Wall Street stock market crashed in the United States, triggering a global economic Great Depression. This crisis led to economic collapse and skyrocketing unemployment in many European countries, fueling social unrest and the rise of political extremism."
+      }
+    },
+    {
+      "id": "14b35ec2-0867-4d6b-9991-e6690d6434bd",
+      "date": "1939-09-01",
+      "title": {
+        "zhCN": "第二次世界大战爆发",
+        "enUS": "World War II Begins"
+      },
+      "description": {
+        "zhCN": "德国入侵波兰，引发了英国和法国对德宣战，标志着第二次世界大战的全面爆发。这场战争是人类历史上规模最大、伤亡最惨重的冲突。",
+        "enUS": "Germany invaded Poland, prompting Britain and France to declare war on Germany and marking the full-scale outbreak of World War II. This war was the largest and deadliest conflict in human history."
+      }
+    },
+    {
+      "id": "0496712c-7616-4d84-a75b-f05207eae623",
+      "date": "1945-05-08",
+      "title": {
+        "zhCN": "第二次世界大战在欧洲结束",
+        "enUS": "End of World War II in Europe"
+      },
+      "description": {
+        "zhCN": "德国签署无条件投降书，标志着第二次世界大战在欧洲战场的正式结束。战后，欧洲分裂为受美国影响的西方阵营和受苏联影响的东方阵营，开启了冷战。",
+        "enUS": "Germany signed its unconditional surrender, marking the official end of World War II in the European theater. In the post-war era, Europe was divided into a Western bloc influenced by the United States and an Eastern bloc influenced by the Soviet Union, initiating the Cold War."
+      }
+    },
+    {
+      "id": "b6baad34-f0bd-466f-afac-42c6e7e4af90",
+      "date": "1948-05-14",
+      "title": {
+        "zhCN": "以色列国建立",
+        "enUS": "State of Israel Established"
+      },
+      "description": {
+        "zhCN": "英国结束对巴勒斯坦的托管，以色列宣布建国，引发了第一次中东战争，导致大量巴勒斯坦阿拉伯人流离失所，并开启了延续至今的阿以冲突。",
+        "enUS": "Britain ended its mandate over Palestine, and Israel declared its statehood, sparking the First Arab-Israeli War. This led to the displacement of a large number of Palestinian Arabs and initiated the ongoing Arab-Israeli conflict."
+      }
+    },
+    {
+      "id": "3f3217cf-bcc2-47e4-923f-2c9b4675208e",
+      "date": "1949-04-04",
+      "title": {
+        "zhCN": "北约成立",
+        "enUS": "NATO Founded"
+      },
+      "description": {
+        "zhCN": "美国、加拿大和多个西欧国家签署《北大西洋公约》，成立北大西洋公约组织（北约），旨在集体防御以对抗苏联的影响力，是冷战时期最核心的军事同盟之一。",
+        "enUS": "The United States, Canada, and several Western European nations signed the North Atlantic Treaty, establishing the North Atlantic Treaty Organization (NATO). Its purpose was collective defense against Soviet influence, making it one of the core military alliances of the Cold War."
+      }
+    },
+    {
+      "id": "1f192301-40e4-4f45-a343-46629f595e0f",
+      "date": "1953",
+      "title": {
+        "zhCN": "伊朗政变",
+        "enUS": "Iranian Coup d'état"
+      },
+      "description": {
+        "zhCN": "在英国和美国情报机构的支持下，伊朗军队发动政变，推翻了民选总理穆罕默德·摩萨台，巩固了巴列维国王的统治，并确保了西方对伊朗石油资源的控制。",
+        "enUS": "With the support of British and American intelligence agencies, the Iranian military staged a coup, overthrowing the democratically elected Prime Minister Mohammad Mosaddegh. This solidified the rule of Shah Mohammad Reza Pahlavi and secured Western control over Iran's oil resources."
+      }
+    },
+    {
+      "id": "d764cd72-7f65-4e97-ab2e-fc1702ba2b10",
+      "date": "1957-03-25",
+      "title": {
+        "zhCN": "《罗马条约》签署",
+        "enUS": "Treaty of Rome Signed"
+      },
+      "description": {
+        "zhCN": "西德、法国、意大利、荷兰、比利时和卢森堡签署《罗马条约》，成立欧洲经济共同体（EEC），为日后的欧盟奠定了基础，标志着欧洲一体化进程的开始。",
+        "enUS": "West Germany, France, Italy, the Netherlands, Belgium, and Luxembourg signed the Treaty of Rome, establishing the European Economic Community (EEC). This laid the foundation for the future European Union and marked the beginning of the process of European integration."
+      }
+    },
+    {
+      "id": "a34f0823-5aaf-407b-9aec-76b0a6c889f7",
+      "date": "1979-01-16",
+      "title": {
+        "zhCN": "伊朗伊斯兰革命",
+        "enUS": "Iranian Revolution"
+      },
+      "description": {
+        "zhCN": "在霍梅尼的领导下，一场大规模民众运动推翻了亲西方的巴列维王朝，建立了神权共和制，对中东地区和全球伊斯兰复兴运动产生了深远影响。",
+        "enUS": "Led by Ayatollah Khomeini, a massive popular movement overthrew the pro-Western Pahlavi dynasty and established a theocratic republic. This had a profound impact on the Middle East and the global Islamic revival movement."
+      }
+    },
+    {
+      "id": "ce090b8a-e074-45b1-b0b4-7f08320b3776",
+      "date": "1989-11-09",
+      "title": {
+        "zhCN": "柏林墙倒塌",
+        "enUS": "Fall of the Berlin Wall"
+      },
+      "description": {
+        "zhCN": "东德政府宣布允许公民自由出入东、西柏林，导致柏林墙被民众推倒。这一事件被视为冷战结束的象征。",
+        "enUS": "The East German government announced that citizens would be allowed to travel freely between East and West Berlin, leading to the toppling of the Berlin Wall by the public. This event is widely seen as a symbol of the end of the Cold War."
+      }
+    },
+    {
+      "id": "e0f20178-11ba-4eba-a1a3-175a8ce300d0",
+      "date": "2002-01-01",
+      "title": {
+        "zhCN": "欧元正式流通",
+        "enUS": "Euro Officially Enters Circulation"
+      },
+      "description": {
+        "zhCN": "欧元作为欧盟12个成员国的共同货币正式开始流通，取代了各自的本国货币，标志着欧洲经济一体化迈出关键一步。",
+        "enUS": "The euro officially entered circulation as the common currency for 12 member states of the European Union, replacing their national currencies. This marked a crucial step in European economic integration."
+      }
+    },
+    {
+      "id": "480cbfba-0fac-4612-8a3f-4485fb85d374",
+      "date": "2003-03-20",
+      "title": {
+        "zhCN": "美国入侵伊拉克",
+        "enUS": "U.S. Invasion of Iraq"
+      },
+      "description": {
+        "zhCN": "以美国为首的联军入侵伊拉克，推翻了萨达姆·侯赛因政权。此次入侵引发了长期的暴力冲突和政治动荡，并对中东地区的地缘政治产生了深远影响。",
+        "enUS": "A U.S.-led coalition invaded Iraq, overthrowing the regime of Saddam Hussein. The invasion triggered a long period of violence and political instability, with a profound impact on the geopolitics of the Middle East."
+      }
+    },
+    {
+      "id": "331d0835-71b8-4662-a9f1-3655734c3fa2",
+      "date": "2004-05-01",
+      "title": {
+        "zhCN": "欧盟东扩",
+        "enUS": "Enlargement of the European Union"
+      },
+      "description": {
+        "zhCN": "欧盟迎来了最大规模的一次东扩，包括波兰、捷克、匈牙利在内的10个中东欧国家加入，深刻改变了欧洲的政治和经济版图。",
+        "enUS": "The European Union underwent its largest enlargement, with 10 Central and Eastern European countries, including Poland, the Czech Republic, and Hungary, joining. This profoundly changed the political and economic landscape of Europe."
+      }
+    },
+    {
+      "id": "0e2775ea-fb41-45ce-bbf0-1607309760f2",
+      "date": "2008-09-15",
+      "title": {
+        "zhCN": "全球金融危机爆发",
+        "enUS": "Global Financial Crisis Begins"
+      },
+      "description": {
+        "zhCN": "美国雷曼兄弟公司的破产引发了全球金融危机，随后演变为欧洲主权债务危机，对欧洲的经济稳定和政治团结构成了严峻挑战。",
+        "enUS": "The collapse of Lehman Brothers in the United States triggered a global financial crisis, which later evolved into the European sovereign-debt crisis. This posed a severe challenge to Europe's economic stability and political unity."
+      }
+    },
+    {
+      "id": "96b791e3-09ee-4d1f-8ddf-a2c518b364b6",
+      "date": "2011-01-25",
+      "title": {
+        "zhCN": "阿拉伯之春",
+        "enUS": "Arab Spring"
+      },
+      "description": {
+        "zhCN": "突尼斯一名小贩自焚事件引发了席卷中东和北非的一系列反政府抗议、起义和内战，旨在推翻威权统治，争取民主改革。尽管部分国家实现变革，但许多国家陷入了长期动荡。",
+        "enUS": "The self-immolation of a street vendor in Tunisia sparked a wave of anti-government protests, uprisings, and civil wars across the Middle East and North Africa. The movements aimed to overthrow authoritarian rule and achieve democratic reforms, but many countries descended into prolonged instability."
+      }
+    },
+    {
+      "id": "15db8aa2-3a6f-45e8-ba59-a0dc1e109878",
+      "date": "2014-06-29",
+      "title": {
+        "zhCN": "“伊斯兰国”宣布建立“哈里发国”",
+        "enUS": "ISIS Declares 'Caliphate'"
+      },
+      "description": {
+        "zhCN": "恐怖组织“伊斯兰国”（ISIS）在占领伊拉克和叙利亚大片领土后，宣布建立一个“哈里发国”，对地区和全球安全构成严重威胁，并吸引了大量极端分子加入。",
+        "enUS": "The terrorist organization ISIS, after seizing large territories in Iraq and Syria, declared the establishment of a 'Caliphate.' This posed a grave threat to regional and global security and attracted a large number of extremists."
+      }
+    },
+    {
+      "id": "fc0b734e-2e8f-4b38-bea0-3b1bea48f5c3",
+      "date": "2015",
+      "title": {
+        "zhCN": "伊朗核协议达成",
+        "enUS": "Iran Nuclear Deal Reached"
+      },
+      "description": {
+        "zhCN": "伊朗与P5+1（联合国安理会五个常任理事国加德国）达成《联合全面行动计划》，以限制伊朗的核计划，换取国际社会解除对其制裁。该协议被视为外交的重要成就，但也备受争议。",
+        "enUS": "Iran and the P5+1 (the five permanent members of the UN Security Council plus Germany) reached the Joint Comprehensive Plan of Action (JCPOA) to restrict Iran's nuclear program in exchange for sanctions relief. The deal was hailed as a major diplomatic achievement but also remained highly controversial."
+      }
+    },
+    {
+      "id": "a8617506-457b-4203-a20c-65eaea7b6a9c",
+      "date": "2015",
+      "title": {
+        "zhCN": "欧洲难民危机",
+        "enUS": "European Migrant Crisis"
+      },
+      "description": {
+        "zhCN": "因叙利亚内战等因素，大量难民和移民涌入欧洲，引发了严重的政治和社会争议，考验了欧盟的团结和成员国之间的合作。",
+        "enUS": "Driven by factors like the Syrian Civil War, a large number of refugees and migrants entered Europe, triggering serious political and social controversies and testing the unity and cooperation among EU member states."
+      }
+    },
+    {
+      "id": "5a8af578-4738-4469-b653-cae2acd55daa",
+      "date": "2016-06-23",
+      "title": {
+        "zhCN": "英国脱欧公投",
+        "enUS": "Brexit Referendum"
+      },
+      "description": {
+        "zhCN": "英国举行公投，决定退出欧盟。这一结果震惊了欧洲和世界，导致英国与欧盟关系长期陷入不确定性，并引发了关于欧洲一体化未来的深刻讨论。",
+        "enUS": "The United Kingdom held a referendum and voted to leave the European Union. The result shocked Europe and the world, leading to long-term uncertainty in the relationship between the UK and the EU and prompting deep discussions about the future of European integration."
+      }
     }
   ],
-  "people": [],
   "tags": [
     {
       "id": "20e89dd0-aa5d-4dd0-ac85-87cfa95ba411",
@@ -6847,20 +7134,6 @@
       ]
     },
     {
-      "id": "aef32eb7-3424-4cf3-b0cc-a3e4514e18d6",
-      "name": {
-        "zhCN": "古印度",
-        "enUS": "Ancient India"
-      },
-      "color": "#A66900",
-      "description": {
-        "zhCN": "约公元前2500年（印度河流域文明）至公元6世纪（笈多帝国），南亚次大陆的文明，孕育了印度教、佛教等宗教，发展了独特的哲学、数学和天文学。",
-        "enUS": "Circa 2500 BCE (Indus Valley Civilization) to 6th century CE (Gupta Empire), a South Asian subcontinent civilization that gave rise to religions like Hinduism and Buddhism, and developed unique philosophy, mathematics, and astronomy."
-      },
-      "type": "tag",
-      "events": []
-    },
-    {
       "id": "d285da7e-e9b2-4fe8-9ea8-d25b9d8f34a3",
       "name": {
         "zhCN": "拜占庭帝国",
@@ -7047,7 +7320,17 @@
         "544990e5-c8b7-4d50-b388-9508c278a863",
         "cf22709f-c35c-4d04-8099-a48eb39ad0bd",
         "ed1b5389-f44c-43e2-8217-1d0a1ae9fb58",
-        "20e20661-7547-4069-ad69-a98790c515f1"
+        "20e20661-7547-4069-ad69-a98790c515f1",
+        "b3face8a-12a5-417f-abb6-97fb506f0677",
+        "99282239-031c-402f-a77f-904c4d66cefa",
+        "acf71c54-b371-4aec-9655-994995d96204",
+        "b6baad34-f0bd-466f-afac-42c6e7e4af90",
+        "1f192301-40e4-4f45-a343-46629f595e0f",
+        "a34f0823-5aaf-407b-9aec-76b0a6c889f7",
+        "480cbfba-0fac-4612-8a3f-4485fb85d374",
+        "96b791e3-09ee-4d1f-8ddf-a2c518b364b6",
+        "15db8aa2-3a6f-45e8-ba59-a0dc1e109878",
+        "fc0b734e-2e8f-4b38-bea0-3b1bea48f5c3"
       ]
     },
     {
@@ -7111,7 +7394,12 @@
         "enUS": "From 1945 (end of WWII) to present, the United States emerged as a superpower during the Cold War, maintaining leadership in technology, economy, and culture, while facing domestic social challenges."
       },
       "type": "tag",
-      "events": []
+      "events": [
+        "2d927334-be11-4d01-b8f9-03f17c142ac9",
+        "3f3217cf-bcc2-47e4-923f-2c9b4675208e",
+        "480cbfba-0fac-4612-8a3f-4485fb85d374",
+        "0e2775ea-fb41-45ce-bbf0-1607309760f2"
+      ]
     },
     {
       "id": "892f5cf2-9a6f-40a8-8e5f-7711d18f0989",
@@ -7301,7 +7589,21 @@
         "cf22709f-c35c-4d04-8099-a48eb39ad0bd",
         "b45ab877-9eb9-4988-b210-98b50615c635",
         "ed1b5389-f44c-43e2-8217-1d0a1ae9fb58",
-        "20e20661-7547-4069-ad69-a98790c515f1"
+        "20e20661-7547-4069-ad69-a98790c515f1",
+        "31af3262-832c-4d9b-8dfd-0fb07808e45e",
+        "fcee0841-411d-4aaf-92d0-f4811ed21d08",
+        "546b06a8-bfb8-4679-8dd0-596aeb890089",
+        "2d927334-be11-4d01-b8f9-03f17c142ac9",
+        "14b35ec2-0867-4d6b-9991-e6690d6434bd",
+        "0496712c-7616-4d84-a75b-f05207eae623",
+        "3f3217cf-bcc2-47e4-923f-2c9b4675208e",
+        "d764cd72-7f65-4e97-ab2e-fc1702ba2b10",
+        "ce090b8a-e074-45b1-b0b4-7f08320b3776",
+        "e0f20178-11ba-4eba-a1a3-175a8ce300d0",
+        "331d0835-71b8-4662-a9f1-3655734c3fa2",
+        "0e2775ea-fb41-45ce-bbf0-1607309760f2",
+        "a8617506-457b-4203-a20c-65eaea7b6a9c",
+        "5a8af578-4738-4469-b653-cae2acd55daa"
       ]
     },
     {
@@ -7822,13 +8124,37 @@
         "45fd0679-362f-4f51-be4a-3213b44cdd03",
         "ea411bd7-6b99-4e47-87ac-b9c066f40ab4",
         "5c224853-89f4-4f14-8fbd-191ee4cc0b44",
+        "b3face8a-12a5-417f-abb6-97fb506f0677",
         "931c70b6-9e36-4e3a-851b-804702ccfdea",
         "eba105e8-8edf-42eb-9729-7b424d4b5372",
         "fa288d7b-60b3-4ad2-a567-ef9d4f446cd4",
+        "31af3262-832c-4d9b-8dfd-0fb07808e45e",
+        "99282239-031c-402f-a77f-904c4d66cefa",
         "18bf8c9e-9710-4d77-b79b-4d8425c1958f",
         "eb4ad88c-bcce-4d4d-ba9a-91584dc0dfd4",
         "f8a7d5b4-6a45-44dd-9106-c12b718cd9a4",
-        "08bff2ca-1e11-4abf-a9b4-e74dfcb3f06d"
+        "fcee0841-411d-4aaf-92d0-f4811ed21d08",
+        "546b06a8-bfb8-4679-8dd0-596aeb890089",
+        "08bff2ca-1e11-4abf-a9b4-e74dfcb3f06d",
+        "acf71c54-b371-4aec-9655-994995d96204",
+        "2d927334-be11-4d01-b8f9-03f17c142ac9",
+        "14b35ec2-0867-4d6b-9991-e6690d6434bd",
+        "0496712c-7616-4d84-a75b-f05207eae623",
+        "b6baad34-f0bd-466f-afac-42c6e7e4af90",
+        "3f3217cf-bcc2-47e4-923f-2c9b4675208e",
+        "1f192301-40e4-4f45-a343-46629f595e0f",
+        "d764cd72-7f65-4e97-ab2e-fc1702ba2b10",
+        "a34f0823-5aaf-407b-9aec-76b0a6c889f7",
+        "ce090b8a-e074-45b1-b0b4-7f08320b3776",
+        "e0f20178-11ba-4eba-a1a3-175a8ce300d0",
+        "480cbfba-0fac-4612-8a3f-4485fb85d374",
+        "331d0835-71b8-4662-a9f1-3655734c3fa2",
+        "0e2775ea-fb41-45ce-bbf0-1607309760f2",
+        "96b791e3-09ee-4d1f-8ddf-a2c518b364b6",
+        "15db8aa2-3a6f-45e8-ba59-a0dc1e109878",
+        "fc0b734e-2e8f-4b38-bea0-3b1bea48f5c3",
+        "a8617506-457b-4203-a20c-65eaea7b6a9c",
+        "5a8af578-4738-4469-b653-cae2acd55daa"
       ]
     },
     {
@@ -7922,7 +8248,8 @@
         "774b31e2-b83f-4a07-9a62-bc29f75beb3f",
         "878e292e-599d-466d-9136-cd709b205e09",
         "ae20cfa3-6501-4599-90f0-e5e998bf3b0f",
-        "cf22709f-c35c-4d04-8099-a48eb39ad0bd"
+        "cf22709f-c35c-4d04-8099-a48eb39ad0bd",
+        "e0f20178-11ba-4eba-a1a3-175a8ce300d0"
       ]
     },
     {
@@ -8138,7 +8465,16 @@
         "bebc0c5f-bbd3-41cc-bcc4-7e87a97dc696",
         "848a0c2e-f31f-4da7-8410-613f2b9b824b",
         "45fd0679-362f-4f51-be4a-3213b44cdd03",
-        "f8a7d5b4-6a45-44dd-9106-c12b718cd9a4"
+        "31af3262-832c-4d9b-8dfd-0fb07808e45e",
+        "99282239-031c-402f-a77f-904c4d66cefa",
+        "f8a7d5b4-6a45-44dd-9106-c12b718cd9a4",
+        "2d927334-be11-4d01-b8f9-03f17c142ac9",
+        "14b35ec2-0867-4d6b-9991-e6690d6434bd",
+        "b6baad34-f0bd-466f-afac-42c6e7e4af90",
+        "480cbfba-0fac-4612-8a3f-4485fb85d374",
+        "0e2775ea-fb41-45ce-bbf0-1607309760f2",
+        "96b791e3-09ee-4d1f-8ddf-a2c518b364b6",
+        "a8617506-457b-4203-a20c-65eaea7b6a9c"
       ]
     },
     {
@@ -8179,5 +8515,5 @@
       "events": []
     }
   ],
-  "createdAt": 1753949420991
+  "createdAt": 1753967700336
 }
