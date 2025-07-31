@@ -1993,18 +1993,6 @@
       }
     },
     {
-      "id": "982d5693-5307-4057-b466-e18b93b22912",
-      "date": "449",
-      "title": {
-        "zhCN": "盎格鲁-撒克逊人进入不列颠",
-        "enUS": "Anglo-Saxon Migration to Britain"
-      },
-      "description": {
-        "zhCN": "盎格鲁人、撒克逊人和朱特人从北欧渡海进入不列颠，逐步建立肯特、威塞克斯等七国。",
-        "enUS": "Angles, Saxons, and Jutes migrated from northern Europe to Britain, establishing kingdoms such as Kent and Wessex, marking the start of the Heptarchy period."
-      }
-    },
-    {
       "id": "1fc57dfd-8108-41a4-845c-8d606c3e62f0",
       "date": "455-06-02",
       "title": {
@@ -3277,18 +3265,6 @@
       }
     },
     {
-      "id": "5c147e81-30f2-4169-b654-bc87d500fca7",
-      "date": "878",
-      "title": {
-        "zhCN": "阿尔弗雷德击败丹麦人",
-        "enUS": "Alfred the Great Defeats the Danes"
-      },
-      "description": {
-        "zhCN": "威塞克斯国王阿尔弗雷德在爱丁顿战役中击败丹麦维京军队，签订《韦德莫尔条约》，确立丹麦法区与英格兰分治。",
-        "enUS": "King Alfred of Wessex defeated the Danish Vikings at the Battle of Edington, resulting in the Treaty of Wedmore that partitioned England between Anglo-Saxons and Danes."
-      }
-    },
-    {
       "id": "5c35de48-2c2b-4f63-9188-df40252ef7bd",
       "date": "878",
       "title": {
@@ -3721,18 +3697,6 @@
       }
     },
     {
-      "id": "15eae448-cff7-47c1-a190-0c7ec75738f9",
-      "date": "1016",
-      "title": {
-        "zhCN": "克努特大帝统治英格兰",
-        "enUS": "Cnut the Great Rules England"
-      },
-      "description": {
-        "zhCN": "丹麦国王克努特击败盎格鲁-撒克逊军队，兼任英格兰国王，建立北海帝国。",
-        "enUS": "Danish King Cnut defeated Anglo-Saxon forces and became King of England, founding the North Sea Empire."
-      }
-    },
-    {
       "id": "58f88003-4d47-49a6-86a9-4af8fe25c8e2",
       "date": "1016",
       "title": {
@@ -3838,30 +3802,6 @@
       "description": {
         "zhCN": "诺曼底公爵威廉率军入侵英格兰，在黑斯廷斯战役中击败哈罗德二世，随后加冕为英格兰国王，深刻改变了英格兰的政治、社会和文化。",
         "enUS": "William, Duke of Normandy, invaded England, defeated Harold II at the Battle of Hastings, and was subsequently crowned King of England, profoundly transforming England's political, social, and cultural landscape."
-      }
-    },
-    {
-      "id": "e6210b2b-09d9-4e72-a42e-d2082580464d",
-      "date": "1066-10-14",
-      "title": {
-        "zhCN": "黑斯廷斯战役",
-        "enUS": "Battle of Hastings"
-      },
-      "description": {
-        "zhCN": "诺曼底公爵威廉在英格兰南部的黑斯廷斯击败盎格鲁-撒克逊国王哈罗德二世，随后加冕为英格兰国王威廉一世。",
-        "enUS": "Duke William of Normandy defeated Anglo-Saxon King Harold II at Hastings, later crowned as King William I of England."
-      }
-    },
-    {
-      "id": "870b05d0-864b-46cd-b7e5-a77e78351c12",
-      "date": "1066-12-25",
-      "title": {
-        "zhCN": "威廉一世加冕",
-        "enUS": "Coronation of William I"
-      },
-      "description": {
-        "zhCN": "诺曼底公爵威廉在威斯敏斯特教堂加冕为英格兰国王。",
-        "enUS": "Duke William of Normandy was crowned King of England at Westminster Abbey."
       }
     },
     {
@@ -4345,18 +4285,6 @@
       }
     },
     {
-      "id": "73b6804d-755d-4afc-8c10-a4e67f6b0c72",
-      "date": "1215-06-15",
-      "title": {
-        "zhCN": "约翰王签署《大宪章》",
-        "enUS": "King John Signs Magna Carta"
-      },
-      "description": {
-        "zhCN": "英格兰国王约翰在兰尼米德与贵族签署《大宪章》，规定国王需遵守法律。",
-        "enUS": "King John signed the Magna Carta at Runnymede, limiting royal power by law."
-      }
-    },
-    {
       "id": "e74e71a0-4c2e-4e8f-a1b4-4fba312e30d7",
       "date": "1215-06-15",
       "title": {
@@ -4657,18 +4585,6 @@
       }
     },
     {
-      "id": "4ca038db-5458-4eb3-901f-75ff08c957f8",
-      "date": "1337",
-      "title": {
-        "zhCN": "英法百年战争开始",
-        "enUS": "Hundred Years' War Begins"
-      },
-      "description": {
-        "zhCN": "英格兰国王爱德华三世以法国王位继承权为由，对法国宣战。",
-        "enUS": "King Edward III of England declared war on France, claiming the French throne."
-      }
-    },
-    {
       "id": "a183b8e5-f649-4269-b149-91618fb63814",
       "date": "1337-11-01",
       "title": {
@@ -4714,18 +4630,6 @@
       "description": {
         "zhCN": "毁灭性的黑死病（鼠疫）通过商船传入欧洲，导致欧洲人口锐减约三分之一到二分之一，对社会、经济和文化产生巨大冲击。",
         "enUS": "The devastating Black Death (bubonic plague) arrived in Europe via merchant ships, causing a reduction of roughly one-third to one-half of Europe's population and immense impacts on society, economy, and culture."
-      }
-    },
-    {
-      "id": "907fab48-e1af-448e-b2af-19d60a041fea",
-      "date": "1348",
-      "title": {
-        "zhCN": "黑死病传入英格兰",
-        "enUS": "Black Death Reaches England"
-      },
-      "description": {
-        "zhCN": "鼠疫经欧洲大陆传入英格兰，导致大规模人口死亡。",
-        "enUS": "The bubonic plague arrived in England from continental Europe, causing mass mortality."
       }
     },
     {
@@ -5077,18 +4981,6 @@
       }
     },
     {
-      "id": "b79670f8-2e40-4bf8-8c6e-63f3a51e4137",
-      "date": "1455",
-      "title": {
-        "zhCN": "玫瑰战争开始",
-        "enUS": "Wars of the Roses Begin"
-      },
-      "description": {
-        "zhCN": "约克家族与兰开斯特家族在圣奥尔本斯首次交战，争夺英格兰王位。",
-        "enUS": "The Houses of York and Lancaster fought their first battle at St Albans over the English throne."
-      }
-    },
-    {
       "id": "700e0ea8-69e2-4f5c-95dd-ca758d8155c9",
       "date": "1455-05-22",
       "title": {
@@ -5110,18 +5002,6 @@
       "description": {
         "zhCN": "足利将军家内斗引发全国大名混战，室町幕府权威崩溃，战国时代开始。",
         "enUS": "A succession dispute within the Ashikaga shogunate triggered nationwide conflict among daimyō, leading to the collapse of Muromachi shogunate authority and the start of the Sengoku period."
-      }
-    },
-    {
-      "id": "9fca6f73-e6c5-4804-a042-8c3198e576f5",
-      "date": "1485-08-22",
-      "title": {
-        "zhCN": "亨利七世加冕",
-        "enUS": "Coronation of Henry VII"
-      },
-      "description": {
-        "zhCN": "亨利·都铎在博斯沃思原野战役后加冕为英格兰国王，建立都铎王朝。",
-        "enUS": "Henry Tudor was crowned King of England after the Battle of Bosworth Field, founding the Tudor dynasty."
       }
     },
     {
@@ -5281,18 +5161,6 @@
       }
     },
     {
-      "id": "c123ecd7-4a3c-4173-bfe2-148b7d2fa5fe",
-      "date": "1534",
-      "title": {
-        "zhCN": "《至尊法案》颁布",
-        "enUS": "Act of Supremacy Passed"
-      },
-      "description": {
-        "zhCN": "英格兰议会通过法案，宣布亨利八世为英格兰教会最高领袖。",
-        "enUS": "The English Parliament passed the Act of Supremacy, declaring Henry VIII the Supreme Head of the Church of England."
-      }
-    },
-    {
       "id": "cceeaa52-fa71-48fc-9797-584469e1d1bc",
       "date": "1543",
       "title": {
@@ -5314,18 +5182,6 @@
       "description": {
         "zhCN": "瓦剌俺答汗率军大举进犯明朝京畿地区，兵临北京城下，虽然最终退兵，但暴露了明朝边防的虚弱。",
         "enUS": "Altan Khan of the Oirat Mongols led a large invasion force into the Ming capital region, reaching the walls of Beijing. Although they eventually withdrew, this exposed the weakness of Ming's border defenses."
-      }
-    },
-    {
-      "id": "7ae25b0c-7655-4767-b49e-72f524ed32b4",
-      "date": "1558-11-17",
-      "title": {
-        "zhCN": "伊丽莎白一世加冕",
-        "enUS": "Coronation of Elizabeth I"
-      },
-      "description": {
-        "zhCN": "亨利八世之女伊丽莎白·都铎在威斯敏斯特教堂加冕为英格兰女王。",
-        "enUS": "Elizabeth Tudor, daughter of Henry VIII, was crowned Queen of England at Westminster Abbey."
       }
     },
     {
@@ -5377,18 +5233,6 @@
       }
     },
     {
-      "id": "95f4027f-490d-4432-b574-79d24fb0e009",
-      "date": "1588-07",
-      "title": {
-        "zhCN": "格拉沃利讷海战",
-        "enUS": "Battle of Gravelines"
-      },
-      "description": {
-        "zhCN": "英格兰海军在英吉利海峡与西班牙无敌舰队交战。",
-        "enUS": "The English navy engaged the Spanish Armada in the Channel."
-      }
-    },
-    {
       "id": "5279c60d-3026-4fea-a540-bf676a0be4c5",
       "date": "1592-05-23",
       "title": {
@@ -5434,18 +5278,6 @@
       "description": {
         "zhCN": "德川家康在江户（今东京）设立幕府，开启江户时代。",
         "enUS": "Tokugawa Ieyasu established the Edo shogunate in modern Tokyo, beginning the Edo period."
-      }
-    },
-    {
-      "id": "03cee402-162c-40d8-b41b-4316ebd36ba9",
-      "date": "1603",
-      "title": {
-        "zhCN": "詹姆斯一世继位",
-        "enUS": "James I Succeeds to the Throne"
-      },
-      "description": {
-        "zhCN": "苏格兰国王詹姆斯六世继承英格兰王位，统一两国王权。",
-        "enUS": "James VI of Scotland became James I of England, uniting the crowns."
       }
     },
     {
@@ -5617,18 +5449,6 @@
       }
     },
     {
-      "id": "a3220699-351d-47ee-a37c-be331b92a21e",
-      "date": "1649-01-30",
-      "title": {
-        "zhCN": "查理一世被处决",
-        "enUS": "Execution of Charles I"
-      },
-      "description": {
-        "zhCN": "英格兰国王查理一世在伦敦白厅前被斩首。",
-        "enUS": "King Charles I was beheaded outside the Banqueting House in London."
-      }
-    },
-    {
       "id": "f99cbea0-c0d7-404b-bd75-66f59adcbc32",
       "date": "1660-05-25",
       "title": {
@@ -5710,18 +5530,6 @@
       "description": {
         "zhCN": "艾萨克·牛顿出版了《自然哲学的数学原理》，提出了万有引力定律和三大运动定律，奠定了经典物理学的基础，标志着科学革命的顶峰。",
         "enUS": "Isaac Newton published 'Principia Mathematica,' introducing the law of universal gravitation and his three laws of motion. This work laid the foundation for classical physics and marked the zenith of the Scientific Revolution."
-      }
-    },
-    {
-      "id": "8d049654-24a7-498c-ac3f-c47ad2fb557c",
-      "date": "1688-11",
-      "title": {
-        "zhCN": "威廉三世登陆英格兰",
-        "enUS": "William III Lands in England"
-      },
-      "description": {
-        "zhCN": "荷兰执政威廉三世率军登陆托贝，接受议会邀请取代詹姆斯二世。",
-        "enUS": "William of Orange landed at Torbay with an army, accepting Parliament's invitation to replace James II."
       }
     },
     {
@@ -6883,14 +6691,11 @@
         "33e473bb-a605-439e-81f4-2bb54393d5e9",
         "070ed013-c678-4756-8864-685a7cd6d309",
         "14dfbcb1-03d7-42ea-92b3-e9ae38338fcc",
-        "15eae448-cff7-47c1-a190-0c7ec75738f9",
-        "870b05d0-864b-46cd-b7e5-a77e78351c12",
         "9d67dcd2-eed5-4a9d-a3f4-b5de26cdab54",
         "921f3a62-dd17-4afa-b03d-27a791837d64",
         "efd73933-ff03-4f0f-9ae5-5e86665febf0",
         "369421ca-677b-4673-af05-db32539abeed",
         "df85b720-1d1c-42e1-b115-9f59975a613f",
-        "9fca6f73-e6c5-4804-a042-8c3198e576f5",
         "25439028-0415-4d03-bb2f-5fc32e4a316a",
         "4e41ea0b-7c2a-4730-9d3a-c58f642af58c",
         "8aaac846-dd3d-42b8-9b6b-38e09f716d31",
@@ -6945,39 +6750,6 @@
       },
       "type": "tag",
       "events": []
-    },
-    {
-      "id": "b056f8f5-5290-466c-a08a-e4a9a0120389",
-      "name": {
-        "zhCN": "前现代英国",
-        "enUS": "Pre-Modern Britain"
-      },
-      "color": "#000033",
-      "description": {
-        "zhCN": "从史前文明至光荣革命（1688年），涵盖凯尔特人定居、罗马统治、盎格鲁-撒克逊七国、诺曼征服、封建王朝（金雀花、都铎、斯图亚特）等阶段，以王权与贵族斗争、宗教改革和殖民扩张初兴为特征。",
-        "enUS": "From prehistoric settlements to the Glorious Revolution (1688 CE), covering Celtic tribes, Roman occupation, Anglo-Saxon heptarchy, Norman Conquest, and feudal dynasties (Plantagenet, Tudor, Stuart), characterized by monarchy-aristocracy conflicts, Reformation, and early colonial expansion."
-      },
-      "type": "tag",
-      "events": [
-        "53f85f57-e1f1-4412-8573-a4d78cacb770",
-        "5a9ccdad-787a-4df6-a226-313251a029d6",
-        "982d5693-5307-4057-b466-e18b93b22912",
-        "5c147e81-30f2-4169-b654-bc87d500fca7",
-        "15eae448-cff7-47c1-a190-0c7ec75738f9",
-        "e6210b2b-09d9-4e72-a42e-d2082580464d",
-        "870b05d0-864b-46cd-b7e5-a77e78351c12",
-        "73b6804d-755d-4afc-8c10-a4e67f6b0c72",
-        "4ca038db-5458-4eb3-901f-75ff08c957f8",
-        "907fab48-e1af-448e-b2af-19d60a041fea",
-        "b79670f8-2e40-4bf8-8c6e-63f3a51e4137",
-        "9fca6f73-e6c5-4804-a042-8c3198e576f5",
-        "c123ecd7-4a3c-4173-bfe2-148b7d2fa5fe",
-        "7ae25b0c-7655-4767-b49e-72f524ed32b4",
-        "95f4027f-490d-4432-b574-79d24fb0e009",
-        "03cee402-162c-40d8-b41b-4316ebd36ba9",
-        "a3220699-351d-47ee-a37c-be331b92a21e",
-        "8d049654-24a7-498c-ac3f-c47ad2fb557c"
-      ]
     },
     {
       "id": "43cb5812-fe15-41e7-8f7c-f300bb4fa59e",
@@ -8515,5 +8287,5 @@
       "events": []
     }
   ],
-  "createdAt": 1753967700336
+  "createdAt": 1753969780698
 }

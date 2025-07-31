@@ -54,6 +54,13 @@ export const useEventStore = defineStore('events', () => {
     return events.value.find((event) => event.id === id)
   }
 
+  const deleteEvent = (id: string) => {
+    const index = events.value.findIndex(event => event.id === id)
+    if (index !== -1) {
+      events.value.splice(index, 1)
+    }
+  }
+
   return {
     events,
     isLoading,
@@ -62,5 +69,6 @@ export const useEventStore = defineStore('events', () => {
     addEvent,
     updateEvent,
     getEventById,
+    deleteEvent,
   }
 })

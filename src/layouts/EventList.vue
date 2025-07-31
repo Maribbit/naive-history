@@ -235,6 +235,10 @@ const { visibleIndices, observe, refreshObserver } = useIntersectionObserver({
   rootMargin: '0px',
 })
 
+watch(props.events, () => {
+  refreshObserver()
+})
+
 // 存储待观察的元素队列
 const pendingElements = ref<Array<{ element: Element; index: number }>>([])
 
@@ -437,7 +441,6 @@ const deleteRailTag = (tagId: string) => {
   railStore.updateRail(props.railId, {
     tags: props.railTags.filter((tag) => tag.id !== tagId),
   })
-  refreshObserver()
 }
 
 const updateTagsRelation = (checked: boolean) => {
@@ -445,7 +448,6 @@ const updateTagsRelation = (checked: boolean) => {
   railStore.updateRail(props.railId, {
     tagsRelation: checked ? 'conjunctive' : 'disjunctive',
   })
-  refreshObserver()
 }
 
 const checkRailStyle = ({ checked }: { checked: boolean }) => {
@@ -471,7 +473,6 @@ const onTagDroppedHeader = (event: DragEvent) => {
   railStore.updateRail(props.railId, {
     tags: [...props.railTags, draggingTag],
   })
-  refreshObserver()
 }
 </script>
 

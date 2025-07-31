@@ -94,16 +94,37 @@
         </fieldset>
       </n-form>
       <template #footer>
-        <n-button text @click="handleCancel">{{ t('common.cancel') }}</n-button>
-        <n-button text @click="resetForm">{{ t('common.reset') }}</n-button>
-        <n-button text @click="handleConfirm">{{ t('common.confirm') }}</n-button>
+        <div style="display: flex; justify-content: space-between; width: 100%">
+          <div>
+            <n-popconfirm v-if="drawerStore.editingEvent" @positive-click="handleDelete">
+              <template #trigger>
+                <n-button text type="error">{{ t('common.delete') }}</n-button>
+              </template>
+              {{ t('event.delete_confirm_message') }}
+            </n-popconfirm>
+          </div>
+          <div style="display: flex; gap: 8px">
+            <n-button text @click="handleCancel">{{ t('common.cancel') }}</n-button>
+            <n-button text @click="resetForm">{{ t('common.reset') }}</n-button>
+            <n-button text @click="handleConfirm">{{ t('common.confirm') }}</n-button>
+          </div>
+        </div>
       </template>
     </n-drawer-content>
   </n-drawer>
 </template>
 
 <script lang="ts" setup>
-import { NDrawer, NDrawerContent, NForm, NFormItem, NInputNumber, NButton, NInput } from 'naive-ui'
+import {
+  NDrawer,
+  NDrawerContent,
+  NForm,
+  NFormItem,
+  NInputNumber,
+  NButton,
+  NInput,
+  NPopconfirm,
+} from 'naive-ui'
 import { useDrawerStore } from '@/stores/drawerStore'
 import { computed, reactive, toRaw, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
@@ -189,6 +210,14 @@ const handleConfirm = () => {
 const handleCancel = () => {
   resetForm()
   drawerStore.showEditEventDrawer = false
+}
+
+const handleDelete = () => {
+  if (drawerStore.editingEvent) {
+    eventStore.deleteEvent(drawerStore.editingEvent.id)
+    resetForm()
+    drawerStore.showEditEventDrawer = false
+  }
 }
 
 const onTagDropped = (event: DragEvent) => {
