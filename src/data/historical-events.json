@@ -5449,6 +5449,42 @@
       }
     },
     {
+      "id": "480015ab-1b11-43ed-b160-d9c8892e20a7",
+      "date": "1609",
+      "title": {
+        "zhCN": "荷兰银行成立",
+        "enUS": "Bank of Amsterdam Founded"
+      },
+      "description": {
+        "zhCN": "阿姆斯特丹银行成立，是欧洲早期最重要的公共银行之一，极大促进了国际贸易和金融发展，标志着荷兰黄金时代的到来。",
+        "enUS": "The Bank of Amsterdam was founded, becoming one of the most important public banks in early modern Europe. It greatly facilitated international trade and finance, marking the dawn of the Dutch Golden Age."
+      }
+    },
+    {
+      "id": "37f46534-8c44-40b3-bfb1-59957fe233f8",
+      "date": "1612",
+      "title": {
+        "zhCN": "莫卧儿帝国与英国东印度公司建立贸易关系",
+        "enUS": "Mughal Empire Establishes Trade Relations with British East India Company"
+      },
+      "description": {
+        "zhCN": "英国东印度公司在莫卧儿皇帝贾汉吉尔的许可下，在印度建立了第一个贸易站，标志着欧洲殖民势力在印度次大陆影响力的开端。",
+        "enUS": "The British East India Company established its first trading post in India with the permission of Mughal Emperor Jahangir, marking the beginning of European colonial influence on the Indian subcontinent."
+      }
+    },
+    {
+      "id": "19dc718d-c400-4d04-a3c4-19fd510a833b",
+      "date": "1618-05-23",
+      "title": {
+        "zhCN": "三十年战争爆发",
+        "enUS": "Thirty Years' War Begins"
+      },
+      "description": {
+        "zhCN": "神圣罗马帝国的布拉格掷出窗外事件引发了三十年战争，这场宗教冲突演变为欧洲主要强国之间的权力斗争，给中欧地区造成毁灭性破坏。",
+        "enUS": "The Defenestration of Prague in the Holy Roman Empire sparked the Thirty Years' War. This religious conflict escalated into a power struggle among major European powers, causing devastating destruction in Central Europe."
+      }
+    },
+    {
       "id": "cc7dc3e8-eb1e-4b20-8839-73497d9a0bbd",
       "date": "1619-04",
       "title": {
@@ -5461,6 +5497,18 @@
       }
     },
     {
+      "id": "f702731a-74e2-4a80-8b7d-f8240c84205a",
+      "date": "1622",
+      "title": {
+        "zhCN": "萨法维王朝收复霍尔木兹岛",
+        "enUS": "Safavid Dynasty Recaptures Hormuz Island"
+      },
+      "description": {
+        "zhCN": "萨法维王朝在英国东印度公司的帮助下，从葡萄牙人手中夺回了战略要地霍尔木兹岛，控制了波斯湾的贸易。",
+        "enUS": "With the help of the British East India Company, the Safavid Dynasty recaptured the strategic island of Hormuz from the Portuguese, gaining control over trade in the Persian Gulf."
+      }
+    },
+    {
       "id": "fbc87880-725c-485a-89bd-28f2a4ab6f00",
       "date": "1624-08",
       "title": {
@@ -5470,6 +5518,18 @@
       "description": {
         "zhCN": "荷兰东印度公司在台湾南部建立热兰遮城，开始对台湾的殖民统治，对明朝海防和海洋权益构成威胁。",
         "enUS": "The Dutch East India Company established Fort Zeelandia in southern Taiwan, beginning its colonial rule over Taiwan, posing a threat to the Ming Dynasty's coastal defense and maritime interests."
+      }
+    },
+    {
+      "id": "774b31e2-b83f-4a07-9a62-bc29f75beb3f",
+      "date": "1631",
+      "title": {
+        "zhCN": "泰姬陵建造",
+        "enUS": "Construction of the Taj Mahal"
+      },
+      "description": {
+        "zhCN": "莫卧儿皇帝沙贾汗为其爱妻泰姬·玛哈尔修建泰姬陵，这座宏伟的陵墓是伊斯兰建筑和莫卧儿艺术的杰作，也是世界文化遗产。",
+        "enUS": "Mughal Emperor Shah Jahan commissioned the construction of the Taj Mahal for his beloved wife Mumtaz Mahal. This magnificent mausoleum is a masterpiece of Islamic architecture and Mughal art, and a UNESCO World Heritage site."
       }
     },
     {
@@ -5497,6 +5557,30 @@
       }
     },
     {
+      "id": "19ecb228-e96e-4a9f-9c9f-50ef7145ef7c",
+      "date": "1642",
+      "title": {
+        "zhCN": "奥斯曼帝国与威尼斯共和国签订《卡勒姆条约》",
+        "enUS": "Ottoman Empire Signs Treaty of Karlowitz with Republic of Venice"
+      },
+      "description": {
+        "zhCN": "奥斯曼帝国与威尼斯共和国签订《卡勒姆条约》，结束了旷日持久的克里特战争，克里特岛最终落入奥斯曼帝国手中，进一步巩固了其在地中海东部的霸权。",
+        "enUS": "The Ottoman Empire and the Republic of Venice signed the Treaty of Karlowitz, ending the protracted Cretan War. Crete ultimately fell to the Ottoman Empire, further solidifying its hegemony in the Eastern Mediterranean."
+      }
+    },
+    {
+      "id": "bf3dcb4f-98db-4dd0-8090-b6c2be3b7889",
+      "date": "1642-08-22",
+      "title": {
+        "zhCN": "英国内战爆发",
+        "enUS": "English Civil War Begins"
+      },
+      "description": {
+        "zhCN": "英格兰国王查理一世与议会之间因宗教、政治和权力分配问题爆发内战，最终导致国王被处决和短暂的共和时期，深刻改变了英国的君主立宪进程。",
+        "enUS": "Civil war erupted in England between King Charles I and Parliament over issues of religion, politics, and the distribution of power. This ultimately led to the execution of the king and a brief republican period, profoundly altering England's constitutional monarchy."
+      }
+    },
+    {
       "id": "e299dbfd-5e89-4abc-9f79-88ced545404f",
       "date": "1644-04-25",
       "title": {
@@ -5521,6 +5605,18 @@
       }
     },
     {
+      "id": "2a33fa25-1b6f-4d27-bce6-6758edcd66f2",
+      "date": "1648-10-24",
+      "title": {
+        "zhCN": "威斯特伐利亚和约签订",
+        "enUS": "Treaty of Westphalia Signed"
+      },
+      "description": {
+        "zhCN": "《威斯特伐利亚和约》的签订标志着三十年战争的结束，确立了主权国家体系原则，即“威斯特伐利亚主权”，对现代国际关系产生了深远影响。",
+        "enUS": "The signing of the Treaty of Westphalia marked the end of the Thirty Years' War. It established the principle of state sovereignty, known as 'Westphalian sovereignty,' which profoundly influenced modern international relations."
+      }
+    },
+    {
       "id": "a3220699-351d-47ee-a37c-be331b92a21e",
       "date": "1649-01-30",
       "title": {
@@ -5530,6 +5626,18 @@
       "description": {
         "zhCN": "英格兰国王查理一世在伦敦白厅前被斩首。",
         "enUS": "King Charles I was beheaded outside the Banqueting House in London."
+      }
+    },
+    {
+      "id": "f99cbea0-c0d7-404b-bd75-66f59adcbc32",
+      "date": "1660-05-25",
+      "title": {
+        "zhCN": "斯图亚特王朝复辟",
+        "enUS": "Restoration of the Stuart Monarchy"
+      },
+      "description": {
+        "zhCN": "查理二世登基，标志着英格兰共和国的结束和斯图亚特王朝的复辟，但议会的权力已显著增强。",
+        "enUS": "Charles II ascended to the throne, marking the end of the English Commonwealth and the restoration of the Stuart monarchy, though Parliament's power had significantly increased."
       }
     },
     {
@@ -5581,6 +5689,30 @@
       }
     },
     {
+      "id": "9808beca-9f27-42da-89d9-6ced75a30162",
+      "date": "1683-09-12",
+      "title": {
+        "zhCN": "第二次维也纳之围",
+        "enUS": "Second Siege of Vienna"
+      },
+      "description": {
+        "zhCN": "奥斯曼帝国对维也纳发动第二次大规模围攻，最终被波兰国王扬三世·索别斯基率领的援军击败，标志着奥斯曼帝国在欧洲扩张的终结和其长期衰落的开始。",
+        "enUS": "The Ottoman Empire launched its second major siege of Vienna, but was ultimately defeated by a relief force led by Polish King John III Sobieski. This marked the end of Ottoman expansion in Europe and the beginning of its long decline."
+      }
+    },
+    {
+      "id": "878e292e-599d-466d-9136-cd709b205e09",
+      "date": "1687",
+      "title": {
+        "zhCN": "牛顿出版《自然哲学的数学原理》",
+        "enUS": "Newton Publishes 'Principia Mathematica'"
+      },
+      "description": {
+        "zhCN": "艾萨克·牛顿出版了《自然哲学的数学原理》，提出了万有引力定律和三大运动定律，奠定了经典物理学的基础，标志着科学革命的顶峰。",
+        "enUS": "Isaac Newton published 'Principia Mathematica,' introducing the law of universal gravitation and his three laws of motion. This work laid the foundation for classical physics and marked the zenith of the Scientific Revolution."
+      }
+    },
+    {
       "id": "8d049654-24a7-498c-ac3f-c47ad2fb557c",
       "date": "1688-11",
       "title": {
@@ -5590,6 +5722,18 @@
       "description": {
         "zhCN": "荷兰执政威廉三世率军登陆托贝，接受议会邀请取代詹姆斯二世。",
         "enUS": "William of Orange landed at Torbay with an army, accepting Parliament's invitation to replace James II."
+      }
+    },
+    {
+      "id": "31bb5be1-4498-45e1-ae3d-8b981e3b75d4",
+      "date": "1688-11-05",
+      "title": {
+        "zhCN": "光荣革命",
+        "enUS": "Glorious Revolution"
+      },
+      "description": {
+        "zhCN": "荷兰执政奥兰治的威廉率军入侵英格兰，詹姆斯二世被推翻，威廉三世和玛丽二世共同执政，巩固了议会权力，确立了君主立宪制，是英国政治史上的一个里程碑。",
+        "enUS": "William of Orange, Stadtholder of the Netherlands, invaded England. James II was overthrown, and William III and Mary II jointly ruled, solidifying parliamentary power and establishing a constitutional monarchy—a landmark in British political history."
       }
     },
     {
@@ -5605,6 +5749,42 @@
       }
     },
     {
+      "id": "ae20cfa3-6501-4599-90f0-e5e998bf3b0f",
+      "date": "1689-12-16",
+      "title": {
+        "zhCN": "《权利法案》通过",
+        "enUS": "Bill of Rights Passed"
+      },
+      "description": {
+        "zhCN": "英格兰议会通过《权利法案》，限制了国王的权力，保障了议会的权利和公民自由，进一步巩固了英国君主立宪制度的基础。",
+        "enUS": "The English Parliament passed the Bill of Rights, which limited the power of the monarch and guaranteed the rights of Parliament and civil liberties, further solidifying the foundations of England's constitutional monarchy."
+      }
+    },
+    {
+      "id": "d0a81817-c4c2-4ffb-932b-a0e970c4c1a4",
+      "date": "1701-09-07",
+      "title": {
+        "zhCN": "西班牙王位继承战争爆发",
+        "enUS": "War of the Spanish Succession Begins"
+      },
+      "description": {
+        "zhCN": "西班牙哈布斯堡王朝绝嗣，法国波旁王朝试图继承西班牙王位，引发欧洲主要强国之间的大规模冲突，以阻止法国势力过于强大。",
+        "enUS": "The Spanish Habsburg dynasty became extinct, and the French Bourbon dynasty attempted to claim the Spanish throne, leading to a major conflict among European powers to prevent an overly powerful France."
+      }
+    },
+    {
+      "id": "0c4d25bd-868d-4479-a4ab-0d233023a4dd",
+      "date": "1713-04-11",
+      "title": {
+        "zhCN": "乌得勒支和约签订",
+        "enUS": "Treaty of Utrecht Signed"
+      },
+      "description": {
+        "zhCN": "《乌得勒支和约》的签订标志着西班牙王位继承战争的结束，确立了欧洲均势原则，并重塑了欧洲的政治版图。",
+        "enUS": "The signing of the Treaty of Utrecht marked the end of the War of the Spanish Succession. It established the principle of the balance of power in Europe and reshaped the continent's political map."
+      }
+    },
+    {
       "id": "d2661752-0c39-4eb3-8798-e9acf1c72298",
       "date": "1720",
       "title": {
@@ -5614,6 +5794,66 @@
       "description": {
         "zhCN": "清军进入西藏，驱逐准噶尔势力，清朝开始在西藏设立驻藏大臣，加强对西藏的管辖。",
         "enUS": "The Qing army entered Tibet, expelling the Dzungar forces. The Qing Dynasty began to establish Resident Commissioners in Tibet, strengthening its administration over Tibet."
+      }
+    },
+    {
+      "id": "af702b81-bac0-4690-8ebd-289013d10d88",
+      "date": "1722",
+      "title": {
+        "zhCN": "萨法维王朝覆灭",
+        "enUS": "Fall of the Safavid Dynasty"
+      },
+      "description": {
+        "zhCN": "阿富汗的吉尔吉部落在米尔·马哈茂德·霍塔克的领导下入侵波斯并攻陷伊斯法罕，导致萨法维王朝的覆灭，波斯陷入长期动荡和分裂。",
+        "enUS": "The Ghilji tribe from Afghanistan, led by Mir Mahmud Hotak, invaded Persia and captured Isfahan, leading to the collapse of the Safavid Dynasty and plunging Persia into a long period of instability and fragmentation."
+      }
+    },
+    {
+      "id": "feacd331-bd1d-4bdc-b396-a05827bc2b29",
+      "date": "1736",
+      "title": {
+        "zhCN": "阿夫沙尔王朝建立",
+        "enUS": "Afsharid Dynasty Established"
+      },
+      "description": {
+        "zhCN": "纳迪尔沙阿废黜了萨法维王朝的最后一位沙阿，建立了阿夫沙尔王朝，短暂地恢复了波斯的统一和军事强权，并对印度进行了劫掠。",
+        "enUS": "Nader Shah deposed the last Safavid Shah and established the Afsharid Dynasty, briefly restoring Persia's unity and military power, and engaging in successful campaigns, including a significant invasion of India."
+      }
+    },
+    {
+      "id": "e967c1e2-e6d9-41b1-b957-b0af3022b616",
+      "date": "1739-02-13",
+      "title": {
+        "zhCN": "卡尔纳尔战役与莫卧儿帝国衰落",
+        "enUS": "Battle of Karnal and Decline of the Mughal Empire"
+      },
+      "description": {
+        "zhCN": "波斯统治者纳迪尔沙阿在卡尔纳尔战役中大败莫卧儿帝国军队，洗劫了德里并带走了孔雀宝座和光之山钻石，极大加速了莫卧儿帝国的衰落。",
+        "enUS": "Nader Shah, the ruler of Persia, decisively defeated the Mughal army at the Battle of Karnal, plundered Delhi, and took the Peacock Throne and the Koh-i-Noor diamond, greatly accelerating the decline of the Mughal Empire."
+      }
+    },
+    {
+      "id": "27451de1-1798-461f-90e2-f22d7c7284e0",
+      "date": "1740-12-16",
+      "title": {
+        "zhCN": "奥地利王位继承战争爆发",
+        "enUS": "War of the Austrian Succession Begins"
+      },
+      "description": {
+        "zhCN": "普鲁士国王腓特烈二世入侵西里西亚，引发了围绕奥地利女大公玛丽亚·特蕾莎继承权的欧洲主要国家冲突。",
+        "enUS": "King Frederick II of Prussia invaded Silesia, sparking a major European conflict over the succession rights of Archduchess Maria Theresa of Austria."
+      }
+    },
+    {
+      "id": "17a4aeff-1b2c-4e64-9b16-360bb89590ba",
+      "date": "1756-08-29",
+      "title": {
+        "zhCN": "七年战争爆发",
+        "enUS": "Seven Years' War Begins"
+      },
+      "description": {
+        "zhCN": "普鲁士入侵萨克森，引发了欧洲列强（英国、普鲁士对抗法国、奥地利、俄罗斯等）之间在全球范围内的冲突，被认为是“第一次世界大战”，重塑了殖民帝国的格局。",
+        "enUS": "Prussia invaded Saxony, triggering a global conflict among European powers (Great Britain and Prussia against France, Austria, Russia, etc.). This conflict is often considered the 'First World War' and reshaped the landscape of colonial empires."
       }
     },
     {
@@ -5629,6 +5869,66 @@
       }
     },
     {
+      "id": "fbd6b741-9192-47ed-a83e-11c6af99f2ce",
+      "date": "1761-01-14",
+      "title": {
+        "zhCN": "第三次帕尼帕特战役",
+        "enUS": "Third Battle of Panipat"
+      },
+      "description": {
+        "zhCN": "阿富汗杜兰尼王朝与马拉塔帝国在印度北部的帕尼帕特发生激战，杜兰尼王朝获胜，但双方都损失惨重，为英国东印度公司在印度的扩张提供了机会。",
+        "enUS": "The Afghan Durrani Dynasty and the Maratha Empire fought a fierce battle at Panipat in northern India. The Durranis emerged victorious, but both sides suffered heavy losses, creating an opportunity for the British East India Company's expansion in India."
+      }
+    },
+    {
+      "id": "c9282457-f3af-4676-87b3-225fd34aa97a",
+      "date": "1762-07-09",
+      "title": {
+        "zhCN": "叶卡捷琳娜大帝即位",
+        "enUS": "Catherine the Great Ascends to Throne"
+      },
+      "description": {
+        "zhCN": "叶卡捷琳娜二世通过政变登基成为俄罗斯女皇，在其统治下，俄罗斯帝国版图扩张，文化繁荣，成为欧洲主要强国之一。",
+        "enUS": "Catherine II ascended to the throne as Empress of Russia through a coup. Under her reign, the Russian Empire expanded its territory, experienced cultural flourishing, and became one of Europe's major powers."
+      }
+    },
+    {
+      "id": "ebe60fd8-e765-47d5-955b-fbf30714cf19",
+      "date": "1779",
+      "title": {
+        "zhCN": "卡扎尔王朝在波斯建立",
+        "enUS": "Qajar Dynasty Established in Persia"
+      },
+      "description": {
+        "zhCN": "阿迦·穆罕默德汗建立卡扎尔王朝，统一了波斯并定都德黑兰，结束了阿夫沙尔王朝后的混乱局面，但国家实力已远不如从前。",
+        "enUS": "Agha Mohammad Khan established the Qajar Dynasty, unifying Persia and making Tehran its capital. This ended the chaotic period following the Afsharid Dynasty, though the country's power was significantly diminished compared to its past."
+      }
+    },
+    {
+      "id": "bca8d95c-dd2a-437b-8b3f-dbd17a629a67",
+      "date": "1789-07-14",
+      "title": {
+        "zhCN": "法国大革命爆发",
+        "enUS": "French Revolution Begins"
+      },
+      "description": {
+        "zhCN": "巴士底狱被攻陷，标志着法国大革命的爆发。这场革命推翻了波旁王朝的专制统治，传播了自由、平等、博爱的思想，对欧洲乃至全世界产生了深远影响。",
+        "enUS": "The storming of the Bastille marked the outbreak of the French Revolution. This revolution overthrew the absolute monarchy of the Bourbon dynasty, propagated ideas of liberty, equality, and fraternity, and had a profound impact on Europe and the world."
+      }
+    },
+    {
+      "id": "4b9a94e1-4630-450e-afa7-d02e7a986812",
+      "date": "1793-01-21",
+      "title": {
+        "zhCN": "路易十六被处决",
+        "enUS": "Execution of Louis XVI"
+      },
+      "description": {
+        "zhCN": "法国国王路易十六在法国大革命期间被处决，标志着法国君主制的彻底终结和共和国的建立，将革命推向高潮。",
+        "enUS": "King Louis XVI of France was executed during the French Revolution, marking the definitive end of the French monarchy and the establishment of the Republic, bringing the revolution to its climax."
+      }
+    },
+    {
       "id": "919c0103-c577-43da-ae08-40afb8588073",
       "date": "1793-09-14",
       "title": {
@@ -5641,6 +5941,90 @@
       }
     },
     {
+      "id": "933f04d5-f4b0-4727-b491-e5c0d6ad3928",
+      "date": "1798-07",
+      "title": {
+        "zhCN": "拿破仑入侵埃及",
+        "enUS": "Napoleon Invades Egypt"
+      },
+      "description": {
+        "zhCN": "拿破仑·波拿巴率领法国军队入侵埃及，击败了马穆鲁克势力，暂时控制了埃及，标志着西方殖民主义对中东地区直接干预的开始，也带来了启蒙思想和现代科学技术。",
+        "enUS": "Napoleon Bonaparte led French forces to invade Egypt, defeating Mamluk forces and temporarily controlling the country. This marked the beginning of direct Western colonial intervention in the Middle East, while also introducing Enlightenment ideas and modern scientific technology."
+      }
+    },
+    {
+      "id": "7e4dac7e-d74c-451c-b6fc-be82c702ea1e",
+      "date": "1804-12-02",
+      "title": {
+        "zhCN": "拿破仑加冕法兰西皇帝",
+        "enUS": "Napoleon Crowns Himself Emperor of the French"
+      },
+      "description": {
+        "zhCN": "拿破仑·波拿巴在巴黎圣母院加冕为法国皇帝，标志着法兰西第一帝国的建立，并象征着法国大革命高潮的结束和拿破仑时代的开启。",
+        "enUS": "Napoleon Bonaparte crowned himself Emperor of the French at Notre Dame Cathedral in Paris, marking the establishment of the First French Empire and symbolizing the end of the French Revolution's climax and the beginning of the Napoleonic era."
+      }
+    },
+    {
+      "id": "9639520e-81b6-4459-ae58-b13db8c19549",
+      "date": "1805",
+      "title": {
+        "zhCN": "穆罕默德·阿里在埃及掌权",
+        "enUS": "Muhammad Ali Takes Power in Egypt"
+      },
+      "description": {
+        "zhCN": "奥斯曼帝国驻埃及总督穆罕默德·阿里帕夏逐步巩固权力，成为埃及的实际统治者。他推行了一系列现代化改革，使埃及成为地区强国，并在名义上仍属于奥斯曼帝国的情况下建立了半独立的王朝。",
+        "enUS": "Muhammad Ali Pasha, the Ottoman governor of Egypt, gradually consolidated power to become the de facto ruler of Egypt. He implemented a series of modernization reforms that transformed Egypt into a regional power, establishing a semi-independent dynasty while nominally remaining part of the Ottoman Empire."
+      }
+    },
+    {
+      "id": "6665491b-8700-4449-95ff-0bb6358226c2",
+      "date": "1815-06-18",
+      "title": {
+        "zhCN": "滑铁卢战役",
+        "enUS": "Battle of Waterloo"
+      },
+      "description": {
+        "zhCN": "拿破仑·波拿巴在滑铁卢战役中被威灵顿公爵率领的英普联军彻底击败，标志着拿破仑战争的最终结束和拿破仑政治生涯的终结。",
+        "enUS": "Napoleon Bonaparte was decisively defeated by the Anglo-Prussian allied forces led by the Duke of Wellington at the Battle of Waterloo, marking the final end of the Napoleonic Wars and the conclusion of Napoleon's political career."
+      }
+    },
+    {
+      "id": "a997dd34-8043-4d66-a10d-4a23762b77a2",
+      "date": "1815-09-26",
+      "title": {
+        "zhCN": "神圣同盟成立",
+        "enUS": "Holy Alliance Formed"
+      },
+      "description": {
+        "zhCN": "俄罗斯沙皇亚历山大一世、奥地利皇帝弗朗茨一世和普鲁士国王腓特烈·威廉三世在巴黎签署协议，旨在维护欧洲的君主制和基督教价值观，并镇压任何革命运动。",
+        "enUS": "Tsar Alexander I of Russia, Emperor Francis I of Austria, and King Frederick William III of Prussia signed an agreement in Paris, aiming to uphold monarchical rule and Christian values in Europe and suppress any revolutionary movements."
+      }
+    },
+    {
+      "id": "218f9205-cc7f-4798-932d-0152ac7019f9",
+      "date": "1830-07-05",
+      "title": {
+        "zhCN": "法国入侵阿尔及利亚",
+        "enUS": "French Invasion of Algeria"
+      },
+      "description": {
+        "zhCN": "法国入侵阿尔及利亚，推翻了奥斯曼帝国在当地的统治，开始了对阿尔及利亚长达132年的殖民统治，标志着欧洲列强对北非伊斯兰世界大规模殖民的开始。",
+        "enUS": "France invaded Algeria, overthrowing Ottoman rule in the region and beginning 132 years of colonial rule over Algeria. This marked the start of large-scale European colonialization of the Islamic world in North Africa."
+      }
+    },
+    {
+      "id": "c76f9df6-962f-42f1-9251-a028c6bc5b55",
+      "date": "1830-07-27",
+      "title": {
+        "zhCN": "法国七月革命",
+        "enUS": "French July Revolution"
+      },
+      "description": {
+        "zhCN": "法国民众推翻了波旁王朝复辟的查理十世，建立了七月王朝，标志着自由主义在法国的胜利和欧洲19世纪一系列革命浪潮的开端。",
+        "enUS": "The French populace overthrew Charles X, the restored Bourbon monarch, and established the July Monarchy. This marked a victory for liberalism in France and the beginning of a series of revolutionary waves across Europe in the 19th century."
+      }
+    },
+    {
       "id": "99e1e885-b258-4bc7-a0f3-56488d369d46",
       "date": "1839-06-03",
       "title": {
@@ -5650,6 +6034,18 @@
       "description": {
         "zhCN": "钦差大臣林则徐在广东虎门集中销毁鸦片，显示了中国禁烟的决心，但也成为英国发动鸦片战争的导火索。",
         "enUS": "Imperial Commissioner Lin Zexu publicly destroyed opium at Humen, Guangdong, demonstrating China's determination to ban opium but also becoming the fuse for Britain to launch the Opium War."
+      }
+    },
+    {
+      "id": "dbbaf247-1b57-4114-8d04-59518dcf11f5",
+      "date": "1839-11-03",
+      "title": {
+        "zhCN": "奥斯曼帝国“坦志麦特”改革开始",
+        "enUS": "Ottoman 'Tanzimat' Reforms Begin"
+      },
+      "description": {
+        "zhCN": "奥斯曼帝国启动一系列广泛的改革，旨在实现现代化和中央集权，以应对内外交困的局面，包括军事、行政、教育和法律领域的改革。",
+        "enUS": "The Ottoman Empire launched a series of extensive reforms, known as the 'Tanzimat,' aimed at modernization and centralization to address internal and external challenges. These reforms covered military, administrative, educational, and legal spheres."
       }
     },
     {
@@ -5677,6 +6073,18 @@
       }
     },
     {
+      "id": "46932065-d18d-4887-b48c-49d68ed13e12",
+      "date": "1848-02-22",
+      "title": {
+        "zhCN": "欧洲1848年革命（“民族之春”）爆发",
+        "enUS": "Revolutions of 1848 (Spring of Nations) Erupt in Europe"
+      },
+      "description": {
+        "zhCN": "一系列革命浪潮席卷欧洲，旨在推翻保守君主制，争取民族独立、自由主义和民主权利，尽管多数革命最终失败，但对欧洲政治和社会产生了深远影响。",
+        "enUS": "A series of revolutionary waves swept across Europe, aiming to overthrow conservative monarchies and fight for national independence, liberalism, and democratic rights. Although most of these revolutions ultimately failed, they had a profound impact on European politics and society."
+      }
+    },
+    {
       "id": "75116d2a-37b4-4e39-9388-480b074e2c83",
       "date": "1851-01-11",
       "title": {
@@ -5698,6 +6106,18 @@
       "description": {
         "zhCN": "美国海军准将佩里率舰队驶入江户湾，要求日本开国。",
         "enUS": "U.S. Commodore Matthew C. Perry's fleet entered Edo Bay, demanding Japan open its ports."
+      }
+    },
+    {
+      "id": "544990e5-c8b7-4d50-b388-9508c278a863",
+      "date": "1853-10-04",
+      "title": {
+        "zhCN": "克里米亚战争爆发",
+        "enUS": "Crimean War Begins"
+      },
+      "description": {
+        "zhCN": "奥斯曼帝国、英国、法国和撒丁王国联手对抗俄罗斯帝国，主要战场在克里米亚半岛，这场战争削弱了奥斯曼帝国，但也使其获得了西方盟友的有限支持。",
+        "enUS": "The Ottoman Empire, Great Britain, France, and the Kingdom of Sardinia allied against the Russian Empire. The main battlefield was the Crimean Peninsula. While the war weakened the Ottoman Empire, it also secured limited support from its Western allies."
       }
     },
     {
@@ -5725,6 +6145,18 @@
       }
     },
     {
+      "id": "347cd14d-749b-4b16-b973-080af6cea3fe",
+      "date": "1861-03-17",
+      "title": {
+        "zhCN": "意大利王国建立",
+        "enUS": "Kingdom of Italy Established"
+      },
+      "description": {
+        "zhCN": "撒丁王国国王维托里奥·埃马努埃莱二世被宣布为意大利国王，标志着意大利在加富尔和加里波第等人的努力下，经过长期分裂后实现统一。",
+        "enUS": "Victor Emmanuel II, King of Sardinia, was proclaimed King of Italy, marking Italy's unification after a long period of fragmentation, largely due to the efforts of figures like Cavour and Garibaldi."
+      }
+    },
+    {
       "id": "3cf18ed8-c20e-4f6e-a03e-235b37270af3",
       "date": "1861-11-02",
       "title": {
@@ -5746,6 +6178,54 @@
       "description": {
         "zhCN": "明治天皇发布《王政复古大号令》，废除幕府制度，德川庆喜在戊辰战争后投降。",
         "enUS": "Emperor Meiji issued the decree restoring imperial rule, abolishing the shogunate after Tokugawa Yoshinoue's surrender in the Boshin War."
+      }
+    },
+    {
+      "id": "cf22709f-c35c-4d04-8099-a48eb39ad0bd",
+      "date": "1869-11-17",
+      "title": {
+        "zhCN": "苏伊士运河开通",
+        "enUS": "Suez Canal Opens"
+      },
+      "description": {
+        "zhCN": "连接地中海和红海的苏伊士运河正式开通，极大缩短了欧洲到亚洲的航程，对全球贸易和殖民地战略格局产生深远影响，也增加了欧洲列强对埃及的控制欲望。",
+        "enUS": "The Suez Canal, connecting the Mediterranean Sea and the Red Sea, officially opened. It drastically shortened voyages from Europe to Asia, profoundly impacting global trade and colonial strategic layouts, and increasing European powers' desire for control over Egypt."
+      }
+    },
+    {
+      "id": "b45ab877-9eb9-4988-b210-98b50615c635",
+      "date": "1871-01-18",
+      "title": {
+        "zhCN": "德意志帝国建立",
+        "enUS": "German Empire Established"
+      },
+      "description": {
+        "zhCN": "普鲁士在普法战争中击败法国后，德意志各邦国在凡尔赛宫宣布成立德意志帝国，威廉一世加冕为皇帝，标志着德国在俾斯麦的领导下完成统一，成为欧洲新的强大力量。",
+        "enUS": "After Prussia defeated France in the Franco-Prussian War, the German states proclaimed the establishment of the German Empire at the Palace of Versailles, with Wilhelm I crowned as Emperor. This marked Germany's unification under Bismarck's leadership and its emergence as a new major power in Europe."
+      }
+    },
+    {
+      "id": "ed1b5389-f44c-43e2-8217-1d0a1ae9fb58",
+      "date": "1881",
+      "title": {
+        "zhCN": "法国占领突尼斯",
+        "enUS": "France Occupies Tunisia"
+      },
+      "description": {
+        "zhCN": "法国以保护其在阿尔及利亚的利益为由，入侵并占领了突尼斯，使其成为法国的保护国，进一步扩大了法国在北非的殖民势力。",
+        "enUS": "France invaded and occupied Tunisia, citing the protection of its interests in Algeria. Tunisia became a French protectorate, further expanding French colonial influence in North Africa."
+      }
+    },
+    {
+      "id": "20e20661-7547-4069-ad69-a98790c515f1",
+      "date": "1882",
+      "title": {
+        "zhCN": "英国占领埃及",
+        "enUS": "Britain Occupies Egypt"
+      },
+      "description": {
+        "zhCN": "英国以镇压乌拉比帕夏领导的民族主义叛乱为由，军事占领了埃及，并逐步控制了埃及的经济和政治，尽管名义上仍属于奥斯曼帝国，但实际上成为英国的保护国。",
+        "enUS": "Britain militarily occupied Egypt, citing the suppression of the nationalist Urabi Pasha rebellion. Britain gradually gained control of Egypt's economy and politics, effectively making it a British protectorate despite its nominal allegiance to the Ottoman Empire."
       }
     },
     {
@@ -6549,7 +7029,25 @@
         "2839c391-d8f4-4f44-9b96-747098cd27bc",
         "bdd3384b-c976-408a-bea7-eb604a13a036",
         "e2ae1f69-ba18-4e2c-af20-34b70bcfddc6",
-        "6d6d7eec-edfd-496b-a415-916b2a91aa29"
+        "6d6d7eec-edfd-496b-a415-916b2a91aa29",
+        "37f46534-8c44-40b3-bfb1-59957fe233f8",
+        "f702731a-74e2-4a80-8b7d-f8240c84205a",
+        "774b31e2-b83f-4a07-9a62-bc29f75beb3f",
+        "19ecb228-e96e-4a9f-9c9f-50ef7145ef7c",
+        "9808beca-9f27-42da-89d9-6ced75a30162",
+        "af702b81-bac0-4690-8ebd-289013d10d88",
+        "feacd331-bd1d-4bdc-b396-a05827bc2b29",
+        "e967c1e2-e6d9-41b1-b957-b0af3022b616",
+        "fbd6b741-9192-47ed-a83e-11c6af99f2ce",
+        "ebe60fd8-e765-47d5-955b-fbf30714cf19",
+        "933f04d5-f4b0-4727-b491-e5c0d6ad3928",
+        "9639520e-81b6-4459-ae58-b13db8c19549",
+        "218f9205-cc7f-4798-932d-0152ac7019f9",
+        "dbbaf247-1b57-4114-8d04-59518dcf11f5",
+        "544990e5-c8b7-4d50-b388-9508c278a863",
+        "cf22709f-c35c-4d04-8099-a48eb39ad0bd",
+        "ed1b5389-f44c-43e2-8217-1d0a1ae9fb58",
+        "20e20661-7547-4069-ad69-a98790c515f1"
       ]
     },
     {
@@ -6757,7 +7255,25 @@
         "cceeaa52-fa71-48fc-9797-584469e1d1bc",
         "a8382078-8018-417a-9b4c-58b9594630a9",
         "6d6d7eec-edfd-496b-a415-916b2a91aa29",
-        "3e6e5fca-4820-4dbb-a1a5-6feb7f35526b"
+        "3e6e5fca-4820-4dbb-a1a5-6feb7f35526b",
+        "480015ab-1b11-43ed-b160-d9c8892e20a7",
+        "37f46534-8c44-40b3-bfb1-59957fe233f8",
+        "19dc718d-c400-4d04-a3c4-19fd510a833b",
+        "f702731a-74e2-4a80-8b7d-f8240c84205a",
+        "bf3dcb4f-98db-4dd0-8090-b6c2be3b7889",
+        "2a33fa25-1b6f-4d27-bce6-6758edcd66f2",
+        "f99cbea0-c0d7-404b-bd75-66f59adcbc32",
+        "9808beca-9f27-42da-89d9-6ced75a30162",
+        "878e292e-599d-466d-9136-cd709b205e09",
+        "31bb5be1-4498-45e1-ae3d-8b981e3b75d4",
+        "ae20cfa3-6501-4599-90f0-e5e998bf3b0f",
+        "d0a81817-c4c2-4ffb-932b-a0e970c4c1a4",
+        "0c4d25bd-868d-4479-a4ab-0d233023a4dd",
+        "27451de1-1798-461f-90e2-f22d7c7284e0",
+        "17a4aeff-1b2c-4e64-9b16-360bb89590ba",
+        "c9282457-f3af-4676-87b3-225fd34aa97a",
+        "bca8d95c-dd2a-437b-8b3f-dbd17a629a67",
+        "4b9a94e1-4630-450e-afa7-d02e7a986812"
       ]
     },
     {
@@ -6772,7 +7288,21 @@
         "enUS": "Circa late 18th century (French Revolution) to present, Europe experienced the Industrial Revolution, rise of nationalism, two World Wars, and post-war integration, forming supranational organizations like the European Union."
       },
       "type": "tag",
-      "events": []
+      "events": [
+        "933f04d5-f4b0-4727-b491-e5c0d6ad3928",
+        "7e4dac7e-d74c-451c-b6fc-be82c702ea1e",
+        "6665491b-8700-4449-95ff-0bb6358226c2",
+        "a997dd34-8043-4d66-a10d-4a23762b77a2",
+        "218f9205-cc7f-4798-932d-0152ac7019f9",
+        "c76f9df6-962f-42f1-9251-a028c6bc5b55",
+        "46932065-d18d-4887-b48c-49d68ed13e12",
+        "544990e5-c8b7-4d50-b388-9508c278a863",
+        "347cd14d-749b-4b16-b973-080af6cea3fe",
+        "cf22709f-c35c-4d04-8099-a48eb39ad0bd",
+        "b45ab877-9eb9-4988-b210-98b50615c635",
+        "ed1b5389-f44c-43e2-8217-1d0a1ae9fb58",
+        "20e20661-7547-4069-ad69-a98790c515f1"
+      ]
     },
     {
       "id": "200ff0f7-06ca-4a7e-9b2b-7a80351fc59b",
@@ -6866,6 +7396,8 @@
         "cceeaa52-fa71-48fc-9797-584469e1d1bc",
         "a8382078-8018-417a-9b4c-58b9594630a9",
         "3e6e5fca-4820-4dbb-a1a5-6feb7f35526b",
+        "774b31e2-b83f-4a07-9a62-bc29f75beb3f",
+        "878e292e-599d-466d-9136-cd709b205e09",
         "5c224853-89f4-4f14-8fbd-191ee4cc0b44",
         "08bff2ca-1e11-4abf-a9b4-e74dfcb3f06d"
       ]
@@ -7227,26 +7759,63 @@
         "6d6d7eec-edfd-496b-a415-916b2a91aa29",
         "5279c60d-3026-4fea-a540-bf676a0be4c5",
         "3e6e5fca-4820-4dbb-a1a5-6feb7f35526b",
+        "480015ab-1b11-43ed-b160-d9c8892e20a7",
+        "37f46534-8c44-40b3-bfb1-59957fe233f8",
+        "19dc718d-c400-4d04-a3c4-19fd510a833b",
         "cc7dc3e8-eb1e-4b20-8839-73497d9a0bbd",
+        "f702731a-74e2-4a80-8b7d-f8240c84205a",
         "fbc87880-725c-485a-89bd-28f2a4ab6f00",
         "2ab76e29-7290-409e-8a1e-f8c6557d5cd9",
+        "19ecb228-e96e-4a9f-9c9f-50ef7145ef7c",
+        "bf3dcb4f-98db-4dd0-8090-b6c2be3b7889",
         "e299dbfd-5e89-4abc-9f79-88ced545404f",
         "675b9ada-98d9-4002-ad25-9bc84c6b9545",
+        "2a33fa25-1b6f-4d27-bce6-6758edcd66f2",
+        "f99cbea0-c0d7-404b-bd75-66f59adcbc32",
         "7c886cca-ed7c-4f7f-b719-e87fd9c08a14",
         "b056a720-84e8-4e58-9149-ee96c228e07a",
         "420750e8-8781-478e-b28e-00e40ea3f189",
         "4c1aa6c3-18c0-4579-8d1c-0feadef1fd31",
+        "9808beca-9f27-42da-89d9-6ced75a30162",
+        "31bb5be1-4498-45e1-ae3d-8b981e3b75d4",
         "f8251e5a-2d68-498f-b91d-01b267646831",
+        "ae20cfa3-6501-4599-90f0-e5e998bf3b0f",
+        "d0a81817-c4c2-4ffb-932b-a0e970c4c1a4",
+        "0c4d25bd-868d-4479-a4ab-0d233023a4dd",
         "d2661752-0c39-4eb3-8798-e9acf1c72298",
+        "af702b81-bac0-4690-8ebd-289013d10d88",
+        "feacd331-bd1d-4bdc-b396-a05827bc2b29",
+        "e967c1e2-e6d9-41b1-b957-b0af3022b616",
+        "27451de1-1798-461f-90e2-f22d7c7284e0",
+        "17a4aeff-1b2c-4e64-9b16-360bb89590ba",
         "d329258f-c55f-4c4e-b9a1-2044bae8eeb5",
+        "fbd6b741-9192-47ed-a83e-11c6af99f2ce",
+        "c9282457-f3af-4676-87b3-225fd34aa97a",
+        "ebe60fd8-e765-47d5-955b-fbf30714cf19",
+        "bca8d95c-dd2a-437b-8b3f-dbd17a629a67",
+        "4b9a94e1-4630-450e-afa7-d02e7a986812",
         "919c0103-c577-43da-ae08-40afb8588073",
+        "933f04d5-f4b0-4727-b491-e5c0d6ad3928",
+        "7e4dac7e-d74c-451c-b6fc-be82c702ea1e",
+        "9639520e-81b6-4459-ae58-b13db8c19549",
+        "6665491b-8700-4449-95ff-0bb6358226c2",
+        "a997dd34-8043-4d66-a10d-4a23762b77a2",
+        "218f9205-cc7f-4798-932d-0152ac7019f9",
+        "c76f9df6-962f-42f1-9251-a028c6bc5b55",
         "99e1e885-b258-4bc7-a0f3-56488d369d46",
+        "dbbaf247-1b57-4114-8d04-59518dcf11f5",
         "2026d3b1-824e-450d-833a-bb4670b52c2a",
         "d30f7a53-ab4f-4727-8e0d-5879d396fb1a",
+        "46932065-d18d-4887-b48c-49d68ed13e12",
         "75116d2a-37b4-4e39-9388-480b074e2c83",
+        "544990e5-c8b7-4d50-b388-9508c278a863",
         "541436b5-22cf-446b-8912-3898d9bb1e06",
         "426bf008-283b-4870-bc06-921e72863e3d",
+        "347cd14d-749b-4b16-b973-080af6cea3fe",
         "3cf18ed8-c20e-4f6e-a03e-235b37270af3",
+        "b45ab877-9eb9-4988-b210-98b50615c635",
+        "ed1b5389-f44c-43e2-8217-1d0a1ae9fb58",
+        "20e20661-7547-4069-ad69-a98790c515f1",
         "848a0c2e-f31f-4da7-8410-613f2b9b824b",
         "efe61b75-57be-4634-a5e8-41400378f6fc",
         "847f688f-66f1-41d7-859d-3b0c7da129a0",
@@ -7292,7 +7861,9 @@
         "f1146b8f-723c-4d71-9152-b0d439e7f048",
         "d2b9c7eb-af3b-46b5-9646-d96ef5e68bf6",
         "a9315a83-a8b6-4be8-bebc-daa638624a23",
-        "b056a720-84e8-4e58-9149-ee96c228e07a"
+        "37f46534-8c44-40b3-bfb1-59957fe233f8",
+        "b056a720-84e8-4e58-9149-ee96c228e07a",
+        "878e292e-599d-466d-9136-cd709b205e09"
       ]
     },
     {
@@ -7346,7 +7917,12 @@
         "ff0be242-c000-4915-8500-ef1d9095439e",
         "f1fb6eaa-7397-47dc-a088-cc49ac8d64bc",
         "d39e631a-b8de-4a29-91e0-d025b3ef1574",
-        "cceeaa52-fa71-48fc-9797-584469e1d1bc"
+        "cceeaa52-fa71-48fc-9797-584469e1d1bc",
+        "480015ab-1b11-43ed-b160-d9c8892e20a7",
+        "774b31e2-b83f-4a07-9a62-bc29f75beb3f",
+        "878e292e-599d-466d-9136-cd709b205e09",
+        "ae20cfa3-6501-4599-90f0-e5e998bf3b0f",
+        "cf22709f-c35c-4d04-8099-a48eb39ad0bd"
       ]
     },
     {
@@ -7533,14 +8109,32 @@
         "309441a6-42a9-45c3-a472-03d51342c3c1",
         "6d6d7eec-edfd-496b-a415-916b2a91aa29",
         "5279c60d-3026-4fea-a540-bf676a0be4c5",
+        "19dc718d-c400-4d04-a3c4-19fd510a833b",
         "cc7dc3e8-eb1e-4b20-8839-73497d9a0bbd",
         "fbc87880-725c-485a-89bd-28f2a4ab6f00",
+        "bf3dcb4f-98db-4dd0-8090-b6c2be3b7889",
         "e299dbfd-5e89-4abc-9f79-88ced545404f",
         "675b9ada-98d9-4002-ad25-9bc84c6b9545",
         "420750e8-8781-478e-b28e-00e40ea3f189",
+        "9808beca-9f27-42da-89d9-6ced75a30162",
+        "d0a81817-c4c2-4ffb-932b-a0e970c4c1a4",
+        "af702b81-bac0-4690-8ebd-289013d10d88",
+        "e967c1e2-e6d9-41b1-b957-b0af3022b616",
+        "27451de1-1798-461f-90e2-f22d7c7284e0",
+        "17a4aeff-1b2c-4e64-9b16-360bb89590ba",
+        "fbd6b741-9192-47ed-a83e-11c6af99f2ce",
+        "bca8d95c-dd2a-437b-8b3f-dbd17a629a67",
+        "4b9a94e1-4630-450e-afa7-d02e7a986812",
+        "933f04d5-f4b0-4727-b491-e5c0d6ad3928",
+        "6665491b-8700-4449-95ff-0bb6358226c2",
+        "218f9205-cc7f-4798-932d-0152ac7019f9",
         "2026d3b1-824e-450d-833a-bb4670b52c2a",
+        "46932065-d18d-4887-b48c-49d68ed13e12",
         "75116d2a-37b4-4e39-9388-480b074e2c83",
+        "544990e5-c8b7-4d50-b388-9508c278a863",
         "541436b5-22cf-446b-8912-3898d9bb1e06",
+        "ed1b5389-f44c-43e2-8217-1d0a1ae9fb58",
+        "20e20661-7547-4069-ad69-a98790c515f1",
         "bebc0c5f-bbd3-41cc-bcc4-7e87a97dc696",
         "848a0c2e-f31f-4da7-8410-613f2b9b824b",
         "45fd0679-362f-4f51-be4a-3213b44cdd03",
@@ -7569,7 +8163,21 @@
         "6b018db6-7d8a-4c4a-848a-fbac0a578463",
         "3d630529-fa29-474e-be74-211c0dfaf16c"
       ]
+    },
+    {
+      "id": "f83386e7-acaf-4007-9147-dc23da36a9b8",
+      "name": {
+        "zhCN": "俄罗斯文明",
+        "enUS": "Russian Civilization"
+      },
+      "color": "#6D0000",
+      "description": {
+        "zhCN": "约9世纪（罗斯国家形成）至今，起源于东斯拉夫民族，深受拜占庭东正教文化影响，发展出独特的政治制度（如沙皇专制）、文学艺术和地缘扩张传统。历经基辅罗斯、莫斯科公国、俄罗斯帝国、苏联及俄罗斯联邦等阶段，是横跨欧亚大陆的文明。",
+        "enUS": "Circa 9th century CE (formation of Rus' states) to the present day, originating from East Slavic peoples, profoundly influenced by Byzantine Orthodox culture. It developed unique political systems (e.g., Tsarist autocracy), distinctive literature and art, and a tradition of geopolitical expansion. Spanning the periods of Kievan Rus', Muscovy, the Russian Empire, the Soviet Union, and the Russian Federation, it is a civilization extending across Eurasia."
+      },
+      "type": "tag",
+      "events": []
     }
   ],
-  "createdAt": 1753537960882
+  "createdAt": 1753949420991
 }
