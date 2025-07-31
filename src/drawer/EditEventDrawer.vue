@@ -83,16 +83,6 @@
           </n-form-item>
         </fieldset>
         <fieldset class="tag-pool">
-          <legend>{{ t('event.participants') }}</legend>
-          <icon-tag
-            v-for="tag in formModel.participants"
-            :key="tag.id"
-            :tag="tag"
-            :type="tag.type"
-            @close="formModel.participants = formModel.participants.filter((t) => t.id !== tag.id)"
-          />
-        </fieldset>
-        <fieldset class="tag-pool">
           <legend>{{ t('event.tags') }}</legend>
           <icon-tag
             v-for="tag in formModel.tags"
@@ -119,7 +109,7 @@ import { computed, reactive, toRaw, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { v4 as uuidv4 } from 'uuid'
 import { useDragTagStore } from '@/stores/dragTagStore'
-import type { RuntimePerson, RuntimeTag } from '@/types/runtime'
+import type { RuntimeTag } from '@/types/runtime'
 import IconTag from '@/components/IconTag.vue'
 import { FuzzyDate } from 'fuzzy-date-ts'
 import { useEventStore } from '@/stores/eventStore'
@@ -145,7 +135,6 @@ const formModel = reactive({
     zhCN: '',
     enUS: '',
   },
-  participants: [] as RuntimePerson[],
   tags: [] as RuntimeTag[],
 })
 
@@ -155,7 +144,6 @@ const resetForm = () => {
       title: structuredClone(toRaw(drawerStore.editingEvent.title)),
       description: structuredClone(toRaw(drawerStore.editingEvent.description)),
       date: structuredClone(toRaw(drawerStore.editingEvent.date)),
-      participants: [...drawerStore.editingEvent.participants],
       tags: [...drawerStore.editingEvent.tags],
     })
     return
@@ -168,7 +156,6 @@ const resetForm = () => {
     zhCN: '',
     enUS: '',
   }
-  formModel.participants = []
   formModel.tags = []
 }
 
@@ -188,7 +175,6 @@ const handleConfirm = () => {
     date,
     title: formModel.title,
     description: formModel.description,
-    participants: formModel.participants,
     tags: formModel.tags,
   }
   if (drawerStore.editingEvent) {
@@ -211,9 +197,6 @@ const onTagDropped = (event: DragEvent) => {
   const draggingTag = dragTagStore.draggingTag
   if (!draggingTag) return
 
-  if (draggingTag.type === 'person' && !hasTagById(formModel.participants, draggingTag)) {
-    formModel.participants.push(draggingTag)
-  }
   if (draggingTag.type === 'tag' && !hasTagById(formModel.tags, draggingTag)) {
     formModel.tags.push(draggingTag)
   }

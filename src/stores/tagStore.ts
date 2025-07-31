@@ -1,19 +1,10 @@
 import { defineStore } from 'pinia'
 import { ref } from 'vue'
-import type { RuntimePerson, RuntimeTag, RuntimeTagUnion } from '@/types/runtime'
+import type { RuntimeTag, RuntimeTagUnion } from '@/types/runtime'
 
 export const useTagStore = defineStore('tags', () => {
 
   const allTags = ref<RuntimeTagUnion[]>([])
-
-  const getAllTagsOfType = (type: "person" | "tag") => {
-    return allTags.value.filter(tag => tag.type === type)
-  }
-
-  // 添加新标签
-  const addPerson = (person: RuntimePerson) => {
-    allTags.value.push(person)
-  }
 
   const setAllTags = (data: RuntimeTagUnion[]) => {
     allTags.value = data;
@@ -36,9 +27,7 @@ export const useTagStore = defineStore('tags', () => {
 
   return {
     allTags,
-    getAllTagsOfType,
     setAllTags,
-    addPerson,
     addTag,
     findTagById,
     updateTag,

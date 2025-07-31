@@ -12,7 +12,7 @@
       >
         <template #icon>
           <n-icon>
-            <component :is="getTagIcon(type)" />
+            <Tag20Regular />
           </n-icon>
         </template>
         {{ getLocalizedText(tag.name) }}
@@ -35,7 +35,7 @@ import { NTag, NIcon, NPopover, NButton } from 'naive-ui'
 import type { RuntimeTagUnion } from '@/types/runtime'
 import { generateTagColorObject } from '@/utils/color'
 import { getLocalizedText } from '@/utils/localization'
-import { Person20Regular, Tag20Regular, Dismiss12Regular, Edit20Regular } from '@vicons/fluent'
+import { Tag20Regular, Dismiss12Regular, Edit20Regular } from '@vicons/fluent'
 import { computed } from 'vue'
 import { useDragTagStore } from '@/stores/dragTagStore'
 import { useDrawerStore } from '@/stores/drawerStore'
@@ -50,12 +50,6 @@ const props = defineProps<Props>()
 
 // 标签颜色
 const tagColorObject = computed(() => generateTagColorObject(props.tag.color))
-
-// 获取标签图标
-const getTagIcon = (type: 'person' | 'tag' | null) => {
-  if (type === 'person') return Person20Regular
-  return Tag20Regular
-}
 
 const handleClose = () => {
   props.onClose?.()

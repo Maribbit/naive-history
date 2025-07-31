@@ -19,7 +19,6 @@ export default {
   tag: {
     search_placeholder: '搜索标签...',
     no_tags: '暂无标签',
-    person: '人物',
     tag: '标签',
     color: '颜色',
     description: '描述',
@@ -36,7 +35,6 @@ export default {
     date: '日期',
     title: '标题',
     description: '描述',
-    participants: '人物',
     tags: '标签',
     create_event: '创建事件',
     edit_event: '编辑事件',
@@ -47,7 +45,6 @@ export default {
     title: '导出数据',
     dataStatistics: '数据统计',
     eventCount: '事件数量',
-    peopleCount: '人物数量',
     tagCount: '标签数量',
     exportButton: '导出数据',
     exportSuccessMessage: '数据已成功导出为JSON文件',

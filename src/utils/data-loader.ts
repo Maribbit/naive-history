@@ -1,6 +1,6 @@
 import { FuzzyDate } from 'fuzzy-date-ts'
-import type { SerializedPerson, SerializedStore, SerializedTag } from '@/types/serialize'
-import type { RuntimeEvent, RuntimePerson, RuntimeTag } from '@/types/runtime'
+import type { SerializedStore, SerializedTag } from '@/types/serialize'
+import type { RuntimeEvent, RuntimeTag } from '@/types/runtime'
 
 interface ValidationErrorDetails {
   date?: string
@@ -23,7 +23,6 @@ export class DataValidationError extends Error {
 // 存储数据转换结果
 export interface RuntimeData {
   events: RuntimeEvent[]
-  people: RuntimePerson[]
   tags: RuntimeTag[]
   createdAt: Date
 }
@@ -48,11 +47,10 @@ export async function loadHistoricalEvents(): Promise<SerializedStore> {
  * 将序列化的数据转换为运行时数据
  */
 export function convertToRuntimeData(store: SerializedStore): RuntimeData {
-  const {events, people, tags} = serializedStoreToRuntime(store)
+  const {events, tags} = serializedStoreToRuntime(store)
 
   return {
     events,
-    people,
     tags,
     createdAt: new Date(store.createdAt),
   }
@@ -63,17 +61,10 @@ function serializedStoreToRuntime(
   store: SerializedStore
 ): {
   events: RuntimeEvent[];
-  people: RuntimePerson[];
   tags: RuntimeTag[];
 } {
   const eventRelatedTagsMap = buildEventRelatedTagsMap(store.tags)
-  const eventRelatedPeopleMap = buildEventRelatedPeopleMap(store.people)
-  const people = store.people.map(serializedPersonToRuntime)
   const tags = store.tags.map(serializedTagToRuntime)
-  const peopleMap = new Map<string, RuntimePerson>()
-  for (const person of people) {
-    peopleMap.set(person.id, person)
-  }
   const tagsMap = new Map<string, RuntimeTag>()
   for (const tag of tags) {
     tagsMap.set(tag.id, tag)
@@ -84,13 +75,11 @@ function serializedStoreToRuntime(
       date: FuzzyDate.fromString(event.date),
       title: event.title,
       description: event.description,
-      participants: eventRelatedPeopleMap.get(event.id)?.map((id) => peopleMap.get(id)!) ?? [],
       tags: eventRelatedTagsMap.get(event.id)?.map((id) => tagsMap.get(id)!) ?? [],
     }
   })
   return {
     events,
-    people,
     tags,
   }
 }
@@ -110,37 +99,6 @@ function buildEventRelatedTagsMap(
     }
   }
   return map
-}
-
-function buildEventRelatedPeopleMap(
-  people: SerializedPerson[],
-): Map<string, string[]> {
-  const map = new Map<string, string[]>()
-  for (const person of people) {
-    if (person.events) {
-      for (const eventId of person.events) {
-        if (!map.has(eventId)) {
-          map.set(eventId, [])
-        }
-        map.get(eventId)?.push(person.id)
-      }
-    }
-  }
-  return map
-}
-
-function serializedPersonToRuntime(
-  person: SerializedPerson,
-): RuntimePerson {
-  return {
-    id: person.id,
-    name: person.name,
-    color: person.color,
-    description: person.description,
-    birth: person.birth ? FuzzyDate.fromString(person.birth) : undefined,
-    death: person.death ? FuzzyDate.fromString(person.death) : undefined,
-    type: 'person',
-  }
 }
 
 function serializedTagToRuntime(
@@ -163,9 +121,6 @@ export function validateStore(store: SerializedStore): void {
   // 验证基本结构
   if (!store.events) {
     throw new DataValidationError('Missing events array')
-  }
-  if (!store.people) {
-    throw new DataValidationError('Missing participants array')
   }
   if (!store.tags) {
     throw new DataValidationError('Missing tags array')
@@ -206,19 +161,6 @@ export function validateStore(store: SerializedStore): void {
       throw new DataValidationError(
         `Event ${event.id} description must have at least one language version`,
       )
-    }
-  }
-
-  // 验证参与者格式
-  for (const [index, person] of store.people.entries()) {
-    if (!person.id) {
-      throw new DataValidationError(`People at index ${index} is missing id`)
-    }
-    if (!person.name) {
-      throw new DataValidationError(`People ${person.id} is missing name`)
-    }
-    if (!person.color) {
-      throw new DataValidationError(`People ${person.id} is missing color`)
     }
   }
 

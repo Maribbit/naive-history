@@ -14,15 +14,10 @@
           <span class="stats-value">{{ eventStore.events.length }}</span>
         </div>
         <div class="stats-row">
-          <span class="stats-label">{{ t('exportPanel.peopleCount') }}:</span>
-          <span class="stats-value">{{ tagStore.getAllTagsOfType('person').length }}</span>
-        </div>
-        <div class="stats-row">
           <span class="stats-label">{{ t('exportPanel.tagCount') }}:</span>
-          <span class="stats-value">{{ tagStore.getAllTagsOfType('tag').length }}</span>
+          <span class="stats-value">{{ tagStore.allTags.length }}</span>
         </div>
       </div>
-
       <n-alert
         v-if="exportStatus"
         class="export-alert"

@@ -19,7 +19,6 @@ export default {
   tag: {
     search_placeholder: 'Search tags...',
     no_tags: 'No tags',
-    person: 'Person',
     tag: 'Tag',
     color: 'Color',
     description: 'Description',
@@ -36,7 +35,6 @@ export default {
     date: 'Date',
     title: 'Title',
     description: 'Description',
-    participants: 'Participants',
     tags: 'Tags',
     create_event: 'Create Event',
     edit_event: 'Edit Event',
@@ -47,7 +45,6 @@ export default {
     title: 'Export Data',
     dataStatistics: 'Data Statistics',
     eventCount: 'Events Count',
-    peopleCount: 'People Count',
     tagCount: 'Tags Count',
     exportButton: 'Export Data',
     exportSuccessMessage: 'Data has been successfully exported to JSON file',

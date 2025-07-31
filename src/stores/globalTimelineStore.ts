@@ -26,7 +26,7 @@ const getRailRelatedEvents = (rail: EventRail, events: RuntimeEvent[]): RuntimeE
   if (rail.tagsRelation === 'disjunctive') {
     return events.filter((event) =>
       rail.tags.some((tag) =>
-        tag.type === 'tag' ? hasTagById(event.tags, tag) : hasTagById(event.participants, tag),
+        hasTagById(event.tags, tag),
       ),
     )
   }
@@ -34,7 +34,7 @@ const getRailRelatedEvents = (rail: EventRail, events: RuntimeEvent[]): RuntimeE
   if (rail.tagsRelation === 'conjunctive') {
     return events.filter((event) =>
       rail.tags.every((tag) =>
-        tag.type === 'tag' ? hasTagById(event.tags, tag) : hasTagById(event.participants, tag),
+        hasTagById(event.tags, tag),
       ),
     )
   }

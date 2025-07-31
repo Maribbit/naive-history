@@ -55,19 +55,11 @@ const getRailRelatedEvents = (rail: EventRail) => {
   }
 
   if (rail.tagsRelation === 'disjunctive') {
-    return events.value.filter((event) =>
-      rail.tags.some((tag) =>
-        tag.type === 'tag' ? hasTagById(event.tags, tag) : hasTagById(event.participants, tag),
-      ),
-    )
+    return events.value.filter((event) => rail.tags.some((tag) => hasTagById(event.tags, tag)))
   }
 
   if (rail.tagsRelation === 'conjunctive') {
-    return events.value.filter((event) =>
-      rail.tags.every((tag) =>
-        tag.type === 'tag' ? hasTagById(event.tags, tag) : hasTagById(event.participants, tag),
-      ),
-    )
+    return events.value.filter((event) => rail.tags.every((tag) => hasTagById(event.tags, tag)))
   }
 
   return []

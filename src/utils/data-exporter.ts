@@ -1,24 +1,18 @@
-import type { SerializedEvent, SerializedPerson, SerializedStore } from '@/types/serialize'
-import type { RuntimeEvent, RuntimePerson, RuntimeTagUnion } from '@/types/runtime'
+import type { SerializedEvent, SerializedStore } from '@/types/serialize'
+import type { RuntimeEvent, RuntimeTagUnion } from '@/types/runtime'
 
 /**
  * 将运行时数据转换为可序列化的存储格式
  * @param events 事件列表
- * @param people 人物列表
  * @param tags 标签列表
- * @param createdAt 创建时间
  */
 export function runtimeToSerializedStore(
   events: RuntimeEvent[],
   tags: RuntimeTagUnion[],
 ): SerializedStore {
-  const { tagRelatedEventsMap, personRelatedEventsMap } = createTagRelatedEventsMap(events)
+  const { tagRelatedEventsMap } = createTagRelatedEventsMap(events)
   return {
     events: events.map((event) => runtimeToSerialized(event)),
-    people: tags.filter(tag => tag.type === "person").map(runtimePersonToSerialized).map(person => ({
-      ...person,
-      events: personRelatedEventsMap.get(person.id) ?? [],
-    })),
     tags: tags.filter(tag => tag.type === "tag").map(tag => ({
       ...tag,
       events: tagRelatedEventsMap.get(tag.id) ?? [],
@@ -29,9 +23,8 @@ export function runtimeToSerializedStore(
 
 function createTagRelatedEventsMap(
   events: RuntimeEvent[],
-): { tagRelatedEventsMap: Map<string, string[]>; personRelatedEventsMap: Map<string, string[]> } {
+): { tagRelatedEventsMap: Map<string, string[]> } {
   const tagRelatedEventsMap = new Map<string, string[]>()
-  const personRelatedEventsMap = new Map<string, string[]>()
   for (const event of events) {
     for (const tag of event.tags) {
       if (!tagRelatedEventsMap.has(tag.id)) {
@@ -39,14 +32,8 @@ function createTagRelatedEventsMap(
       }
       tagRelatedEventsMap.get(tag.id)?.push(event.id)
     }
-    for (const person of event.participants) {
-      if (!personRelatedEventsMap.has(person.id)) {
-        personRelatedEventsMap.set(person.id, [])
-      }
-      personRelatedEventsMap.get(person.id)?.push(event.id)
-    }
   }
-  return { tagRelatedEventsMap, personRelatedEventsMap }
+  return { tagRelatedEventsMap }
 }
 
 
@@ -59,20 +46,6 @@ function runtimeToSerialized(event: RuntimeEvent): SerializedEvent {
     date: event.date.toString(),
     title: event.title,
     description: event.description,
-  }
-}
-
-
-function runtimePersonToSerialized(
-  person: RuntimePerson,
-): SerializedPerson {
-  return {
-    id: person.id,
-    name: person.name,
-    color: person.color,
-    description: person.description,
-    birth: person.birth?.toString(),
-    death: person.death?.toString(),
   }
 }
 
