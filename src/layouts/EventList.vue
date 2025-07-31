@@ -16,7 +16,6 @@
         backgroundColor: themeVars.cardColor,
         borderBottomWidth: '1px',
         borderBottomStyle: 'solid',
-        padding: '1px 0',
         textAlign: 'center',
       }"
       class="title-block"
@@ -52,6 +51,17 @@
           @close="deleteRailTag(tag.id)"
         />
       </div>
+      <n-switch
+        v-if="railEditing && railTags.length > 1"
+        :rail-style="checkRailStyle"
+        :value="tagsRelation === 'conjunctive'"
+        :round="false"
+        size="small"
+        @update:value="updateTagsRelation"
+      >
+        <template #checked> {{ t('common.AND') }} </template>
+        <template #unchecked> {{ t('common.OR') }} </template>
+      </n-switch>
     </div>
     <div class="event-list-body">
       <svg
@@ -125,7 +135,7 @@
 </template>
 
 <script setup lang="ts">
-import { NScrollbar, NH4, NSpin, NEmpty, NResult, NIcon, NButton } from 'naive-ui'
+import { NScrollbar, NH4, NSpin, NEmpty, NResult, NIcon, NButton, NSwitch } from 'naive-ui'
 import { useThemeVars } from 'naive-ui'
 import EventRailCard from '@/components/EventRailCard.vue'
 import { useHoverEventStore } from '@/stores/hoverEventStore'
@@ -156,6 +166,7 @@ interface Props {
   error?: Error | null
   railId: string
   railTags: RuntimeTagUnion[]
+  tagsRelation?: 'disjunctive' | 'conjunctive'
 }
 
 const props = withDefaults(defineProps<Props>(), {
@@ -164,6 +175,7 @@ const props = withDefaults(defineProps<Props>(), {
   error: null,
   emptyDescription: '',
   errorTitle: '',
+  tagsRelation: 'conjunctive',
 })
 
 // SVG模板引用
@@ -393,18 +405,12 @@ const railEditing = ref(false)
 
 const addRailBefore = () => {
   const railStore = useRailStore()
-  railStore.addRailBefore(props.railId, {
-    tags: [],
-    tagsRelation: 'disjunctive',
-  })
+  railStore.addRailBefore(props.railId)
 }
 
 const addRailAfter = () => {
   const railStore = useRailStore()
-  railStore.addRailAfter(props.railId, {
-    tags: [],
-    tagsRelation: 'disjunctive',
-  })
+  railStore.addRailAfter(props.railId)
 }
 
 const moveRailForward = () => {
@@ -434,6 +440,28 @@ const deleteRailTag = (tagId: string) => {
   refreshObserver()
 }
 
+const updateTagsRelation = (checked: boolean) => {
+  const railStore = useRailStore()
+  railStore.updateRail(props.railId, {
+    tagsRelation: checked ? 'conjunctive' : 'disjunctive',
+  })
+  refreshObserver()
+}
+
+const checkRailStyle = ({ checked }: { checked: boolean }) => {
+  if (checked) {
+    return {
+      background: '#d03050',
+      fontSize: '14px',
+    }
+  } else {
+    return {
+      background: '#2080f0',
+      fontSize: '14px',
+    }
+  }
+}
+
 const onTagDroppedHeader = (event: DragEvent) => {
   event.preventDefault()
   const dragTagStore = useDragTagStore()
@@ -449,6 +477,10 @@ const onTagDroppedHeader = (event: DragEvent) => {
 
 <style scoped>
 .title-block {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 4px;
   box-shadow: 0 10px 10px rgba(110, 110, 110, 0.2);
   z-index: 10;
 }
@@ -468,6 +500,7 @@ const onTagDroppedHeader = (event: DragEvent) => {
   flex-direction: column;
   border-width: 0;
   border-style: solid;
+  box-shadow: 0 10px 10px rgba(110, 110, 110, 0.2);
 }
 
 .event-list-content {
@@ -493,11 +526,9 @@ const onTagDroppedHeader = (event: DragEvent) => {
 }
 
 .tag-pool {
-  min-height: 50px;
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  padding: 8px;
   justify-content: center;
 }
 </style>

@@ -10,6 +10,8 @@ export default {
     year: '年',
     month: '月',
     day: '日',
+    AND: '且',
+    OR: '或',
   },
   panel: {
     all_events: '所有事件',

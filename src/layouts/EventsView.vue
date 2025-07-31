@@ -10,6 +10,7 @@
         :loading="eventStore.isLoading"
         :error="eventStore.error"
         :rail-tags="rail.tags"
+        :tags-relation="rail.tagsRelation"
       />
     </div>
   </div>

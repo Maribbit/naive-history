@@ -26,7 +26,7 @@ const loadRailsFromStorage = (): EventRail[] => {
   return [{
     id: v4(),
     tags: [],
-    tagsRelation: 'disjunctive',
+    tagsRelation: 'conjunctive',
   }];
 };
 
@@ -54,7 +54,10 @@ export const useRailStore = defineStore('rail', () => {
     return rails.value.findIndex(rail => rail.id === id);
   };
 
-  const addRailAfter = (id: string, rail: RuntimeView) => {
+  const addRailAfter = (id: string, rail: RuntimeView = {
+    tags: [],
+    tagsRelation: 'conjunctive',
+  }) => {
     const index = findRailIndexById(id);
     if (index < 0 || index > rails.value.length) {
       return; // Invalid index, do nothing
@@ -65,7 +68,10 @@ export const useRailStore = defineStore('rail', () => {
     });
   };
 
-  const addRailBefore = (id: string, rail: RuntimeView) => {
+  const addRailBefore = (id: string, rail: RuntimeView = {
+    tags: [],
+    tagsRelation: 'conjunctive',
+  }) => {
     const index = findRailIndexById(id);
     if (index < 0 || index >= rails.value.length) {
       return; // Invalid index, do nothing

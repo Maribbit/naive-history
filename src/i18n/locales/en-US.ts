@@ -10,6 +10,8 @@ export default {
     year: 'Year',
     month: 'Month',
     day: 'Day',
+    AND: 'AND',
+    OR: 'OR',
   },
   panel: {
     all_events: 'All Events',
