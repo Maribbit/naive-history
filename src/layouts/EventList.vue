@@ -16,6 +16,10 @@
         backgroundColor: themeVars.cardColor,
         borderBottomWidth: '1px',
         borderBottomStyle: 'solid',
+        borderBottomColor:
+          railTags.length > 1 && tagsRelation === 'conjunctive'
+            ? themeVars.primaryColor
+            : themeVars.borderColor,
         textAlign: 'center',
       }"
       class="title-block"
@@ -38,22 +42,21 @@
             :show-close-icon="hoveringTagPool"
             @close="deleteRailTag(tag.id)"
           />
+          <n-switch
+            v-if="railTags.length > 1 && hoveringTagPool"
+            :rail-style="checkRailStyle"
+            :value="tagsRelation === 'conjunctive'"
+            :round="false"
+            @update:value="updateTagsRelation"
+          >
+            <template #checked> {{ t('common.AND') }} </template>
+            <template #unchecked> {{ t('common.OR') }} </template>
+          </n-switch>
         </div>
         <n-button text @click="removeRail">
           <n-icon><close-sharp /></n-icon>
         </n-button>
       </div>
-      <n-switch
-        v-if="railTags.length > 1"
-        :rail-style="checkRailStyle"
-        :value="tagsRelation === 'conjunctive'"
-        :round="false"
-        size="small"
-        @update:value="updateTagsRelation"
-      >
-        <template #checked> {{ t('common.AND') }} </template>
-        <template #unchecked> {{ t('common.OR') }} </template>
-      </n-switch>
     </div>
     <div class="event-list-body">
       <svg
