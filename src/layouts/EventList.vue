@@ -21,38 +21,30 @@
       class="title-block"
     >
       <div class="title-row">
-        <n-button text @click="moveRailBackward">
-          <n-icon><chevronLeft20-regular /></n-icon>
+        <n-icon><drag-indicator-sharp /></n-icon>
+        <div
+          class="tag-pool"
+          @mouseenter="setHoveringTagPool(true)"
+          @mouseleave="setHoveringTagPool(false)"
+          @dragover.prevent
+          @drop="onTagDroppedHeader"
+        >
+          <span v-if="!railTags.length">({{ t('rail.drag_tags_here_to_filter_events') }})</span>
+          <icon-tag
+            v-for="tag in railTags"
+            :key="tag.id"
+            :tag="tag"
+            :type="tag.type"
+            :show-close-icon="hoveringTagPool"
+            @close="deleteRailTag(tag.id)"
+          />
+        </div>
+        <n-button text @click="removeRail">
+          <n-icon><close-sharp /></n-icon>
         </n-button>
-        <n-button text @click="addRailBefore">
-          <n-icon><add20-regular /></n-icon>
-        </n-button>
-        <n-button text @click="removeRail" v-if="railEditing">
-          <n-icon><subtract20-regular /></n-icon>
-        </n-button>
-        <n-h4 @click="toggleEditRail" style="cursor: pointer; flex-grow: 1">{{ title }}</n-h4>
-        <n-button text @click="removeRail" v-if="railEditing">
-          <n-icon><subtract20-regular /></n-icon>
-        </n-button>
-        <n-button text @click="addRailAfter">
-          <n-icon><add20-regular /></n-icon>
-        </n-button>
-        <n-button text @click="moveRailForward">
-          <n-icon><chevronRight20-regular /></n-icon>
-        </n-button>
-      </div>
-      <div class="tag-pool" v-if="railEditing" @dragover.prevent @drop="onTagDroppedHeader">
-        <span v-if="!railTags.length">({{ t('rail.drag_tags_here_to_filter_events') }})</span>
-        <icon-tag
-          v-for="tag in railTags"
-          :key="tag.id"
-          :tag="tag"
-          :type="tag.type"
-          @close="deleteRailTag(tag.id)"
-        />
       </div>
       <n-switch
-        v-if="railEditing && railTags.length > 1"
+        v-if="railTags.length > 1"
         :rail-style="checkRailStyle"
         :value="tagsRelation === 'conjunctive'"
         :round="false"
@@ -135,7 +127,7 @@
 </template>
 
 <script setup lang="ts">
-import { NScrollbar, NH4, NSpin, NEmpty, NResult, NIcon, NButton, NSwitch } from 'naive-ui'
+import { NScrollbar, NSpin, NEmpty, NResult, NIcon, NButton, NSwitch } from 'naive-ui'
 import { useThemeVars } from 'naive-ui'
 import EventRailCard from '@/components/EventRailCard.vue'
 import { useHoverEventStore } from '@/stores/hoverEventStore'
@@ -150,18 +142,13 @@ import IconTag from '@/components/IconTag.vue'
 import { useRailStore } from '@/stores/railStore'
 import { useDragTagStore } from '@/stores/dragTagStore'
 import { useGlobalTimelineStore } from '@/stores/globalTimelineStore'
-import {
-  Add20Regular,
-  Subtract20Regular,
-  ChevronRight20Regular,
-  ChevronLeft20Regular,
-} from '@vicons/fluent'
+import { CloseSharp, DragIndicatorSharp } from '@vicons/material'
+import { hasTagById } from '@/utils/tag-util'
 
 const { t } = useI18n()
 
 interface Props {
   events: RuntimeEvent[]
-  title?: string
   loading?: boolean
   error?: Error | null
   railId: string
@@ -170,7 +157,6 @@ interface Props {
 }
 
 const props = withDefaults(defineProps<Props>(), {
-  title: '',
   loading: false,
   error: null,
   emptyDescription: '',
@@ -443,35 +429,15 @@ watch(shouldScrollToEvent, async (newValue) => {
 
 const themeVars = useThemeVars()
 
-const railEditing = ref(false)
+const hoveringTagPool = ref(false)
 
-const addRailBefore = () => {
-  const railStore = useRailStore()
-  railStore.addRailBefore(props.railId)
-}
-
-const addRailAfter = () => {
-  const railStore = useRailStore()
-  railStore.addRailAfter(props.railId)
-}
-
-const moveRailForward = () => {
-  const railStore = useRailStore()
-  railStore.moveRailForward(props.railId)
-}
-
-const moveRailBackward = () => {
-  const railStore = useRailStore()
-  railStore.moveRailBackward(props.railId)
+const setHoveringTagPool = (value: boolean) => {
+  hoveringTagPool.value = value
 }
 
 const removeRail = () => {
   const railStore = useRailStore()
   railStore.removeRail(props.railId)
-}
-
-const toggleEditRail = () => {
-  railEditing.value = !railEditing.value
 }
 
 const deleteRailTag = (tagId: string) => {
@@ -506,7 +472,7 @@ const onTagDroppedHeader = (event: DragEvent) => {
   event.preventDefault()
   const dragTagStore = useDragTagStore()
   const draggingTag = dragTagStore.draggingTag
-  if (!draggingTag) return
+  if (!draggingTag || hasTagById(props.railTags, draggingTag)) return
   const railStore = useRailStore()
   railStore.updateRail(props.railId, {
     tags: [...props.railTags, draggingTag],
@@ -527,8 +493,6 @@ const onTagDroppedHeader = (event: DragEvent) => {
 .title-row {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 8px;
 }
 
 .event-list {
@@ -565,6 +529,7 @@ const onTagDroppedHeader = (event: DragEvent) => {
 }
 
 .tag-pool {
+  flex: 1;
   display: flex;
   flex-wrap: wrap;
   gap: 8px;

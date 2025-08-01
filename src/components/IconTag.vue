@@ -16,7 +16,7 @@
           </n-icon>
         </template>
         {{ getLocalizedText(tag.name) }}
-        <n-icon v-if="onClose !== undefined" @click="handleClose" size="10" class="close-tag-icon"
+        <n-icon v-if="showCloseIcon" @click="handleClose" size="10" class="close-tag-icon"
           ><Dismiss12Regular
         /></n-icon>
       </n-tag>
@@ -43,6 +43,7 @@ import { useDrawerStore } from '@/stores/drawerStore'
 interface Props {
   tag: RuntimeTagUnion
   type: 'person' | 'tag' | null
+  showCloseIcon?: boolean
   onClose?: () => void
 }
 
@@ -76,13 +77,5 @@ const drawerStore = useDrawerStore()
 <style>
 .icon-tag {
   cursor: pointer;
-}
-
-.icon-tag .close-tag-icon {
-  display: none;
-}
-
-.icon-tag:hover .close-tag-icon {
-  display: inline-block;
 }
 </style>

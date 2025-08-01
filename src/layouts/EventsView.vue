@@ -14,7 +14,6 @@
         <event-list
           :rail-id="rail.id"
           :events="getRailRelatedEvents(rail)"
-          :title="getRailTitle(rail)"
           :loading="eventStore.isLoading"
           :error="eventStore.error"
           :rail-tags="rail.tags"
@@ -35,11 +34,9 @@
 
 <script setup lang="ts">
 import EventList from './EventList.vue'
-import { useI18n } from 'vue-i18n'
 import { useEventStore } from '@/stores/eventStore'
 import { storeToRefs } from 'pinia'
 import { useRailStore, type EventRail } from '@/stores/railStore'
-import { getLocalizedText } from '@/utils/localization'
 import { hasTagById } from '@/utils/tag-util'
 import { computed } from 'vue'
 import { useDragTagStore } from '@/stores'
@@ -49,19 +46,6 @@ const { events, isLoading } = storeToRefs(eventStore)
 
 const railStore = useRailStore()
 const allRails = computed(() => railStore.rails)
-
-const getRailTitle = (rail: EventRail): string => {
-  if (rail.tags.length === 0) {
-    return t('panel.all_events')
-  }
-  if (rail.tags.length === 1) {
-    return getLocalizedText(rail.tags[0].name)
-  }
-  if (rail.tags.length === 2) {
-    return `${getLocalizedText(rail.tags[0].name)}, ${getLocalizedText(rail.tags[1].name)}`
-  }
-  return `${getLocalizedText(rail.tags[0].name)}, ${getLocalizedText(rail.tags[1].name)}...`
-}
 
 const getRailRelatedEvents = (rail: EventRail) => {
   // Return empty array if events are still loading
@@ -83,8 +67,6 @@ const getRailRelatedEvents = (rail: EventRail) => {
 
   return []
 }
-
-const { t } = useI18n()
 
 const dragTagStore = useDragTagStore()
 
@@ -133,6 +115,6 @@ const addRailBefore = (railId: string) => {
 }
 
 .drop-area-active {
-  background-color: rgba(110, 110, 110, 0.2);
+  background-color: rgba(110, 110, 110, 0.1);
 }
 </style>

@@ -82,13 +82,18 @@
             />
           </n-form-item>
         </fieldset>
-        <fieldset class="tag-pool">
+        <fieldset
+          class="tag-pool"
+          @mouseenter="() => (hoveringTagPool = true)"
+          @mouseleave="() => (hoveringTagPool = false)"
+        >
           <legend>{{ t('event.tags') }}</legend>
           <icon-tag
             v-for="tag in formModel.tags"
             :key="tag.id"
             :tag="tag"
             :type="tag.type"
+            :show-close-icon="hoveringTagPool"
             @close="formModel.tags = formModel.tags.filter((t) => t.id !== tag.id)"
           />
         </fieldset>
@@ -126,7 +131,7 @@ import {
   NPopconfirm,
 } from 'naive-ui'
 import { useDrawerStore } from '@/stores/drawerStore'
-import { computed, reactive, toRaw, watch } from 'vue'
+import { computed, reactive, ref, toRaw, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { v4 as uuidv4 } from 'uuid'
 import { useDragTagStore } from '@/stores/dragTagStore'
@@ -219,6 +224,8 @@ const handleDelete = () => {
     drawerStore.showEditEventDrawer = false
   }
 }
+
+const hoveringTagPool = ref(false)
 
 const onTagDropped = () => {
   const dragTagStore = useDragTagStore()
