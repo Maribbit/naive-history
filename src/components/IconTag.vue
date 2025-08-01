@@ -4,17 +4,13 @@
       <n-tag
         :color="tagColorObject"
         size="small"
+        round
         :bordered="false"
         class="icon-tag"
         draggable="true"
         @dragstart="onDragStart($event, tag)"
         @dragend="onDragEnd"
       >
-        <template #icon>
-          <n-icon>
-            <Tag20Regular />
-          </n-icon>
-        </template>
         {{ getLocalizedText(tag.name) }}
         <n-icon v-if="showCloseIcon" @click="handleClose" size="10" class="close-tag-icon"
           ><Dismiss12Regular
@@ -35,7 +31,7 @@ import { NTag, NIcon, NPopover, NButton } from 'naive-ui'
 import type { RuntimeTagUnion } from '@/types/runtime'
 import { generateTagColorObject } from '@/utils/color'
 import { getLocalizedText } from '@/utils/localization'
-import { Tag20Regular, Dismiss12Regular, Edit20Regular } from '@vicons/fluent'
+import { Dismiss12Regular, Edit20Regular } from '@vicons/fluent'
 import { computed } from 'vue'
 import { useDragTagStore } from '@/stores/dragTagStore'
 import { useDrawerStore } from '@/stores/drawerStore'
