@@ -41,7 +41,6 @@
             v-for="tag in railTags"
             :key="tag.id"
             :tag="tag"
-            :type="tag.type"
             :show-close-icon="hoveringTagPool"
             @close="deleteRailTag(tag.id)"
           />
@@ -474,15 +473,23 @@ const checkRailStyle = ({ checked }: { checked: boolean }) => {
   }
 }
 
+const dragTagStore = useDragTagStore()
+
 const onTagDroppedHeader = (event: DragEvent) => {
   event.preventDefault()
-  const dragTagStore = useDragTagStore()
-  const draggingTag = dragTagStore.draggingTag
-  if (!draggingTag || hasTagById(props.railTags, draggingTag)) return
-  const railStore = useRailStore()
-  railStore.updateRail(props.railId, {
-    tags: [...props.railTags, draggingTag],
-  })
+
+  const dragData = dragTagStore.getDragData(event.dataTransfer!)
+  if (!dragData) return
+
+  // Handle tag drops
+  if (dragData.type === 'tag') {
+    if (!hasTagById(props.railTags, dragData.tag)) {
+      const railStore = useRailStore()
+      railStore.updateRail(props.railId, {
+        tags: [...props.railTags, dragData.tag],
+      })
+    }
+  }
 }
 
 const isDragging = ref(false)
@@ -490,18 +497,14 @@ const isDragging = ref(false)
 const onDragStart = (event: DragEvent) => {
   isDragging.value = true
 
-  // Set the drag data - you can customize this based on your needs
+  // Set the drag data using utility method
   if (event.dataTransfer) {
-    event.dataTransfer.effectAllowed = 'move'
-    event.dataTransfer.setData(
-      'application/json',
-      JSON.stringify({
-        type: 'rail',
-        railId: props.railId,
-        railTags: props.railTags,
-        tagsRelation: props.tagsRelation,
-      }),
-    )
+    dragTagStore.setDragData(event.dataTransfer, {
+      type: 'rail',
+      railId: props.railId,
+      railTags: props.railTags,
+      tagsRelation: props.tagsRelation,
+    })
   }
 
   // Add visual feedback
@@ -511,6 +514,7 @@ const onDragStart = (event: DragEvent) => {
 
 const onDragEnd = (event: DragEvent) => {
   isDragging.value = false
+  dragTagStore.stopDragging()
 
   // Remove visual feedback
   const target = event.currentTarget as HTMLElement

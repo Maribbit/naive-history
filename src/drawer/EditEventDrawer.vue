@@ -11,7 +11,7 @@
     :block-scroll="false"
     :show-mask="false"
     @dragover.prevent
-    @drop.prevent="onTagDropped"
+    @drop="onTagDropped"
     to="#main-content"
   >
     <n-drawer-content
@@ -92,7 +92,6 @@
             v-for="tag in formModel.tags"
             :key="tag.id"
             :tag="tag"
-            :type="tag.type"
             :show-close-icon="hoveringTagPool"
             @close="formModel.tags = formModel.tags.filter((t) => t.id !== tag.id)"
           />
@@ -227,12 +226,19 @@ const handleDelete = () => {
 
 const hoveringTagPool = ref(false)
 
-const onTagDropped = () => {
-  const dragTagStore = useDragTagStore()
-  const draggingTag = dragTagStore.draggingTag
-  if (!draggingTag) return
-  if (!hasTagById(formModel.tags, draggingTag)) {
-    formModel.tags.push(draggingTag)
+const dragTagStore = useDragTagStore()
+
+const onTagDropped = (event: DragEvent) => {
+  event.preventDefault()
+
+  const dragData = dragTagStore.getDragData(event.dataTransfer!)
+  if (!dragData) return
+
+  // Handle tag drops
+  if (dragData.type === 'tag') {
+    if (!hasTagById(formModel.tags, dragData.tag)) {
+      formModel.tags.push(dragData.tag)
+    }
   }
 }
 </script>

@@ -1,7 +1,7 @@
 import type { FuzzyDate } from 'fuzzy-date-ts'
 import type { Event, Tag } from './core'
 
-export type RuntimeTag = Tag & { type: 'tag' }
+export type RuntimeTag = Tag
 
 export type RuntimeTagUnion = RuntimeTag
 

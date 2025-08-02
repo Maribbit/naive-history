@@ -13,7 +13,7 @@ export function runtimeToSerializedStore(
   const { tagRelatedEventsMap } = createTagRelatedEventsMap(events)
   return {
     events: events.map((event) => runtimeToSerialized(event)),
-    tags: tags.filter(tag => tag.type === "tag").map(tag => ({
+    tags: tags.map(tag => ({
       ...tag,
       events: tagRelatedEventsMap.get(tag.id) ?? [],
     })),

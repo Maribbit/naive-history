@@ -38,7 +38,6 @@ import { useDrawerStore } from '@/stores/drawerStore'
 
 interface Props {
   tag: RuntimeTagUnion
-  type: 'person' | 'tag' | null
   showCloseIcon?: boolean
   onClose?: () => void
 }
@@ -57,9 +56,10 @@ const dragTagStore = useDragTagStore()
 // 拖拽相关方法
 const onDragStart = (event: DragEvent, tag: RuntimeTagUnion) => {
   if (event.dataTransfer) {
-    dragTagStore.startDragging(tag)
-    event.dataTransfer.setData('tagId', tag.id)
-    event.dataTransfer.setData('tagType', tag.type)
+    dragTagStore.setDragData(event.dataTransfer, {
+      type: 'tag',
+      tag: tag,
+    })
   }
 }
 

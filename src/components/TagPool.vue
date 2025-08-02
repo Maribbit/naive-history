@@ -2,13 +2,7 @@
   <n-scrollbar>
     <n-empty v-if="!hasAnyTags" :description="t('tag.no_tags')" />
     <div v-else class="tag-grid">
-      <icon-tag
-        v-for="tag in sortedTags"
-        :key="tag.id"
-        :tag="tag"
-        class="tag-item"
-        :type="tag.type"
-      />
+      <icon-tag v-for="tag in sortedTags" :key="tag.id" :tag="tag" class="tag-item" />
     </div>
   </n-scrollbar>
 </template>

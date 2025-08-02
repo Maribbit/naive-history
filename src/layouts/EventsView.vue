@@ -5,11 +5,12 @@
         <div
           class="drop-area"
           :class="{
-            'drop-area-active': dragTagStore.isDragging,
+            'drop-area-active-tag': dragTagStore.isDraggingTag,
+            'drop-area-active-rail': dragTagStore.isDraggingRail,
           }"
           v-if="index === 0"
           @dragover.prevent
-          @drop="addRailBefore(rail.id)"
+          @drop="(event) => addRailBefore(rail.id, event)"
         ></div>
         <event-list
           :rail-id="rail.id"
@@ -22,10 +23,11 @@
         <div
           class="drop-area"
           :class="{
-            'drop-area-active': dragTagStore.isDragging,
+            'drop-area-active-tag': dragTagStore.isDraggingTag,
+            'drop-area-active-rail': dragTagStore.isDraggingRail,
           }"
           @dragover.prevent
-          @drop="addRailAfter(rail.id)"
+          @drop="(event) => addRailAfter(rail.id, event)"
         ></div>
       </template>
     </div>
@@ -70,21 +72,47 @@ const getRailRelatedEvents = (rail: EventRail) => {
 
 const dragTagStore = useDragTagStore()
 
-const addRailAfter = (railId: string) => {
-  if (dragTagStore.isDragging && dragTagStore.draggingTag) {
+const addRailAfter = (railId: string, event: DragEvent) => {
+  event.preventDefault()
+
+  const dragData = dragTagStore.getDragData(event.dataTransfer!)
+  if (!dragData) return
+
+  // Handle tag drops
+  if (dragData.type === 'tag') {
     railStore.addRailAfter(railId, {
-      tags: [dragTagStore.draggingTag],
+      tags: [dragData.tag],
       tagsRelation: 'conjunctive',
     })
   }
+  // Handle rail drops (moving rails)
+  else if (dragData.type === 'rail') {
+    // Prevent dropping rail onto itself
+    if (dragData.railId !== railId) {
+      railStore.moveRailAfter(dragData.railId, railId)
+    }
+  }
 }
 
-const addRailBefore = (railId: string) => {
-  if (dragTagStore.isDragging && dragTagStore.draggingTag) {
+const addRailBefore = (railId: string, event: DragEvent) => {
+  event.preventDefault()
+
+  const dragData = dragTagStore.getDragData(event.dataTransfer!)
+  if (!dragData) return
+
+  // Handle tag drops
+  if (dragData.type === 'tag') {
     railStore.addRailBefore(railId, {
-      tags: [dragTagStore.draggingTag],
+      tags: [dragData.tag],
       tagsRelation: 'conjunctive',
     })
+  }
+  // Handle rail drops (moving rails)
+  else if (dragData.type === 'rail') {
+    // Prevent dropping rail onto itself
+    if (dragData.railId !== railId) {
+      railStore.moveRailBefore(dragData.railId, railId)
+    }
   }
 }
 </script>
@@ -112,9 +140,14 @@ const addRailBefore = (railId: string) => {
   max-width: 20px;
   height: 100%;
   background-color: transparent;
+  transition: background-color 0.2s ease;
 }
 
-.drop-area-active {
-  background-color: rgba(110, 110, 110, 0.1);
+.drop-area-active-tag {
+  background-color: rgba(32, 128, 240, 0.2); /* Blue for tag drops */
+}
+
+.drop-area-active-rail {
+  background-color: rgba(208, 48, 80, 0.2); /* Red for rail moves */
 }
 </style>

@@ -82,26 +82,6 @@ export const useRailStore = defineStore('rail', () => {
     });
   };
 
-  const moveRailForward = (id: string) => {
-    const index = findRailIndexById(id);
-    if (index < 0 || index >= rails.value.length - 1) {
-      return; // Invalid index, do nothing
-    }
-    const rail = rails.value[index];
-    rails.value.splice(index, 1);
-    rails.value.splice(index + 1, 0, rail);
-  };
-
-  const moveRailBackward = (id: string) => {
-    const index = findRailIndexById(id);
-    if (index < 1 || index >= rails.value.length) {
-      return; // Invalid index, do nothing
-    }
-    const rail = rails.value[index];
-    rails.value.splice(index, 1);
-    rails.value.splice(index - 1, 0, rail);
-  };
-
   const updateRail = (id: string, rail: Partial<EventRail>) => {
     const index = findRailIndexById(id);
     if (index >= 0 && index < rails.value.length) {
@@ -116,13 +96,49 @@ export const useRailStore = defineStore('rail', () => {
     }
   };
 
+  const moveRailAfter = (draggedRailId: string, targetRailId: string) => {
+    const draggedIndex = findRailIndexById(draggedRailId);
+    const targetIndex = findRailIndexById(targetRailId);
+
+    if (draggedIndex < 0 || targetIndex < 0 || draggedIndex === targetIndex) {
+      return; // Invalid indices or same rail
+    }
+
+    // Remove the dragged rail from its current position
+    const [draggedRail] = rails.value.splice(draggedIndex, 1);
+
+    // Calculate new target index after removal
+    const newTargetIndex = draggedIndex < targetIndex ? targetIndex : targetIndex + 1;
+
+    // Insert the dragged rail after the target
+    rails.value.splice(newTargetIndex, 0, draggedRail);
+  };
+
+  const moveRailBefore = (draggedRailId: string, targetRailId: string) => {
+    const draggedIndex = findRailIndexById(draggedRailId);
+    const targetIndex = findRailIndexById(targetRailId);
+
+    if (draggedIndex < 0 || targetIndex < 0 || draggedIndex === targetIndex) {
+      return; // Invalid indices or same rail
+    }
+
+    // Remove the dragged rail from its current position
+    const [draggedRail] = rails.value.splice(draggedIndex, 1);
+
+    // Calculate new target index after removal
+    const newTargetIndex = draggedIndex < targetIndex ? targetIndex - 1 : targetIndex;
+
+    // Insert the dragged rail before the target
+    rails.value.splice(newTargetIndex, 0, draggedRail);
+  };
+
   return {
     rails,
     addRailAfter,
     addRailBefore,
     updateRail,
     removeRail,
-    moveRailForward,
-    moveRailBackward,
+    moveRailAfter,
+    moveRailBefore,
   };
 })

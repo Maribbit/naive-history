@@ -109,7 +109,6 @@ function serializedTagToRuntime(
     name: tag.name,
     color: tag.color,
     description: tag.description,
-    type: 'tag',
   }
 }
 

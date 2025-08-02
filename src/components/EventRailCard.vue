@@ -29,7 +29,7 @@
       <div class="tags-container">
         <!-- 普通标签 -->
         <div v-if="event.tags.length > 0" class="tag-group">
-          <icon-tag v-for="tag in event.tags" :key="tag.id" :tag="tag" type="tag" />
+          <icon-tag v-for="tag in event.tags" :key="tag.id" :tag="tag" />
         </div>
       </div>
       <div class="button-group">
