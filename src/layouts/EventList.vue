@@ -1,6 +1,7 @@
 <template>
   <div
     class="event-list"
+    :class="{ 'rail-dragging': isDragging }"
     :style="{
       borderColor: themeVars.borderColor,
       backgroundColor: themeVars.cardColor,
@@ -25,7 +26,9 @@
       class="title-block"
     >
       <div class="title-row">
-        <n-icon><drag-indicator-sharp /></n-icon>
+        <n-icon class="drag-handle" draggable="true" @dragstart="onDragStart" @dragend="onDragEnd">
+          <drag-indicator-sharp />
+        </n-icon>
         <div
           class="tag-pool"
           @mouseenter="setHoveringTagPool(true)"
@@ -481,6 +484,38 @@ const onTagDroppedHeader = (event: DragEvent) => {
     tags: [...props.railTags, draggingTag],
   })
 }
+
+const isDragging = ref(false)
+
+const onDragStart = (event: DragEvent) => {
+  isDragging.value = true
+
+  // Set the drag data - you can customize this based on your needs
+  if (event.dataTransfer) {
+    event.dataTransfer.effectAllowed = 'move'
+    event.dataTransfer.setData(
+      'application/json',
+      JSON.stringify({
+        type: 'rail',
+        railId: props.railId,
+        railTags: props.railTags,
+        tagsRelation: props.tagsRelation,
+      }),
+    )
+  }
+
+  // Add visual feedback
+  const target = event.currentTarget as HTMLElement
+  target?.classList.add('dragging')
+}
+
+const onDragEnd = (event: DragEvent) => {
+  isDragging.value = false
+
+  // Remove visual feedback
+  const target = event.currentTarget as HTMLElement
+  target?.classList.remove('dragging')
+}
 </script>
 
 <style scoped>
@@ -507,6 +542,14 @@ const onTagDroppedHeader = (event: DragEvent) => {
   border-width: 0;
   border-style: solid;
   box-shadow: 0 10px 10px rgba(110, 110, 110, 0.2);
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
+}
+
+.event-list.rail-dragging {
+  opacity: 0.8;
+  transform: rotate(1deg);
 }
 
 .event-list-content {
@@ -537,5 +580,25 @@ const onTagDroppedHeader = (event: DragEvent) => {
   flex-wrap: wrap;
   gap: 8px;
   justify-content: center;
+}
+
+.drag-handle {
+  cursor: grab;
+  padding: 4px;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+}
+
+.drag-handle:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.drag-handle:active {
+  cursor: grabbing;
+}
+
+.drag-handle.dragging {
+  opacity: 0.5;
+  cursor: grabbing;
 }
 </style>
