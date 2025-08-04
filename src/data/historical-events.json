@@ -1538,14 +1538,26 @@
     },
     {
       "id": "09d6506a-e409-4db5-a716-14a47b823e74",
-      "date": "239",
+      "date": "238",
       "title": {
-        "zhCN": "邪马台国遣使至魏",
-        "enUS": "Yamatai Kingdom Sends Envoys to Wei"
+        "zhCN": "卑弥呼派遣使者至曹魏",
+        "enUS": "Queen Himiko Sends an Envoy to Cao Wei"
       },
       "description": {
-        "zhCN": "倭女王卑弥呼派遣使者至中国曹魏，获封“亲魏倭王”。",
-        "enUS": "Himiko, queen of the Yamatai Kingdom, sent envoys to China's Wei dynasty and was granted the title \"Queen of Wa, Friendly to Wei.\""
+        "zhCN": "根据《三国志·魏志·倭人传》记载，邪马台国女王卑弥呼派遣使者难升米、都市牛利等人，远赴中国曹魏的京城洛阳，向明帝曹叡进贡。这次使节往来标志着日本与中国最早的有确切年份记载的外交关系。",
+        "enUS": "According to the 'Records of the Three Kingdoms: Wei Chronicle: Account of the Wa people,' Queen Himiko of Yamatai-koku sent envoys like Nashime and Toshi Uri to Luoyang, the capital of Cao Wei, to pay tribute to Emperor Ming. This diplomatic exchange marks the earliest reliably dated event in Japan's international relations."
+      }
+    },
+    {
+      "id": "6c2b54d8-c67e-4f4e-87b6-7056f3e27fdd",
+      "date": "247",
+      "title": {
+        "zhCN": "卑弥呼与狗奴国交战",
+        "enUS": "Himiko's Conflict with the Kingdom of Kunu"
+      },
+      "description": {
+        "zhCN": "《三国志》记载，邪马台国与邻近的狗奴国之间发生激烈战争。卑弥呼再次向曹魏求援，希望获得支持以对抗敌人。这表明当时日本列岛上的小国之间存在着复杂的政治和军事冲突。",
+        "enUS": "The 'Records of the Three Kingdoms' notes that Yamatai-koku was engaged in a fierce war with its neighboring state, the Kingdom of Kunu. Himiko once again sought aid from Cao Wei, hoping for support against her enemies. This indicates the complex political and military conflicts among the small states on the Japanese archipelago at the time."
       }
     },
     {
@@ -1582,18 +1594,6 @@
       "description": {
         "zhCN": "曹魏派遣邓艾、钟会等大举进攻蜀汉，邓艾偷渡阴平，直抵成都，蜀汉后主刘禅投降，蜀汉灭亡。",
         "enUS": "Cao Wei dispatched Deng Ai, Zhong Hui, and others to launch a large-scale invasion of Shu Han. Deng Ai secretly crossed Yinping, directly reaching Chengdu. Liu Shan, the last emperor of Shu Han, surrendered, leading to Shu Han's demise."
-      }
-    },
-    {
-      "id": "836a24d2-ecbe-436a-bca6-61a9dd16cb8d",
-      "date": "265-12",
-      "title": {
-        "zhCN": "曹奂禅位于司马炎",
-        "enUS": "Emperor Cao Huan Abdicates to Sima Yan"
-      },
-      "description": {
-        "zhCN": "魏元帝曹奂在洛阳被迫将帝位禅让于晋王司马炎。司马炎改国号为晋，追尊司马懿为宣帝、司马师为景帝、司马昭为文帝，曹魏灭亡。",
-        "enUS": "Emperor Cao Huan of Wei was forced to abdicate the throne to Sima Yan, King of Jin, in Luoyang. Sima Yan established the Jin dynasty, posthumously honoring Sima Yi as Emperor Xuan, Sima Shi as Emperor Jing, and Sima Zhao as Emperor Wen, marking the end of Cao Wei."
       }
     },
     {
@@ -1873,18 +1873,6 @@
       }
     },
     {
-      "id": "6c2b54d8-c67e-4f4e-87b6-7056f3e27fdd",
-      "date": "400",
-      "title": {
-        "zhCN": "大和政权确立",
-        "enUS": "Establishment of Yamato Polity"
-      },
-      "description": {
-        "zhCN": "以大和地区（今奈良县）为中心的政权通过军事扩张统一日本列岛大部分地区。",
-        "enUS": "The Yamato polity, centered in modern Nara Prefecture, unified most of Japan through military expansion."
-      }
-    },
-    {
       "id": "5edf415b-567a-473b-8f2a-6260d90716f5",
       "date": "406-12-31",
       "title": {
@@ -2077,18 +2065,6 @@
       }
     },
     {
-      "id": "c8f29d99-62c5-494f-933e-faee54eb1065",
-      "date": "531",
-      "title": {
-        "zhCN": "库思老一世即位",
-        "enUS": "Accession of Khosrow I"
-      },
-      "description": {
-        "zhCN": "库思老一世（阿努什尔万）继承萨珊波斯王位，其统治时期被认为是萨珊波斯帝国的黄金时代，进行了一系列改革。",
-        "enUS": "Khosrow I (Anushirvan) ascended to the Sasanian Persian throne. His reign is considered the golden age of the Sasanian Persian Empire, during which he carried out a series of reforms."
-      }
-    },
-    {
       "id": "309eea1a-386f-484b-b00b-a195d9870c62",
       "date": "532",
       "title": {
@@ -2110,18 +2086,6 @@
       "description": {
         "zhCN": "位于君士坦丁堡的圣索菲亚大教堂竣工并举行落成典礼，其宏伟的建筑和独特的穹顶技术代表了拜占庭艺术和建筑的巅峰。",
         "enUS": "The Hagia Sophia in Constantinople was completed and consecrated. Its grand architecture and unique dome technology represented the pinnacle of Byzantine art and architecture."
-      }
-    },
-    {
-      "id": "b2a2b245-6113-4cb8-94d5-008e2e83f4d4",
-      "date": "540",
-      "title": {
-        "zhCN": "安条克被萨珊波斯攻陷",
-        "enUS": "Antioch Sacked by Sasanian Persians"
-      },
-      "description": {
-        "zhCN": "萨珊波斯军队在库思老一世率领下攻陷并洗劫了拜占庭帝国的重要城市安条克，对东罗马帝国造成打击。",
-        "enUS": "Sasanian Persian forces, led by Khosrow I, captured and sacked Antioch, an important city of the Byzantine Empire, striking a blow to the Eastern Roman Empire."
       }
     },
     {
@@ -2257,18 +2221,6 @@
       }
     },
     {
-      "id": "96327fec-1e41-4a5e-a7cc-0e7687f884ec",
-      "date": "590",
-      "title": {
-        "zhCN": "巴赫拉姆·乔宾叛乱",
-        "enUS": "Rebellion of Bahram Chobin"
-      },
-      "description": {
-        "zhCN": "萨珊波斯将军巴赫拉姆·乔宾发动叛乱，一度废黜国王，导致萨珊波斯内乱和与拜占庭帝国的暂时和平。",
-        "enUS": "Sasanian Persian general Bahram Chobin launched a rebellion, temporarily deposing the king and leading to internal strife in Sasanian Persia and a temporary peace with the Byzantine Empire."
-      }
-    },
-    {
       "id": "6605fa22-0799-4023-a3f6-b05d8d599507",
       "date": "590-09-03",
       "title": {
@@ -2284,12 +2236,12 @@
       "id": "33e473bb-a605-439e-81f4-2bb54393d5e9",
       "date": "592",
       "title": {
-        "zhCN": "苏我马子拥立推古天皇",
-        "enUS": "Soga no Umako Installs Empress Suiko"
+        "zhCN": "推古天皇即位",
+        "enUS": "Empress Suiko Ascends to the Throne"
       },
       "description": {
-        "zhCN": "苏我马子拥立敏达天皇遗孀炊屋姬为推古天皇，圣德太子任摄政，苏我氏垄断朝政。",
-        "enUS": "Soga no Umako installed Princess Nukatabe (widow of Emperor Bidatsu) as Empress Suiko, with Prince Shōtoku as regent, marking the dominance of the Soga clan."
+        "zhCN": "推古天皇是日本历史上第一位有确切记载的女天皇。她的即位标志着日本政治史上女性统治的开端，并在圣德太子的辅佐下，推动了佛教在日本的传播和国家体制的改革。",
+        "enUS": "Empress Suiko was the first Japanese female monarch with a definite reign date. Her accession marked the beginning of female rule in Japanese political history. With Prince Shotoku as her regent, she promoted the spread of Buddhism and reformed the state structure."
       }
     },
     {
@@ -2326,6 +2278,18 @@
       "description": {
         "zhCN": "隋炀帝杨广征发大量民力，开凿和修缮以洛阳为中心，连接南北的隋朝大运河，沟通了南北经济文化交流，但也加重了人民负担。",
         "enUS": "Emperor Yang of Sui, Yang Guang, mobilized vast labor to dig and repair the Sui Grand Canal, centered in Luoyang and connecting north and south. This facilitated economic and cultural exchange between north and south but also burdened the populace."
+      }
+    },
+    {
+      "id": "f6a106ad-57d3-4fc8-8d4b-f55886ba659a",
+      "date": "607",
+      "title": {
+        "zhCN": "派遣第一批遣隋使",
+        "enUS": "First Official Japanese Envoy to Sui China"
+      },
+      "description": {
+        "zhCN": "圣德太子派遣小野妹子作为遣隋使前往中国隋朝，开始有组织地学习中国先进的政治制度、文化和技术。",
+        "enUS": "Prince Shotoku dispatched Ono no Imoko as the first official Japanese envoy to Sui China. This organized mission aimed to learn about China's advanced political systems, culture, and technology."
       }
     },
     {
@@ -2374,18 +2338,6 @@
       "description": {
         "zhCN": "法兰克国王克洛塔尔二世颁布《巴黎敕令》，赋予贵族更多权力，削弱王权，为后来宫相崛起和墨洛温王朝衰落埋下伏笔。",
         "enUS": "Frankish King Chlothar II issued the Edict of Paris, granting more power to the nobility and weakening royal authority, foreshadowing the rise of the Mayors of the Palace and the decline of the Merovingian dynasty."
-      }
-    },
-    {
-      "id": "070ed013-c678-4756-8864-685a7cd6d309",
-      "date": "618-05",
-      "title": {
-        "zhCN": "隋恭帝禅位于李渊",
-        "enUS": "Emperor Gong of Sui Abdicates to Li Yuan"
-      },
-      "description": {
-        "zhCN": "隋恭帝杨侑在长安（今陕西西安）被迫将帝位禅让于唐王李渊。李渊改国号为唐，追尊其父李昞为世祖元皇帝，隋朝灭亡，唐朝建立。",
-        "enUS": "Emperor Gong of Sui was forced to abdicate the throne to Li Yuan, King of Tang, in Chang'an (modern Xi'an, Shaanxi). Li Yuan established the Tang dynasty, posthumously honoring his father Li Bing as Emperor Yuan, marking the end of the Sui dynasty and the beginning of the Tang dynasty."
       }
     },
     {
@@ -2509,18 +2461,6 @@
       }
     },
     {
-      "id": "fd382b0f-4a5c-42c0-bc82-54ae35b77bbd",
-      "date": "637",
-      "title": {
-        "zhCN": "卡迪西亚战役",
-        "enUS": "Battle of Qadisiyyah"
-      },
-      "description": {
-        "zhCN": "阿拉伯穆斯林军队在卡迪西亚战役中击败萨珊波斯军队，取得决定性胜利，为穆斯林征服美索不达米亚和波斯打开了道路。",
-        "enUS": "The Arab Muslim army decisively defeated the Sasanian Persian forces at the Battle of Qadisiyyah, opening the way for the Muslim conquest of Mesopotamia and Persia."
-      }
-    },
-    {
       "id": "bfaf89c6-5303-42bc-8706-bc743f3457b9",
       "date": "639",
       "title": {
@@ -2557,18 +2497,6 @@
       }
     },
     {
-      "id": "6b018db6-7d8a-4c4a-848a-fbac0a578463",
-      "date": "642",
-      "title": {
-        "zhCN": "纳哈万德战役",
-        "enUS": "Battle of Nahavand"
-      },
-      "description": {
-        "zhCN": "穆斯林军队在纳哈万德战役中再次大败萨珊波斯军队，此役被认为是波斯征服的“胜利之胜利”，加速了萨珊王朝的灭亡。",
-        "enUS": "Muslim forces decisively defeated the Sasanian Persian army again at the Battle of Nahavand. This battle is considered the 'Victory of Victories' for the Persian conquest, accelerating the fall of the Sasanian dynasty."
-      }
-    },
-    {
       "id": "14dfbcb1-03d7-42ea-92b3-e9ae38338fcc",
       "date": "645",
       "title": {
@@ -2576,8 +2504,8 @@
         "enUS": "Taika Reforms Initiated"
       },
       "description": {
-        "zhCN": "中大兄皇子与中臣镰足发动政变诛杀苏我入鹿，孝德天皇即位并推行大化改新，藤原氏（中臣镰足后裔）逐渐掌权。",
-        "enUS": "Prince Naka no Ōe and Nakatomi no Kamatari assassinated Soga no Iruka, leading to Emperor Kōtoku's enthronement and the Taika Reforms, while the Fujiwara clan (descendants of Kamatari) rose to power."
+        "zhCN": "中大兄皇子（后来的天智天皇）和中臣镰足等人发动政变，诛杀了当时掌握大权的苏我入鹿，随后推行以中国唐朝为模板的“大化改新”，旨在加强中央集权，建立律令制国家。",
+        "enUS": "Prince Naka no Oe (later Emperor Tenji) and Nakatomi no Kamatari orchestrated a coup, assassinating Soga no Iruka, who held great power at the time. This was followed by the 'Taika Reform,' a series of reforms modeled on Tang China, aimed at centralizing power and establishing a Ritsuryo-style state."
       }
     },
     {
@@ -2728,12 +2656,12 @@
       "id": "2ca0aeb7-def4-4209-9709-9cb3e85fa165",
       "date": "710",
       "title": {
-        "zhCN": "迁都平城京",
-        "enUS": "Capital Moved to Heijō-kyō"
+        "zhCN": "迁都平城京（奈良时代开始）",
+        "enUS": "Capital Moved to Heijo-kyo (Start of the Nara Period)"
       },
       "description": {
-        "zhCN": "元明天皇将都城从藤原京迁至平城京（今奈良市），开启奈良时代。",
-        "enUS": "Empress Genmei moved the capital from Fujiwara-kyō to Heijō-kyō (modern Nara), marking the start of the Nara period."
+        "zhCN": "元明天皇将首都从飞鸟迁至平城京（今奈良），标志着奈良时代的开始。新都城仿照中国唐朝首都长安建造，是日本历史上第一个长期稳定的首都，也是律令制国家体制、佛教文化和汉文化繁荣的时期。",
+        "enUS": "Empress Genmei moved the capital from Asuka to Heijo-kyo (modern-day Nara), marking the beginning of the Nara Period. The new capital, modeled after Tang China's Chang'an, was Japan's first stable, long-term capital and a time of flourishing Ritsuryo-style statehood, Buddhist culture, and Chinese influence."
       }
     },
     {
@@ -2998,6 +2926,18 @@
       "description": {
         "zhCN": "维京人首次大规模袭击英格兰林迪斯法恩修道院，标志着维京时代的开始，对欧洲造成深远影响。",
         "enUS": "Vikings launched their first major raid on Lindisfarne Monastery in England, marking the beginning of the Viking Age and profoundly impacting Europe."
+      }
+    },
+    {
+      "id": "dc4d5842-4dee-4d72-b43b-d814a093070f",
+      "date": "794",
+      "title": {
+        "zhCN": "迁都平安京（平安时代开始）",
+        "enUS": "Capital Moved to Heian-kyo (Start of the Heian Period)"
+      },
+      "description": {
+        "zhCN": "桓武天皇将首都迁至平安京（今京都），以摆脱佛教势力对政治的干预。此后，日本进入了长达四百多年的平安时代，这一时期形成了独特的国风文化，并在贵族阶层中发展出精美的文学和艺术。",
+        "enUS": "Emperor Kanmu moved the capital to Heian-kyo (modern-day Kyoto) to escape the political influence of Buddhist institutions. This ushered in the Heian Period, which lasted over four centuries. During this era, a unique Japanese national culture flourished, and refined literature and arts developed among the aristocracy."
       }
     },
     {
@@ -4069,18 +4009,6 @@
       }
     },
     {
-      "id": "9d67dcd2-eed5-4a9d-a3f4-b5de26cdab54",
-      "date": "1167",
-      "title": {
-        "zhCN": "平清盛任太政大臣",
-        "enUS": "Taira no Kiyomori Appointed Daijō-daijin"
-      },
-      "description": {
-        "zhCN": "平清盛成为首位武士出身的太政大臣，平氏家族控制朝廷。",
-        "enUS": "Taira no Kiyomori became the first samurai to hold the position of Daijō-daijin (Chancellor), establishing the Taira clan's control over the imperial court."
-      }
-    },
-    {
       "id": "cb0a9220-17d0-4134-bb2f-7b6738f78697",
       "date": "1169-03",
       "title": {
@@ -4204,12 +4132,12 @@
       "id": "efd73933-ff03-4f0f-9ae5-5e86665febf0",
       "date": "1192",
       "title": {
-        "zhCN": "源赖朝任征夷大将军",
-        "enUS": "Minamoto no Yoritomo Appointed Shōgun"
+        "zhCN": "镰仓幕府建立",
+        "enUS": "Establishment of the Kamakura Shogunate"
       },
       "description": {
-        "zhCN": "源赖朝被天皇任命为征夷大将军，在镰仓设立幕府，武士政权开始。",
-        "enUS": "Minamoto no Yoritomo was appointed shōgun by the emperor, establishing the Kamakura shogunate and initiating samurai rule."
+        "zhCN": "源赖朝被任命为“征夷大将军”，在镰仓建立幕府，开启了日本长达近七百年的武家政权时代。这一事件标志着日本政治中心从朝廷贵族转向武士阶层。",
+        "enUS": "Minamoto no Yoritomo was appointed 'Sei-i Taishogun' (Shogun) and established the shogunate in Kamakura. This event marked the beginning of nearly seven centuries of samurai rule in Japan, shifting the political center of power from the imperial court nobility to the warrior class."
       }
     },
     {
@@ -4432,12 +4360,12 @@
       "id": "a254c2d8-6a4a-4ac0-8465-3f82684ade91",
       "date": "1274",
       "title": {
-        "zhCN": "元军首次入侵日本",
-        "enUS": "First Mongol Invasion of Japan"
+        "zhCN": "文永之役（蒙古第一次入侵日本）",
+        "enUS": "Battle of Bun'ei (First Mongol Invasion of Japan)"
       },
       "description": {
-        "zhCN": "元朝与高丽联军进攻九州北部，因台风撤退。",
-        "enUS": "A combined Mongol-Yuan and Korean force attacked northern Kyushu but retreated due to a typhoon."
+        "zhCN": "元朝忽必烈派遣军队入侵日本，但因遭遇台风（被日本人称为“神风”）和武士阶层的顽强抵抗而失败。这次入侵巩固了镰仓幕府的统治，并增强了日本的民族认同感。",
+        "enUS": "Kublai Khan of the Yuan Dynasty sent an army to invade Japan. The invasion was repelled by a typhoon (known as 'kamikaze' by the Japanese) and the fierce resistance of the samurai. This invasion strengthened the Kamakura shogunate's rule and enhanced a sense of national identity in Japan."
       }
     },
     {
@@ -4561,6 +4489,18 @@
       }
     },
     {
+      "id": "369421ca-677b-4673-af05-db32539abeed",
+      "date": "1333",
+      "title": {
+        "zhCN": "镰仓幕府灭亡与建武中兴",
+        "enUS": "Fall of the Kamakura Shogunate and Kenmu Restoration"
+      },
+      "description": {
+        "zhCN": "足利尊氏等武将响应后醍醐天皇号召，推翻了镰仓幕府。后醍醐天皇试图恢复朝廷统治，但由于未能满足武士阶层的利益，最终导致了南北朝的分裂。",
+        "enUS": "Warlords like Ashikaga Takauji responded to Emperor Go-Daigo's call to overthrow the Kamakura shogunate. Emperor Go-Daigo attempted to restore imperial rule, but his failure to satisfy the samurai class ultimately led to the Nanboku-cho (Northern and Southern Courts) period."
+      }
+    },
+    {
       "id": "f5a491cc-f868-41b7-977b-072d04e7dd0d",
       "date": "1333-07-19",
       "title": {
@@ -4570,18 +4510,6 @@
       "description": {
         "zhCN": "元顺帝妥懽帖睦尔登基，他是元朝的末代皇帝，其在位期间元朝爆发了大规模的农民起义。",
         "enUS": "Toghon Temür, Emperor Shun of Yuan, ascended the throne. He was the last emperor of the Yuan Dynasty, during whose reign large-scale peasant uprisings erupted."
-      }
-    },
-    {
-      "id": "369421ca-677b-4673-af05-db32539abeed",
-      "date": "1336",
-      "title": {
-        "zhCN": "足利尊氏建立室町幕府",
-        "enUS": "Ashikaga Takauji Establishes Muromachi Shogunate"
-      },
-      "description": {
-        "zhCN": "足利尊氏推翻后醍醐天皇的建武政权，拥立光明天皇并建立室町幕府。",
-        "enUS": "Ashikaga Takauji overthrew Emperor Go-Daigo's Kenmu Restoration, installed Emperor Kōmyō, and founded the Muromachi shogunate."
       }
     },
     {
@@ -4678,18 +4606,6 @@
       "description": {
         "zhCN": "穆拉德一世即位奥斯曼苏丹，他继续奥斯曼帝国的扩张政策，建立近卫军，并开始向巴尔干半岛推进。",
         "enUS": "Murad I ascended as Ottoman Sultan. He continued the Ottoman Empire's expansionist policies, established the Janissaries, and began advancing into the Balkan Peninsula."
-      }
-    },
-    {
-      "id": "df85b720-1d1c-42e1-b115-9f59975a613f",
-      "date": "1368",
-      "title": {
-        "zhCN": "明太祖起兵灭元建明",
-        "enUS": "Zhu Yuanzhang Overthrows Yuan and Establishes the Ming Dynasty"
-      },
-      "description": {
-        "zhCN": "正月，朱元璋在应天府（今南京）称帝，国号大明，年号洪武。同年八月，明军攻占元大都（今北京），元顺帝北逃上都，元朝在中原的统治结束，明朝正式建立。",
-        "enUS": "In January, Zhu Yuanzhang proclaimed himself emperor in Yingtian Prefecture (modern Nanjing), establishing the Ming dynasty. By August of the same year, Ming forces captured the Yuan capital Dadu (modern Beijing), forcing Emperor Toghon Temür to flee north to Shangdu. This marked the end of Yuan rule in Central China and the formal rise of the Ming dynasty."
       }
     },
     {
@@ -5000,8 +4916,8 @@
         "enUS": "Ōnin War Begins"
       },
       "description": {
-        "zhCN": "足利将军家内斗引发全国大名混战，室町幕府权威崩溃，战国时代开始。",
-        "enUS": "A succession dispute within the Ashikaga shogunate triggered nationwide conflict among daimyō, leading to the collapse of Muromachi shogunate authority and the start of the Sengoku period."
+        "zhCN": "以京都为主要战场的应仁之乱爆发，标志着室町幕府权威的彻底衰落和“战国时代”的开始。在这场长达十年的内战中，日本社会秩序崩溃，地方大名崛起。",
+        "enUS": "The Ōnin War erupted, with Kyoto as its main battleground. This conflict marked the complete decline of the Muromachi shogunate's authority and the beginning of the 'Sengoku Period' (Warring States period). During this decade-long civil war, Japan's social order collapsed, and regional daimyo (feudal lords) rose to power."
       }
     },
     {
@@ -5173,6 +5089,18 @@
       }
     },
     {
+      "id": "25439028-0415-4d03-bb2f-5fc32e4a316a",
+      "date": "1543",
+      "title": {
+        "zhCN": "葡萄牙人抵达日本与火器传入",
+        "enUS": "Portuguese Arrive in Japan and Firearms Introduced"
+      },
+      "description": {
+        "zhCN": "一艘葡萄牙船只因风暴漂流到种子岛，带来了火绳枪。火器的传入彻底改变了日本战国时代的战争模式，加速了统一进程。",
+        "enUS": "A Portuguese ship was carried by a storm to Tanegashima Island, introducing arquebuses (matchlock firearms) to Japan. The introduction of firearms completely changed the style of warfare during the Sengoku period and accelerated the process of unification."
+      }
+    },
+    {
       "id": "309441a6-42a9-45c3-a472-03d51342c3c1",
       "date": "1550-09-20",
       "title": {
@@ -5221,15 +5149,15 @@
       }
     },
     {
-      "id": "25439028-0415-4d03-bb2f-5fc32e4a316a",
-      "date": "1573",
+      "id": "60d1fcb3-2e16-4d34-99fb-96c97146ff81",
+      "date": "1582-06-21",
       "title": {
-        "zhCN": "织田信长驱逐足利义昭",
-        "enUS": "Oda Nobunaga Expels Ashikaga Yoshiaki"
+        "zhCN": "本能寺之变",
+        "enUS": "Honnō-ji Incident"
       },
       "description": {
-        "zhCN": "织田信长攻入京都，流放末代将军足利义昭，室町幕府灭亡。",
-        "enUS": "Oda Nobunaga entered Kyoto and exiled the last shōgun Ashikaga Yoshiaki, ending the Muromachi shogunate."
+        "zhCN": "即将统一日本的织田信长在本能寺被部下明智光秀背叛并杀害。这一事件使日本的统一进程暂时中断，但为丰臣秀吉的崛起创造了机会。",
+        "enUS": "Oda Nobunaga, who was on the verge of unifying Japan, was betrayed and killed by his subordinate Akechi Mitsuhide at Honnō-ji Temple. This incident temporarily halted the unification process of Japan but created an opportunity for the rise of Toyotomi Hideyoshi."
       }
     },
     {
@@ -5258,26 +5186,26 @@
     },
     {
       "id": "4e41ea0b-7c2a-4730-9d3a-c58f642af58c",
-      "date": "1600",
+      "date": "1600-10-21",
       "title": {
-        "zhCN": "关原之战德川家康获胜",
-        "enUS": "Tokugawa Ieyasu Wins at Sekigahara"
+        "zhCN": "关原之战",
+        "enUS": "Battle of Sekigahara"
       },
       "description": {
-        "zhCN": "德川家康在关原之战击败石田三成等丰臣系大名。",
-        "enUS": "Tokugawa Ieyasu defeated Ishida Mitsunari and other Toyotomi loyalists at the Battle of Sekigahara."
+        "zhCN": "德川家康在关原之战中击败了以石田三成和毛利辉元为首的西军，取得了日本的实际统治权。这场战役为德川幕府的建立奠定了基础。",
+        "enUS": "Tokugawa Ieyasu defeated the Western Army led by Ishida Mitsunari and Mori Terumoto at the Battle of Sekigahara, gaining de facto control of Japan. This battle laid the foundation for the establishment of the Tokugawa shogunate."
       }
     },
     {
       "id": "8aaac846-dd3d-42b8-9b6b-38e09f716d31",
-      "date": "1603",
+      "date": "1603-03-24",
       "title": {
-        "zhCN": "德川家康任征夷大将军",
-        "enUS": "Tokugawa Ieyasu Appointed Shōgun"
+        "zhCN": "德川家康建立江户幕府",
+        "enUS": "Tokugawa Ieyasu Establishes the Edo Shogunate"
       },
       "description": {
-        "zhCN": "德川家康在江户（今东京）设立幕府，开启江户时代。",
-        "enUS": "Tokugawa Ieyasu established the Edo shogunate in modern Tokyo, beginning the Edo period."
+        "zhCN": "德川家康被任命为征夷大将军，在江户（今东京）建立幕府，开始了长达二百多年的“江户时代”。这一时期日本实行锁国政策，社会相对稳定，文化艺术得到发展。",
+        "enUS": "Tokugawa Ieyasu was appointed shogun and established the shogunate in Edo (modern-day Tokyo), beginning the 'Edo Period' which lasted for over 200 years. During this period, Japan implemented a policy of national seclusion, enjoyed relative social stability, and saw the development of its culture and arts."
       }
     },
     {
@@ -5380,12 +5308,12 @@
       "id": "d3258331-de22-43ae-92c4-79e95315173a",
       "date": "1639",
       "title": {
-        "zhCN": "锁国政策完成",
-        "enUS": "Sakoku Edicts Completed"
+        "zhCN": "日本实行全面锁国政策",
+        "enUS": "Japan Enacts a Complete National Seclusion Policy"
       },
       "description": {
-        "zhCN": "德川幕府禁止葡萄牙船只来航，仅允许中国、荷兰商船在长崎贸易。",
-        "enUS": "The Tokugawa shogunate banned Portuguese ships, restricting foreign trade to Chinese and Dutch merchants in Nagasaki."
+        "zhCN": "德川幕府禁止葡萄牙人来日贸易，至此，除了对中国和荷兰的有限贸易外，日本几乎断绝了与所有西方国家的联系。锁国政策旨在根除基督教并维持幕府统治，塑造了江户时代独特的社会和文化。",
+        "enUS": "The Tokugawa shogunate banned Portuguese traders from entering Japan. With this, Japan almost completely severed ties with all Western countries except for limited trade with China and the Netherlands. The seclusion policy aimed to eradicate Christianity and maintain the shogunate's rule, shaping the unique society and culture of the Edo period."
       }
     },
     {
@@ -5578,6 +5506,18 @@
       "description": {
         "zhCN": "西班牙哈布斯堡王朝绝嗣，法国波旁王朝试图继承西班牙王位，引发欧洲主要强国之间的大规模冲突，以阻止法国势力过于强大。",
         "enUS": "The Spanish Habsburg dynasty became extinct, and the French Bourbon dynasty attempted to claim the Spanish throne, leading to a major conflict among European powers to prevent an overly powerful France."
+      }
+    },
+    {
+      "id": "88295361-6da2-4f8e-bad7-93257ce0e208",
+      "date": "1707-12-16",
+      "title": {
+        "zhCN": "富士山宝永大喷发",
+        "enUS": "The Great Hōei Eruption of Mount Fuji"
+      },
+      "description": {
+        "zhCN": "日本最著名的火山富士山最后一次喷发。这次大规模喷发给关东地区带来了严重的火山灰灾害，导致社会经济混乱，并被认为是江户时代末期一系列自然灾害的开端。",
+        "enUS": "Mount Fuji, Japan's most famous volcano, had its last eruption. This massive eruption caused severe ashfall damage in the Kantō region, leading to socioeconomic chaos and is considered the beginning of a series of natural disasters in the late Edo period."
       }
     },
     {
@@ -5833,6 +5773,18 @@
       }
     },
     {
+      "id": "ddfd96b0-2cad-44a3-b47e-f54be7ce10f6",
+      "date": "1837",
+      "title": {
+        "zhCN": "大盐平八郎之乱",
+        "enUS": "Ōshio Heihachirō's Rebellion"
+      },
+      "description": {
+        "zhCN": "前大阪町奉行所与力大盐平八郎为救济贫困民众，在大阪发动武装起义，但很快被幕府镇压。这次起义暴露了江户幕府统治的腐败和无能，成为幕府末期社会动荡的标志性事件。",
+        "enUS": "Ōshio Heihachirō, a former yoriki (police officer) of the Osaka magistrate's office, launched an armed rebellion in Osaka to aid the impoverished populace. The rebellion was quickly suppressed by the shogunate. It exposed the corruption and ineffectiveness of the shogunate's rule and became a landmark event of social unrest in the late Edo period."
+      }
+    },
+    {
       "id": "99e1e885-b258-4bc7-a0f3-56488d369d46",
       "date": "1839-06-03",
       "title": {
@@ -5906,14 +5858,14 @@
     },
     {
       "id": "6fef56cc-e84a-4724-b521-798879aca8b0",
-      "date": "1853",
+      "date": "1853-07-08",
       "title": {
-        "zhCN": "佩里舰队抵达浦贺",
-        "enUS": "Perry's Fleet Arrives at Uraga"
+        "zhCN": "黑船来航",
+        "enUS": "Arrival of the 'Black Ships'"
       },
       "description": {
-        "zhCN": "美国海军准将佩里率舰队驶入江户湾，要求日本开国。",
-        "enUS": "U.S. Commodore Matthew C. Perry's fleet entered Edo Bay, demanding Japan open its ports."
+        "zhCN": "美国海军准将马休·佩里率领“黑船”舰队驶入浦贺港，要求日本开国。这一事件打破了日本长达200多年的锁国体制，迫使日本与西方国家签订不平等条约，加速了幕府的衰落和日本近代化的进程。",
+        "enUS": "U.S. Commodore Matthew C. Perry sailed his 'Black Ships' fleet into Uraga Harbor, demanding that Japan open its ports. This event broke Japan's 200-year-long national seclusion policy, forced Japan to sign unequal treaties with Western powers, and accelerated the decline of the shogunate and the process of Japan's modernization."
       }
     },
     {
@@ -5938,6 +5890,18 @@
       "description": {
         "zhCN": "英法联军为进一步扩大侵略权益，联合发动战争，攻陷广州、天津，火烧圆明园，清政府再签不平等条约。",
         "enUS": "Anglo-French forces jointly launched a war to further expand their colonial interests, capturing Guangzhou and Tianjin, burning the Old Summer Palace, and forcing the Qing government to sign more unequal treaties."
+      }
+    },
+    {
+      "id": "065243f4-6081-4086-ad42-9100d63c184d",
+      "date": "1860-03-24",
+      "title": {
+        "zhCN": "樱田门外之变",
+        "enUS": "Sakuradamon Incident"
+      },
+      "description": {
+        "zhCN": "井伊直弼，德川幕府的大老，因推行开国政策和镇压尊王攘夷派而遭到水户藩浪士的刺杀。这一事件动摇了幕府的统治基础，激化了倒幕派和幕府之间的矛盾。",
+        "enUS": "Ii Naosuke, the great elder of the Tokugawa shogunate, was assassinated by rōnin (masterless samurai) from the Mito Domain due to his pro-opening policies and suppression of the sonnō jōi (Revere the Emperor, Expel the Barbarians) faction. This incident shook the foundation of the shogunate's rule and intensified the conflict between anti-shogunate forces and the shogunate."
       }
     },
     {
@@ -5978,14 +5942,14 @@
     },
     {
       "id": "62af453b-4640-463c-bedf-6bb200199920",
-      "date": "1868",
+      "date": "1868-01-03",
       "title": {
-        "zhCN": "王政复古大号令颁布",
-        "enUS": "Meiji Restoration Declared"
+        "zhCN": "明治维新开始",
+        "enUS": "Meiji Restoration Begins"
       },
       "description": {
-        "zhCN": "明治天皇发布《王政复古大号令》，废除幕府制度，德川庆喜在戊辰战争后投降。",
-        "enUS": "Emperor Meiji issued the decree restoring imperial rule, abolishing the shogunate after Tokugawa Yoshinoue's surrender in the Boshin War."
+        "zhCN": "在讨幕派武士的推动下，明治天皇发布“王政复古”大号令，废除了幕府，恢复了天皇的权威。这标志着明治维新的正式开始，日本进入了全面向西方学习和现代化的新时代。",
+        "enUS": "Driven by anti-shogunate samurai, Emperor Meiji issued the 'Restoration of Imperial Rule' proclamation, abolishing the shogunate and restoring the authority of the emperor. This marked the official beginning of the Meiji Restoration, ushering in a new era of wholesale Westernization and modernization for Japan."
       }
     },
     {
@@ -6529,7 +6493,6 @@
         "zhCN": "从中国文明起源至1840年鸦片战争前的历史时期，涵盖夏、商、周、秦、汉、魏晋南北朝、隋、唐、宋、元、明及清前期。",
         "enUS": "The historical period from the emergence of Chinese civilization (around 2070 BCE with the Xia Dynasty) to the First Opium War (1840 CE), spanning dynasties such as Xia, Shang, Zhou, Qin, Han, Six Dynasties, Sui, Tang, Song, Yuan, Ming, and early Qing."
       },
-      "type": "tag",
       "events": [
         "d60f4d90-131b-434b-879c-14b0cb53f135",
         "2de9bab2-269f-4c65-afa7-5a7069b9b5bc",
@@ -6577,9 +6540,9 @@
         "53c41312-5798-4fec-81bf-669ac719ad9b",
         "74bcf978-475e-404c-ade6-7b8f4e1e083b",
         "04d49d1a-11f3-4d03-91e7-5343ad47c212",
+        "09d6506a-e409-4db5-a716-14a47b823e74",
         "9d1bf61f-3647-4067-8951-743718334eea",
         "499a21f5-f6d7-4350-929b-481f2e70f714",
-        "836a24d2-ecbe-436a-bca6-61a9dd16cb8d",
         "0d7bea6e-7f66-4244-a6ed-5371ec5f388a",
         "1c9b4559-b6d2-4c69-8923-e26435ff8178",
         "f8b6ba36-a32b-45ca-9dbb-bdf28c7e4ca3",
@@ -6604,8 +6567,8 @@
         "180fa80c-964e-4ca4-89ed-79200b08f5d0",
         "05c36f67-3060-43f7-aca6-35abe52827d6",
         "6c839b34-ec8c-40e1-928d-3b05b2e21065",
+        "f6a106ad-57d3-4fc8-8d4b-f55886ba659a",
         "4b5d16ea-54c8-4e57-aad7-543b7cbe0932",
-        "070ed013-c678-4756-8864-685a7cd6d309",
         "3cc80f87-56e6-4f0e-ab60-3d3131df6e4b",
         "81816bc2-31a4-4fa9-a092-66f575d60b71",
         "15bec099-d393-45cd-9d66-10770d1dee94",
@@ -6642,13 +6605,13 @@
         "c84d8406-aaf7-4262-8dcf-547b29ce3939",
         "a3306b15-0eb4-4f16-8f67-0f56989a075e",
         "87806c06-623a-4e8e-8acb-c77a95bbe69c",
+        "a254c2d8-6a4a-4ac0-8465-3f82684ade91",
         "8b99b814-dd6a-4ff1-ab40-ce19fd730347",
         "cdea6a7c-bc38-4f59-b96d-38682904fd46",
         "7982cf59-9edf-459e-bc39-d48a995e8d1d",
         "9ead4741-48d0-457a-9f33-df70b1f56ea4",
         "f5a491cc-f868-41b7-977b-072d04e7dd0d",
         "4a3ad232-d63d-412e-8744-dabf18acfcd2",
-        "df85b720-1d1c-42e1-b115-9f59975a613f",
         "5e8acf9e-c47d-4e51-9740-63399db44a9c",
         "772009c2-56a1-442a-8c28-9b196d12fcc4",
         "f1146b8f-723c-4d71-9152-b0d439e7f048",
@@ -6670,38 +6633,8 @@
         "d2661752-0c39-4eb3-8798-e9acf1c72298",
         "d329258f-c55f-4c4e-b9a1-2044bae8eeb5",
         "919c0103-c577-43da-ae08-40afb8588073",
-        "99e1e885-b258-4bc7-a0f3-56488d369d46"
-      ]
-    },
-    {
-      "id": "11edb58d-623d-4333-9c66-d6c9e70ab36f",
-      "name": {
-        "zhCN": "政权更迭",
-        "enUS": "Dynastic Transition"
-      },
-      "color": "#4F270A",
-      "description": {
-        "zhCN": "用于标记全球范围内王朝、帝国、政权通过继承、革命、战争或其他形式发生的统治权变更事件。涵盖禅让、篡位、起义、征服等类型。",
-        "enUS": "Tags events of sovereignty transfer in dynasties, empires, or regimes worldwide, including succession, revolution, war, or other forms of power shifts. Covers abdication, usurpation, rebellion, conquest, etc."
-      },
-      "type": "tag",
-      "events": [
-        "836a24d2-ecbe-436a-bca6-61a9dd16cb8d",
-        "6c2b54d8-c67e-4f4e-87b6-7056f3e27fdd",
-        "33e473bb-a605-439e-81f4-2bb54393d5e9",
-        "070ed013-c678-4756-8864-685a7cd6d309",
-        "14dfbcb1-03d7-42ea-92b3-e9ae38338fcc",
-        "9d67dcd2-eed5-4a9d-a3f4-b5de26cdab54",
-        "921f3a62-dd17-4afa-b03d-27a791837d64",
-        "efd73933-ff03-4f0f-9ae5-5e86665febf0",
-        "369421ca-677b-4673-af05-db32539abeed",
-        "df85b720-1d1c-42e1-b115-9f59975a613f",
-        "25439028-0415-4d03-bb2f-5fc32e4a316a",
-        "4e41ea0b-7c2a-4730-9d3a-c58f642af58c",
-        "8aaac846-dd3d-42b8-9b6b-38e09f716d31",
-        "62af453b-4640-463c-bedf-6bb200199920",
-        "49c4cfbd-63f1-477e-bbc6-1e1e7e2dd162",
-        "37b5756b-05f6-4832-92b2-16f4e9b2de39"
+        "99e1e885-b258-4bc7-a0f3-56488d369d46",
+        "2026d3b1-824e-450d-833a-bb4670b52c2a"
       ]
     },
     {
@@ -6715,25 +6648,29 @@
         "zhCN": "约公元300年（弥生时代）至1868年（明治维新前），日本社会形成武士阶层、幕府统治，长期处于相对孤立的封建社会。",
         "enUS": "Circa 300 CE (Yayoi period) to 1868 (pre-Meiji Restoration), Japanese society formed samurai class and shogunate rule, remaining a relatively isolated feudal society for centuries."
       },
-      "type": "tag",
       "events": [
         "09d6506a-e409-4db5-a716-14a47b823e74",
         "6c2b54d8-c67e-4f4e-87b6-7056f3e27fdd",
         "33e473bb-a605-439e-81f4-2bb54393d5e9",
+        "f6a106ad-57d3-4fc8-8d4b-f55886ba659a",
         "14dfbcb1-03d7-42ea-92b3-e9ae38338fcc",
         "2ca0aeb7-def4-4209-9709-9cb3e85fa165",
-        "9d67dcd2-eed5-4a9d-a3f4-b5de26cdab54",
+        "dc4d5842-4dee-4d72-b43b-d814a093070f",
         "921f3a62-dd17-4afa-b03d-27a791837d64",
         "efd73933-ff03-4f0f-9ae5-5e86665febf0",
         "a254c2d8-6a4a-4ac0-8465-3f82684ade91",
         "369421ca-677b-4673-af05-db32539abeed",
         "98936a94-bf4a-483e-a151-3436857573db",
         "25439028-0415-4d03-bb2f-5fc32e4a316a",
+        "60d1fcb3-2e16-4d34-99fb-96c97146ff81",
         "5279c60d-3026-4fea-a540-bf676a0be4c5",
         "4e41ea0b-7c2a-4730-9d3a-c58f642af58c",
         "8aaac846-dd3d-42b8-9b6b-38e09f716d31",
         "d3258331-de22-43ae-92c4-79e95315173a",
+        "88295361-6da2-4f8e-bad7-93257ce0e208",
+        "ddfd96b0-2cad-44a3-b47e-f54be7ce10f6",
         "6fef56cc-e84a-4724-b521-798879aca8b0",
+        "065243f4-6081-4086-ad42-9100d63c184d",
         "62af453b-4640-463c-bedf-6bb200199920"
       ]
     },
@@ -6748,7 +6685,6 @@
         "zhCN": "以明治维新（1868年）为起点，建立君主立宪制，经历军国主义扩张（1931-1945年）及战后民主化改革，形成现代政治经济体系。涵盖明治、大正、昭和、平成及令和时代。",
         "enUS": "Beginning with the Meiji Restoration (1868 CE), Japan transitioned to a constitutional monarchy, underwent militarization (1931-1945) and postwar democratization, forming a modern political-economic system. Includes Meiji, Taishō, Shōwa, Heisei, and Reiwa eras."
       },
-      "type": "tag",
       "events": []
     },
     {
@@ -6762,7 +6698,6 @@
         "zhCN": "约公元前800年至公元前600年（古风时期）至公元前146年（罗马征服），地中海东部的城邦文明，是西方哲学、民主、戏剧、科学和艺术的摇篮。",
         "enUS": "Circa 800 BCE (Archaic period) to 146 BCE (Roman conquest), a Mediterranean city-state civilization that was the cradle of Western philosophy, democracy, drama, science, and art."
       },
-      "type": "tag",
       "events": [
         "8a9d5560-4b0d-4632-a86f-56caa2e2a284",
         "833e981b-183f-40af-9634-ce5b3fe41182",
@@ -6805,7 +6740,6 @@
         "zhCN": "约公元前753年（建城）至公元476年（西罗马帝国灭亡），地中海地区的帝国文明，以其共和制、帝国扩张、法律体系、工程技术和文化遗产而闻名。",
         "enUS": "Circa 753 BCE (founding) to 476 CE (fall of Western Roman Empire), a Mediterranean imperial civilization renowned for its republic, imperial expansion, legal system, engineering, and cultural legacy."
       },
-      "type": "tag",
       "events": [
         "78eb0f87-d480-46df-9e92-c35355b800e7",
         "aee1a6e8-58ff-478a-a3a9-cae9152a1c4e",
@@ -6888,7 +6822,6 @@
         "zhCN": "约公元前3100年至公元前30年，位于尼罗河畔的东北非文明，以法老统治、金字塔、象形文字及独特宗教信仰为特征。",
         "enUS": "Circa 3100 BCE to 30 BCE, a Northeast African civilization along the Nile River, characterized by pharaonic rule, pyramids, hieroglyphs, and unique religious beliefs."
       },
-      "type": "tag",
       "events": [
         "216efa1b-f623-48bc-ae9b-0a298d814117",
         "ae17b5d5-779b-4ea7-8551-4e393e358fd3",
@@ -6916,7 +6849,6 @@
         "zhCN": "公元330年（君士坦丁堡建城）至1453年（君士坦丁堡陷落），罗马帝国在东部的延续，以君士坦丁堡为中心，融合了罗马政治、希腊文化和基督教信仰。",
         "enUS": "330 CE (founding of Constantinople) to 1453 CE (fall of Constantinople), the continuation of the Roman Empire in the East, centered in Constantinople, blending Roman politics, Greek culture, and Christian faith."
       },
-      "type": "tag",
       "events": [
         "ce285691-52f6-4bb0-b884-d4a64787dfc2",
         "406f79f9-2ac4-4bf9-b1ae-af87f267aead",
@@ -6998,16 +6930,13 @@
         "zhCN": "公元7世纪（伊斯兰教兴起）至今，起源于阿拉伯半岛，通过扩张形成了横跨亚、非、欧的广阔文明圈。尽管经历王朝更迭与外部冲击，其以伊斯兰教为核心，在科学、艺术、哲学、文学和建筑等领域持续发展并取得卓越成就。",
         "enUS": "From the 7th century CE (rise of Islam) to the present day, originating in the Arabian Peninsula, it expanded into a vast civilization spanning Asia, Africa, and Europe. Despite dynastic changes and external impacts, centered on Islam, it continued to develop and achieve excellence in science, art, philosophy, literature, and architecture."
       },
-      "type": "tag",
       "events": [
         "b5886188-89b1-4657-b930-c72aa8450cc5",
         "728e4a02-4d70-4901-a6bd-caedfe657f81",
         "988a078b-477e-4eff-91b5-b83decf743ea",
         "b00eaae8-91e9-43d6-b3fa-c5c9a96be0a8",
         "b0d7c6f4-9c13-40dc-b375-85f0759d483c",
-        "fd382b0f-4a5c-42c0-bc82-54ae35b77bbd",
         "bfaf89c6-5303-42bc-8706-bc743f3457b9",
-        "6b018db6-7d8a-4c4a-848a-fbac0a578463",
         "2e01182d-2eda-4f7a-b332-d7c10bcc1f1a",
         "3d630529-fa29-474e-be74-211c0dfaf16c",
         "d6233835-1355-4e73-bc85-3145badcba82",
@@ -7116,7 +7045,6 @@
         "zhCN": "约1840年鸦片战争至1949年中华人民共和国成立，中华文明在西方冲击下经历衰落、觉醒与变革，包含晚清、中华民国等时期。",
         "enUS": "Circa 1840 (Opium Wars) to 1949 (founding of PRC), the Chinese civilization experienced decline, awakening, and transformation under Western influence, covering late Qing Dynasty and Republic of China periods."
       },
-      "type": "tag",
       "events": [
         "2026d3b1-824e-450d-833a-bb4670b52c2a",
         "d30f7a53-ab4f-4727-8e0d-5879d396fb1a",
@@ -7133,6 +7061,8 @@
         "5c224853-89f4-4f14-8fbd-191ee4cc0b44",
         "931c70b6-9e36-4e3a-851b-804702ccfdea",
         "eba105e8-8edf-42eb-9729-7b424d4b5372",
+        "49c4cfbd-63f1-477e-bbc6-1e1e7e2dd162",
+        "37b5756b-05f6-4832-92b2-16f4e9b2de39",
         "fa288d7b-60b3-4ad2-a567-ef9d4f446cd4",
         "18bf8c9e-9710-4d77-b79b-4d8425c1958f",
         "eb4ad88c-bcce-4d4d-ba9a-91584dc0dfd4",
@@ -7151,8 +7081,9 @@
         "zhCN": "约1776年独立战争至1945年二战结束，美国从殖民地走向独立，经历内战、工业化、两次世界大战，逐步成为世界强国。",
         "enUS": "Circa 1776 (Revolutionary War) to 1945 (end of WWII), the United States transitioned from colonies to independence, experienced civil war, industrialization, and two World Wars, gradually becoming a global power."
       },
-      "type": "tag",
-      "events": []
+      "events": [
+        "6fef56cc-e84a-4724-b521-798879aca8b0"
+      ]
     },
     {
       "id": "1689b3cd-bf48-4fe1-8035-7b92e6c997bd",
@@ -7165,7 +7096,6 @@
         "zhCN": "1945年二战结束至今，美国在全球冷战中成为超级大国，并在科技、经济、文化等领域保持领先地位，同时面临国内社会挑战。",
         "enUS": "From 1945 (end of WWII) to present, the United States emerged as a superpower during the Cold War, maintaining leadership in technology, economy, and culture, while facing domestic social challenges."
       },
-      "type": "tag",
       "events": [
         "2d927334-be11-4d01-b8f9-03f17c142ac9",
         "3f3217cf-bcc2-47e4-923f-2c9b4675208e",
@@ -7184,8 +7114,9 @@
         "zhCN": "1868年明治维新至1945年二战结束，日本通过明治维新实现现代化和军事扩张，建立大日本帝国并参与两次世界大战。",
         "enUS": "From 1868 (Meiji Restoration) to 1945 (end of WWII), Japan achieved modernization and military expansion through the Meiji Restoration, establishing the Empire of Japan and participating in two World Wars."
       },
-      "type": "tag",
-      "events": []
+      "events": [
+        "62af453b-4640-463c-bedf-6bb200199920"
+      ]
     },
     {
       "id": "335cd87d-3dab-453c-b583-f84bfd3daad3",
@@ -7198,7 +7129,6 @@
         "zhCN": "1945年二战结束至今，日本在战后重建中迅速崛起为经济强国，并在科技、文化领域具有全球影响力。",
         "enUS": "From 1945 (end of WWII) to present, Japan rapidly rose as an economic power during postwar reconstruction, and maintains global influence in technology and culture."
       },
-      "type": "tag",
       "events": []
     },
     {
@@ -7212,7 +7142,6 @@
         "zhCN": "约公元476年（西罗马帝国灭亡）至15世纪末（文艺复兴），欧洲社会以封建制度和基督教（天主教会）为核心，经历了黑暗时代、加洛林文艺复兴和晚期中世纪的变革。",
         "enUS": "Circa 476 CE (fall of Western Roman Empire) to late 15th century (Renaissance), European society was centered around feudalism and Christianity (Catholic Church), experiencing the Dark Ages, Carolingian Renaissance, and late medieval transformations."
       },
-      "type": "tag",
       "events": [
         "16e56f38-31c6-4a0f-8221-1c48c47f93fa",
         "9cd8337b-2471-4b10-81fb-1a78d85c16f8",
@@ -7302,7 +7231,6 @@
         "zhCN": "约15世纪末（文艺复兴）至18世纪末（法国大革命），欧洲经历文艺复兴、宗教改革、地理大发现、科学革命和启蒙运动，民族国家兴起，为现代世界奠定基础。",
         "enUS": "Circa late 15th century (Renaissance) to late 18th century (French Revolution), Europe underwent the Renaissance, Reformation, Age of Discovery, Scientific Revolution, and Enlightenment, with the rise of nation-states laying the groundwork for the modern world."
       },
-      "type": "tag",
       "events": [
         "700e0ea8-69e2-4f5c-95dd-ca758d8155c9",
         "808fad3b-58ed-406d-882b-e0a468ac4eeb",
@@ -7313,6 +7241,7 @@
         "e2ae1f69-ba18-4e2c-af20-34b70bcfddc6",
         "d39e631a-b8de-4a29-91e0-d025b3ef1574",
         "cceeaa52-fa71-48fc-9797-584469e1d1bc",
+        "25439028-0415-4d03-bb2f-5fc32e4a316a",
         "a8382078-8018-417a-9b4c-58b9594630a9",
         "6d6d7eec-edfd-496b-a415-916b2a91aa29",
         "3e6e5fca-4820-4dbb-a1a5-6feb7f35526b",
@@ -7347,7 +7276,6 @@
         "zhCN": "约18世纪末（法国大革命）至今，欧洲经历工业革命、民族主义兴盛、两次世界大战，战后走向一体化，形成了欧盟等超国家组织。",
         "enUS": "Circa late 18th century (French Revolution) to present, Europe experienced the Industrial Revolution, rise of nationalism, two World Wars, and post-war integration, forming supranational organizations like the European Union."
       },
-      "type": "tag",
       "events": [
         "933f04d5-f4b0-4727-b491-e5c0d6ad3928",
         "7e4dac7e-d74c-451c-b6fc-be82c702ea1e",
@@ -7389,7 +7317,6 @@
         "zhCN": "涵盖人类在精神和审美领域的所有创造与表达，包括文学、音乐、绘画、雕塑、建筑、戏剧、舞蹈、哲学思想、宗教习俗、生活方式和价值观等，反映特定时代和群体的精神面貌与审美追求。",
         "enUS": "Encompasses all human creations and expressions in the spiritual and aesthetic domains, including literature, music, painting, sculpture, architecture, drama, dance, philosophical thought, religious customs, lifestyles, and values, reflecting the spiritual outlook and aesthetic pursuits of specific eras and groups."
       },
-      "type": "tag",
       "events": [
         "216efa1b-f623-48bc-ae9b-0a298d814117",
         "ae17b5d5-779b-4ea7-8551-4e393e358fd3",
@@ -7421,6 +7348,7 @@
         "52e8919d-b165-42e0-b659-2c9c29371565",
         "6605fa22-0799-4023-a3f6-b05d8d599507",
         "a34c750b-477d-45d0-bc28-6b1e26a3a28b",
+        "f6a106ad-57d3-4fc8-8d4b-f55886ba659a",
         "b5886188-89b1-4657-b930-c72aa8450cc5",
         "728e4a02-4d70-4901-a6bd-caedfe657f81",
         "6716ef83-25a7-4e11-8447-ea45d9627120",
@@ -7487,7 +7415,6 @@
         "zhCN": "指社会结构、制度、阶级关系、权力分配及意识形态等方面的根本性、长期性变动。可能由内部矛盾、外部冲击、思想解放或技术进步引发，导致社会面貌的深刻改变。",
         "enUS": "Refers to fundamental and long-term changes in social structures, institutions, class relations, power distribution, and ideologies. It may be triggered by internal conflicts, external impacts, intellectual liberation, or technological advancements, leading to profound alterations in the social landscape."
       },
-      "type": "tag",
       "events": [
         "ae17b5d5-779b-4ea7-8551-4e393e358fd3",
         "c5eea825-33b5-4d1b-9065-cfe76e233c2f",
@@ -7607,7 +7534,6 @@
         "16e56f38-31c6-4a0f-8221-1c48c47f93fa",
         "9cd8337b-2471-4b10-81fb-1a78d85c16f8",
         "5e87f9a7-4389-4aff-a632-56412eb3cddc",
-        "c8f29d99-62c5-494f-933e-faee54eb1065",
         "309eea1a-386f-484b-b00b-a195d9870c62",
         "99c0dc08-d22a-449f-bc00-ee753e517f8d",
         "937881d6-a178-4490-a9e3-910d342890cf",
@@ -7619,10 +7545,11 @@
         "180fa80c-964e-4ca4-89ed-79200b08f5d0",
         "52e8919d-b165-42e0-b659-2c9c29371565",
         "05c36f67-3060-43f7-aca6-35abe52827d6",
-        "96327fec-1e41-4a5e-a7cc-0e7687f884ec",
         "6605fa22-0799-4023-a3f6-b05d8d599507",
+        "33e473bb-a605-439e-81f4-2bb54393d5e9",
         "9c2aeb66-04a7-4ea7-888d-b25575b830df",
         "6c839b34-ec8c-40e1-928d-3b05b2e21065",
+        "f6a106ad-57d3-4fc8-8d4b-f55886ba659a",
         "1c203d25-692f-4fc2-ab80-eecd31d3af5a",
         "4b5d16ea-54c8-4e57-aad7-543b7cbe0932",
         "c6765222-3b60-40a3-a98e-88e6cd9f1384",
@@ -7635,10 +7562,9 @@
         "988a078b-477e-4eff-91b5-b83decf743ea",
         "b00eaae8-91e9-43d6-b3fa-c5c9a96be0a8",
         "b0d7c6f4-9c13-40dc-b375-85f0759d483c",
-        "fd382b0f-4a5c-42c0-bc82-54ae35b77bbd",
         "bfaf89c6-5303-42bc-8706-bc743f3457b9",
         "eb9bfeb5-a267-4aed-bff4-df309fcb2944",
-        "6b018db6-7d8a-4c4a-848a-fbac0a578463",
+        "14dfbcb1-03d7-42ea-92b3-e9ae38338fcc",
         "3d630529-fa29-474e-be74-211c0dfaf16c",
         "a9dcc33d-d130-4e01-a0da-0b76c594c3f6",
         "f4c002e9-d460-425e-a4c5-9850a8263578",
@@ -7648,6 +7574,7 @@
         "0c5892ff-f383-4d1a-bd66-3068b8b8bb61",
         "8025279e-ec36-4639-8ee6-a523d64dc5ab",
         "6d059293-e682-42b0-a0c1-22828a294855",
+        "2ca0aeb7-def4-4209-9709-9cb3e85fa165",
         "d71a3d0d-c35d-42a0-968f-e853a36c7d8f",
         "ba97be5b-3d3a-4953-a08b-8fe0fd748e99",
         "d8aa88d4-8da9-478f-bc5a-59311fc06fd5",
@@ -7669,6 +7596,7 @@
         "da58ef59-bf91-4953-afcc-5812803f5442",
         "ce3c53c0-0cc8-4887-b2a5-808484c20f46",
         "6146410f-6409-42da-94a5-eeee2d86d07d",
+        "dc4d5842-4dee-4d72-b43b-d814a093070f",
         "c0cdf688-07a5-4dff-b4c9-b32041dfebbc",
         "c9c10c07-9663-4f63-99fd-ff43036bf263",
         "cbcb403c-9c39-4294-9db8-e7dad2ab6f96",
@@ -7755,11 +7683,13 @@
         "e1aafba1-6865-481d-95a4-31c42496c5c4",
         "5db1add0-077e-433b-a007-427c75f46a5f",
         "61a6f7a8-69f0-4516-b3e5-f0fe7d7c7339",
+        "921f3a62-dd17-4afa-b03d-27a791837d64",
         "ef749f49-4fd8-43d3-b739-c604d4185b19",
         "e353ef74-2db5-4afa-ad96-a254c105e356",
         "1527738a-72ad-4492-a86e-167105c16260",
         "091bf408-c1eb-4669-8d40-bea70dd0e50b",
         "08768824-4b8f-4813-9ed1-9f1ef7ae7dd3",
+        "efd73933-ff03-4f0f-9ae5-5e86665febf0",
         "fe6da798-8774-40b2-9682-f351cafc3e70",
         "a580eb8a-def7-4701-9c53-f121195564a9",
         "87f6fa93-4692-4c88-9f79-4148c3dc44ff",
@@ -7785,6 +7715,7 @@
         "9ead4741-48d0-457a-9f33-df70b1f56ea4",
         "cf193fee-535c-460c-a4b6-d8fe515582c5",
         "d31aa147-4da5-4b93-b702-9ae7a2c0c2c9",
+        "369421ca-677b-4673-af05-db32539abeed",
         "f5a491cc-f868-41b7-977b-072d04e7dd0d",
         "a183b8e5-f649-4269-b149-91618fb63814",
         "6b522bfd-8cda-4a45-82f7-10e552b50c3a",
@@ -7816,6 +7747,7 @@
         "9b51ffd9-0ff1-46f0-a147-c72d82dab756",
         "3a6a6779-b834-4e9b-9fee-ba9af9d8150d",
         "700e0ea8-69e2-4f5c-95dd-ca758d8155c9",
+        "98936a94-bf4a-483e-a151-3436857573db",
         "808fad3b-58ed-406d-882b-e0a468ac4eeb",
         "e224b180-3815-4928-b708-2d4949c1c21b",
         "d2b9c7eb-af3b-46b5-9646-d96ef5e68bf6",
@@ -7828,11 +7760,15 @@
         "2839c391-d8f4-4f44-9b96-747098cd27bc",
         "bdd3384b-c976-408a-bea7-eb604a13a036",
         "e2ae1f69-ba18-4e2c-af20-34b70bcfddc6",
+        "25439028-0415-4d03-bb2f-5fc32e4a316a",
         "309441a6-42a9-45c3-a472-03d51342c3c1",
         "a9315a83-a8b6-4be8-bebc-daa638624a23",
         "6d6d7eec-edfd-496b-a415-916b2a91aa29",
+        "60d1fcb3-2e16-4d34-99fb-96c97146ff81",
         "5279c60d-3026-4fea-a540-bf676a0be4c5",
         "3e6e5fca-4820-4dbb-a1a5-6feb7f35526b",
+        "4e41ea0b-7c2a-4730-9d3a-c58f642af58c",
+        "8aaac846-dd3d-42b8-9b6b-38e09f716d31",
         "480015ab-1b11-43ed-b160-d9c8892e20a7",
         "37f46534-8c44-40b3-bfb1-59957fe233f8",
         "19dc718d-c400-4d04-a3c4-19fd510a833b",
@@ -7840,6 +7776,7 @@
         "f702731a-74e2-4a80-8b7d-f8240c84205a",
         "fbc87880-725c-485a-89bd-28f2a4ab6f00",
         "2ab76e29-7290-409e-8a1e-f8c6557d5cd9",
+        "d3258331-de22-43ae-92c4-79e95315173a",
         "19ecb228-e96e-4a9f-9c9f-50ef7145ef7c",
         "bf3dcb4f-98db-4dd0-8090-b6c2be3b7889",
         "e299dbfd-5e89-4abc-9f79-88ced545404f",
@@ -7876,17 +7813,21 @@
         "a997dd34-8043-4d66-a10d-4a23762b77a2",
         "218f9205-cc7f-4798-932d-0152ac7019f9",
         "c76f9df6-962f-42f1-9251-a028c6bc5b55",
+        "ddfd96b0-2cad-44a3-b47e-f54be7ce10f6",
         "99e1e885-b258-4bc7-a0f3-56488d369d46",
         "dbbaf247-1b57-4114-8d04-59518dcf11f5",
         "2026d3b1-824e-450d-833a-bb4670b52c2a",
         "d30f7a53-ab4f-4727-8e0d-5879d396fb1a",
         "46932065-d18d-4887-b48c-49d68ed13e12",
         "75116d2a-37b4-4e39-9388-480b074e2c83",
+        "6fef56cc-e84a-4724-b521-798879aca8b0",
         "544990e5-c8b7-4d50-b388-9508c278a863",
         "541436b5-22cf-446b-8912-3898d9bb1e06",
+        "065243f4-6081-4086-ad42-9100d63c184d",
         "426bf008-283b-4870-bc06-921e72863e3d",
         "347cd14d-749b-4b16-b973-080af6cea3fe",
         "3cf18ed8-c20e-4f6e-a03e-235b37270af3",
+        "62af453b-4640-463c-bedf-6bb200199920",
         "b45ab877-9eb9-4988-b210-98b50615c635",
         "ed1b5389-f44c-43e2-8217-1d0a1ae9fb58",
         "20e20661-7547-4069-ad69-a98790c515f1",
@@ -7899,6 +7840,8 @@
         "b3face8a-12a5-417f-abb6-97fb506f0677",
         "931c70b6-9e36-4e3a-851b-804702ccfdea",
         "eba105e8-8edf-42eb-9729-7b424d4b5372",
+        "49c4cfbd-63f1-477e-bbc6-1e1e7e2dd162",
+        "37b5756b-05f6-4832-92b2-16f4e9b2de39",
         "fa288d7b-60b3-4ad2-a567-ef9d4f446cd4",
         "31af3262-832c-4d9b-8dfd-0fb07808e45e",
         "99282239-031c-402f-a77f-904c4d66cefa",
@@ -7940,7 +7883,6 @@
         "zhCN": "指人类对未知地理区域、自然规律、科学原理、宇宙奥秘或自身内在世界的系统性探索和认识过程，通常带来知识的拓展和观念的更新。",
         "enUS": "Refers to humanity's systematic process of exploring and understanding unknown geographical areas, natural laws, scientific principles, cosmic mysteries, or one's inner world, often leading to the expansion of knowledge and the renewal of concepts."
       },
-      "type": "tag",
       "events": [
         "1898406e-e27e-42b9-9d50-d4b831e399db",
         "775b5d42-7cdf-49ea-8cbd-7beaa5f2a069",
@@ -7949,8 +7891,10 @@
         "07aa6e25-b7a0-4cfb-8d0e-0c125fa006e3",
         "0aa328eb-6bac-4a46-9ef6-605f26c3cc3f",
         "b483c34c-a127-4a4e-8136-27c70b661623",
+        "09d6506a-e409-4db5-a716-14a47b823e74",
         "3770d6f1-a53c-4a8f-9c7b-a901b283b4fe",
         "a34c750b-477d-45d0-bc28-6b1e26a3a28b",
+        "f6a106ad-57d3-4fc8-8d4b-f55886ba659a",
         "6716ef83-25a7-4e11-8447-ea45d9627120",
         "d71a3d0d-c35d-42a0-968f-e853a36c7d8f",
         "f9eb6154-9346-48d1-bdb6-9ad4ffecbf8f",
@@ -7958,10 +7902,12 @@
         "a3306b15-0eb4-4f16-8f67-0f56989a075e",
         "f1146b8f-723c-4d71-9152-b0d439e7f048",
         "d2b9c7eb-af3b-46b5-9646-d96ef5e68bf6",
+        "25439028-0415-4d03-bb2f-5fc32e4a316a",
         "a9315a83-a8b6-4be8-bebc-daa638624a23",
         "37f46534-8c44-40b3-bfb1-59957fe233f8",
         "b056a720-84e8-4e58-9149-ee96c228e07a",
-        "878e292e-599d-466d-9136-cd709b205e09"
+        "878e292e-599d-466d-9136-cd709b205e09",
+        "6fef56cc-e84a-4724-b521-798879aca8b0"
       ]
     },
     {
@@ -7975,7 +7921,6 @@
         "zhCN": "指人类运用智慧和技能，创造出前所未有的工具、技术、方法或产品，以解决问题、提高效率、改善生活或推动社会进步。强调从无到有的突破或现有事物的显著改进。",
         "enUS": "Refers to humanity's use of intellect and skill to create unprecedented tools, technologies, methods, or products to solve problems, improve efficiency, enhance lives, or drive social progress. It emphasizes breakthroughs from scratch or significant improvements to existing things."
       },
-      "type": "tag",
       "events": [
         "216efa1b-f623-48bc-ae9b-0a298d814117",
         "8a9d5560-4b0d-4632-a86f-56caa2e2a284",
@@ -8035,7 +7980,6 @@
         "zhCN": "指对人类社会造成巨大生命财产损失、环境破坏或深远社会影响的自然事件（如地震、海啸、瘟疫）或人为事故（如战争、大型事故）。",
         "enUS": "Refers to natural events (e.g., earthquakes, tsunamis, pandemics) or human-made incidents (e.g., wars, major accidents) that cause massive loss of life and property, environmental damage, or profound social impact on human society."
       },
-      "type": "tag",
       "events": [
         "c5eea825-33b5-4d1b-9065-cfe76e233c2f",
         "d60f4d90-131b-434b-879c-14b0cb53f135",
@@ -8095,6 +8039,7 @@
         "4a0a1fa7-9f8f-4213-80bd-85e59f22a123",
         "19b644d3-8216-4fb1-b856-2ca94d14759d",
         "53c41312-5798-4fec-81bf-669ac719ad9b",
+        "6c2b54d8-c67e-4f4e-87b6-7056f3e27fdd",
         "499a21f5-f6d7-4350-929b-481f2e70f714",
         "7e1622b9-71b4-4e4e-ae07-33ac9a346f79",
         "704f0e13-1846-44b5-93be-d59035cadad5",
@@ -8116,21 +8061,17 @@
         "b4e2ad6f-a696-4dfd-9f21-7a8b03d0974b",
         "1fc57dfd-8108-41a4-845c-8d606c3e62f0",
         "309eea1a-386f-484b-b00b-a195d9870c62",
-        "b2a2b245-6113-4cb8-94d5-008e2e83f4d4",
         "99c0dc08-d22a-449f-bc00-ee753e517f8d",
         "937881d6-a178-4490-a9e3-910d342890cf",
         "33cf507b-4e6e-4650-88e9-7350b8b04f5d",
         "e8d11606-178e-4756-a763-30071574d2f9",
         "d9c5d6de-7d54-4373-86c3-a3572ba69f6a",
         "05c36f67-3060-43f7-aca6-35abe52827d6",
-        "96327fec-1e41-4a5e-a7cc-0e7687f884ec",
         "9c2aeb66-04a7-4ea7-888d-b25575b830df",
         "4b5d16ea-54c8-4e57-aad7-543b7cbe0932",
         "5f832991-05d3-4e03-9cca-31794b093c31",
         "b0d7c6f4-9c13-40dc-b375-85f0759d483c",
-        "fd382b0f-4a5c-42c0-bc82-54ae35b77bbd",
         "bfaf89c6-5303-42bc-8706-bc743f3457b9",
-        "6b018db6-7d8a-4c4a-848a-fbac0a578463",
         "f4c002e9-d460-425e-a4c5-9850a8263578",
         "f06d4af8-941f-4c0c-8874-96c95d3fc36c",
         "6db0b224-8d21-464a-a036-de6c671303ba",
@@ -8178,6 +8119,7 @@
         "c84d8406-aaf7-4262-8dcf-547b29ce3939",
         "a3306b15-0eb4-4f16-8f67-0f56989a075e",
         "0cb9d901-79fc-483b-ac16-31823b104cdb",
+        "a254c2d8-6a4a-4ac0-8465-3f82684ade91",
         "8b99b814-dd6a-4ff1-ab40-ce19fd730347",
         "cdea6a7c-bc38-4f59-b96d-38682904fd46",
         "33536591-2202-4802-a6b9-29e54874cf34",
@@ -8202,11 +8144,13 @@
         "e116ae0c-6369-40ef-b9af-c5eb6a47dfeb",
         "9b51ffd9-0ff1-46f0-a147-c72d82dab756",
         "700e0ea8-69e2-4f5c-95dd-ca758d8155c9",
+        "98936a94-bf4a-483e-a151-3436857573db",
         "e224b180-3815-4928-b708-2d4949c1c21b",
         "56138dba-36d5-436d-960c-c55e6935666b",
         "e2ae1f69-ba18-4e2c-af20-34b70bcfddc6",
         "309441a6-42a9-45c3-a472-03d51342c3c1",
         "6d6d7eec-edfd-496b-a415-916b2a91aa29",
+        "60d1fcb3-2e16-4d34-99fb-96c97146ff81",
         "5279c60d-3026-4fea-a540-bf676a0be4c5",
         "19dc718d-c400-4d04-a3c4-19fd510a833b",
         "cc7dc3e8-eb1e-4b20-8839-73497d9a0bbd",
@@ -8217,6 +8161,7 @@
         "420750e8-8781-478e-b28e-00e40ea3f189",
         "9808beca-9f27-42da-89d9-6ced75a30162",
         "d0a81817-c4c2-4ffb-932b-a0e970c4c1a4",
+        "88295361-6da2-4f8e-bad7-93257ce0e208",
         "af702b81-bac0-4690-8ebd-289013d10d88",
         "e967c1e2-e6d9-41b1-b957-b0af3022b616",
         "27451de1-1798-461f-90e2-f22d7c7284e0",
@@ -8227,11 +8172,13 @@
         "933f04d5-f4b0-4727-b491-e5c0d6ad3928",
         "6665491b-8700-4449-95ff-0bb6358226c2",
         "218f9205-cc7f-4798-932d-0152ac7019f9",
+        "ddfd96b0-2cad-44a3-b47e-f54be7ce10f6",
         "2026d3b1-824e-450d-833a-bb4670b52c2a",
         "46932065-d18d-4887-b48c-49d68ed13e12",
         "75116d2a-37b4-4e39-9388-480b074e2c83",
         "544990e5-c8b7-4d50-b388-9508c278a863",
         "541436b5-22cf-446b-8912-3898d9bb1e06",
+        "065243f4-6081-4086-ad42-9100d63c184d",
         "ed1b5389-f44c-43e2-8217-1d0a1ae9fb58",
         "20e20661-7547-4069-ad69-a98790c515f1",
         "bebc0c5f-bbd3-41cc-bcc4-7e87a97dc696",
@@ -8248,44 +8195,7 @@
         "96b791e3-09ee-4d1f-8ddf-a2c518b364b6",
         "a8617506-457b-4203-a20c-65eaea7b6a9c"
       ]
-    },
-    {
-      "id": "7555d1a4-83a9-4de8-975b-9740a257a27a",
-      "name": {
-        "zhCN": "波斯文明",
-        "enUS": "Persian Civilization"
-      },
-      "color": "#5B00A6",
-      "description": {
-        "zhCN": "约公元前550年（阿契美尼德王朝建立）至公元651年（萨珊王朝灭亡），起源于伊朗高原，建立了横跨欧亚非的庞大帝国，以其包容的统治、发达的行政体系和独特艺术风格闻名。",
-        "enUS": "Circa 550 BCE (founding of Achaemenid Empire) to 651 CE (fall of Sasanian Empire), originating on the Iranian Plateau, it established vast empires across Eurasia and Africa, known for its inclusive rule, advanced administrative system, and unique artistic style."
-      },
-      "type": "tag",
-      "events": [
-        "c8f29d99-62c5-494f-933e-faee54eb1065",
-        "b2a2b245-6113-4cb8-94d5-008e2e83f4d4",
-        "96327fec-1e41-4a5e-a7cc-0e7687f884ec",
-        "9c2aeb66-04a7-4ea7-888d-b25575b830df",
-        "5f832991-05d3-4e03-9cca-31794b093c31",
-        "fd382b0f-4a5c-42c0-bc82-54ae35b77bbd",
-        "6b018db6-7d8a-4c4a-848a-fbac0a578463",
-        "3d630529-fa29-474e-be74-211c0dfaf16c"
-      ]
-    },
-    {
-      "id": "f83386e7-acaf-4007-9147-dc23da36a9b8",
-      "name": {
-        "zhCN": "俄罗斯文明",
-        "enUS": "Russian Civilization"
-      },
-      "color": "#6D0000",
-      "description": {
-        "zhCN": "约9世纪（罗斯国家形成）至今，起源于东斯拉夫民族，深受拜占庭东正教文化影响，发展出独特的政治制度（如沙皇专制）、文学艺术和地缘扩张传统。历经基辅罗斯、莫斯科公国、俄罗斯帝国、苏联及俄罗斯联邦等阶段，是横跨欧亚大陆的文明。",
-        "enUS": "Circa 9th century CE (formation of Rus' states) to the present day, originating from East Slavic peoples, profoundly influenced by Byzantine Orthodox culture. It developed unique political systems (e.g., Tsarist autocracy), distinctive literature and art, and a tradition of geopolitical expansion. Spanning the periods of Kievan Rus', Muscovy, the Russian Empire, the Soviet Union, and the Russian Federation, it is a civilization extending across Eurasia."
-      },
-      "type": "tag",
-      "events": []
     }
   ],
-  "createdAt": 1753969780698
+  "createdAt": 1754300843632
 }

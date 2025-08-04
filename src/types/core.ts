@@ -1,27 +1,15 @@
+import type { AbstractEvent, AbstractTag } from "./abstract"
+
 export type Language = 'zhCN' | 'enUS'
 
 export type LocalizedString = {
   [key in Language]?: string
 }
 
-export interface Tag {
-  // 全局唯一ID
+export interface Tag extends AbstractTag<LocalizedString> {
   id: string
-  // 标签名称
-  name: LocalizedString
-  // 标签颜色
-  color: string
-  // 标签描述
-  description?: LocalizedString
 }
-
-export interface Event<TDate> {
-  // 全局唯一ID
+export interface Event<TDate> extends AbstractEvent<LocalizedString, TDate> {
   id: string
-  // 事件日期
   date: TDate
-  // 事件标题
-  title: LocalizedString
-  // 事件描述
-  description: LocalizedString
 }
