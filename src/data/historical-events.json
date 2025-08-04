@@ -5569,6 +5569,18 @@
       }
     },
     {
+      "id": "802aaedc-ce9b-4e7f-87c6-50a04850115a",
+      "date": "1803-05-02",
+      "title": {
+        "zhCN": "路易斯安那购地案",
+        "enUS": "Louisiana Purchase"
+      },
+      "description": {
+        "zhCN": "美国从法国手中购买了路易斯安那地区，使美国领土面积扩大了一倍以上。此次交易不仅确保了美国对密西西比河的控制，也为向西扩张奠定了基础。",
+        "enUS": "The United States purchased the Louisiana Territory from France, more than doubling the nation's size. This transaction not only secured U.S. control over the Mississippi River but also laid the foundation for westward expansion."
+      }
+    },
+    {
       "id": "7e4dac7e-d74c-451c-b6fc-be82c702ea1e",
       "date": "1804-12-02",
       "title": {
@@ -5617,15 +5629,15 @@
       }
     },
     {
-      "id": "802aaedc-ce9b-4e7f-87c6-50a04850115a",
-      "date": "1830-04-30",
+      "id": "415fb6c2-eb78-4fe7-91ff-f207a0ba7247",
+      "date": "1823-12-02",
       "title": {
-        "zhCN": "路易斯安那购地案",
-        "enUS": "Louisiana Purchase"
+        "zhCN": "门罗主义提出",
+        "enUS": "Monroe Doctrine Announced"
       },
       "description": {
-        "zhCN": "美国从法国手中购买了路易斯安那地区，使美国领土面积扩大了一倍以上。此次交易不仅确保了美国对密西西比河的控制，也为向西扩张奠定了基础。",
-        "enUS": "The United States purchased the Louisiana Territory from France, more than doubling the nation's size. This transaction not only secured U.S. control over the Mississippi River but also laid the foundation for westward expansion."
+        "zhCN": "门罗总统在国情咨文中提出，欧洲列强不应再在美洲建立新的殖民地，也不应干涉美洲国家的事务。这一原则奠定了美国在西半球的领导地位，并成为其外交政策的长期基石。",
+        "enUS": "President Monroe, in his State of the Union address, stated that European powers should not establish new colonies in the Americas or interfere in the affairs of American nations. This principle established the U.S. leadership role in the Western Hemisphere and became a long-standing cornerstone of its foreign policy."
       }
     },
     {
@@ -5710,6 +5722,30 @@
       "description": {
         "zhCN": "清朝在鸦片战争战败后，与英国签订中国近代史上第一个不平等条约，割让香港岛，开放通商口岸，严重损害中国主权。",
         "enUS": "After being defeated in the Opium War, the Qing Dynasty signed the Treaty of Nanking with Britain, the first unequal treaty in modern Chinese history. It ceded Hong Kong Island and opened treaty ports, severely undermining China's sovereignty."
+      }
+    },
+    {
+      "id": "490b27d8-7714-4b9b-839b-5875708ba6be",
+      "date": "1846-04-25",
+      "title": {
+        "zhCN": "美墨战争爆发",
+        "enUS": "Mexican-American War Begins"
+      },
+      "description": {
+        "zhCN": "美国于1845年将曾属于墨西哥的德克萨斯共和国并入联邦，加之两国在边境划分上存在争议，导致墨西哥与美国军队在里奥格兰德河附近发生冲突。随后，美国总统詹姆斯·波尔克以此为借口向墨西哥宣战，标志着美墨战争的正式爆发。",
+        "enUS": "After the U.S. annexed the Republic of Texas, which was formerly part of Mexico, in 1845, a border dispute arose between the two nations. When Mexican forces clashed with U.S. troops near the Rio Grande, U.S. President James K. Polk used the incident as a pretext to declare war on Mexico, marking the official start of the Mexican-American War."
+      }
+    },
+    {
+      "id": "c6f0ef4f-0c11-4f07-b283-5decca0e1c6a",
+      "date": "1848-02-02",
+      "title": {
+        "zhCN": "《瓜达卢佩·伊达尔戈条约》签署",
+        "enUS": "Treaty of Guadalupe Hidalgo Signed"
+      },
+      "description": {
+        "zhCN": "美国与墨西哥签署《瓜达卢佩·伊达尔戈条约》，正式结束了美墨战争。墨西哥将包括加利福尼亚、内华达、犹他、亚利桑那等在内的一半以上领土割让给美国，极大地拓展了美国的西部边疆。",
+        "enUS": "The United States and Mexico signed the Treaty of Guadalupe Hidalgo, officially ending the Mexican-American War. Mexico ceded more than half of its territory, including what would become California, Nevada, Utah, and Arizona, to the U.S., which dramatically expanded America's western frontier."
       }
     },
     {
@@ -5869,6 +5905,18 @@
       }
     },
     {
+      "id": "28beb860-fda5-4809-8d81-52853091a068",
+      "date": "1867-03-30",
+      "title": {
+        "zhCN": "阿拉斯加购地案",
+        "enUS": "Alaska Purchase"
+      },
+      "description": {
+        "zhCN": "美国以720万美元的价格从俄罗斯帝国手中购买了阿拉斯加。当时这一交易被嘲笑为“西华德的蠢事”，但后来发现阿拉斯加拥有丰富的自然资源，成为美国重要的战略资产。",
+        "enUS": "The United States purchased Alaska from the Russian Empire for $7.2 million. The deal was initially mocked as 'Seward's Folly,' but Alaska was later found to have rich natural resources, becoming an important strategic asset for the U.S."
+      }
+    },
+    {
       "id": "62af453b-4640-463c-bedf-6bb200199920",
       "date": "1868-01-03",
       "title": {
@@ -5878,6 +5926,18 @@
       "description": {
         "zhCN": "在讨幕派武士的推动下，明治天皇发布“王政复古”大号令，废除了幕府，恢复了天皇的权威。这标志着明治维新的正式开始，日本进入了全面向西方学习和现代化的新时代。",
         "enUS": "Driven by anti-shogunate samurai, Emperor Meiji issued the 'Restoration of Imperial Rule' proclamation, abolishing the shogunate and restoring the authority of the emperor. This marked the official beginning of the Meiji Restoration, ushering in a new era of wholesale Westernization and modernization for Japan."
+      }
+    },
+    {
+      "id": "3468a378-0507-4b60-b8e4-44b7ac6ee7d6",
+      "date": "1869-05-10",
+      "title": {
+        "zhCN": "第一条横贯大陆铁路完工",
+        "enUS": "First Transcontinental Railroad Completed"
+      },
+      "description": {
+        "zhCN": "联合太平洋铁路公司和中央太平洋铁路公司在犹他州的普罗蒙特里角接轨，标志着第一条横贯大陆铁路的完工。这条铁路极大地促进了美国西部的开发和经济整合，加速了工业化进程。",
+        "enUS": "The Union Pacific and Central Pacific railroads met at Promontory Point, Utah, marking the completion of the first transcontinental railroad. This railroad greatly facilitated the development and economic integration of the American West, accelerating the process of industrialization."
       }
     },
     {
@@ -5941,6 +6001,18 @@
       }
     },
     {
+      "id": "017e8d0a-d72b-43c5-8276-b6c4cbb35719",
+      "date": "1886-12-08",
+      "title": {
+        "zhCN": "美国劳工联合会成立",
+        "enUS": "American Federation of Labor (AFL) Founded"
+      },
+      "description": {
+        "zhCN": "在塞缪尔·冈珀斯的领导下，美国劳工联合会成立。这是一个由行业工会组成的联合体，旨在通过集体谈判和罢工等方式争取更好的工资和工作条件，成为美国劳工运动的重要组织。",
+        "enUS": "Under the leadership of Samuel Gompers, the American Federation of Labor (AFL) was founded. It was a federation of trade unions that aimed to secure better wages and working conditions through collective bargaining and strikes, becoming a major organization in the American labor movement."
+      }
+    },
+    {
       "id": "b68e0311-b16e-4d14-b1f2-de66b7a10d36",
       "date": "1889-02-11",
       "title": {
@@ -5977,6 +6049,18 @@
       }
     },
     {
+      "id": "d8edeaa6-faed-4213-b66c-a90df42bf4eb",
+      "date": "1898-02-15",
+      "title": {
+        "zhCN": "美西战争爆发",
+        "enUS": "Spanish–American War Begins"
+      },
+      "description": {
+        "zhCN": "美国军舰“缅因号”在哈瓦那港爆炸沉没，美国以此为借口向西班牙宣战。这场短暂的战争以美国胜利告终，使其获得了古巴、波多黎各、关岛和菲律宾等殖民地，标志着美国开始崛起为世界强国。",
+        "enUS": "The U.S. battleship USS Maine exploded and sank in Havana Harbor. The U.S. used this as a pretext to declare war on Spain. The brief war ended in an American victory, leading to the acquisition of colonies such as Cuba, Puerto Rico, Guam, and the Philippines, and marking America's rise as a world power."
+      }
+    },
+    {
       "id": "847f688f-66f1-41d7-859d-3b0c7da129a0",
       "date": "1898-06-11",
       "title": {
@@ -6010,6 +6094,18 @@
       "description": {
         "zhCN": "八国联军侵华战争后，清政府与列强签订巨额赔款、划定使馆界、拆毁炮台等条款的不平等条约，中国完全沦为半殖民地半封建社会。",
         "enUS": "After the Eight-Nation Alliance invasion, the Qing government signed an unequal treaty with foreign powers, including massive indemnities, demarcation of legation quarters, and dismantling of forts, leading China to fully become a semi-colonial and semi-feudal society."
+      }
+    },
+    {
+      "id": "8307f36c-1e81-4013-ac94-913dca2508e5",
+      "date": "1903-12-17",
+      "title": {
+        "zhCN": "莱特兄弟首次成功飞行",
+        "enUS": "Wright Brothers Achieve First Successful Flight"
+      },
+      "description": {
+        "zhCN": "奥维尔和威尔伯·莱特兄弟在北卡罗来纳州基蒂霍克进行了人类历史上首次有动力、可控和持续的飞行。这次成功奠定了现代航空技术的基础，彻底改变了交通和战争的未来。",
+        "enUS": "Orville and Wilbur Wright made the first powered, controlled, and sustained flight in human history at Kitty Hawk, North Carolina. This success laid the foundation for modern aviation technology and completely changed the future of transportation and warfare."
       }
     },
     {
@@ -6106,6 +6202,18 @@
       "description": {
         "zhCN": "国民党理事长宋教仁在上海火车站遇刺身亡，此案矛头直指袁世凯，直接导致了“二次革命”的爆发，加剧了民初政局动荡。",
         "enUS": "Song Jiaoren, the chairman of the Kuomintang, was assassinated at Shanghai railway station. The accusations directly pointed to Yuan Shikai, directly leading to the outbreak of the 'Second Revolution' and exacerbating the political instability in the early Republic."
+      }
+    },
+    {
+      "id": "70fc76e3-f8cb-407f-9962-d04a99fe180f",
+      "date": "1913-12-23",
+      "title": {
+        "zhCN": "美联储成立",
+        "enUS": "Federal Reserve Act Passed"
+      },
+      "description": {
+        "zhCN": "美国国会通过《联邦储备法案》，成立了美联储。美联储作为美国的中央银行，旨在管理国家的货币供应、稳定金融系统，并对现代美国和世界经济产生了深远影响。",
+        "enUS": "The U.S. Congress passed the Federal Reserve Act, establishing the Federal Reserve System. As the central bank of the U.S., the Fed's purpose was to manage the nation's money supply and stabilize the financial system, having a profound impact on the modern American and world economies."
       }
     },
     {
@@ -6385,6 +6493,18 @@
       }
     },
     {
+      "id": "9dc1a232-91a3-4460-ba12-d0f62c55eba0",
+      "date": "1947-03-12",
+      "title": {
+        "zhCN": "杜鲁门主义提出",
+        "enUS": "Truman Doctrine Proposed"
+      },
+      "description": {
+        "zhCN": "杜鲁门总统在国会演讲中承诺，美国将向受到共产主义威胁的国家提供军事和经济援助。这标志着美国正式放弃战时与苏联的合作，开启了冷战时期的遏制政策。",
+        "enUS": "In a speech to Congress, President Truman pledged that the U.S. would provide military and economic aid to countries threatened by communism. This marked America's official abandonment of its wartime cooperation with the Soviet Union and initiated the Cold War policy of containment."
+      }
+    },
+    {
       "id": "a1c842da-691c-4021-bc9b-c67a4af8518d",
       "date": "1947-05-03",
       "title": {
@@ -6394,6 +6514,18 @@
       "description": {
         "zhCN": "《日本国宪法》正式实施，取代了旧有的《大日本帝国宪法》。新宪法确立了主权在民、和平主义和基本人权保障的原则，将天皇的地位从神圣的统治者变为象征性的元首，并规定日本永远放弃战争。",
         "enUS": "The Constitution of Japan was formally enacted, replacing the old Constitution of the Empire of Japan. The new constitution established the principles of popular sovereignty, pacifism, and fundamental human rights, transforming the Emperor from a divine ruler into a symbolic head of state and stipulating that Japan would forever renounce war."
+      }
+    },
+    {
+      "id": "af7e80ed-604e-4bb8-ab04-d2eb800f1481",
+      "date": "1948-04-03",
+      "title": {
+        "zhCN": "马歇尔计划启动",
+        "enUS": "Marshall Plan Launched"
+      },
+      "description": {
+        "zhCN": "美国启动了旨在援助西欧国家重建的“马歇尔计划”。该计划不仅帮助欧洲经济从二战中恢复，也有效地阻止了共产主义在西欧的扩张，巩固了美国的盟友体系。",
+        "enUS": "The U.S. launched the 'Marshall Plan,' a program designed to aid in the reconstruction of Western Europe. The plan not only helped European economies recover from World War II but also effectively prevented the expansion of communism in Western Europe and strengthened America's alliance system."
       }
     },
     {
@@ -6418,6 +6550,18 @@
       "description": {
         "zhCN": "美国、加拿大和多个西欧国家签署《北大西洋公约》，成立北大西洋公约组织（北约），旨在集体防御以对抗苏联的影响力，是冷战时期最核心的军事同盟之一。",
         "enUS": "The United States, Canada, and several Western European nations signed the North Atlantic Treaty, establishing the North Atlantic Treaty Organization (NATO). Its purpose was collective defense against Soviet influence, making it one of the core military alliances of the Cold War."
+      }
+    },
+    {
+      "id": "349ecbbd-7b0a-4e98-b39f-fb6507d3d1f9",
+      "date": "1950-06-25",
+      "title": {
+        "zhCN": "朝鲜战争爆发",
+        "enUS": "Korean War Begins"
+      },
+      "description": {
+        "zhCN": "朝鲜入侵韩国，引发了联合国军（以美军为主）与朝鲜和中国军队之间的战争。这场战争是冷战时期首次大规模的热战，对美国和亚洲的政治格局产生了深远影响。",
+        "enUS": "North Korea invaded South Korea, triggering a war between UN forces (primarily U.S. troops) and North Korean and Chinese forces. This conflict was the first major 'hot war' of the Cold War and had a profound impact on the political landscape of both the United States and Asia."
       }
     },
     {
@@ -6457,6 +6601,18 @@
       }
     },
     {
+      "id": "f66084f5-db1b-4ff9-8602-036200857fc8",
+      "date": "1962-10-16",
+      "title": {
+        "zhCN": "古巴导弹危机",
+        "enUS": "Cuban Missile Crisis"
+      },
+      "description": {
+        "zhCN": "美国侦察机在古巴发现了苏联正在部署的核导弹。这场持续13天的危机将美苏两个超级大国推向核战争边缘，最终通过外交谈判解决，成为冷战时期最紧张的时刻。",
+        "enUS": "U.S. spy planes discovered Soviet nuclear missiles being deployed in Cuba. The 13-day crisis brought the two superpowers to the brink of nuclear war but was ultimately resolved through diplomatic negotiations, becoming the most tense moment of the Cold War."
+      }
+    },
+    {
       "id": "1a3ae8b8-16a1-4e88-90c7-db91f8257cd0",
       "date": "1963-08-28",
       "title": {
@@ -6466,6 +6622,18 @@
       "description": {
         "zhCN": "超过25万人在华盛顿举行大游行，呼吁种族平等和就业机会。在此次活动中，马丁·路德·金发表了著名的“我有一个梦想”演讲，成为民权运动的象征性时刻。",
         "enUS": "More than 250,000 people participated in the March on Washington, advocating for racial equality and employment opportunities. During this event, Martin Luther King Jr. delivered his famous 'I Have a Dream' speech, which became an iconic moment of the Civil Rights Movement."
+      }
+    },
+    {
+      "id": "24e9b03d-35b7-4253-a415-83d9b5b1ccce",
+      "date": "1964-08-07",
+      "title": {
+        "zhCN": "《东京湾决议》通过",
+        "enUS": "Gulf of Tonkin Resolution Passed"
+      },
+      "description": {
+        "zhCN": "美国国会通过《东京湾决议》，授权约翰逊总统在不宣战的情况下对越南进行军事行动。该决议为美国大规模卷入越南战争提供了法律依据。",
+        "enUS": "The U.S. Congress passed the Gulf of Tonkin Resolution, authorizing President Johnson to take military action in Vietnam without a formal declaration of war. This resolution provided the legal basis for America's large-scale involvement in the Vietnam War."
       }
     },
     {
@@ -6493,6 +6661,18 @@
       }
     },
     {
+      "id": "672c6b4f-ebd1-4e7d-9ad3-88007df0f93b",
+      "date": "1973-01-27",
+      "title": {
+        "zhCN": "《巴黎和平协约》签署与美军撤出越南",
+        "enUS": "Paris Peace Accords Signed and U.S. Troops Withdraw from Vietnam"
+      },
+      "description": {
+        "zhCN": "美国与北越在巴黎签署和平协约，标志着美国正式结束在越南的军事介入，并在不久后撤出了所有作战部队。越南战争的结束在美国国内引发了深刻的反思和分歧。",
+        "enUS": "The U.S. and North Vietnam signed a peace treaty in Paris, officially ending America's military involvement in Vietnam and leading to the withdrawal of all U.S. combat troops shortly after. The end of the Vietnam War prompted deep introspection and division within the United States."
+      }
+    },
+    {
       "id": "486287bf-ca20-4380-9a23-2cbb838dda4f",
       "date": "1974-08-09",
       "title": {
@@ -6505,6 +6685,18 @@
       }
     },
     {
+      "id": "72bc2d37-1ede-4277-a9ed-91729691972c",
+      "date": "1979-01-01",
+      "title": {
+        "zhCN": "美国与中华人民共和国建立外交关系",
+        "enUS": "U.S. Establishes Diplomatic Relations with the People's Republic of China"
+      },
+      "description": {
+        "zhCN": "美国与中华人民共和国正式建立外交关系，同时宣布与中华民国断交。这一历史性决定结束了数十年的外交孤立，为中美两国未来的经济和政治交流奠定了基础。",
+        "enUS": "The U.S. formally established diplomatic relations with the People's Republic of China while simultaneously announcing the severing of ties with the Republic of China. This historic decision ended decades of diplomatic isolation and laid the groundwork for future economic and political exchanges between the two nations."
+      }
+    },
+    {
       "id": "a34f0823-5aaf-407b-9aec-76b0a6c889f7",
       "date": "1979-01-16",
       "title": {
@@ -6514,6 +6706,18 @@
       "description": {
         "zhCN": "在霍梅尼的领导下，一场大规模民众运动推翻了亲西方的巴列维王朝，建立了神权共和制，对中东地区和全球伊斯兰复兴运动产生了深远影响。",
         "enUS": "Led by Ayatollah Khomeini, a massive popular movement overthrew the pro-Western Pahlavi dynasty and established a theocratic republic. This had a profound impact on the Middle East and the global Islamic revival movement."
+      }
+    },
+    {
+      "id": "c2aa9b52-ba0d-4983-a857-ff65fc76c38e",
+      "date": "1980-04-22",
+      "title": {
+        "zhCN": "美国抵制莫斯科奥运会",
+        "enUS": "U.S. Boycotts Moscow Olympics"
+      },
+      "description": {
+        "zhCN": "为抗议苏联入侵阿富汗，吉米·卡特总统宣布美国抵制在莫斯科举行的夏季奥运会。这是冷战时期双方通过体育赛事进行政治角力的标志性事件。",
+        "enUS": "In protest of the Soviet invasion of Afghanistan, President Jimmy Carter announced that the U.S. would boycott the Summer Olympics held in Moscow. This was a landmark event of political maneuvering through sports during the Cold War."
       }
     },
     {
@@ -6538,6 +6742,18 @@
       "description": {
         "zhCN": "东德政府宣布允许公民自由出入东、西柏林，导致柏林墙被民众推倒。这一事件被视为冷战结束的象征。",
         "enUS": "The East German government announced that citizens would be allowed to travel freely between East and West Berlin, leading to the toppling of the Berlin Wall by the public. This event is widely seen as a symbol of the end of the Cold War."
+      }
+    },
+    {
+      "id": "a3b711d4-6da5-45a0-a4ab-6d7b06094a32",
+      "date": "1991-01-17",
+      "title": {
+        "zhCN": "海湾战争爆发",
+        "enUS": "Gulf War Begins"
+      },
+      "description": {
+        "zhCN": "以美国为首的联军对伊拉克发动代号“沙漠风暴”的军事行动，旨在解放被伊拉克占领的科威特。此次战争展示了美国强大的军事力量，并进一步巩固了其作为世界唯一超级大国的地位。",
+        "enUS": "A U.S.-led coalition launched 'Operation Desert Storm' against Iraq to liberate Kuwait, which had been occupied by Iraq. The war showcased America's formidable military power and further solidified its position as the world's sole superpower."
       }
     },
     {
@@ -7375,11 +7591,20 @@
         "37247bd5-e411-4d8a-9000-541da58dcfe1",
         "9c1730df-d89e-40b3-94b1-8547ddfd96fb",
         "802aaedc-ce9b-4e7f-87c6-50a04850115a",
+        "415fb6c2-eb78-4fe7-91ff-f207a0ba7247",
+        "490b27d8-7714-4b9b-839b-5875708ba6be",
+        "c6f0ef4f-0c11-4f07-b283-5decca0e1c6a",
         "6fef56cc-e84a-4724-b521-798879aca8b0",
         "b28f0758-97c6-4a87-8779-c6ab119a4e3e",
         "8253b0cb-cf44-4786-b4b4-99e4d879600e",
         "313fc8b0-b858-418b-847f-fe180d686056",
         "eb85db57-fa75-4c28-87d9-d8d1fade51c8",
+        "28beb860-fda5-4809-8d81-52853091a068",
+        "3468a378-0507-4b60-b8e4-44b7ac6ee7d6",
+        "017e8d0a-d72b-43c5-8276-b6c4cbb35719",
+        "d8edeaa6-faed-4213-b66c-a90df42bf4eb",
+        "8307f36c-1e81-4013-ac94-913dca2508e5",
+        "70fc76e3-f8cb-407f-9962-d04a99fe180f",
         "5d62780d-51ac-4083-adb0-d0e2a6656ef2",
         "42b874da-c5e7-445e-851d-d358dbb2e04b",
         "527e542c-eb59-4bbb-b6aa-d4b76a153838",
@@ -7387,11 +7612,20 @@
         "e6b2a2bf-81e1-4c85-88d7-f7e45a39ad30",
         "fb2394d7-e9a4-4f88-8af3-4479e0ed0ea4",
         "0b6c27e4-5a98-4c3c-a68a-a95ab51e35db",
+        "9dc1a232-91a3-4460-ba12-d0f62c55eba0",
+        "af7e80ed-604e-4bb8-ab04-d2eb800f1481",
         "3f3217cf-bcc2-47e4-923f-2c9b4675208e",
+        "349ecbbd-7b0a-4e98-b39f-fb6507d3d1f9",
         "73811bbd-fb26-4112-81ef-67c7daadc5f8",
+        "f66084f5-db1b-4ff9-8602-036200857fc8",
         "1a3ae8b8-16a1-4e88-90c7-db91f8257cd0",
+        "24e9b03d-35b7-4253-a415-83d9b5b1ccce",
         "5ec9eac4-3346-4edc-90ab-3b60db67c293",
+        "672c6b4f-ebd1-4e7d-9ad3-88007df0f93b",
         "486287bf-ca20-4380-9a23-2cbb838dda4f",
+        "72bc2d37-1ede-4277-a9ed-91729691972c",
+        "c2aa9b52-ba0d-4983-a857-ff65fc76c38e",
+        "a3b711d4-6da5-45a0-a4ab-6d7b06094a32",
         "9901be37-b5f3-445a-aa33-94a3e7655e7b",
         "480cbfba-0fac-4612-8a3f-4485fb85d374",
         "0e2775ea-fb41-45ce-bbf0-1607309760f2",
@@ -7685,6 +7919,7 @@
         "08bff2ca-1e11-4abf-a9b4-e74dfcb3f06d",
         "1a3ae8b8-16a1-4e88-90c7-db91f8257cd0",
         "eef3fde6-6382-4f5c-afb9-c954a6d02249",
+        "c2aa9b52-ba0d-4983-a857-ff65fc76c38e",
         "1710f64f-760a-43df-b4f9-bae0604628f3",
         "f26c66c4-f77c-4797-8b2c-b3aa51989209",
         "d321b485-2c88-4f43-a155-3c6ff07d1327"
@@ -8085,11 +8320,12 @@
         "4b9a94e1-4630-450e-afa7-d02e7a986812",
         "919c0103-c577-43da-ae08-40afb8588073",
         "933f04d5-f4b0-4727-b491-e5c0d6ad3928",
+        "802aaedc-ce9b-4e7f-87c6-50a04850115a",
         "7e4dac7e-d74c-451c-b6fc-be82c702ea1e",
         "9639520e-81b6-4459-ae58-b13db8c19549",
         "6665491b-8700-4449-95ff-0bb6358226c2",
         "a997dd34-8043-4d66-a10d-4a23762b77a2",
-        "802aaedc-ce9b-4e7f-87c6-50a04850115a",
+        "415fb6c2-eb78-4fe7-91ff-f207a0ba7247",
         "218f9205-cc7f-4798-932d-0152ac7019f9",
         "c76f9df6-962f-42f1-9251-a028c6bc5b55",
         "ddfd96b0-2cad-44a3-b47e-f54be7ce10f6",
@@ -8097,6 +8333,8 @@
         "dbbaf247-1b57-4114-8d04-59518dcf11f5",
         "2026d3b1-824e-450d-833a-bb4670b52c2a",
         "d30f7a53-ab4f-4727-8e0d-5879d396fb1a",
+        "490b27d8-7714-4b9b-839b-5875708ba6be",
+        "c6f0ef4f-0c11-4f07-b283-5decca0e1c6a",
         "46932065-d18d-4887-b48c-49d68ed13e12",
         "75116d2a-37b4-4e39-9388-480b074e2c83",
         "6fef56cc-e84a-4724-b521-798879aca8b0",
@@ -8110,13 +8348,17 @@
         "8253b0cb-cf44-4786-b4b4-99e4d879600e",
         "313fc8b0-b858-418b-847f-fe180d686056",
         "eb85db57-fa75-4c28-87d9-d8d1fade51c8",
+        "28beb860-fda5-4809-8d81-52853091a068",
         "62af453b-4640-463c-bedf-6bb200199920",
+        "3468a378-0507-4b60-b8e4-44b7ac6ee7d6",
         "b45ab877-9eb9-4988-b210-98b50615c635",
         "9b3b5c17-9ecf-4752-866f-21df70dac6da",
         "20e20661-7547-4069-ad69-a98790c515f1",
+        "017e8d0a-d72b-43c5-8276-b6c4cbb35719",
         "b68e0311-b16e-4d14-b1f2-de66b7a10d36",
         "848a0c2e-f31f-4da7-8410-613f2b9b824b",
         "efe61b75-57be-4634-a5e8-41400378f6fc",
+        "d8edeaa6-faed-4213-b66c-a90df42bf4eb",
         "847f688f-66f1-41d7-859d-3b0c7da129a0",
         "45fd0679-362f-4f51-be4a-3213b44cdd03",
         "ea411bd7-6b99-4e47-87ac-b9c066f40ab4",
@@ -8128,6 +8370,7 @@
         "49c4cfbd-63f1-477e-bbc6-1e1e7e2dd162",
         "37b5756b-05f6-4832-92b2-16f4e9b2de39",
         "fa288d7b-60b3-4ad2-a567-ef9d4f446cd4",
+        "70fc76e3-f8cb-407f-9962-d04a99fe180f",
         "31af3262-832c-4d9b-8dfd-0fb07808e45e",
         "5d62780d-51ac-4083-adb0-d0e2a6656ef2",
         "99282239-031c-402f-a77f-904c4d66cefa",
@@ -8148,18 +8391,27 @@
         "14b35ec2-0867-4d6b-9991-e6690d6434bd",
         "0496712c-7616-4d84-a75b-f05207eae623",
         "8c75edf9-532e-48ba-ab59-9c28965b8ab9",
+        "9dc1a232-91a3-4460-ba12-d0f62c55eba0",
         "a1c842da-691c-4021-bc9b-c67a4af8518d",
+        "af7e80ed-604e-4bb8-ab04-d2eb800f1481",
         "b6baad34-f0bd-466f-afac-42c6e7e4af90",
         "3f3217cf-bcc2-47e4-923f-2c9b4675208e",
+        "349ecbbd-7b0a-4e98-b39f-fb6507d3d1f9",
         "1f192301-40e4-4f45-a343-46629f595e0f",
         "73811bbd-fb26-4112-81ef-67c7daadc5f8",
         "d764cd72-7f65-4e97-ab2e-fc1702ba2b10",
+        "f66084f5-db1b-4ff9-8602-036200857fc8",
         "1a3ae8b8-16a1-4e88-90c7-db91f8257cd0",
+        "24e9b03d-35b7-4253-a415-83d9b5b1ccce",
         "eef3fde6-6382-4f5c-afb9-c954a6d02249",
+        "672c6b4f-ebd1-4e7d-9ad3-88007df0f93b",
         "486287bf-ca20-4380-9a23-2cbb838dda4f",
+        "72bc2d37-1ede-4277-a9ed-91729691972c",
         "a34f0823-5aaf-407b-9aec-76b0a6c889f7",
+        "c2aa9b52-ba0d-4983-a857-ff65fc76c38e",
         "01f2dc92-a7bd-4648-90a6-58076d5479a0",
         "ce090b8a-e074-45b1-b0b4-7f08320b3776",
+        "a3b711d4-6da5-45a0-a4ab-6d7b06094a32",
         "9901be37-b5f3-445a-aa33-94a3e7655e7b",
         "e0f20178-11ba-4eba-a1a3-175a8ce300d0",
         "480cbfba-0fac-4612-8a3f-4485fb85d374",
@@ -8214,6 +8466,8 @@
         "878e292e-599d-466d-9136-cd709b205e09",
         "802aaedc-ce9b-4e7f-87c6-50a04850115a",
         "6fef56cc-e84a-4724-b521-798879aca8b0",
+        "28beb860-fda5-4809-8d81-52853091a068",
+        "8307f36c-1e81-4013-ac94-913dca2508e5",
         "5ec9eac4-3346-4edc-90ab-3b60db67c293"
       ]
     },
@@ -8272,7 +8526,10 @@
         "774b31e2-b83f-4a07-9a62-bc29f75beb3f",
         "878e292e-599d-466d-9136-cd709b205e09",
         "ae20cfa3-6501-4599-90f0-e5e998bf3b0f",
+        "3468a378-0507-4b60-b8e4-44b7ac6ee7d6",
         "cf22709f-c35c-4d04-8099-a48eb39ad0bd",
+        "8307f36c-1e81-4013-ac94-913dca2508e5",
+        "70fc76e3-f8cb-407f-9962-d04a99fe180f",
         "5d62780d-51ac-4083-adb0-d0e2a6656ef2",
         "5ec9eac4-3346-4edc-90ab-3b60db67c293",
         "e0f20178-11ba-4eba-a1a3-175a8ce300d0"
@@ -8480,6 +8737,7 @@
         "218f9205-cc7f-4798-932d-0152ac7019f9",
         "ddfd96b0-2cad-44a3-b47e-f54be7ce10f6",
         "2026d3b1-824e-450d-833a-bb4670b52c2a",
+        "490b27d8-7714-4b9b-839b-5875708ba6be",
         "46932065-d18d-4887-b48c-49d68ed13e12",
         "75116d2a-37b4-4e39-9388-480b074e2c83",
         "544990e5-c8b7-4d50-b388-9508c278a863",
@@ -8489,6 +8747,7 @@
         "20e20661-7547-4069-ad69-a98790c515f1",
         "bebc0c5f-bbd3-41cc-bcc4-7e87a97dc696",
         "848a0c2e-f31f-4da7-8410-613f2b9b824b",
+        "d8edeaa6-faed-4213-b66c-a90df42bf4eb",
         "45fd0679-362f-4f51-be4a-3213b44cdd03",
         "69272b4b-639d-4461-9004-5c9be2bd563c",
         "31af3262-832c-4d9b-8dfd-0fb07808e45e",
@@ -8503,6 +8762,9 @@
         "fb2394d7-e9a4-4f88-8af3-4479e0ed0ea4",
         "0b6c27e4-5a98-4c3c-a68a-a95ab51e35db",
         "b6baad34-f0bd-466f-afac-42c6e7e4af90",
+        "349ecbbd-7b0a-4e98-b39f-fb6507d3d1f9",
+        "672c6b4f-ebd1-4e7d-9ad3-88007df0f93b",
+        "a3b711d4-6da5-45a0-a4ab-6d7b06094a32",
         "87a9a69b-cbe1-458e-ad5d-030814f41c66",
         "9901be37-b5f3-445a-aa33-94a3e7655e7b",
         "480cbfba-0fac-4612-8a3f-4485fb85d374",
@@ -8513,7 +8775,24 @@
         "a8617506-457b-4203-a20c-65eaea7b6a9c",
         "1a658639-f8c1-4d38-a143-c275852deb18"
       ]
+    },
+    {
+      "type": "tag",
+      "color": "#D20003",
+      "name": {
+        "zhCN": "现代中国",
+        "enUS": "Contemporary China"
+      },
+      "description": {
+        "zhCN": "1949年中华人民共和国成立至今，中国社会在社会主义建设、改革开放中迅速发展，取得显著经济成就并重返国际舞台中心。",
+        "enUS": "From 1949 (founding of PRC) to present, Chinese society has rapidly developed through socialist construction and reform and opening-up, achieving significant economic success and re-emerging as a major global power."
+      },
+      "id": "c41e60b9-97f9-4d30-893a-67d71c275f5c",
+      "events": [
+        "349ecbbd-7b0a-4e98-b39f-fb6507d3d1f9",
+        "72bc2d37-1ede-4277-a9ed-91729691972c"
+      ]
     }
   ],
-  "createdAt": 1754312074504
+  "createdAt": 1754314538132
 }
