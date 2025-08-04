@@ -649,6 +649,18 @@
       }
     },
     {
+      "id": "cde75919-22af-40a9-a6a9-ac747d38a56c",
+      "date": "-287",
+      "title": {
+        "zhCN": "霍尔滕西乌斯法案",
+        "enUS": "Lex Hortensia"
+      },
+      "description": {
+        "zhCN": "该法案规定由平民大会通过的决议对所有罗马公民具有法律约束力，彻底终结了罗马平民与贵族之间长达两个世纪的斗争，标志着罗马共和国民主进程的重大胜利。",
+        "enUS": "This law stipulated that resolutions passed by the Plebeian Council were binding on all Roman citizens. It marked the end of the two-century-long Struggle of the Orders between plebeians and patricians, representing a major triumph for the democratic process of the Roman Republic."
+      }
+    },
+    {
       "id": "a49327ef-73a6-4c51-8720-3bad96299bbc",
       "date": "-280",
       "title": {
@@ -1369,18 +1381,6 @@
       }
     },
     {
-      "id": "264cfa5c-2c84-4be3-bfc8-564c41258c74",
-      "date": "142",
-      "title": {
-        "zhCN": "安东尼长城开始修建",
-        "enUS": "Construction of Antonine Wall Begins"
-      },
-      "description": {
-        "zhCN": "安东尼·庇护在不列颠修建新的防御工事，一度取代哈德良长城成为罗马在不列颠的最北界。",
-        "enUS": "Antoninus Pius began constructing new fortifications in Britain, temporarily replacing Hadrian's Wall as Rome's northernmost frontier in Britain."
-      }
-    },
-    {
       "id": "b724054e-6cd4-4bb9-81ea-113ed6663066",
       "date": "165",
       "title": {
@@ -2078,7 +2078,7 @@
     },
     {
       "id": "0381ef34-57ba-4ec3-a229-14adeb192363",
-      "date": "537-12-27",
+      "date": "537",
       "title": {
         "zhCN": "圣索菲亚大教堂落成",
         "enUS": "Hagia Sophia Consecrated"
@@ -2398,18 +2398,6 @@
       "description": {
         "zhCN": "赫拉克利乌斯率领拜占庭军队在尼尼微大败萨珊波斯军队，直接导致萨珊国王库思老二世被废黜和波斯帝国的衰落。",
         "enUS": "Heraclius led the Byzantine army to a decisive victory over the Sasanian Persian forces at Nineveh, directly leading to the deposition of Sasanian King Khosrow II and the decline of the Persian Empire."
-      }
-    },
-    {
-      "id": "1f471065-748d-47d3-ab77-2a6b48dde56c",
-      "date": "629",
-      "title": {
-        "zhCN": "达戈贝尔特一世统一法兰克王国",
-        "enUS": "Dagobert I Unifies the Frankish Kingdom"
-      },
-      "description": {
-        "zhCN": "达戈贝尔特一世短暂地统一了分裂的法兰克王国，他是墨洛温王朝最后一位拥有实权的君主。",
-        "enUS": "Dagobert I briefly unified the fragmented Frankish Kingdom, becoming the last Merovingian monarch with effective power."
       }
     },
     {
@@ -2749,18 +2737,6 @@
       }
     },
     {
-      "id": "5a6b7f5c-0316-467f-bd3a-86f23d581d33",
-      "date": "740-05-29",
-      "title": {
-        "zhCN": "阿克罗伊农战役",
-        "enUS": "Battle of Akroinon"
-      },
-      "description": {
-        "zhCN": "利奥三世的儿子君士坦丁五世在小亚细亚击败了阿拉伯军队，遏制了阿拉伯人对安纳托利亚的进一步入侵。",
-        "enUS": "Constantine V, son of Leo III, defeated the Arab army in Asia Minor, halting further Arab incursions into Anatolia."
-      }
-    },
-    {
       "id": "448bc269-e836-4756-97a8-7ab7bbff1c0c",
       "date": "750",
       "title": {
@@ -2965,18 +2941,6 @@
       }
     },
     {
-      "id": "cbcb403c-9c39-4294-9db8-e7dad2ab6f96",
-      "date": "800",
-      "title": {
-        "zhCN": "阿格拉布王朝在北非建立",
-        "enUS": "Aghlabid Dynasty Established in North Africa"
-      },
-      "description": {
-        "zhCN": "阿拔斯王朝哈里发授权伊卜拉欣·伊本·阿格拉布在伊夫起亚（今突尼斯）建立半独立的阿格拉布王朝，该王朝成为地中海地区的重要海军力量。",
-        "enUS": "The Abbasid Caliph authorized Ibrahim ibn al-Aghlab to establish the semi-independent Aghlabid dynasty in Ifriqiya (modern Tunisia), which became a significant naval power in the Mediterranean region."
-      }
-    },
-    {
       "id": "1b939de2-d23e-478b-a9c1-e80f44bdb5b0",
       "date": "800-12-25",
       "title": {
@@ -3073,18 +3037,6 @@
       }
     },
     {
-      "id": "f55d9196-e98a-42df-b1f9-5395a1443455",
-      "date": "836",
-      "title": {
-        "zhCN": "萨迈拉成为阿拔斯王朝新首都",
-        "enUS": "Samarra Becomes New Abbasid Capital"
-      },
-      "description": {
-        "zhCN": "哈里发穆阿台绥姆将阿拔斯王朝首都迁至萨迈拉，这座新城以其宏伟的建筑和庞大的军队驻扎而闻名。",
-        "enUS": "Caliph al-Mu'tasim moved the Abbasid capital to Samarra, a new city renowned for its grand architecture and large military garrisons."
-      }
-    },
-    {
       "id": "55f290bd-c253-429e-a012-a2d4a592c2c8",
       "date": "840",
       "title": {
@@ -3145,15 +3097,15 @@
       }
     },
     {
-      "id": "2dd34cdd-a9f2-491b-a12d-7124e1db83b2",
-      "date": "863-09-03",
+      "id": "e1fa0f26-c906-42e2-99d1-77aa9bd4023e",
+      "date": "867",
       "title": {
-        "zhCN": "拉拉卡翁战役",
-        "enUS": "Battle of Lalakaon"
+        "zhCN": "巴西尔一世建立马其顿王朝",
+        "enUS": "Basil I Establishes the Macedonian Dynasty"
       },
       "description": {
-        "zhCN": "拜占庭军队在小亚细亚的拉拉卡翁战役中决定性地击败了阿拉伯迈利泰内埃米尔国的军队，极大地削弱了阿拉伯人在该地区的军事力量。",
-        "enUS": "The Byzantine army decisively defeated the forces of the Emirate of Melitene at the Battle of Lalakaon in Asia Minor, significantly weakening Arab military power in the region."
+        "zhCN": "巴西尔一世通过政变登基，开创了持续近两个世纪的马其顿王朝。这一时期被认为是拜占庭帝国的黄金时代，帝国在军事、文化和经济上都取得了显著的复兴。",
+        "enUS": "Basil I ascended the throne through a coup, establishing the Macedonian dynasty which lasted for nearly two centuries. This period is considered the golden age of the Byzantine Empire, with significant military, cultural, and economic revival."
       }
     },
     {
@@ -3241,18 +3193,6 @@
       }
     },
     {
-      "id": "53ad92fb-0985-4bcf-9f09-5ae0053f4df4",
-      "date": "892",
-      "title": {
-        "zhCN": "哈里发穆阿台迪德将首都迁回巴格达",
-        "enUS": "Caliph Al-Mu'tadid Moves Capital Back to Baghdad"
-      },
-      "description": {
-        "zhCN": "在萨迈拉经历了一段不稳定时期后，哈里发穆阿台迪德将阿拔斯王朝的首都迁回巴格达，试图恢复中央政府的权威。",
-        "enUS": "After a period of instability in Samarra, Caliph al-Mu'tadid moved the Abbasid capital back to Baghdad, attempting to restore the central government's authority."
-      }
-    },
-    {
       "id": "809dd8aa-ca14-47a3-8f7c-d242806aac18",
       "date": "907",
       "title": {
@@ -3286,6 +3226,18 @@
       "description": {
         "zhCN": "什叶派伊斯玛仪派的法蒂玛王朝在北非伊夫起亚建立，挑战了阿拔斯王朝在伊斯兰世界的权威，并逐步向东扩张。",
         "enUS": "The Ismaili Shia Fatimid dynasty was established in Ifriqiya (North Africa), challenging the Abbasid Caliphate's authority in the Islamic world and gradually expanding eastward."
+      }
+    },
+    {
+      "id": "0061c075-fab5-477a-b4e8-0c8d792ae20c",
+      "date": "910",
+      "title": {
+        "zhCN": "克吕尼修道院建立与克吕尼改革",
+        "enUS": "Foundation of Cluny Abbey and the Cluniac Reforms"
+      },
+      "description": {
+        "zhCN": "阿奎丹公爵“虔诚者”威廉建立克吕尼修道院，并赋予其独立于世俗和主教控制的特权。这开启了一场重要的教会改革运动，旨在净化教会、恢复戒律，为后来的教皇权力提升和叙任权之争奠定基础。",
+        "enUS": "William I, Duke of Aquitaine, founded Cluny Abbey and granted it privileges of independence from secular and episcopal control. This marked the beginning of a major church reform movement aimed at purifying the clergy and restoring monastic discipline, laying the groundwork for the later increase in papal power and the Investiture Controversy."
       }
     },
     {
@@ -3478,18 +3430,6 @@
       "description": {
         "zhCN": "教皇约翰十二世在罗马为奥托一世加冕为“罗马人的皇帝”，标志着神圣罗马帝国的正式建立，并开创了德意志民族在欧洲的长期主导地位。",
         "enUS": "Pope John XII crowned Otto I 'Emperor of the Romans' in Rome, marking the official establishment of the Holy Roman Empire and initiating a long period of German dominance in Europe."
-      }
-    },
-    {
-      "id": "bd629de2-638b-47e6-b918-1f40b6da1947",
-      "date": "965",
-      "title": {
-        "zhCN": "拜占庭收复塞浦路斯",
-        "enUS": "Byzantine‘s Recapture of Cyprus"
-      },
-      "description": {
-        "zhCN": "拜占庭帝国从阿拉伯人手中完全收复了塞浦路斯岛，结束了该岛长期的阿拉伯-拜占庭共同管理局面。",
-        "enUS": "The Byzantine Empire fully recaptured the island of Cyprus from the Arabs, ending the island's long period of joint Arab-Byzantine administration."
       }
     },
     {
@@ -3865,6 +3805,18 @@
       }
     },
     {
+      "id": "e615c2d7-91f8-4301-9c6e-824da49833e1",
+      "date": "1096-08",
+      "title": {
+        "zhCN": "第一次十字军东征抵达君士坦丁堡",
+        "enUS": "First Crusade Arrives at Constantinople"
+      },
+      "description": {
+        "zhCN": "应拜占庭皇帝阿莱克修斯一世的求援，第一次十字军的军队陆续抵达君士坦丁堡。虽然为帝国收复部分失地，但十字军与拜占庭帝国之间的猜疑和冲突也埋下了深刻的裂痕。",
+        "enUS": "In response to a plea for help from Byzantine Emperor Alexios I, the armies of the First Crusade arrived at Constantinople. Although they helped the empire reclaim some lost territories, the suspicion and conflicts between the Crusaders and the Byzantine Empire created deep rifts."
+      }
+    },
+    {
       "id": "ffb08446-0792-4731-bedb-2aaf530a7f74",
       "date": "1099-07-15",
       "title": {
@@ -3886,18 +3838,6 @@
       "description": {
         "zhCN": "宋徽宗时期，宣和画院汇聚了大量优秀画家，画风精湛，成为中国绘画史上的一座高峰，徽宗本人也以瘦金体书法和绘画闻名。",
         "enUS": "During Emperor Huizong's reign, the Xuanhe Painting Academy gathered a large number of outstanding painters, whose exquisite style marked a peak in Chinese painting history. Huizong himself was renowned for his 'Slender Gold' calligraphy and painting."
-      }
-    },
-    {
-      "id": "ec2d02c0-7080-42c9-9aeb-0705e0aacc16",
-      "date": "1120",
-      "title": {
-        "zhCN": "伊本·图费勒出生",
-        "enUS": "Birth of Ibn Tufail"
-      },
-      "description": {
-        "zhCN": "著名阿拉伯安达卢斯哲学家、小说家、医生伊本·图费勒出生，他撰写了哲学小说《哈义·本·叶格赞》，对欧洲启蒙思想产生了一定影响。",
-        "enUS": "The renowned Arab-Andalusian philosopher, novelist, and physician Ibn Tufail was born. He authored the philosophical novel 'Hayy ibn Yaqdhan,' which had some influence on European Enlightenment thought."
       }
     },
     {
@@ -3934,18 +3874,6 @@
       "description": {
         "zhCN": "靖康之变后，宋徽宗第九子赵构在南京应天府（今河南商丘）即位，建立南宋，定都临安（今杭州），偏安江南。",
         "enUS": "After the Jingkang Incident, Zhao Gou, the ninth son of Emperor Huizong, ascended the throne in Nanjing Yingfu (present-day Shangqiu, Henan), establishing the Southern Song Dynasty. Its capital was Lin'an (present-day Hangzhou), where it remained in the south."
-      }
-    },
-    {
-      "id": "eaafd6f7-acc7-4c1c-8c3a-50dc0b58f263",
-      "date": "1130",
-      "title": {
-        "zhCN": "西西里王国建立",
-        "enUS": "Kingdom of Sicily Established"
-      },
-      "description": {
-        "zhCN": "诺曼人鲁杰罗二世将西西里伯国和意大利南部的诺曼领地合并，建立了西西里王国，融合了诺曼、拜占庭和阿拉伯文化。",
-        "enUS": "Roger II, a Norman, merged the County of Sicily with his Norman territories in Southern Italy to establish the Kingdom of Sicily, blending Norman, Byzantine, and Arab cultures."
       }
     },
     {
@@ -4006,18 +3934,6 @@
       "description": {
         "zhCN": "第二次十字军的军队途经拜占庭帝国前往圣地，其混乱的行为和与拜占庭皇帝曼努埃尔一世的摩擦加剧了东西方之间的不信任。",
         "enUS": "The armies of the Second Crusade passed through the Byzantine Empire on their way to the Holy Land. Their disorderly conduct and friction with Byzantine Emperor Manuel I intensified distrust between East and West."
-      }
-    },
-    {
-      "id": "cb0a9220-17d0-4134-bb2f-7b6738f78697",
-      "date": "1169-03",
-      "title": {
-        "zhCN": "萨拉丁占领埃及",
-        "enUS": "Saladin Occupies Egypt"
-      },
-      "description": {
-        "zhCN": "萨拉丁（萨拉赫丁·尤素福·伊本·艾优布）率领军队进入埃及，并逐渐控制了法蒂玛王朝的政权。",
-        "enUS": "Saladin (Salah ad-Din Yusuf ibn Ayyub) led his army into Egypt and gradually gained control of the Fatimid dynasty's government."
       }
     },
     {
@@ -4477,18 +4393,6 @@
       }
     },
     {
-      "id": "d31aa147-4da5-4b93-b702-9ae7a2c0c2c9",
-      "date": "1326",
-      "title": {
-        "zhCN": "奥斯曼帝国迁都布尔萨",
-        "enUS": "Ottoman Empire Moves Capital to Bursa"
-      },
-      "description": {
-        "zhCN": "奥斯曼一世之子奥尔汗一世攻陷拜占庭重镇布尔萨，并将其定为奥斯曼帝国的首个重要首都，标志着奥斯曼国家实力的进一步增强。",
-        "enUS": "Orhan I, son of Osman I, captured the important Byzantine city of Bursa and made it the Ottoman Empire's first significant capital, marking a further strengthening of the Ottoman state."
-      }
-    },
-    {
       "id": "369421ca-677b-4673-af05-db32539abeed",
       "date": "1333",
       "title": {
@@ -4597,18 +4501,6 @@
       }
     },
     {
-      "id": "35d6bc50-05fa-43db-80be-184559979b91",
-      "date": "1359",
-      "title": {
-        "zhCN": "穆拉德一世即位奥斯曼苏丹",
-        "enUS": "Murad I Ascends as Ottoman Sultan"
-      },
-      "description": {
-        "zhCN": "穆拉德一世即位奥斯曼苏丹，他继续奥斯曼帝国的扩张政策，建立近卫军，并开始向巴尔干半岛推进。",
-        "enUS": "Murad I ascended as Ottoman Sultan. He continued the Ottoman Empire's expansionist policies, established the Janissaries, and began advancing into the Balkan Peninsula."
-      }
-    },
-    {
       "id": "5e8acf9e-c47d-4e51-9740-63399db44a9c",
       "date": "1368-01-23",
       "title": {
@@ -4642,18 +4534,6 @@
       "description": {
         "zhCN": "帖木儿在中亚建立了帖木儿帝国，他自称是成吉思汗的继承者，并展开大规模军事征服，对伊斯兰世界和周边地区产生深远影响。",
         "enUS": "Timur established the Timurid Empire in Central Asia. Claiming to be a descendant of Genghis Khan, he embarked on vast military conquests, profoundly impacting the Islamic world and surrounding regions."
-      }
-    },
-    {
-      "id": "4c2b225b-26f4-4227-aa24-45c09db17036",
-      "date": "1373",
-      "title": {
-        "zhCN": "拜占庭帝国成为奥斯曼附庸",
-        "enUS": "Byzantine Empire Becomes Ottoman Vassal"
-      },
-      "description": {
-        "zhCN": "拜占庭皇帝约翰五世·帕里奥洛格斯被迫向奥斯曼苏丹穆拉德一世称臣纳贡，标志着拜占庭帝国彻底沦为奥斯曼帝国的附庸国。",
-        "enUS": "Byzantine Emperor John V Palaiologos was forced to become a vassal of Ottoman Sultan Murad I, marking the complete subjugation of the Byzantine Empire to the Ottoman Empire."
       }
     },
     {
@@ -4957,18 +4837,6 @@
       }
     },
     {
-      "id": "785c6706-faf0-45c1-8164-903f5daf4f1e",
-      "date": "1499",
-      "title": {
-        "zhCN": "奥斯曼-威尼斯战争开始",
-        "enUS": "Ottoman–Venetian War Begins"
-      },
-      "description": {
-        "zhCN": "奥斯曼帝国与威尼斯共和国之间爆发系列海上冲突，争夺地中海东部的控制权，体现了奥斯曼帝国在海上的扩张态势。",
-        "enUS": "A series of naval conflicts erupted between the Ottoman Empire and the Republic of Venice, contending for control over the Eastern Mediterranean and demonstrating the Ottoman Empire's expanding maritime power."
-      }
-    },
-    {
       "id": "5961c37c-3c6b-4c7f-ad79-9c21ef4c1303",
       "date": "1501",
       "title": {
@@ -5161,6 +5029,18 @@
       }
     },
     {
+      "id": "288e7a0b-5eb2-4bcf-a7f2-93b5d962e55a",
+      "date": "1588-07-29",
+      "title": {
+        "zhCN": "英国击败西班牙无敌舰队",
+        "enUS": "England defeats the Spanish Armada"
+      },
+      "description": {
+        "zhCN": "英国海军在英吉利海峡击败了西班牙的“无敌舰队”，此战标志着西班牙海上霸权的衰落和英国海上力量的崛起，也为英国在全球的殖民扩张铺平了道路。",
+        "enUS": "The English navy defeated the Spanish 'Invincible Armada' in the English Channel. This battle marked the decline of Spanish naval supremacy and the rise of English sea power, paving the way for Britain's global colonial expansion."
+      }
+    },
+    {
       "id": "5279c60d-3026-4fea-a540-bf676a0be4c5",
       "date": "1592-05-23",
       "title": {
@@ -5314,18 +5194,6 @@
       "description": {
         "zhCN": "德川幕府禁止葡萄牙人来日贸易，至此，除了对中国和荷兰的有限贸易外，日本几乎断绝了与所有西方国家的联系。锁国政策旨在根除基督教并维持幕府统治，塑造了江户时代独特的社会和文化。",
         "enUS": "The Tokugawa shogunate banned Portuguese traders from entering Japan. With this, Japan almost completely severed ties with all Western countries except for limited trade with China and the Netherlands. The seclusion policy aimed to eradicate Christianity and maintain the shogunate's rule, shaping the unique society and culture of the Edo period."
-      }
-    },
-    {
-      "id": "19ecb228-e96e-4a9f-9c9f-50ef7145ef7c",
-      "date": "1642",
-      "title": {
-        "zhCN": "奥斯曼帝国与威尼斯共和国签订《卡勒姆条约》",
-        "enUS": "Ottoman Empire Signs Treaty of Karlowitz with Republic of Venice"
-      },
-      "description": {
-        "zhCN": "奥斯曼帝国与威尼斯共和国签订《卡勒姆条约》，结束了旷日持久的克里特战争，克里特岛最终落入奥斯曼帝国手中，进一步巩固了其在地中海东部的霸权。",
-        "enUS": "The Ottoman Empire and the Republic of Venice signed the Treaty of Karlowitz, ending the protracted Cretan War. Crete ultimately fell to the Ottoman Empire, further solidifying its hegemony in the Eastern Mediterranean."
       }
     },
     {
@@ -5557,18 +5425,6 @@
       }
     },
     {
-      "id": "feacd331-bd1d-4bdc-b396-a05827bc2b29",
-      "date": "1736",
-      "title": {
-        "zhCN": "阿夫沙尔王朝建立",
-        "enUS": "Afsharid Dynasty Established"
-      },
-      "description": {
-        "zhCN": "纳迪尔沙阿废黜了萨法维王朝的最后一位沙阿，建立了阿夫沙尔王朝，短暂地恢复了波斯的统一和军事强权，并对印度进行了劫掠。",
-        "enUS": "Nader Shah deposed the last Safavid Shah and established the Afsharid Dynasty, briefly restoring Persia's unity and military power, and engaging in successful campaigns, including a significant invasion of India."
-      }
-    },
-    {
       "id": "e967c1e2-e6d9-41b1-b957-b0af3022b616",
       "date": "1739-02-13",
       "title": {
@@ -5638,18 +5494,6 @@
       "description": {
         "zhCN": "叶卡捷琳娜二世通过政变登基成为俄罗斯女皇，在其统治下，俄罗斯帝国版图扩张，文化繁荣，成为欧洲主要强国之一。",
         "enUS": "Catherine II ascended to the throne as Empress of Russia through a coup. Under her reign, the Russian Empire expanded its territory, experienced cultural flourishing, and became one of Europe's major powers."
-      }
-    },
-    {
-      "id": "ebe60fd8-e765-47d5-955b-fbf30714cf19",
-      "date": "1779",
-      "title": {
-        "zhCN": "卡扎尔王朝在波斯建立",
-        "enUS": "Qajar Dynasty Established in Persia"
-      },
-      "description": {
-        "zhCN": "阿迦·穆罕默德汗建立卡扎尔王朝，统一了波斯并定都德黑兰，结束了阿夫沙尔王朝后的混乱局面，但国家实力已远不如从前。",
-        "enUS": "Agha Mohammad Khan established the Qajar Dynasty, unifying Persia and making Tehran its capital. This ended the chaotic period following the Afsharid Dynasty, though the country's power was significantly diminished compared to its past."
       }
     },
     {
@@ -5989,18 +5833,6 @@
       }
     },
     {
-      "id": "ed1b5389-f44c-43e2-8217-1d0a1ae9fb58",
-      "date": "1881",
-      "title": {
-        "zhCN": "法国占领突尼斯",
-        "enUS": "France Occupies Tunisia"
-      },
-      "description": {
-        "zhCN": "法国以保护其在阿尔及利亚的利益为由，入侵并占领了突尼斯，使其成为法国的保护国，进一步扩大了法国在北非的殖民势力。",
-        "enUS": "France invaded and occupied Tunisia, citing the protection of its interests in Algeria. Tunisia became a French protectorate, further expanding French colonial influence in North Africa."
-      }
-    },
-    {
       "id": "20e20661-7547-4069-ad69-a98790c515f1",
       "date": "1882",
       "title": {
@@ -6262,6 +6094,18 @@
       "description": {
         "zhCN": "弗拉基米尔·列宁领导的布尔什维克党在俄国发动武装起义，推翻了临时政府，建立了世界上第一个社会主义国家。",
         "enUS": "The Bolshevik Party, led by Vladimir Lenin, launched an armed uprising in Russia, overthrowing the Provisional Government and establishing the world's first socialist state."
+      }
+    },
+    {
+      "id": "8f550e86-7f25-48da-9077-09e7f2e588b0",
+      "date": "1918",
+      "title": {
+        "zhCN": "奥斯曼帝国解体",
+        "enUS": "Dissolution of the Ottoman Empire"
+      },
+      "description": {
+        "zhCN": "在第一次世界大战战败后，奥斯曼帝国被协约国瓜分。帝国疆域被分割为多个现代国家，如土耳其、叙利亚、伊拉克等。这一事件标志着伊斯兰世界最后一个强大帝国的终结，并开启了中东地区由西方列强制定的新政治格局。",
+        "enUS": "Following its defeat in World War I, the Ottoman Empire was partitioned by the Allied powers. Its territories were divided into several modern nation-states, such as Turkey, Syria, and Iraq. This event marked the end of the last powerful Islamic empire and initiated a new political order in the Middle East shaped by Western colonial powers."
       }
     },
     {
@@ -6795,7 +6639,6 @@
         "5db9851b-f175-496d-bcda-a74cef643601",
         "1ed064a3-42fd-49db-b6db-56b62ca33dc0",
         "c84d8406-aaf7-4262-8dcf-547b29ce3939",
-        "a3306b15-0eb4-4f16-8f67-0f56989a075e",
         "87806c06-623a-4e8e-8acb-c77a95bbe69c",
         "a254c2d8-6a4a-4ac0-8465-3f82684ade91",
         "8b99b814-dd6a-4ff1-ab40-ce19fd730347",
@@ -6877,7 +6720,27 @@
         "zhCN": "以明治维新（1868年）为起点，建立君主立宪制，经历军国主义扩张（1931-1945年）及战后民主化改革，形成现代政治经济体系。涵盖明治、大正、昭和、平成及令和时代。",
         "enUS": "Beginning with the Meiji Restoration (1868 CE), Japan transitioned to a constitutional monarchy, underwent militarization (1931-1945) and postwar democratization, forming a modern political-economic system. Includes Meiji, Taishō, Shōwa, Heisei, and Reiwa eras."
       },
-      "events": []
+      "events": [
+        "62af453b-4640-463c-bedf-6bb200199920",
+        "9b3b5c17-9ecf-4752-866f-21df70dac6da",
+        "b68e0311-b16e-4d14-b1f2-de66b7a10d36",
+        "848a0c2e-f31f-4da7-8410-613f2b9b824b",
+        "efe61b75-57be-4634-a5e8-41400378f6fc",
+        "69272b4b-639d-4461-9004-5c9be2bd563c",
+        "cb0a1caa-6ee3-427a-830d-e7021f485aaf",
+        "7b2f7940-100f-4c75-876b-311236581dfe",
+        "b39da528-eda0-4e05-a6fa-ab9d3af30d75",
+        "fb2394d7-e9a4-4f88-8af3-4479e0ed0ea4",
+        "0b6c27e4-5a98-4c3c-a68a-a95ab51e35db",
+        "8c75edf9-532e-48ba-ab59-9c28965b8ab9",
+        "a1c842da-691c-4021-bc9b-c67a4af8518d",
+        "eef3fde6-6382-4f5c-afb9-c954a6d02249",
+        "01f2dc92-a7bd-4648-90a6-58076d5479a0",
+        "87a9a69b-cbe1-458e-ad5d-030814f41c66",
+        "42b3f8ed-9ffc-489f-92bb-68c1d863a002",
+        "7193b3a4-7522-4d09-bd7c-a8ae39118b2f",
+        "d321b485-2c88-4f43-a155-3c6ff07d1327"
+      ]
     },
     {
       "id": "43cb5812-fe15-41e7-8f7c-f300bb4fa59e",
@@ -6942,6 +6805,7 @@
         "c37635a2-ea62-4eaa-aa27-a2f36ccc431d",
         "20c7d9ad-102e-4d87-88dc-8d39ea292afb",
         "05c5ec6f-51bb-4e90-ac6a-bc7cd2047e16",
+        "cde75919-22af-40a9-a6a9-ac747d38a56c",
         "a89d6ccb-9de9-48fe-9419-bf31f2ad17b5",
         "842ddbf7-ab7e-4a36-87ca-78c04c07bde2",
         "b5448610-598e-4636-a1ea-d54f9250e624",
@@ -6977,7 +6841,6 @@
         "61b67e70-35ca-4d5a-8208-95291e563f62",
         "d9af4790-850b-4e82-8f83-2982180ebe11",
         "5a9ccdad-787a-4df6-a226-313251a029d6",
-        "264cfa5c-2c84-4be3-bfc8-564c41258c74",
         "b724054e-6cd4-4bb9-81ea-113ed6663066",
         "3e3710a6-032d-43d0-b239-342b1a4c6bf3",
         "db42e376-2eff-4509-b080-e07293269782",
@@ -7061,7 +6924,6 @@
         "17943fc2-1448-4718-b6e4-2f19a701c455",
         "438d8045-5427-4efd-82fe-e46f05815100",
         "10f53acb-cffb-4d9d-bc5f-44402086b2c0",
-        "5a6b7f5c-0316-467f-bd3a-86f23d581d33",
         "2bea2c14-02ec-4637-99a9-980466d6a7b8",
         "6146410f-6409-42da-94a5-eeee2d86d07d",
         "c0cdf688-07a5-4dff-b4c9-b32041dfebbc",
@@ -7070,14 +6932,13 @@
         "e288e975-129e-4e98-b297-434c4e51aa0e",
         "f06a3c13-23b7-4afe-83c1-c9b9709c651c",
         "6b8d887d-921c-4119-a1f8-949d797344ec",
-        "2dd34cdd-a9f2-491b-a12d-7124e1db83b2",
+        "e1fa0f26-c906-42e2-99d1-77aa9bd4023e",
         "50dea355-0002-4e6d-bdea-366d6759c0ba",
         "0c814a8b-0199-432c-a0e9-21a401a516b4",
         "3a59a275-228f-4579-9bc3-c176c8d6f5e6",
         "525b72bb-62bd-463a-891b-aa17fe92d773",
         "b02ec428-189c-4208-aaf4-7bdda920230a",
         "991ac1ad-dc6f-4e4c-a8b0-4de6988161ad",
-        "bd629de2-638b-47e6-b918-1f40b6da1947",
         "e045f49f-e3e5-4f73-81a0-32ae105b7a45",
         "3123bc00-10ef-4883-8019-143fd148dc2d",
         "919cbbf7-58b7-4f90-a6c3-b1b25554ee4b",
@@ -7088,6 +6949,7 @@
         "501545b2-ed77-41c0-8c77-a940d67626c8",
         "aae99f7f-798a-49f2-8c4b-8bb7cd42f360",
         "6d5e7067-e00b-47d6-bab8-0d3df7dca8a6",
+        "e615c2d7-91f8-4301-9c6e-824da49833e1",
         "ecc04499-117a-46be-9cb8-fbfd9d86725d",
         "5db1add0-077e-433b-a007-427c75f46a5f",
         "61a6f7a8-69f0-4516-b3e5-f0fe7d7c7339",
@@ -7099,11 +6961,9 @@
         "ccdcff9d-d6fd-4e73-9a09-5be2e996ea9e",
         "ea039ea8-e903-4546-b479-83989ae2e14c",
         "cf193fee-535c-460c-a4b6-d8fe515582c5",
-        "d31aa147-4da5-4b93-b702-9ae7a2c0c2c9",
         "6b522bfd-8cda-4a45-82f7-10e552b50c3a",
         "2de2386a-dc84-4b5c-9819-e98f7275e89b",
         "9508af33-dbb4-4746-bae1-2d9c59d98a06",
-        "4c2b225b-26f4-4227-aa24-45c09db17036",
         "20e0be12-5952-4c18-8d60-a67d4a2aa038",
         "16d6af93-774f-4f61-8df5-b77ccc7bf95c",
         "0ee1df64-b117-4d93-a799-7a02c547ad26",
@@ -7139,26 +6999,20 @@
         "ba97be5b-3d3a-4953-a08b-8fe0fd748e99",
         "17943fc2-1448-4718-b6e4-2f19a701c455",
         "adde50d1-dbcb-4627-83c4-7e20b3f61b65",
-        "5a6b7f5c-0316-467f-bd3a-86f23d581d33",
         "448bc269-e836-4756-97a8-7ab7bbff1c0c",
         "fba24e01-dca9-4bd6-8a1c-0596a4d1efc1",
         "61cd9072-ef17-418a-96e0-455d7183235d",
         "a268f1c5-804f-450b-9c74-eb037158b107",
         "ce3c53c0-0cc8-4887-b2a5-808484c20f46",
-        "cbcb403c-9c39-4294-9db8-e7dad2ab6f96",
         "0ec1e14b-77de-49ef-a16b-a44fc15edd8b",
         "e288e975-129e-4e98-b297-434c4e51aa0e",
         "f06a3c13-23b7-4afe-83c1-c9b9709c651c",
-        "f55d9196-e98a-42df-b1f9-5395a1443455",
-        "2dd34cdd-a9f2-491b-a12d-7124e1db83b2",
         "763903fc-5162-4c12-b726-c41b52af817d",
         "304f31e7-ecc1-4160-9efb-0cbd6d3935f9",
-        "53ad92fb-0985-4bcf-9f09-5ae0053f4df4",
         "2d619ea9-31dc-4005-be37-1ccfc032d692",
         "5f14a74f-1ef3-4e3f-ba00-52c43804e17a",
         "05198205-3d27-460d-9996-4ce017d27412",
         "991ac1ad-dc6f-4e4c-a8b0-4de6988161ad",
-        "bd629de2-638b-47e6-b918-1f40b6da1947",
         "e045f49f-e3e5-4f73-81a0-32ae105b7a45",
         "137bee96-4c9d-4515-bea1-e7e1b2250df9",
         "f2e6b461-5313-4d0d-ac9d-56c137f6147f",
@@ -7167,9 +7021,7 @@
         "7209d149-d3d7-44a2-abed-9e5d267e465f",
         "42ae247e-1902-43ce-b886-00c4be30c11a",
         "ffb08446-0792-4731-bedb-2aaf530a7f74",
-        "ec2d02c0-7080-42c9-9aeb-0705e0aacc16",
         "ad03a4dd-f377-4696-bcad-5ea2dbfd6e77",
-        "cb0a9220-17d0-4134-bb2f-7b6738f78697",
         "e1aafba1-6865-481d-95a4-31c42496c5c4",
         "1527738a-72ad-4492-a86e-167105c16260",
         "091bf408-c1eb-4669-8d40-bea70dd0e50b",
@@ -7179,16 +7031,12 @@
         "0cb9d901-79fc-483b-ac16-31823b104cdb",
         "3c4358a3-50b8-4361-b096-eee6a0fd3ef2",
         "4b393c2e-c74f-49f9-95b1-6939f8d82a45",
-        "d31aa147-4da5-4b93-b702-9ae7a2c0c2c9",
-        "35d6bc50-05fa-43db-80be-184559979b91",
         "f60025dd-4d19-4558-bdd2-33378dcbca6d",
-        "4c2b225b-26f4-4227-aa24-45c09db17036",
         "5117ca52-24cd-4ae2-9b6f-4cf08d137ef6",
         "c7ff05c7-2e5e-4e93-880c-586e58f47aa9",
         "4cac5d1f-3969-48a9-b160-e2a626410daf",
         "9b51ffd9-0ff1-46f0-a147-c72d82dab756",
         "e224b180-3815-4928-b708-2d4949c1c21b",
-        "785c6706-faf0-45c1-8164-903f5daf4f1e",
         "5961c37c-3c6b-4c7f-ad79-9c21ef4c1303",
         "56138dba-36d5-436d-960c-c55e6935666b",
         "46e8a381-3ea5-4369-94c1-f3c7f698fe0a",
@@ -7199,23 +7047,20 @@
         "37f46534-8c44-40b3-bfb1-59957fe233f8",
         "f702731a-74e2-4a80-8b7d-f8240c84205a",
         "774b31e2-b83f-4a07-9a62-bc29f75beb3f",
-        "19ecb228-e96e-4a9f-9c9f-50ef7145ef7c",
         "9808beca-9f27-42da-89d9-6ced75a30162",
         "af702b81-bac0-4690-8ebd-289013d10d88",
-        "feacd331-bd1d-4bdc-b396-a05827bc2b29",
         "e967c1e2-e6d9-41b1-b957-b0af3022b616",
         "fbd6b741-9192-47ed-a83e-11c6af99f2ce",
-        "ebe60fd8-e765-47d5-955b-fbf30714cf19",
         "933f04d5-f4b0-4727-b491-e5c0d6ad3928",
         "9639520e-81b6-4459-ae58-b13db8c19549",
         "218f9205-cc7f-4798-932d-0152ac7019f9",
         "dbbaf247-1b57-4114-8d04-59518dcf11f5",
         "544990e5-c8b7-4d50-b388-9508c278a863",
         "cf22709f-c35c-4d04-8099-a48eb39ad0bd",
-        "ed1b5389-f44c-43e2-8217-1d0a1ae9fb58",
         "20e20661-7547-4069-ad69-a98790c515f1",
         "b3face8a-12a5-417f-abb6-97fb506f0677",
         "99282239-031c-402f-a77f-904c4d66cefa",
+        "8f550e86-7f25-48da-9077-09e7f2e588b0",
         "acf71c54-b371-4aec-9655-994995d96204",
         "b6baad34-f0bd-466f-afac-42c6e7e4af90",
         "1f192301-40e4-4f45-a343-46629f595e0f",
@@ -7300,53 +7145,6 @@
       ]
     },
     {
-      "id": "892f5cf2-9a6f-40a8-8e5f-7711d18f0989",
-      "name": {
-        "zhCN": "近代日本",
-        "enUS": "Modern Japan"
-      },
-      "color": "#B22222",
-      "description": {
-        "zhCN": "1868年明治维新至1945年二战结束，日本通过明治维新实现现代化和军事扩张，建立大日本帝国并参与两次世界大战。",
-        "enUS": "From 1868 (Meiji Restoration) to 1945 (end of WWII), Japan achieved modernization and military expansion through the Meiji Restoration, establishing the Empire of Japan and participating in two World Wars."
-      },
-      "events": [
-        "62af453b-4640-463c-bedf-6bb200199920",
-        "9b3b5c17-9ecf-4752-866f-21df70dac6da",
-        "b68e0311-b16e-4d14-b1f2-de66b7a10d36",
-        "848a0c2e-f31f-4da7-8410-613f2b9b824b",
-        "69272b4b-639d-4461-9004-5c9be2bd563c",
-        "cb0a1caa-6ee3-427a-830d-e7021f485aaf",
-        "7b2f7940-100f-4c75-876b-311236581dfe",
-        "b39da528-eda0-4e05-a6fa-ab9d3af30d75",
-        "fb2394d7-e9a4-4f88-8af3-4479e0ed0ea4",
-        "0b6c27e4-5a98-4c3c-a68a-a95ab51e35db",
-        "8c75edf9-532e-48ba-ab59-9c28965b8ab9"
-      ]
-    },
-    {
-      "id": "335cd87d-3dab-453c-b583-f84bfd3daad3",
-      "name": {
-        "zhCN": "现代日本",
-        "enUS": "Contemporary Japan"
-      },
-      "color": "#DC143C",
-      "description": {
-        "zhCN": "1945年二战结束至今，日本在战后重建中迅速崛起为经济强国，并在科技、文化领域具有全球影响力。",
-        "enUS": "From 1945 (end of WWII) to present, Japan rapidly rose as an economic power during postwar reconstruction, and maintains global influence in technology and culture."
-      },
-      "events": [
-        "8c75edf9-532e-48ba-ab59-9c28965b8ab9",
-        "a1c842da-691c-4021-bc9b-c67a4af8518d",
-        "eef3fde6-6382-4f5c-afb9-c954a6d02249",
-        "01f2dc92-a7bd-4648-90a6-58076d5479a0",
-        "87a9a69b-cbe1-458e-ad5d-030814f41c66",
-        "42b3f8ed-9ffc-489f-92bb-68c1d863a002",
-        "7193b3a4-7522-4d09-bd7c-a8ae39118b2f",
-        "d321b485-2c88-4f43-a155-3c6ff07d1327"
-      ]
-    },
-    {
       "id": "b2118957-ce60-46ea-9089-c5d3a2ef0974",
       "name": {
         "zhCN": "中世纪欧洲",
@@ -7366,7 +7164,6 @@
         "6605fa22-0799-4023-a3f6-b05d8d599507",
         "a34c750b-477d-45d0-bc28-6b1e26a3a28b",
         "c6765222-3b60-40a3-a98e-88e6cd9f1384",
-        "1f471065-748d-47d3-ab77-2a6b48dde56c",
         "a9dcc33d-d130-4e01-a0da-0b76c594c3f6",
         "f7b3ec1a-bc1a-4081-a3b8-125251f89bdd",
         "d71a3d0d-c35d-42a0-968f-e853a36c7d8f",
@@ -7386,6 +7183,7 @@
         "9740667c-540a-4647-ad22-e9e2dfb5d64c",
         "5c35de48-2c2b-4f63-9188-df40252ef7bd",
         "50c780ad-06e9-4013-b162-1ae74986a200",
+        "0061c075-fab5-477a-b4e8-0c8d792ae20c",
         "697a5eeb-31a1-40d3-8f97-b78b798671f9",
         "79773752-99bd-440d-ae74-2b70a60051a8",
         "9bc225f0-b131-49e4-b841-eca08dd68c06",
@@ -7401,8 +7199,9 @@
         "1b40acf6-e396-49e6-bb02-3661b3a951dd",
         "6d5e7067-e00b-47d6-bab8-0d3df7dca8a6",
         "610977d0-776d-4fe2-869a-845918322433",
+        "e615c2d7-91f8-4301-9c6e-824da49833e1",
+        "ffb08446-0792-4731-bedb-2aaf530a7f74",
         "9a1914a3-0fcb-4a8a-ad39-316ea65d945f",
-        "eaafd6f7-acc7-4c1c-8c3a-50dc0b58f263",
         "51283acf-21ad-42cb-8110-46bb72e8b4a9",
         "ad03a4dd-f377-4696-bcad-5ea2dbfd6e77",
         "3561735e-1caa-42fd-a73f-f7456b80a56a",
@@ -7459,6 +7258,7 @@
         "25439028-0415-4d03-bb2f-5fc32e4a316a",
         "a8382078-8018-417a-9b4c-58b9594630a9",
         "6d6d7eec-edfd-496b-a415-916b2a91aa29",
+        "288e7a0b-5eb2-4bcf-a7f2-93b5d962e55a",
         "3e6e5fca-4820-4dbb-a1a5-6feb7f35526b",
         "480015ab-1b11-43ed-b160-d9c8892e20a7",
         "37f46534-8c44-40b3-bfb1-59957fe233f8",
@@ -7498,15 +7298,22 @@
         "a997dd34-8043-4d66-a10d-4a23762b77a2",
         "218f9205-cc7f-4798-932d-0152ac7019f9",
         "c76f9df6-962f-42f1-9251-a028c6bc5b55",
+        "2026d3b1-824e-450d-833a-bb4670b52c2a",
+        "d30f7a53-ab4f-4727-8e0d-5879d396fb1a",
         "46932065-d18d-4887-b48c-49d68ed13e12",
         "544990e5-c8b7-4d50-b388-9508c278a863",
+        "541436b5-22cf-446b-8912-3898d9bb1e06",
+        "426bf008-283b-4870-bc06-921e72863e3d",
         "347cd14d-749b-4b16-b973-080af6cea3fe",
         "cf22709f-c35c-4d04-8099-a48eb39ad0bd",
         "b45ab877-9eb9-4988-b210-98b50615c635",
-        "ed1b5389-f44c-43e2-8217-1d0a1ae9fb58",
         "20e20661-7547-4069-ad69-a98790c515f1",
+        "bebc0c5f-bbd3-41cc-bcc4-7e87a97dc696",
+        "45fd0679-362f-4f51-be4a-3213b44cdd03",
+        "ea411bd7-6b99-4e47-87ac-b9c066f40ab4",
         "31af3262-832c-4d9b-8dfd-0fb07808e45e",
         "fcee0841-411d-4aaf-92d0-f4811ed21d08",
+        "8f550e86-7f25-48da-9077-09e7f2e588b0",
         "546b06a8-bfb8-4679-8dd0-596aeb890089",
         "2d927334-be11-4d01-b8f9-03f17c142ac9",
         "14b35ec2-0867-4d6b-9991-e6690d6434bd",
@@ -7583,6 +7390,7 @@
         "55f290bd-c253-429e-a012-a2d4a592c2c8",
         "6b8d887d-921c-4119-a1f8-949d797344ec",
         "304f31e7-ecc1-4160-9efb-0cbd6d3935f9",
+        "0061c075-fab5-477a-b4e8-0c8d792ae20c",
         "9edf15ee-5772-499c-9742-ffa4396734a9",
         "f2e6b461-5313-4d0d-ac9d-56c137f6147f",
         "8f881068-3247-4ddb-96a7-53a6868ba7b2",
@@ -7592,9 +7400,7 @@
         "dc48a688-08d8-4268-84fe-6533f33fd8af",
         "610977d0-776d-4fe2-869a-845918322433",
         "2af782aa-ac94-4302-be5e-dd95db1f2925",
-        "ec2d02c0-7080-42c9-9aeb-0705e0aacc16",
         "9a1914a3-0fcb-4a8a-ad39-316ea65d945f",
-        "eaafd6f7-acc7-4c1c-8c3a-50dc0b58f263",
         "51283acf-21ad-42cb-8110-46bb72e8b4a9",
         "3817839b-caac-44ee-8ba8-2768bd8d5e8a",
         "2009fe18-759b-482e-9fda-c3c781393921",
@@ -7674,6 +7480,7 @@
         "05c5ec6f-51bb-4e90-ac6a-bc7cd2047e16",
         "424f113d-4286-44b8-a41c-899ddb91a340",
         "6d512dde-c4b1-4bfd-a06f-33e1fe07c3eb",
+        "cde75919-22af-40a9-a6a9-ac747d38a56c",
         "b56b7241-1006-4a3b-9a04-681e2fda33ba",
         "121edda3-da00-4872-91a9-b78331ea33c5",
         "42b78e6f-2135-4b7c-9286-318c46a21cc2",
@@ -7776,7 +7583,6 @@
         "81816bc2-31a4-4fa9-a092-66f575d60b71",
         "15bec099-d393-45cd-9d66-10770d1dee94",
         "5f832991-05d3-4e03-9cca-31794b093c31",
-        "1f471065-748d-47d3-ab77-2a6b48dde56c",
         "988a078b-477e-4eff-91b5-b83decf743ea",
         "b00eaae8-91e9-43d6-b3fa-c5c9a96be0a8",
         "b0d7c6f4-9c13-40dc-b375-85f0759d483c",
@@ -7800,7 +7606,6 @@
         "438d8045-5427-4efd-82fe-e46f05815100",
         "10f53acb-cffb-4d9d-bc5f-44402086b2c0",
         "adde50d1-dbcb-4627-83c4-7e20b3f61b65",
-        "5a6b7f5c-0316-467f-bd3a-86f23d581d33",
         "448bc269-e836-4756-97a8-7ab7bbff1c0c",
         "2bea2c14-02ec-4637-99a9-980466d6a7b8",
         "fba24e01-dca9-4bd6-8a1c-0596a4d1efc1",
@@ -7817,7 +7622,6 @@
         "dc4d5842-4dee-4d72-b43b-d814a093070f",
         "c0cdf688-07a5-4dff-b4c9-b32041dfebbc",
         "c9c10c07-9663-4f63-99fd-ff43036bf263",
-        "cbcb403c-9c39-4294-9db8-e7dad2ab6f96",
         "1b939de2-d23e-478b-a9c1-e80f44bdb5b0",
         "f91b9904-06d8-40e1-8c98-d8c69aa95cd7",
         "f031420b-0f60-45e1-92a3-305854d36f98",
@@ -7825,13 +7629,12 @@
         "abc99f42-6fff-4e9a-8899-5804c1b8bb9f",
         "e288e975-129e-4e98-b297-434c4e51aa0e",
         "f06a3c13-23b7-4afe-83c1-c9b9709c651c",
-        "f55d9196-e98a-42df-b1f9-5395a1443455",
         "55f290bd-c253-429e-a012-a2d4a592c2c8",
         "6b8d887d-921c-4119-a1f8-949d797344ec",
         "47fe0fc5-734c-4763-b18a-d43994cebd03",
         "bd051591-93b1-4399-a0b2-3df722cf99cb",
         "8067a3c5-5882-496f-bf53-f5f05e5733c8",
-        "2dd34cdd-a9f2-491b-a12d-7124e1db83b2",
+        "e1fa0f26-c906-42e2-99d1-77aa9bd4023e",
         "763903fc-5162-4c12-b726-c41b52af817d",
         "9740667c-540a-4647-ad22-e9e2dfb5d64c",
         "304f31e7-ecc1-4160-9efb-0cbd6d3935f9",
@@ -7839,10 +7642,10 @@
         "5c35de48-2c2b-4f63-9188-df40252ef7bd",
         "50dea355-0002-4e6d-bdea-366d6759c0ba",
         "50c780ad-06e9-4013-b162-1ae74986a200",
-        "53ad92fb-0985-4bcf-9f09-5ae0053f4df4",
         "809dd8aa-ca14-47a3-8f7c-d242806aac18",
         "0c814a8b-0199-432c-a0e9-21a401a516b4",
         "2d619ea9-31dc-4005-be37-1ccfc032d692",
+        "0061c075-fab5-477a-b4e8-0c8d792ae20c",
         "697a5eeb-31a1-40d3-8f97-b78b798671f9",
         "3a59a275-228f-4579-9bc3-c176c8d6f5e6",
         "7e180f55-0788-4064-8701-f099f148c728",
@@ -7858,7 +7661,6 @@
         "33e97695-546a-48ae-b0b8-d44a22296462",
         "991ac1ad-dc6f-4e4c-a8b0-4de6988161ad",
         "9edf15ee-5772-499c-9742-ffa4396734a9",
-        "bd629de2-638b-47e6-b918-1f40b6da1947",
         "e045f49f-e3e5-4f73-81a0-32ae105b7a45",
         "137bee96-4c9d-4515-bea1-e7e1b2250df9",
         "3123bc00-10ef-4883-8019-143fd148dc2d",
@@ -7888,16 +7690,15 @@
         "42ae247e-1902-43ce-b886-00c4be30c11a",
         "6d5e7067-e00b-47d6-bab8-0d3df7dca8a6",
         "610977d0-776d-4fe2-869a-845918322433",
+        "e615c2d7-91f8-4301-9c6e-824da49833e1",
         "ffb08446-0792-4731-bedb-2aaf530a7f74",
         "9a1914a3-0fcb-4a8a-ad39-316ea65d945f",
         "ea7076c0-fc46-48b3-aa6c-2df52b28fd54",
         "7ac78835-1af8-4393-a786-dda6688b9815",
-        "eaafd6f7-acc7-4c1c-8c3a-50dc0b58f263",
         "5db9851b-f175-496d-bcda-a74cef643601",
         "ad03a4dd-f377-4696-bcad-5ea2dbfd6e77",
         "3561735e-1caa-42fd-a73f-f7456b80a56a",
         "ecc04499-117a-46be-9cb8-fbfd9d86725d",
-        "cb0a9220-17d0-4134-bb2f-7b6738f78697",
         "e1aafba1-6865-481d-95a4-31c42496c5c4",
         "5db1add0-077e-433b-a007-427c75f46a5f",
         "61a6f7a8-69f0-4516-b3e5-f0fe7d7c7339",
@@ -7932,7 +7733,6 @@
         "1033f1ce-f51c-4fc9-9824-de3d1dc6405c",
         "9ead4741-48d0-457a-9f33-df70b1f56ea4",
         "cf193fee-535c-460c-a4b6-d8fe515582c5",
-        "d31aa147-4da5-4b93-b702-9ae7a2c0c2c9",
         "369421ca-677b-4673-af05-db32539abeed",
         "f5a491cc-f868-41b7-977b-072d04e7dd0d",
         "a183b8e5-f649-4269-b149-91618fb63814",
@@ -7940,11 +7740,9 @@
         "4a3ad232-d63d-412e-8744-dabf18acfcd2",
         "9508af33-dbb4-4746-bae1-2d9c59d98a06",
         "91752821-bf31-478a-9d8d-fa6c1a8ebb95",
-        "35d6bc50-05fa-43db-80be-184559979b91",
         "5e8acf9e-c47d-4e51-9740-63399db44a9c",
         "772009c2-56a1-442a-8c28-9b196d12fcc4",
         "f60025dd-4d19-4558-bdd2-33378dcbca6d",
-        "4c2b225b-26f4-4227-aa24-45c09db17036",
         "6ced8b5f-cf97-4c8f-b7cc-d098af310a79",
         "f47f6c6c-577a-4f09-b1f6-5e8a14dfee53",
         "5117ca52-24cd-4ae2-9b6f-4cf08d137ef6",
@@ -7969,7 +7767,6 @@
         "808fad3b-58ed-406d-882b-e0a468ac4eeb",
         "e224b180-3815-4928-b708-2d4949c1c21b",
         "d2b9c7eb-af3b-46b5-9646-d96ef5e68bf6",
-        "785c6706-faf0-45c1-8164-903f5daf4f1e",
         "5961c37c-3c6b-4c7f-ad79-9c21ef4c1303",
         "4a070d60-8ad4-4dae-b4d4-958fa8fa8a42",
         "56138dba-36d5-436d-960c-c55e6935666b",
@@ -7983,6 +7780,7 @@
         "a9315a83-a8b6-4be8-bebc-daa638624a23",
         "6d6d7eec-edfd-496b-a415-916b2a91aa29",
         "60d1fcb3-2e16-4d34-99fb-96c97146ff81",
+        "288e7a0b-5eb2-4bcf-a7f2-93b5d962e55a",
         "5279c60d-3026-4fea-a540-bf676a0be4c5",
         "3e6e5fca-4820-4dbb-a1a5-6feb7f35526b",
         "4e41ea0b-7c2a-4730-9d3a-c58f642af58c",
@@ -7995,7 +7793,6 @@
         "fbc87880-725c-485a-89bd-28f2a4ab6f00",
         "2ab76e29-7290-409e-8a1e-f8c6557d5cd9",
         "d3258331-de22-43ae-92c4-79e95315173a",
-        "19ecb228-e96e-4a9f-9c9f-50ef7145ef7c",
         "bf3dcb4f-98db-4dd0-8090-b6c2be3b7889",
         "e299dbfd-5e89-4abc-9f79-88ced545404f",
         "675b9ada-98d9-4002-ad25-9bc84c6b9545",
@@ -8013,14 +7810,12 @@
         "0c4d25bd-868d-4479-a4ab-0d233023a4dd",
         "d2661752-0c39-4eb3-8798-e9acf1c72298",
         "af702b81-bac0-4690-8ebd-289013d10d88",
-        "feacd331-bd1d-4bdc-b396-a05827bc2b29",
         "e967c1e2-e6d9-41b1-b957-b0af3022b616",
         "27451de1-1798-461f-90e2-f22d7c7284e0",
         "17a4aeff-1b2c-4e64-9b16-360bb89590ba",
         "d329258f-c55f-4c4e-b9a1-2044bae8eeb5",
         "fbd6b741-9192-47ed-a83e-11c6af99f2ce",
         "c9282457-f3af-4676-87b3-225fd34aa97a",
-        "ebe60fd8-e765-47d5-955b-fbf30714cf19",
         "bca8d95c-dd2a-437b-8b3f-dbd17a629a67",
         "4b9a94e1-4630-450e-afa7-d02e7a986812",
         "919c0103-c577-43da-ae08-40afb8588073",
@@ -8048,7 +7843,6 @@
         "62af453b-4640-463c-bedf-6bb200199920",
         "b45ab877-9eb9-4988-b210-98b50615c635",
         "9b3b5c17-9ecf-4752-866f-21df70dac6da",
-        "ed1b5389-f44c-43e2-8217-1d0a1ae9fb58",
         "20e20661-7547-4069-ad69-a98790c515f1",
         "b68e0311-b16e-4d14-b1f2-de66b7a10d36",
         "848a0c2e-f31f-4da7-8410-613f2b9b824b",
@@ -8070,6 +7864,7 @@
         "eb4ad88c-bcce-4d4d-ba9a-91584dc0dfd4",
         "f8a7d5b4-6a45-44dd-9106-c12b718cd9a4",
         "fcee0841-411d-4aaf-92d0-f4811ed21d08",
+        "8f550e86-7f25-48da-9077-09e7f2e588b0",
         "546b06a8-bfb8-4679-8dd0-596aeb890089",
         "08bff2ca-1e11-4abf-a9b4-e74dfcb3f06d",
         "acf71c54-b371-4aec-9655-994995d96204",
@@ -8127,7 +7922,6 @@
         "d71a3d0d-c35d-42a0-968f-e853a36c7d8f",
         "f9eb6154-9346-48d1-bdb6-9ad4ffecbf8f",
         "0ec1e14b-77de-49ef-a16b-a44fc15edd8b",
-        "a3306b15-0eb4-4f16-8f67-0f56989a075e",
         "f1146b8f-723c-4d71-9152-b0d439e7f048",
         "d2b9c7eb-af3b-46b5-9646-d96ef5e68bf6",
         "25439028-0415-4d03-bb2f-5fc32e4a316a",
@@ -8171,7 +7965,6 @@
         "d9af4790-850b-4e82-8f83-2982180ebe11",
         "5a9ccdad-787a-4df6-a226-313251a029d6",
         "0752a6e8-4f45-42ec-9f90-020ac6e3adce",
-        "264cfa5c-2c84-4be3-bfc8-564c41258c74",
         "11f13d86-2b5b-4117-8e1a-92cf2dad5b5c",
         "cd8a5197-e583-4bbb-892d-c8b8dd3974e6",
         "0381ef34-57ba-4ec3-a229-14adeb192363",
@@ -8353,7 +8146,6 @@
         "33536591-2202-4802-a6b9-29e54874cf34",
         "3c4358a3-50b8-4361-b096-eee6a0fd3ef2",
         "cf193fee-535c-460c-a4b6-d8fe515582c5",
-        "d31aa147-4da5-4b93-b702-9ae7a2c0c2c9",
         "a183b8e5-f649-4269-b149-91618fb63814",
         "6b522bfd-8cda-4a45-82f7-10e552b50c3a",
         "2de2386a-dc84-4b5c-9819-e98f7275e89b",
@@ -8379,6 +8171,7 @@
         "309441a6-42a9-45c3-a472-03d51342c3c1",
         "6d6d7eec-edfd-496b-a415-916b2a91aa29",
         "60d1fcb3-2e16-4d34-99fb-96c97146ff81",
+        "288e7a0b-5eb2-4bcf-a7f2-93b5d962e55a",
         "5279c60d-3026-4fea-a540-bf676a0be4c5",
         "19dc718d-c400-4d04-a3c4-19fd510a833b",
         "cc7dc3e8-eb1e-4b20-8839-73497d9a0bbd",
@@ -8407,7 +8200,6 @@
         "544990e5-c8b7-4d50-b388-9508c278a863",
         "541436b5-22cf-446b-8912-3898d9bb1e06",
         "065243f4-6081-4086-ad42-9100d63c184d",
-        "ed1b5389-f44c-43e2-8217-1d0a1ae9fb58",
         "20e20661-7547-4069-ad69-a98790c515f1",
         "bebc0c5f-bbd3-41cc-bcc4-7e87a97dc696",
         "848a0c2e-f31f-4da7-8410-613f2b9b824b",
@@ -8433,5 +8225,5 @@
       ]
     }
   ],
-  "createdAt": 1754302426254
+  "createdAt": 1754307323619
 }
