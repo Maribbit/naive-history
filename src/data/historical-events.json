@@ -1,6 +1,30 @@
 {
   "events": [
     {
+      "id": "170fac3e-37b1-485d-9321-f49ebc35d591",
+      "date": "-3100",
+      "title": {
+        "zhCN": "上下埃及统一",
+        "enUS": "Unification of Upper and Lower Egypt"
+      },
+      "description": {
+        "zhCN": "美尼斯（或那尔迈）统一上下埃及，建立了第一个王朝，标志着古埃及国家的诞生和法老统治的开端，为古埃及文明的后续发展奠定了政治和文化基础。",
+        "enUS": "Menes (or Narmer) unified Upper and Lower Egypt, establishing the First Dynasty. This event marked the birth of the ancient Egyptian state and the beginning of pharaonic rule, laying the political and cultural foundation for the future development of Egyptian civilization."
+      }
+    },
+    {
+      "id": "2af2aa86-9599-4390-9695-4666ec57507b",
+      "date": "-2686",
+      "title": {
+        "zhCN": "古王国时期开始",
+        "enUS": "Beginning of the Old Kingdom"
+      },
+      "description": {
+        "zhCN": "法老左赛尔统治时期修建了第一座阶梯金字塔，这象征着古王国时期的开始。该时期以金字塔的建造为代表，是古埃及建筑和中央集权达到顶峰的象征，展现了强大的组织能力和技术成就。",
+        "enUS": "During the reign of Pharaoh Djoser, the first step pyramid was built, symbolizing the start of the Old Kingdom. This period, known for its pyramid construction, represents the peak of ancient Egyptian architecture and centralized power, showcasing remarkable organizational skills and technical achievements."
+      }
+    },
+    {
       "id": "216efa1b-f623-48bc-ae9b-0a298d814117",
       "date": "-2560",
       "title": {
@@ -154,18 +178,6 @@
       "description": {
         "zhCN": "新亚述帝国国王埃萨尔哈顿（Esarhaddon）率军入侵埃及，击败努比亚统治者，并占领孟菲斯，使埃及沦为亚述的附庸。",
         "enUS": "Esarhaddon, king of the Neo-Assyrian Empire, led his army to invade Egypt, defeating the Nubian rulers and occupying Memphis, turning Egypt into an Assyrian vassal state."
-      }
-    },
-    {
-      "id": "7a545f4b-ce2c-43af-b591-a92fa74dcd70",
-      "date": "-664",
-      "title": {
-        "zhCN": "赛斯王朝（第二十六王朝）复兴",
-        "enUS": "Saite Dynasty (Twenty-Sixth Dynasty) Revival"
-      },
-      "description": {
-        "zhCN": "在亚述衰落后，普萨美提克一世（Psamtik I）统一埃及，建立赛斯王朝，埃及短暂复兴，重视贸易和希腊雇佣兵。",
-        "enUS": "After the decline of Assyria, Psamtik I unified Egypt, establishing the Saite Dynasty. Egypt experienced a brief revival, emphasizing trade and Greek mercenaries."
       }
     },
     {
@@ -349,6 +361,18 @@
       }
     },
     {
+      "id": "b4e6d196-9bdd-477b-9ac1-28d7f24ecd81",
+      "date": "-479",
+      "title": {
+        "zhCN": "希波战争结束",
+        "enUS": "End of the Greco-Persian Wars"
+      },
+      "description": {
+        "zhCN": "希腊城邦联军在普拉泰亚战役和米卡莱战役中击败波斯军队，彻底终结了波斯对希腊的入侵威胁。这场胜利极大地提升了雅典的威望，开启了雅典的黄金时代，也标志着古希腊古典时期的真正开端。",
+        "enUS": "The Greek city-state coalition defeated the Persian forces in the Battles of Plataea and Mycale, completely ending the Persian threat of invasion. This victory significantly boosted Athens' prestige, initiated its Golden Age, and marked the true beginning of the Greek Classical period."
+      }
+    },
+    {
       "id": "d71011f1-ce08-45bb-ae9d-eec23ae44bba",
       "date": "-473",
       "title": {
@@ -481,18 +505,6 @@
       }
     },
     {
-      "id": "24be7021-7551-4308-8e54-1acf356f154c",
-      "date": "-371",
-      "title": {
-        "zhCN": "留克特拉战役",
-        "enUS": "Battle of Leuctra"
-      },
-      "description": {
-        "zhCN": "底比斯在伊巴密浓达的领导下击败斯巴达，结束了斯巴达在希腊的霸权，开启了底比斯的短暂崛起。",
-        "enUS": "Theban general Epaminondas employed an oblique formation to defeat the Spartan army at Leuctra, resulting in the death of King Cleombrotus of Sparta."
-      }
-    },
-    {
       "id": "549469a3-2540-4156-ae9a-9bb893b38138",
       "date": "-356",
       "title": {
@@ -541,18 +553,6 @@
       }
     },
     {
-      "id": "709e50ab-1716-44c7-9f5f-1d35c4398c83",
-      "date": "-333",
-      "title": {
-        "zhCN": "伊苏斯战役",
-        "enUS": "Battle of Issus"
-      },
-      "description": {
-        "zhCN": "亚历山大在伊苏斯击败波斯大流士三世，是亚历山大东征的重要胜利之一，进一步削弱了波斯帝国的力量。",
-        "enUS": "Alexander defeated Darius III of Persia at Issus, one of the key victories of Alexander's eastern campaign, further weakening the Persian Empire's power."
-      }
-    },
-    {
       "id": "644f6b4c-8b97-44d0-b3ac-ca2eb2519ba8",
       "date": "-332",
       "title": {
@@ -562,18 +562,6 @@
       "description": {
         "zhCN": "亚历山大大帝在没有遇到抵抗的情况下征服埃及，被埃及人视为解放者，并建立了亚历山大城，开启了希腊化时代。",
         "enUS": "Alexander the Great conquered Egypt without resistance and was regarded by the Egyptians as a liberator. He founded the city of Alexandria, initiating the Hellenistic era."
-      }
-    },
-    {
-      "id": "70a61c47-bc96-4ca9-b2aa-5f13b6e8fa1d",
-      "date": "-331",
-      "title": {
-        "zhCN": "高加米拉战役",
-        "enUS": "Battle of Gaugamela"
-      },
-      "description": {
-        "zhCN": "亚历山大再次击败波斯大流士三世，此役基本决定了波斯帝国的命运，亚历山大成为“亚洲之王”。",
-        "enUS": "Alexander once again defeated Darius III of Persia; this battle largely sealed the fate of the Persian Empire, and Alexander became 'King of Asia'."
       }
     },
     {
@@ -874,18 +862,6 @@
       "description": {
         "zhCN": "汉高祖刘邦亲率大军征讨匈奴，但在白登被匈奴冒顿单于围困七日七夜，最终通过贿赂得以解围，促使西汉采取和亲政策。",
         "enUS": "Emperor Gaozu Liu Bang personally led a large army to campaign against the Xiongnu but was besieged by Modu Chanyu of the Xiongnu at Baideng for seven days and nights. He eventually managed to escape through bribery, leading the Western Han to adopt a policy of heqin (peace through marriage)."
-      }
-    },
-    {
-      "id": "f749e31c-6972-47c8-8c40-5c2adba29afb",
-      "date": "-197",
-      "title": {
-        "zhCN": "库诺斯克法莱战役",
-        "enUS": "Battle of Cynoscephalae"
-      },
-      "description": {
-        "zhCN": "罗马共和国在此役中击败马其顿腓力五世，标志着马其顿霸权的终结和罗马在希腊影响力的大幅提升。",
-        "enUS": "The Roman Republic defeated Philip V of Macedon in this battle, marking the end of Macedonian hegemony and a significant increase in Roman influence in Greece."
       }
     },
     {
@@ -6762,24 +6738,21 @@
         "816e2af8-1cd7-475c-bb5f-870f3a8f518a",
         "33273c88-2d49-4c66-a016-99b53b9ed83f",
         "ed64ce45-868f-4863-9830-ef5c888fc280",
+        "b4e6d196-9bdd-477b-9ac1-28d7f24ecd81",
         "419a94c6-6b10-4629-b1ad-f1e36b35b357",
         "7ee9e957-3550-4cdc-88fb-1686100b16c7",
         "eb8eb07c-309a-4bba-9c26-3790932e6e6f",
         "133a2dd2-fdf5-4e8e-b34b-a606dcc53c10",
         "23080936-6c43-40a4-b91a-67d957f0c009",
-        "24be7021-7551-4308-8e54-1acf356f154c",
         "a430ba86-51ea-4888-bbbb-6d6b10fa4af2",
         "5f30beb0-3fe3-4b26-b39b-d944eb999b79",
-        "709e50ab-1716-44c7-9f5f-1d35c4398c83",
         "644f6b4c-8b97-44d0-b3ac-ca2eb2519ba8",
-        "70a61c47-bc96-4ca9-b2aa-5f13b6e8fa1d",
         "2023d0a5-fbf6-42a9-9398-f229c74cee81",
         "400515a2-8edf-420e-8876-4d9367ff3f2b",
         "1898406e-e27e-42b9-9d50-d4b831e399db",
         "6d512dde-c4b1-4bfd-a06f-33e1fe07c3eb",
         "a49327ef-73a6-4c51-8720-3bad96299bbc",
         "775b5d42-7cdf-49ea-8cbd-7beaa5f2a069",
-        "f749e31c-6972-47c8-8c40-5c2adba29afb",
         "8f369dfe-10af-45bf-8eee-0fee3fac8820",
         "20fe40e4-14f9-4818-bb43-d20971d7fff0"
       ]
@@ -6811,7 +6784,6 @@
         "b5448610-598e-4636-a1ea-d54f9250e624",
         "d4082c73-3c2f-41c8-9948-fa2e0ad858ab",
         "8d0833f4-c74e-485d-9435-8f626f02f904",
-        "f749e31c-6972-47c8-8c40-5c2adba29afb",
         "8f369dfe-10af-45bf-8eee-0fee3fac8820",
         "f6560193-2bff-42f1-bd28-31c325429c3d",
         "20fe40e4-14f9-4818-bb43-d20971d7fff0",
@@ -6878,12 +6850,13 @@
         "enUS": "Circa 3100 BCE to 30 BCE, a Northeast African civilization along the Nile River, characterized by pharaonic rule, pyramids, hieroglyphs, and unique religious beliefs."
       },
       "events": [
+        "170fac3e-37b1-485d-9321-f49ebc35d591",
+        "2af2aa86-9599-4390-9695-4666ec57507b",
         "216efa1b-f623-48bc-ae9b-0a298d814117",
         "ae17b5d5-779b-4ea7-8551-4e393e358fd3",
         "c5eea825-33b5-4d1b-9065-cfe76e233c2f",
         "17f8b518-1945-4592-8c31-10cfe2c1322b",
         "fa28fe2e-537e-46d4-ac8c-833713ba6b00",
-        "7a545f4b-ce2c-43af-b591-a92fa74dcd70",
         "d4f537b3-a6a5-4a81-b5b2-21731bcb924a",
         "aba2a1db-b572-4d3a-8924-ffc6dfb1ed41",
         "644f6b4c-8b97-44d0-b3ac-ca2eb2519ba8",
@@ -7340,6 +7313,7 @@
         "enUS": "Encompasses all human creations and expressions in the spiritual and aesthetic domains, including literature, music, painting, sculpture, architecture, drama, dance, philosophical thought, religious customs, lifestyles, and values, reflecting the spiritual outlook and aesthetic pursuits of specific eras and groups."
       },
       "events": [
+        "2af2aa86-9599-4390-9695-4666ec57507b",
         "216efa1b-f623-48bc-ae9b-0a298d814117",
         "ae17b5d5-779b-4ea7-8551-4e393e358fd3",
         "8a9d5560-4b0d-4632-a86f-56caa2e2a284",
@@ -7440,6 +7414,7 @@
         "enUS": "Refers to fundamental and long-term changes in social structures, institutions, class relations, power distribution, and ideologies. It may be triggered by internal conflicts, external impacts, intellectual liberation, or technological advancements, leading to profound alterations in the social landscape."
       },
       "events": [
+        "170fac3e-37b1-485d-9321-f49ebc35d591",
         "ae17b5d5-779b-4ea7-8551-4e393e358fd3",
         "c5eea825-33b5-4d1b-9065-cfe76e233c2f",
         "d60f4d90-131b-434b-879c-14b0cb53f135",
@@ -7451,7 +7426,6 @@
         "17f8b518-1945-4592-8c31-10cfe2c1322b",
         "3da2f52c-dac1-4f8d-9e6d-daab116c9311",
         "fa28fe2e-537e-46d4-ac8c-833713ba6b00",
-        "7a545f4b-ce2c-43af-b591-a92fa74dcd70",
         "4a6a7d59-cfcf-4f0a-862b-9b172d461354",
         "346dc1cb-ed5f-4203-9901-56a80ad000c4",
         "9a0dd910-6125-4ac2-8ae3-3254f350313f",
@@ -7464,13 +7438,13 @@
         "6691bcdc-1eac-4f59-9941-2c5e085b9b6d",
         "32fc11f3-24f2-4b2f-9151-5fbcf3e28fed",
         "27faec81-1184-4bc6-9d04-599d96c8c483",
+        "b4e6d196-9bdd-477b-9ac1-28d7f24ecd81",
         "d71011f1-ce08-45bb-ae9d-eec23ae44bba",
         "636ffe60-fc70-42bb-a8af-052edc63c26d",
         "5d05ca9d-2251-4b57-890d-d59054684a64",
         "7ee9e957-3550-4cdc-88fb-1686100b16c7",
         "eb8eb07c-309a-4bba-9c26-3790932e6e6f",
         "c44ce456-34e2-4f12-8ac4-db383134ec33",
-        "24be7021-7551-4308-8e54-1acf356f154c",
         "549469a3-2540-4156-ae9a-9bb893b38138",
         "aba2a1db-b572-4d3a-8924-ffc6dfb1ed41",
         "a430ba86-51ea-4888-bbbb-6d6b10fa4af2",
@@ -7489,7 +7463,6 @@
         "681de43b-017e-4170-a680-38d2ff10191d",
         "0733b846-7cf4-4602-b493-72d9457b0366",
         "a0982bdc-39b2-4309-be25-4a90f2784fcd",
-        "f749e31c-6972-47c8-8c40-5c2adba29afb",
         "8f369dfe-10af-45bf-8eee-0fee3fac8820",
         "f0e2d393-47af-445d-bdf1-1a44659bae61",
         "20fe40e4-14f9-4818-bb43-d20971d7fff0",
@@ -7944,6 +7917,7 @@
         "enUS": "Refers to humanity's use of intellect and skill to create unprecedented tools, technologies, methods, or products to solve problems, improve efficiency, enhance lives, or drive social progress. It emphasizes breakthroughs from scratch or significant improvements to existing things."
       },
       "events": [
+        "2af2aa86-9599-4390-9695-4666ec57507b",
         "216efa1b-f623-48bc-ae9b-0a298d814117",
         "8a9d5560-4b0d-4632-a86f-56caa2e2a284",
         "833e981b-183f-40af-9634-ce5b3fe41182",
@@ -8013,17 +7987,15 @@
         "33273c88-2d49-4c66-a016-99b53b9ed83f",
         "27faec81-1184-4bc6-9d04-599d96c8c483",
         "ed64ce45-868f-4863-9830-ef5c888fc280",
+        "b4e6d196-9bdd-477b-9ac1-28d7f24ecd81",
         "d71011f1-ce08-45bb-ae9d-eec23ae44bba",
         "7ee9e957-3550-4cdc-88fb-1686100b16c7",
         "eb8eb07c-309a-4bba-9c26-3790932e6e6f",
         "c37635a2-ea62-4eaa-aa27-a2f36ccc431d",
         "20c7d9ad-102e-4d87-88dc-8d39ea292afb",
-        "24be7021-7551-4308-8e54-1acf356f154c",
         "aba2a1db-b572-4d3a-8924-ffc6dfb1ed41",
         "a430ba86-51ea-4888-bbbb-6d6b10fa4af2",
         "5f30beb0-3fe3-4b26-b39b-d944eb999b79",
-        "709e50ab-1716-44c7-9f5f-1d35c4398c83",
-        "70a61c47-bc96-4ca9-b2aa-5f13b6e8fa1d",
         "842ddbf7-ab7e-4a36-87ca-78c04c07bde2",
         "b56b7241-1006-4a3b-9a04-681e2fda33ba",
         "b5448610-598e-4636-a1ea-d54f9250e624",
@@ -8034,7 +8006,6 @@
         "0733b846-7cf4-4602-b493-72d9457b0366",
         "8d0833f4-c74e-485d-9435-8f626f02f904",
         "ff36e4be-eefa-43a9-b3d0-4c8a8a6f6047",
-        "f749e31c-6972-47c8-8c40-5c2adba29afb",
         "8f369dfe-10af-45bf-8eee-0fee3fac8820",
         "f0e2d393-47af-445d-bdf1-1a44659bae61",
         "f6560193-2bff-42f1-bd28-31c325429c3d",
@@ -8225,5 +8196,5 @@
       ]
     }
   ],
-  "createdAt": 1754307323619
+  "createdAt": 1754308602705
 }
