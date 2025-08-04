@@ -5473,6 +5473,54 @@
       }
     },
     {
+      "id": "c1494622-a854-4db1-b81d-40dba301b21d",
+      "date": "1776-07-04",
+      "title": {
+        "zhCN": "《独立宣言》签署",
+        "enUS": "Declaration of Independence Signed"
+      },
+      "description": {
+        "zhCN": "北美13个殖民地通过并签署了《独立宣言》，正式宣告脱离大英帝国而独立。这份文件阐述了天赋人权、自由和平等的理念，对后来的法国大革命和世界各地的独立运动产生了深远影响。",
+        "enUS": "The 13 North American colonies adopted and signed the Declaration of Independence, formally declaring their separation from the British Empire. This document articulated the ideals of natural rights, liberty, and equality, and profoundly influenced the subsequent French Revolution and independence movements worldwide."
+      }
+    },
+    {
+      "id": "94d5c5a0-1550-438f-9476-63ecc3b29748",
+      "date": "1783-09-03",
+      "title": {
+        "zhCN": "《巴黎条约》签署",
+        "enUS": "Treaty of Paris Signed"
+      },
+      "description": {
+        "zhCN": "美国与英国在巴黎签署《巴黎条约》，正式结束了美国独立战争。英国承认美国独立，并将密西西比河以东的大片土地割让给美国，确立了美国的国界。",
+        "enUS": "The United States and Great Britain signed the Treaty of Paris, officially ending the American Revolutionary War. Britain recognized U.S. independence and ceded vast territories east of the Mississippi River to the United States, establishing the nation's borders."
+      }
+    },
+    {
+      "id": "37247bd5-e411-4d8a-9000-541da58dcfe1",
+      "date": "1787-09-17",
+      "title": {
+        "zhCN": "《美国宪法》签署",
+        "enUS": "U.S. Constitution Signed"
+      },
+      "description": {
+        "zhCN": "在费城制宪会议上，《美国宪法》被签署。这份宪法建立了三权分立的联邦制共和政体，并为美国的政治制度奠定了基石。它被认为是人类历史上最古老的成文宪法之一。",
+        "enUS": "The U.S. Constitution was signed at the Constitutional Convention in Philadelphia. This document established a federal republic with a system of checks and balances and laid the foundation for the American political system. It is considered one of the oldest written constitutions in the world."
+      }
+    },
+    {
+      "id": "9c1730df-d89e-40b3-94b1-8547ddfd96fb",
+      "date": "1789-04-30",
+      "title": {
+        "zhCN": "乔治·华盛顿就任美国首任总统",
+        "enUS": "George Washington Inaugurated as First U.S. President"
+      },
+      "description": {
+        "zhCN": "乔治·华盛顿在纽约宣誓就职，成为美国首任总统。他的就职标志着美国新宪法体制的正式运行，为美国政府的未来运作树立了先例。",
+        "enUS": "George Washington was sworn in as the first President of the United States in New York City. His inauguration marked the official beginning of the new constitutional system and set precedents for the future operation of the U.S. government."
+      }
+    },
+    {
       "id": "bca8d95c-dd2a-437b-8b3f-dbd17a629a67",
       "date": "1789-07-14",
       "title": {
@@ -5566,6 +5614,18 @@
       "description": {
         "zhCN": "俄罗斯沙皇亚历山大一世、奥地利皇帝弗朗茨一世和普鲁士国王腓特烈·威廉三世在巴黎签署协议，旨在维护欧洲的君主制和基督教价值观，并镇压任何革命运动。",
         "enUS": "Tsar Alexander I of Russia, Emperor Francis I of Austria, and King Frederick William III of Prussia signed an agreement in Paris, aiming to uphold monarchical rule and Christian values in Europe and suppress any revolutionary movements."
+      }
+    },
+    {
+      "id": "802aaedc-ce9b-4e7f-87c6-50a04850115a",
+      "date": "1830-04-30",
+      "title": {
+        "zhCN": "路易斯安那购地案",
+        "enUS": "Louisiana Purchase"
+      },
+      "description": {
+        "zhCN": "美国从法国手中购买了路易斯安那地区，使美国领土面积扩大了一倍以上。此次交易不仅确保了美国对密西西比河的控制，也为向西扩张奠定了基础。",
+        "enUS": "The United States purchased the Louisiana Territory from France, more than doubling the nation's size. This transaction not only secured U.S. control over the Mississippi River but also laid the foundation for westward expansion."
       }
     },
     {
@@ -5749,6 +5809,18 @@
       }
     },
     {
+      "id": "b28f0758-97c6-4a87-8779-c6ab119a4e3e",
+      "date": "1861-04-12",
+      "title": {
+        "zhCN": "美国南北战争爆发",
+        "enUS": "American Civil War Begins"
+      },
+      "description": {
+        "zhCN": "邦联军袭击了南卡罗来纳州的萨姆特堡，标志着美国内战的爆发。这场战争是美国历史上规模最大、伤亡最惨重的冲突，主要围绕联邦的存续和奴隶制的存废问题。",
+        "enUS": "Confederate forces attacked Fort Sumter in South Carolina, marking the outbreak of the American Civil War. The war was the largest and deadliest conflict in U.S. history, fought primarily over the issues of federal unity and the abolition of slavery."
+      }
+    },
+    {
       "id": "3cf18ed8-c20e-4f6e-a03e-235b37270af3",
       "date": "1861-11-02",
       "title": {
@@ -5758,6 +5830,42 @@
       "description": {
         "zhCN": "慈禧太后与恭亲王奕訢发动政变，铲除以肃顺为首的顾命八大臣，开启了慈禧太后长达半个世纪的统治。",
         "enUS": "Empress Dowager Cixi and Prince Gong Yixin launched a coup, eliminating the eight regents led by Sushun, thus beginning Empress Dowager Cixi's half-century long rule."
+      }
+    },
+    {
+      "id": "8253b0cb-cf44-4786-b4b4-99e4d879600e",
+      "date": "1863-01-01",
+      "title": {
+        "zhCN": "《解放奴隶宣言》生效",
+        "enUS": "Emancipation Proclamation Takes Effect"
+      },
+      "description": {
+        "zhCN": "亚伯拉罕·林肯总统颁布的《解放奴隶宣言》正式生效，宣布美国南部邦联各州所有奴隶即日起获得自由。该宣言将战争目标从单纯的联邦统一扩大到解放奴隶，对战局产生了重要影响。",
+        "enUS": "President Abraham Lincoln's Emancipation Proclamation officially took effect, declaring that all enslaved people in the Confederate states were to be set free. The proclamation expanded the war's objectives from simply preserving the Union to include the abolition of slavery, significantly influencing the course of the war."
+      }
+    },
+    {
+      "id": "313fc8b0-b858-418b-847f-fe180d686056",
+      "date": "1865-04-09",
+      "title": {
+        "zhCN": "内战结束与邦联投降",
+        "enUS": "End of Civil War and Confederate Surrender"
+      },
+      "description": {
+        "zhCN": "罗伯特·李将军率领的北弗吉尼亚军团在阿波马托克斯法院向尤利西斯·格兰特将军投降，标志着美国内战的实际结束，联邦得以保存并废除了奴隶制。",
+        "enUS": "General Robert E. Lee's Army of Northern Virginia surrendered to General Ulysses S. Grant at Appomattox Court House, marking the effective end of the American Civil War. The Union was preserved, and slavery was abolished."
+      }
+    },
+    {
+      "id": "eb85db57-fa75-4c28-87d9-d8d1fade51c8",
+      "date": "1865-12-06",
+      "title": {
+        "zhCN": "第十三条宪法修正案通过",
+        "enUS": "Thirteenth Amendment to the Constitution Ratified"
+      },
+      "description": {
+        "zhCN": "美国国会通过并批准了第十三条宪法修正案，正式在美国全境废除奴隶制。这是美国历史上最重要的民权立法之一，但南方种族隔离制度的形成仍面临挑战。",
+        "enUS": "The Thirteenth Amendment to the U.S. Constitution was passed and ratified, formally abolishing slavery throughout the United States. This was one of the most important pieces of civil rights legislation in U.S. history, although the formation of racial segregation in the South still presented a challenge."
       }
     },
     {
@@ -6013,6 +6121,18 @@
       }
     },
     {
+      "id": "5d62780d-51ac-4083-adb0-d0e2a6656ef2",
+      "date": "1914-08-04",
+      "title": {
+        "zhCN": "巴拿马运河正式开通",
+        "enUS": "Panama Canal Officially Opens"
+      },
+      "description": {
+        "zhCN": "连接大西洋和太平洋的巴拿马运河正式开通。这条运河的开通极大缩短了国际航程，对全球贸易和美国在世界上的战略地位产生了深远影响。",
+        "enUS": "The Panama Canal, connecting the Atlantic and Pacific oceans, officially opened. The canal's opening significantly shortened international shipping routes and had a profound impact on global trade and the strategic position of the United States in the world."
+      }
+    },
+    {
       "id": "99282239-031c-402f-a77f-904c4d66cefa",
       "date": "1914-10-29",
       "title": {
@@ -6058,6 +6178,18 @@
       "description": {
         "zhCN": "袁世凯病逝，其死后，北洋军阀失去统一领袖，各派系之间为争夺地盘和权力而陷入长期混战，国家陷入分裂割据。",
         "enUS": "Yuan Shikai died of illness. After his death, the Beiyang warlords lost their unifying leader, and various factions plunged into long-term conflicts over territory and power, leading the country into division and fragmentation."
+      }
+    },
+    {
+      "id": "42b874da-c5e7-445e-851d-d358dbb2e04b",
+      "date": "1917-04-06",
+      "title": {
+        "zhCN": "美国加入第一次世界大战",
+        "enUS": "U.S. Enters World War I"
+      },
+      "description": {
+        "zhCN": "美国国会正式向德国宣战，标志着美国加入第一次世界大战。美国的参战为协约国带来了巨大的军事和经济优势，并对战争结果产生了决定性影响。",
+        "enUS": "The U.S. Congress formally declared war on Germany, marking the entry of the United States into World War I. U.S. participation brought immense military and economic advantages to the Allied Powers and had a decisive impact on the outcome of the war."
       }
     },
     {
@@ -6109,6 +6241,18 @@
       }
     },
     {
+      "id": "527e542c-eb59-4bbb-b6aa-d4b76a153838",
+      "date": "1920-08-18",
+      "title": {
+        "zhCN": "第十九条宪法修正案通过",
+        "enUS": "Nineteenth Amendment to the Constitution Ratified"
+      },
+      "description": {
+        "zhCN": "美国国会通过了第十九条宪法修正案，赋予了女性在联邦和州选举中投票的权利。这是美国妇女参政运动取得的重大胜利。",
+        "enUS": "The Nineteenth Amendment to the U.S. Constitution was passed by Congress, granting women the right to vote in federal and state elections. This was a major victory for the women's suffrage movement in the United States."
+      }
+    },
+    {
       "id": "cb0a1caa-6ee3-427a-830d-e7021f485aaf",
       "date": "1923-09-01",
       "title": {
@@ -6157,6 +6301,18 @@
       }
     },
     {
+      "id": "e6b2a2bf-81e1-4c85-88d7-f7e45a39ad30",
+      "date": "1933-03-04",
+      "title": {
+        "zhCN": "罗斯福“新政”开始",
+        "enUS": "Franklin D. Roosevelt's 'New Deal' Begins"
+      },
+      "description": {
+        "zhCN": "富兰克林·罗斯福就任总统，并开始推行“新政”，旨在通过大规模的公共工程项目、金融改革和福利政策来应对大萧条。新政深刻改变了美国政府与经济和社会的关系。",
+        "enUS": "Franklin D. Roosevelt was inaugurated as president and began implementing the 'New Deal,' a series of programs aimed at combating the Great Depression through large-scale public works projects, financial reforms, and welfare policies. The New Deal fundamentally changed the relationship between the U.S. government, the economy, and society."
+      }
+    },
+    {
       "id": "b39da528-eda0-4e05-a6fa-ab9d3af30d75",
       "date": "1937-07-07",
       "title": {
@@ -6184,8 +6340,8 @@
       "id": "fb2394d7-e9a4-4f88-8af3-4479e0ed0ea4",
       "date": "1941-12-07",
       "title": {
-        "zhCN": "偷袭珍珠港",
-        "enUS": "Attack on Pearl Harbor"
+        "zhCN": "日本偷袭珍珠港，美国加入二战",
+        "enUS": "Japan Attacks Pearl Harbor, U.S. Enters WWII"
       },
       "description": {
         "zhCN": "日本海军偷袭美国海军在夏威夷珍珠港的基地，重创美国太平洋舰队，促使美国正式对日宣战。此次事件标志着太平洋战争的爆发，将第二次世界大战推向了全球范围。",
@@ -6277,6 +6433,18 @@
       }
     },
     {
+      "id": "73811bbd-fb26-4112-81ef-67c7daadc5f8",
+      "date": "1954-05-17",
+      "title": {
+        "zhCN": "布朗诉托皮卡教育局案判决",
+        "enUS": "Brown v. Board of Education Ruling"
+      },
+      "description": {
+        "zhCN": "美国最高法院裁定公立学校中的种族隔离违宪。这项里程碑式的判决推翻了“隔离但平等”的原则，为后来的民权运动铺平了道路，成为废除种族隔离的法律基础。",
+        "enUS": "The U.S. Supreme Court ruled that racial segregation in public schools was unconstitutional. This landmark decision overturned the principle of 'separate but equal,' paving the way for the Civil Rights Movement and serving as the legal basis for desegregation."
+      }
+    },
+    {
       "id": "d764cd72-7f65-4e97-ab2e-fc1702ba2b10",
       "date": "1957-03-25",
       "title": {
@@ -6289,6 +6457,18 @@
       }
     },
     {
+      "id": "1a3ae8b8-16a1-4e88-90c7-db91f8257cd0",
+      "date": "1963-08-28",
+      "title": {
+        "zhCN": "马丁·路德·金“我有一个梦想”演讲",
+        "enUS": "Martin Luther King Jr.'s 'I Have a Dream' Speech"
+      },
+      "description": {
+        "zhCN": "超过25万人在华盛顿举行大游行，呼吁种族平等和就业机会。在此次活动中，马丁·路德·金发表了著名的“我有一个梦想”演讲，成为民权运动的象征性时刻。",
+        "enUS": "More than 250,000 people participated in the March on Washington, advocating for racial equality and employment opportunities. During this event, Martin Luther King Jr. delivered his famous 'I Have a Dream' speech, which became an iconic moment of the Civil Rights Movement."
+      }
+    },
+    {
       "id": "eef3fde6-6382-4f5c-afb9-c954a6d02249",
       "date": "1964-10-10",
       "title": {
@@ -6298,6 +6478,30 @@
       "description": {
         "zhCN": "东京奥运会开幕，这是亚洲国家首次举办奥运会。这次盛会不仅向世界展示了日本从战后废墟中迅速复兴的成就，也标志着日本进入经济高速增长的黄金时期。",
         "enUS": "The Tokyo Olympic Games opened, marking the first time an Asian country hosted the event. The games showcased Japan's rapid recovery from the devastation of World War II and symbolized its entry into a golden age of high economic growth."
+      }
+    },
+    {
+      "id": "5ec9eac4-3346-4edc-90ab-3b60db67c293",
+      "date": "1969-07-20",
+      "title": {
+        "zhCN": "阿波罗11号登月",
+        "enUS": "Apollo 11 Moon Landing"
+      },
+      "description": {
+        "zhCN": "阿波罗11号的宇航员尼尔·阿姆斯特朗和巴兹·奥尔德林成功登上月球，完成了人类首次登月的壮举。此次任务的成功不仅是太空竞赛的重大胜利，也极大地提升了美国的科技威望。",
+        "enUS": "Astronauts Neil Armstrong and Buzz Aldrin of Apollo 11 successfully landed on the Moon, accomplishing humanity's first lunar landing. The mission's success was a major victory in the Space Race and greatly boosted America's technological prestige."
+      }
+    },
+    {
+      "id": "486287bf-ca20-4380-9a23-2cbb838dda4f",
+      "date": "1974-08-09",
+      "title": {
+        "zhCN": "尼克松因水门事件辞职",
+        "enUS": "Nixon Resigns Due to Watergate Scandal"
+      },
+      "description": {
+        "zhCN": "在水门事件的重压下，理查德·尼克松总统宣布辞职，成为美国历史上首位辞职的总统。这一事件暴露了政府权力的滥用，深刻改变了美国民众对政府的信任，并强化了媒体的监督作用。",
+        "enUS": "Under intense pressure from the Watergate scandal, President Richard Nixon announced his resignation, becoming the first U.S. president to do so. The scandal exposed the abuse of government power, fundamentally changed public trust in the government, and strengthened the media's role as a watchdog."
       }
     },
     {
@@ -6349,6 +6553,18 @@
       }
     },
     {
+      "id": "9901be37-b5f3-445a-aa33-94a3e7655e7b",
+      "date": "2001-09-11",
+      "title": {
+        "zhCN": "九一一袭击事件",
+        "enUS": "September 11 Attacks"
+      },
+      "description": {
+        "zhCN": "基地组织在美国发动了协同恐怖袭击，导致近三千人死亡。这次事件深刻改变了美国国内安全政策、外交方针和民众的生活方式，开启了长达数十年的“反恐战争”。",
+        "enUS": "Al-Qaeda launched coordinated terrorist attacks in the United States, killing nearly 3,000 people. The event fundamentally changed U.S. domestic security policy, foreign policy, and the American way of life, launching a decades-long 'War on Terror'."
+      }
+    },
+    {
       "id": "e0f20178-11ba-4eba-a1a3-175a8ce300d0",
       "date": "2002-01-01",
       "title": {
@@ -6394,6 +6610,42 @@
       "description": {
         "zhCN": "美国雷曼兄弟公司的破产引发了全球金融危机，随后演变为欧洲主权债务危机，对欧洲的经济稳定和政治团结构成了严峻挑战。",
         "enUS": "The collapse of Lehman Brothers in the United States triggered a global financial crisis, which later evolved into the European sovereign-debt crisis. This posed a severe challenge to Europe's economic stability and political unity."
+      }
+    },
+    {
+      "id": "1d110943-24f6-4ed5-b303-634ca98c97be",
+      "date": "2008-09-15",
+      "title": {
+        "zhCN": "雷曼兄弟公司破产与全球金融危机",
+        "enUS": "Lehman Brothers Collapse and Global Financial Crisis"
+      },
+      "description": {
+        "zhCN": "美国投资银行雷曼兄弟公司申请破产，引发了全球性的金融危机。这场危机导致大规模的经济衰退，促使美国政府出台大规模的金融救助和监管改革，并对全球经济格局产生了深远影响。",
+        "enUS": "The U.S. investment bank Lehman Brothers filed for bankruptcy, triggering a global financial crisis. The crisis led to a massive economic recession, prompting the U.S. government to implement large-scale financial bailouts and regulatory reforms, and had a profound impact on the global economic landscape."
+      }
+    },
+    {
+      "id": "1710f64f-760a-43df-b4f9-bae0604628f3",
+      "date": "2008-11-04",
+      "title": {
+        "zhCN": "奥巴马当选美国首位非洲裔总统",
+        "enUS": "Barack Obama Elected First African American President"
+      },
+      "description": {
+        "zhCN": "巴拉克·奥巴马当选为美国第44任总统，成为美国历史上首位非洲裔总统。他的当选被视为美国社会在种族问题上取得的重要进展，象征着一个新时代的到来。",
+        "enUS": "Barack Obama was elected as the 44th President of the United States, becoming the first African American to hold the office. His election was seen as a significant step forward for American society on racial issues and symbolized the dawn of a new era."
+      }
+    },
+    {
+      "id": "34474a96-42ac-4a41-a009-2d2835a68724",
+      "date": "2010-03-23",
+      "title": {
+        "zhCN": "《平价医疗法案》签署",
+        "enUS": "Affordable Care Act Signed into Law"
+      },
+      "description": {
+        "zhCN": "奥巴马总统签署了《患者保护与平价医疗法案》，旨在扩大医疗保险覆盖范围，降低医疗成本。该法案是美国历史上最具争议性的社会立法之一，引发了长期的政治辩论。",
+        "enUS": "President Obama signed the Patient Protection and Affordable Care Act into law, aiming to expand health insurance coverage and reduce medical costs. The act was one of the most controversial pieces of social legislation in U.S. history, sparking long-running political debates."
       }
     },
     {
@@ -6457,6 +6709,18 @@
       }
     },
     {
+      "id": "f26c66c4-f77c-4797-8b2c-b3aa51989209",
+      "date": "2015-06-26",
+      "title": {
+        "zhCN": "美国同性婚姻合法化",
+        "enUS": "Same-Sex Marriage Legalized Nationwide"
+      },
+      "description": {
+        "zhCN": "美国最高法院在奥贝格费尔诉霍奇斯案中裁定，同性婚姻受宪法保护，在全美合法化。这一判决是美国同性恋权利运动的重大胜利。",
+        "enUS": "The U.S. Supreme Court ruled in the case of Obergefell v. Hodges that same-sex marriage was a constitutional right, legalizing it nationwide. This ruling was a major victory for the LGBTQ+ rights movement in the United States."
+      }
+    },
+    {
       "id": "5a8af578-4738-4469-b653-cae2acd55daa",
       "date": "2016-06-23",
       "title": {
@@ -6478,6 +6742,18 @@
       "description": {
         "zhCN": "明仁天皇退位，皇太子德仁即位为天皇，日本进入令和时代。这是日本宪政史上首次天皇生前退位。",
         "enUS": "Emperor Akihito abdicated, and his son, Crown Prince Naruhito, ascended to the throne, beginning the Reiwa era. This was the first time in Japan's constitutional history that an emperor abdicated during his lifetime."
+      }
+    },
+    {
+      "id": "1a658639-f8c1-4d38-a143-c275852deb18",
+      "date": "2020",
+      "title": {
+        "zhCN": "新冠疫情在美国蔓延",
+        "enUS": "COVID-19 Pandemic Spreads in the U.S."
+      },
+      "description": {
+        "zhCN": "新冠病毒在美国大规模蔓延，导致数十万人死亡，社会经济遭受严重打击。疫情引发了公共卫生、经济和政治的巨大挑战，并加剧了社会的分裂。",
+        "enUS": "The novel coronavirus spread extensively in the United States, leading to hundreds of thousands of deaths and severe damage to the socioeconomic landscape. The pandemic created immense challenges in public health, the economy, and politics, and exacerbated social divisions."
       }
     },
     {
@@ -7085,36 +7361,45 @@
     {
       "id": "539d9bd5-ef81-4385-84ee-21569f67a5a8",
       "name": {
-        "zhCN": "近代美国",
+        "zhCN": "美国",
         "enUS": "Modern America"
       },
       "color": "#00008B",
       "description": {
-        "zhCN": "约1776年独立战争至1945年二战结束，美国从殖民地走向独立，经历内战、工业化、两次世界大战，逐步成为世界强国。",
-        "enUS": "Circa 1776 (Revolutionary War) to 1945 (end of WWII), the United States transitioned from colonies to independence, experienced civil war, industrialization, and two World Wars, gradually becoming a global power."
+        "zhCN": "约1776年独立战争至今，美利坚合众国从殖民地走向独立，在南北战争后形成统一的民族国家。",
+        "enUS": "From the 1776 Revolutionary War to the present, the United States transitioned from colonies to independence, forming a unified nation-state after the Civil War. "
       },
       "events": [
+        "c1494622-a854-4db1-b81d-40dba301b21d",
+        "94d5c5a0-1550-438f-9476-63ecc3b29748",
+        "37247bd5-e411-4d8a-9000-541da58dcfe1",
+        "9c1730df-d89e-40b3-94b1-8547ddfd96fb",
+        "802aaedc-ce9b-4e7f-87c6-50a04850115a",
         "6fef56cc-e84a-4724-b521-798879aca8b0",
-        "fb2394d7-e9a4-4f88-8af3-4479e0ed0ea4",
-        "0b6c27e4-5a98-4c3c-a68a-a95ab51e35db"
-      ]
-    },
-    {
-      "id": "1689b3cd-bf48-4fe1-8035-7b92e6c997bd",
-      "name": {
-        "zhCN": "现代美国",
-        "enUS": "Contemporary America"
-      },
-      "color": "#4682B4",
-      "description": {
-        "zhCN": "1945年二战结束至今，美国在全球冷战中成为超级大国，并在科技、经济、文化等领域保持领先地位，同时面临国内社会挑战。",
-        "enUS": "From 1945 (end of WWII) to present, the United States emerged as a superpower during the Cold War, maintaining leadership in technology, economy, and culture, while facing domestic social challenges."
-      },
-      "events": [
+        "b28f0758-97c6-4a87-8779-c6ab119a4e3e",
+        "8253b0cb-cf44-4786-b4b4-99e4d879600e",
+        "313fc8b0-b858-418b-847f-fe180d686056",
+        "eb85db57-fa75-4c28-87d9-d8d1fade51c8",
+        "5d62780d-51ac-4083-adb0-d0e2a6656ef2",
+        "42b874da-c5e7-445e-851d-d358dbb2e04b",
+        "527e542c-eb59-4bbb-b6aa-d4b76a153838",
         "2d927334-be11-4d01-b8f9-03f17c142ac9",
+        "e6b2a2bf-81e1-4c85-88d7-f7e45a39ad30",
+        "fb2394d7-e9a4-4f88-8af3-4479e0ed0ea4",
+        "0b6c27e4-5a98-4c3c-a68a-a95ab51e35db",
         "3f3217cf-bcc2-47e4-923f-2c9b4675208e",
+        "73811bbd-fb26-4112-81ef-67c7daadc5f8",
+        "1a3ae8b8-16a1-4e88-90c7-db91f8257cd0",
+        "5ec9eac4-3346-4edc-90ab-3b60db67c293",
+        "486287bf-ca20-4380-9a23-2cbb838dda4f",
+        "9901be37-b5f3-445a-aa33-94a3e7655e7b",
         "480cbfba-0fac-4612-8a3f-4485fb85d374",
-        "0e2775ea-fb41-45ce-bbf0-1607309760f2"
+        "0e2775ea-fb41-45ce-bbf0-1607309760f2",
+        "1d110943-24f6-4ed5-b303-634ca98c97be",
+        "1710f64f-760a-43df-b4f9-bae0604628f3",
+        "34474a96-42ac-4a41-a009-2d2835a68724",
+        "f26c66c4-f77c-4797-8b2c-b3aa51989209",
+        "1a658639-f8c1-4d38-a143-c275852deb18"
       ]
     },
     {
@@ -7398,7 +7683,10 @@
         "b68e0311-b16e-4d14-b1f2-de66b7a10d36",
         "5c224853-89f4-4f14-8fbd-191ee4cc0b44",
         "08bff2ca-1e11-4abf-a9b4-e74dfcb3f06d",
+        "1a3ae8b8-16a1-4e88-90c7-db91f8257cd0",
         "eef3fde6-6382-4f5c-afb9-c954a6d02249",
+        "1710f64f-760a-43df-b4f9-bae0604628f3",
+        "f26c66c4-f77c-4797-8b2c-b3aa51989209",
         "d321b485-2c88-4f43-a155-3c6ff07d1327"
       ]
     },
@@ -7789,6 +8077,10 @@
         "d329258f-c55f-4c4e-b9a1-2044bae8eeb5",
         "fbd6b741-9192-47ed-a83e-11c6af99f2ce",
         "c9282457-f3af-4676-87b3-225fd34aa97a",
+        "c1494622-a854-4db1-b81d-40dba301b21d",
+        "94d5c5a0-1550-438f-9476-63ecc3b29748",
+        "37247bd5-e411-4d8a-9000-541da58dcfe1",
+        "9c1730df-d89e-40b3-94b1-8547ddfd96fb",
         "bca8d95c-dd2a-437b-8b3f-dbd17a629a67",
         "4b9a94e1-4630-450e-afa7-d02e7a986812",
         "919c0103-c577-43da-ae08-40afb8588073",
@@ -7797,6 +8089,7 @@
         "9639520e-81b6-4459-ae58-b13db8c19549",
         "6665491b-8700-4449-95ff-0bb6358226c2",
         "a997dd34-8043-4d66-a10d-4a23762b77a2",
+        "802aaedc-ce9b-4e7f-87c6-50a04850115a",
         "218f9205-cc7f-4798-932d-0152ac7019f9",
         "c76f9df6-962f-42f1-9251-a028c6bc5b55",
         "ddfd96b0-2cad-44a3-b47e-f54be7ce10f6",
@@ -7812,7 +8105,11 @@
         "065243f4-6081-4086-ad42-9100d63c184d",
         "426bf008-283b-4870-bc06-921e72863e3d",
         "347cd14d-749b-4b16-b973-080af6cea3fe",
+        "b28f0758-97c6-4a87-8779-c6ab119a4e3e",
         "3cf18ed8-c20e-4f6e-a03e-235b37270af3",
+        "8253b0cb-cf44-4786-b4b4-99e4d879600e",
+        "313fc8b0-b858-418b-847f-fe180d686056",
+        "eb85db57-fa75-4c28-87d9-d8d1fade51c8",
         "62af453b-4640-463c-bedf-6bb200199920",
         "b45ab877-9eb9-4988-b210-98b50615c635",
         "9b3b5c17-9ecf-4752-866f-21df70dac6da",
@@ -7832,17 +8129,21 @@
         "37b5756b-05f6-4832-92b2-16f4e9b2de39",
         "fa288d7b-60b3-4ad2-a567-ef9d4f446cd4",
         "31af3262-832c-4d9b-8dfd-0fb07808e45e",
+        "5d62780d-51ac-4083-adb0-d0e2a6656ef2",
         "99282239-031c-402f-a77f-904c4d66cefa",
         "18bf8c9e-9710-4d77-b79b-4d8425c1958f",
         "eb4ad88c-bcce-4d4d-ba9a-91584dc0dfd4",
         "f8a7d5b4-6a45-44dd-9106-c12b718cd9a4",
+        "42b874da-c5e7-445e-851d-d358dbb2e04b",
         "fcee0841-411d-4aaf-92d0-f4811ed21d08",
         "8f550e86-7f25-48da-9077-09e7f2e588b0",
         "546b06a8-bfb8-4679-8dd0-596aeb890089",
         "08bff2ca-1e11-4abf-a9b4-e74dfcb3f06d",
+        "527e542c-eb59-4bbb-b6aa-d4b76a153838",
         "acf71c54-b371-4aec-9655-994995d96204",
         "2d927334-be11-4d01-b8f9-03f17c142ac9",
         "7b2f7940-100f-4c75-876b-311236581dfe",
+        "e6b2a2bf-81e1-4c85-88d7-f7e45a39ad30",
         "b39da528-eda0-4e05-a6fa-ab9d3af30d75",
         "14b35ec2-0867-4d6b-9991-e6690d6434bd",
         "0496712c-7616-4d84-a75b-f05207eae623",
@@ -7851,21 +8152,30 @@
         "b6baad34-f0bd-466f-afac-42c6e7e4af90",
         "3f3217cf-bcc2-47e4-923f-2c9b4675208e",
         "1f192301-40e4-4f45-a343-46629f595e0f",
+        "73811bbd-fb26-4112-81ef-67c7daadc5f8",
         "d764cd72-7f65-4e97-ab2e-fc1702ba2b10",
+        "1a3ae8b8-16a1-4e88-90c7-db91f8257cd0",
         "eef3fde6-6382-4f5c-afb9-c954a6d02249",
+        "486287bf-ca20-4380-9a23-2cbb838dda4f",
         "a34f0823-5aaf-407b-9aec-76b0a6c889f7",
         "01f2dc92-a7bd-4648-90a6-58076d5479a0",
         "ce090b8a-e074-45b1-b0b4-7f08320b3776",
+        "9901be37-b5f3-445a-aa33-94a3e7655e7b",
         "e0f20178-11ba-4eba-a1a3-175a8ce300d0",
         "480cbfba-0fac-4612-8a3f-4485fb85d374",
         "331d0835-71b8-4662-a9f1-3655734c3fa2",
         "0e2775ea-fb41-45ce-bbf0-1607309760f2",
+        "1d110943-24f6-4ed5-b303-634ca98c97be",
+        "1710f64f-760a-43df-b4f9-bae0604628f3",
+        "34474a96-42ac-4a41-a009-2d2835a68724",
         "96b791e3-09ee-4d1f-8ddf-a2c518b364b6",
         "15db8aa2-3a6f-45e8-ba59-a0dc1e109878",
         "fc0b734e-2e8f-4b38-bea0-3b1bea48f5c3",
         "a8617506-457b-4203-a20c-65eaea7b6a9c",
+        "f26c66c4-f77c-4797-8b2c-b3aa51989209",
         "5a8af578-4738-4469-b653-cae2acd55daa",
-        "7193b3a4-7522-4d09-bd7c-a8ae39118b2f"
+        "7193b3a4-7522-4d09-bd7c-a8ae39118b2f",
+        "1a658639-f8c1-4d38-a143-c275852deb18"
       ]
     },
     {
@@ -7902,7 +8212,9 @@
         "37f46534-8c44-40b3-bfb1-59957fe233f8",
         "b056a720-84e8-4e58-9149-ee96c228e07a",
         "878e292e-599d-466d-9136-cd709b205e09",
-        "6fef56cc-e84a-4724-b521-798879aca8b0"
+        "802aaedc-ce9b-4e7f-87c6-50a04850115a",
+        "6fef56cc-e84a-4724-b521-798879aca8b0",
+        "5ec9eac4-3346-4edc-90ab-3b60db67c293"
       ]
     },
     {
@@ -7961,6 +8273,8 @@
         "878e292e-599d-466d-9136-cd709b205e09",
         "ae20cfa3-6501-4599-90f0-e5e998bf3b0f",
         "cf22709f-c35c-4d04-8099-a48eb39ad0bd",
+        "5d62780d-51ac-4083-adb0-d0e2a6656ef2",
+        "5ec9eac4-3346-4edc-90ab-3b60db67c293",
         "e0f20178-11ba-4eba-a1a3-175a8ce300d0"
       ]
     },
@@ -8171,6 +8485,7 @@
         "544990e5-c8b7-4d50-b388-9508c278a863",
         "541436b5-22cf-446b-8912-3898d9bb1e06",
         "065243f4-6081-4086-ad42-9100d63c184d",
+        "b28f0758-97c6-4a87-8779-c6ab119a4e3e",
         "20e20661-7547-4069-ad69-a98790c515f1",
         "bebc0c5f-bbd3-41cc-bcc4-7e87a97dc696",
         "848a0c2e-f31f-4da7-8410-613f2b9b824b",
@@ -8179,6 +8494,7 @@
         "31af3262-832c-4d9b-8dfd-0fb07808e45e",
         "99282239-031c-402f-a77f-904c4d66cefa",
         "f8a7d5b4-6a45-44dd-9106-c12b718cd9a4",
+        "42b874da-c5e7-445e-851d-d358dbb2e04b",
         "cb0a1caa-6ee3-427a-830d-e7021f485aaf",
         "2d927334-be11-4d01-b8f9-03f17c142ac9",
         "7b2f7940-100f-4c75-876b-311236581dfe",
@@ -8188,13 +8504,16 @@
         "0b6c27e4-5a98-4c3c-a68a-a95ab51e35db",
         "b6baad34-f0bd-466f-afac-42c6e7e4af90",
         "87a9a69b-cbe1-458e-ad5d-030814f41c66",
+        "9901be37-b5f3-445a-aa33-94a3e7655e7b",
         "480cbfba-0fac-4612-8a3f-4485fb85d374",
         "0e2775ea-fb41-45ce-bbf0-1607309760f2",
+        "1d110943-24f6-4ed5-b303-634ca98c97be",
         "96b791e3-09ee-4d1f-8ddf-a2c518b364b6",
         "42b3f8ed-9ffc-489f-92bb-68c1d863a002",
-        "a8617506-457b-4203-a20c-65eaea7b6a9c"
+        "a8617506-457b-4203-a20c-65eaea7b6a9c",
+        "1a658639-f8c1-4d38-a143-c275852deb18"
       ]
     }
   ],
-  "createdAt": 1754308602705
+  "createdAt": 1754312074504
 }
