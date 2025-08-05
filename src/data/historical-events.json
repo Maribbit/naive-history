@@ -6097,6 +6097,18 @@
       }
     },
     {
+      "id": "41135e1c-ad2c-4062-9914-8d64fa30edc9",
+      "date": "1861",
+      "title": {
+        "zhCN": "总理衙门设立",
+        "enUS": "Establishment of the Zongli Yamen"
+      },
+      "description": {
+        "zhCN": "清政府为处理外交事务而设立总理衙门，标志着清朝中央政府机构的变动，也是洋务运动的开端之一。",
+        "enUS": "The Qing government established the Zongli Yamen to handle foreign affairs. This marked a change in the central government structure and was one of the starting points of the Self-Strengthening Movement."
+      }
+    },
+    {
       "id": "347cd14d-749b-4b16-b973-080af6cea3fe",
       "date": "1861-03-17",
       "title": {
@@ -6133,6 +6145,18 @@
       }
     },
     {
+      "id": "f35853aa-250d-4d87-aa4b-ba6c839635a2",
+      "date": "1862",
+      "title": {
+        "zhCN": "京师同文馆设立",
+        "enUS": "Establishment of the Tongwen Guan"
+      },
+      "description": {
+        "zhCN": "清政府设立中国近代第一所官办外语学校京师同文馆，旨在培养外语和外交人才，是洋务运动的重要举措之一。",
+        "enUS": "The Qing government established the Tongwen Guan, China's first official foreign language school, to train foreign language and diplomatic personnel. This was a key initiative of the Self-Strengthening Movement."
+      }
+    },
+    {
       "id": "8253b0cb-cf44-4786-b4b4-99e4d879600e",
       "date": "1863-01-01",
       "title": {
@@ -6142,6 +6166,18 @@
       "description": {
         "zhCN": "亚伯拉罕·林肯总统颁布的《解放奴隶宣言》正式生效，宣布美国南部邦联各州所有奴隶即日起获得自由。该宣言将战争目标从单纯的联邦统一扩大到解放奴隶，对战局产生了重要影响。",
         "enUS": "President Abraham Lincoln's Emancipation Proclamation officially took effect, declaring that all enslaved people in the Confederate states were to be set free. The proclamation expanded the war's objectives from simply preserving the Union to include the abolition of slavery, significantly influencing the course of the war."
+      }
+    },
+    {
+      "id": "e17cbfa6-72ca-4403-a88f-ba8e8d7afb2c",
+      "date": "1865",
+      "title": {
+        "zhCN": "江南机器制造总局成立",
+        "enUS": "Establishment of the Jiangnan Arsenal"
+      },
+      "description": {
+        "zhCN": "李鸿章在上海创办江南机器制造总局，是中国近代最早、规模最大的军工企业，也是洋务运动中最重要的军事工业之一。",
+        "enUS": "Li Hongzhang founded the Jiangnan Arsenal in Shanghai. It was China's earliest and largest military industrial enterprise, and a significant part of the Self-Strengthening Movement's military industry."
       }
     },
     {
@@ -6265,6 +6301,42 @@
       }
     },
     {
+      "id": "3b82fa9d-3df8-49ef-a9e6-8f2d2b08d7b6",
+      "date": "1872",
+      "title": {
+        "zhCN": "中国第一批留美幼童派出",
+        "enUS": "First Group of Chinese Students Sent to the U.S."
+      },
+      "description": {
+        "zhCN": "清政府选派幼童赴美留学，是近代中国官方组织的首次大规模留学活动，对后世产生了深远影响。",
+        "enUS": "The Qing government sent young students to study in the U.S. This was the first large-scale government-sponsored study abroad program in modern China, and it had a profound impact on later generations."
+      }
+    },
+    {
+      "id": "02e062e7-4de6-44d3-b7f8-307c2ac01f6e",
+      "date": "1872-04-30",
+      "title": {
+        "zhCN": "《申报》创刊",
+        "enUS": "Shun Pao's Inaugural Issue"
+      },
+      "description": {
+        "zhCN": "由英国商人美查在上海创办的《申报》正式发行，它是中国近代史上影响力最大、发行时间最长的报纸之一。",
+        "enUS": "Shun Pao, founded by British businessman Ernest Major in Shanghai, was officially launched. It became one of the most influential and longest-running newspapers in modern Chinese history."
+      }
+    },
+    {
+      "id": "331053a4-c517-4b39-88d2-fe451235d541",
+      "date": "1875",
+      "title": {
+        "zhCN": "郭嵩焘出使英国",
+        "enUS": "Guo Songtao's Diplomatic Mission to Britain"
+      },
+      "description": {
+        "zhCN": "清政府任命郭嵩焘为首任驻英公使，是中国历史上首次向西方国家派出常驻外交使节，标志着清朝外交制度的转变。",
+        "enUS": "The Qing government appointed Guo Songtao as the first resident minister to Britain. This was the first time in Chinese history that a permanent diplomatic envoy was sent to a Western country, marking a shift in the Qing dynasty's diplomatic system."
+      }
+    },
+    {
       "id": "20e20661-7547-4069-ad69-a98790c515f1",
       "date": "1882",
       "title": {
@@ -6325,6 +6397,30 @@
       }
     },
     {
+      "id": "4f03ae35-c5d6-4547-9dde-05eff5cf3dc5",
+      "date": "1888",
+      "title": {
+        "zhCN": "北洋水师成军",
+        "enUS": "Formation of the Beiyang Fleet"
+      },
+      "description": {
+        "zhCN": "清政府建立近代化的海军北洋水师，曾是亚洲第一、世界第九的海军舰队，但在甲午战争中全军覆没。",
+        "enUS": "The Qing government established the modern Beiyang Fleet, which was once the largest in Asia and ninth in the world. However, it was completely destroyed during the First Sino-Japanese War."
+      }
+    },
+    {
+      "id": "f27daf8d-b239-4146-90f3-7f5f60229b88",
+      "date": "1888",
+      "title": {
+        "zhCN": "中国首条自建铁路通车",
+        "enUS": "China's First Self-Built Railway Opens"
+      },
+      "description": {
+        "zhCN": "清政府主导修建的唐胥铁路向西延长至天津，并更名为津沽铁路，是中国历史上首条由国人自建并运营的铁路。",
+        "enUS": "The Tangxu Railway, built under the Qing government's direction, was extended west to Tianjin and renamed the Jingu Railway. It was the first railway in Chinese history to be self-built and operated by Chinese people."
+      }
+    },
+    {
       "id": "b68e0311-b16e-4d14-b1f2-de66b7a10d36",
       "date": "1889-02-11",
       "title": {
@@ -6358,6 +6454,18 @@
       "description": {
         "zhCN": "甲午战争失败后，清政府与日本签订《马关条约》，割让台湾、澎湖列岛等，赔款巨额，刺激列强瓜分中国。",
         "enUS": "After its defeat in the First Sino-Japanese War, the Qing government signed the Treaty of Shimonoseki with Japan, ceding Taiwan, the Penghu Islands, and paying a huge indemnity, stimulating the scramble for concessions among foreign powers in China."
+      }
+    },
+    {
+      "id": "0cc6c669-d123-4bad-bc91-08880bfbfb4e",
+      "date": "1897-02",
+      "title": {
+        "zhCN": "商务印书馆成立",
+        "enUS": "Establishment of Commercial Press"
+      },
+      "description": {
+        "zhCN": "由夏瑞芳等人在上海创办的商务印书馆正式成立，是中国近代史上最具规模和影响力的出版机构之一。",
+        "enUS": "Commercial Press was formally established in Shanghai by Xia Ruifang and others. It became one of the largest and most influential publishing houses in modern Chinese history."
       }
     },
     {
@@ -6445,6 +6553,30 @@
       }
     },
     {
+      "id": "ce13e9d2-451b-46e2-8cb3-fd91253005fc",
+      "date": "1905",
+      "title": {
+        "zhCN": "同盟会成立",
+        "enUS": "Establishment of the Tongmenghui"
+      },
+      "description": {
+        "zhCN": "孙中山在日本东京成立中国同盟会，是近代中国第一个全国性的资产阶级革命政党，其纲领是“驱除鞑虏，恢复中华，创立民国，平均地权”。",
+        "enUS": "Sun Yat-sen founded the Tongmenghui in Tokyo, Japan. It was the first nationwide bourgeois revolutionary party in modern China, with the program of 'Expelling the Manchu, restoring China, establishing a Republic, and equalizing land rights.'"
+      }
+    },
+    {
+      "id": "79d26d2f-2584-4181-a892-103aff3d8905",
+      "date": "1905-08",
+      "title": {
+        "zhCN": "《定军山》首映",
+        "enUS": "Premiere of 'Dingjun Mountain'"
+      },
+      "description": {
+        "zhCN": "中国第一部无声电影《定军山》在北京大观楼戏院上映，由谭鑫培主演，标志着中国电影事业的开端。",
+        "enUS": "China's first silent film, 'Dingjun Mountain,' starring Tan Xinpei, premiered at the Daguanlou Theater in Beijing, marking the beginning of China's film industry."
+      }
+    },
+    {
       "id": "5c224853-89f4-4f14-8fbd-191ee4cc0b44",
       "date": "1905-09-02",
       "title": {
@@ -6466,6 +6598,18 @@
       "description": {
         "zhCN": "奥斯曼帝国的改革派官员和知识分子发动革命，迫使苏丹阿卜杜勒-哈米德二世恢复了1876年宪法，标志着奥斯曼帝国走向立宪制和世俗化，但未能阻止帝国的最终解体。",
         "enUS": "Reformist officials and intellectuals of the Ottoman Empire launched a revolution, forcing Sultan Abdul Hamid II to restore the 1876 constitution. This marked the Ottoman Empire's move toward constitutionalism and secularism, but ultimately failed to prevent its final dissolution."
+      }
+    },
+    {
+      "id": "fa25be28-7151-466f-a0b9-bf1cfebaf7c3",
+      "date": "1910-10",
+      "title": {
+        "zhCN": "东北鼠疫爆发",
+        "enUS": "Manchurian Plague Outbreak"
+      },
+      "description": {
+        "zhCN": "中国东北地区爆发鼠疫，造成大量人员死亡。清政府任命伍连德主持防疫工作，最终成功控制疫情。",
+        "enUS": "A plague outbreak in Northeast China caused a large number of deaths. The Qing government appointed Wu Lien-teh to lead the prevention and control efforts, eventually containing the epidemic successfully."
       }
     },
     {
@@ -6601,6 +6745,18 @@
       }
     },
     {
+      "id": "b3e0c807-b53a-4fee-8b3e-5f7326624314",
+      "date": "1915",
+      "title": {
+        "zhCN": "新文化运动兴起",
+        "enUS": "Rise of the New Culture Movement"
+      },
+      "description": {
+        "zhCN": "以《新青年》杂志为主要阵地，以陈独秀、胡适、鲁迅等为代表，主张民主与科学，对中国思想文化产生了深远影响。",
+        "enUS": "With the magazine 'New Youth' as its main platform, led by figures like Chen Duxiu, Hu Shi, and Lu Xun, the movement advocated for democracy and science, profoundly influencing Chinese thought and culture."
+      }
+    },
+    {
       "id": "18bf8c9e-9710-4d77-b79b-4d8425c1958f",
       "date": "1915-01-08",
       "title": {
@@ -6646,6 +6802,18 @@
       "description": {
         "zhCN": "第一次世界大战期间，英法联军在法国索姆河地区对德军发起大规模进攻。这场战役持续数月，造成超过一百万士兵伤亡，是人类历史上最血腥的战役之一，也成为堑壕战残酷性的象征。",
         "enUS": "During World War I, British and French forces launched a massive offensive against German troops in the Somme region of France. The battle lasted for months and resulted in over a million casualties, making it one of the bloodiest battles in human history and a symbol of the brutality of trench warfare."
+      }
+    },
+    {
+      "id": "d97addca-f4bc-4372-a80f-62503f15b5e1",
+      "date": "1917",
+      "title": {
+        "zhCN": "胡适发表《文学改良刍议》",
+        "enUS": "Hu Shi Publishes 'A Preliminary Discussion on Literary Reform'"
+      },
+      "description": {
+        "zhCN": "胡适在《新青年》上发表文章，倡导白话文，反对文言文，为新文化运动中的文学革命奠定了基础。",
+        "enUS": "Hu Shi published an article in 'New Youth' advocating for vernacular Chinese over classical Chinese, laying the foundation for the literary revolution within the New Culture Movement."
       }
     },
     {
@@ -6721,6 +6889,18 @@
       }
     },
     {
+      "id": "a1696ddf-0626-4f02-a7f4-1ecd39e515c6",
+      "date": "1921-07",
+      "title": {
+        "zhCN": "中国共产党成立",
+        "enUS": "Founding of the Communist Party of China"
+      },
+      "description": {
+        "zhCN": "中国共产党在上海召开第一次全国代表大会，宣告了中国共产党的正式成立。",
+        "enUS": "The Communist Party of China held its First National Congress in Shanghai."
+      }
+    },
+    {
       "id": "84414327-5f09-4982-98c3-2aca47e07b36",
       "date": "1922",
       "title": {
@@ -6745,6 +6925,18 @@
       }
     },
     {
+      "id": "ce79fc5b-fca3-4ee7-852c-309cf076faa1",
+      "date": "1923",
+      "title": {
+        "zhCN": "《狂人日记》出版",
+        "enUS": "Publication of 'A Madman's Diary'"
+      },
+      "description": {
+        "zhCN": "鲁迅的短篇小说集《呐喊》出版，其中收录的《狂人日记》是中国第一部现代白话文小说，对中国文学产生了深远影响。",
+        "enUS": "Lu Xun's short story collection 'Call to Arms' was published. The included 'A Madman's Diary' is considered China's first modern vernacular novel, and it had a profound impact on Chinese literature."
+      }
+    },
+    {
       "id": "cb0a1caa-6ee3-427a-830d-e7021f485aaf",
       "date": "1923-09-01",
       "title": {
@@ -6754,6 +6946,18 @@
       "description": {
         "zhCN": "日本关东地区发生里氏7.9级大地震，造成逾10万人死亡。地震对东京和横滨造成毁灭性打击，虽然引发了经济危机，但也为日本城市重建和工业结构调整提供了契机。",
         "enUS": "A magnitude 7.9 earthquake struck Japan's Kantō region, killing over 100,000 people. The quake caused devastating damage to Tokyo and Yokohama. While it triggered an economic crisis, it also created an opportunity for urban reconstruction and industrial structural changes."
+      }
+    },
+    {
+      "id": "5c65cf14-b01d-46ba-8463-23e960683006",
+      "date": "1924-01",
+      "title": {
+        "zhCN": "国民党一大召开",
+        "enUS": "First National Congress of the Kuomintang"
+      },
+      "description": {
+        "zhCN": "中国国民党第一次全国代表大会在广州召开，确立了“联俄、联共、扶助农工”三大政策，标志着第一次国共合作的正式形成。",
+        "enUS": "The First National Congress of the Kuomintang was held in Guangzhou, establishing the three major policies of 'allying with Russia, allying with the Communists, and assisting peasants and workers.' This marked the formal formation of the First United Front between the KMT and the CCP."
       }
     },
     {
@@ -6778,6 +6982,42 @@
       "description": {
         "zhCN": "土耳其大国民议会在凯末尔的领导下，废除了哈里发制度，彻底终结了延续千年的哈里发传统，标志着土耳其成为一个世俗化共和国。",
         "enUS": "Under the leadership of Mustafa Kemal Atatürk, the Turkish Grand National Assembly abolished the Caliphate, bringing an end to the centuries-old tradition and marking Turkey's transformation into a secular republic."
+      }
+    },
+    {
+      "id": "e4b76fcc-1d14-4c89-b2a6-162822f24f44",
+      "date": "1925-05-30",
+      "title": {
+        "zhCN": "五卅运动爆发",
+        "enUS": "May Thirtieth Movement"
+      },
+      "description": {
+        "zhCN": "上海日本纱厂工人罢工，遭到镇压，引发了全国范围内的反帝爱国运动。",
+        "enUS": "A strike by Japanese textile mill workers in Shanghai was suppressed, triggering a nationwide anti-imperialist patriotic movement."
+      }
+    },
+    {
+      "id": "fb6a0f2a-9c89-4326-a89d-7646de1cb8d2",
+      "date": "1926-07",
+      "title": {
+        "zhCN": "国民革命军北伐",
+        "enUS": "Northern Expedition"
+      },
+      "description": {
+        "zhCN": "国民革命军从广东出师北伐，旨在推翻北洋军阀统治，统一中国，迅速取得重大进展。",
+        "enUS": "The National Revolutionary Army launched the Northern Expedition from Guangdong with the goal of overthrowing the Beiyang warlords and unifying China, achieving significant progress quickly."
+      }
+    },
+    {
+      "id": "55c15638-8c21-4658-854f-4996526ab6a8",
+      "date": "1927-08-01",
+      "title": {
+        "zhCN": "南昌起义",
+        "enUS": "Nanchang Uprising"
+      },
+      "description": {
+        "zhCN": "中国共产党领导的武装起义在南昌爆发，打响了武装反抗国民党反动派的第一枪，标志着中国共产党独立领导武装斗争的开始。",
+        "enUS": "An armed uprising led by the Chinese Communist Party broke out in Nanchang, firing the first shot against the Kuomintang reactionaries and marking the beginning of the CCP's independent armed struggle."
       }
     },
     {
@@ -6817,6 +7057,18 @@
       }
     },
     {
+      "id": "84da1ca2-f2b4-462f-b46d-7bb3d4568306",
+      "date": "1931-07",
+      "title": {
+        "zhCN": "江淮大水",
+        "enUS": "Yangtze-Huai River Flood"
+      },
+      "description": {
+        "zhCN": "中国长江、淮河流域发生特大洪水，造成巨大的人员伤亡和财产损失，成为中国近代史上规模最大的自然灾害之一。",
+        "enUS": "A massive flood occurred in China's Yangtze and Huai River basins, causing enormous casualties and property damage, and becoming one of the largest natural disasters in modern Chinese history."
+      }
+    },
+    {
       "id": "7b2f7940-100f-4c75-876b-311236581dfe",
       "date": "1931-09-18",
       "title": {
@@ -6853,6 +7105,18 @@
       }
     },
     {
+      "id": "e37ad990-8fd9-416f-87b5-a21c49f66c1b",
+      "date": "1934-10",
+      "title": {
+        "zhCN": "红军长征开始",
+        "enUS": "Start of the Red Army's Long March"
+      },
+      "description": {
+        "zhCN": "中央红军为摆脱国民党军队的围剿，从江西瑞金等地出发进行战略转移，是一次史诗般的远征。",
+        "enUS": "To escape the encirclement of the Kuomintang army, the Central Red Army began a strategic retreat from Ruijin, Jiangxi. It was an epic expedition."
+      }
+    },
+    {
       "id": "50c96dc8-3835-4e69-adec-adec21efe5dd",
       "date": "1936",
       "title": {
@@ -6877,6 +7141,18 @@
       }
     },
     {
+      "id": "e2f13875-5f85-46fa-887e-5c7d6c7b43fb",
+      "date": "1936-12-12",
+      "title": {
+        "zhCN": "西安事变",
+        "enUS": "Xi'an Incident"
+      },
+      "description": {
+        "zhCN": "张学良、杨虎城在西安扣押蒋介石，要求停止内战，一致抗日，促成了第二次国共合作的初步形成。",
+        "enUS": "Zhang Xueliang and Yang Hucheng detained Chiang Kai-shek in Xi'an, demanding an end to the civil war and a united front against Japan, which facilitated the initial formation of the Second United Front."
+      }
+    },
+    {
       "id": "b39da528-eda0-4e05-a6fa-ab9d3af30d75",
       "date": "1937-07-07",
       "title": {
@@ -6886,6 +7162,18 @@
       "description": {
         "zhCN": "日军在北平（今北京）卢沟桥附近制造事端，随后以此为借口向中国发动全面侵华战争。这标志着第二次世界大战亚洲战场的正式开启，中国成为主战场，给两国人民带来了巨大灾难。",
         "enUS": "The Japanese army created a provocation near the Marco Polo Bridge in Beiping (modern-day Beijing), using it as a pretext to launch a full-scale invasion of China. This marked the official start of World War II's Asian theater, with China becoming the main battleground and bringing immense disaster to the people of both nations."
+      }
+    },
+    {
+      "id": "3d329014-556d-461e-963d-7a96528890ad",
+      "date": "1937-12-13",
+      "title": {
+        "zhCN": "南京大屠杀",
+        "enUS": "Nanjing Massacre"
+      },
+      "description": {
+        "zhCN": "侵华日军攻陷南京后，对中国平民和战俘进行了长达六个星期的大规模屠杀和抢掠，造成了巨大的人道灾难。",
+        "enUS": "After capturing Nanjing, invading Japanese troops conducted a six-week-long large-scale massacre and looting of Chinese civilians and prisoners of war, causing a massive humanitarian disaster."
       }
     },
     {
@@ -6910,6 +7198,18 @@
       "description": {
         "zhCN": "德国入侵波兰，引发了英国和法国对德宣战，标志着第二次世界大战的全面爆发。这场战争是人类历史上规模最大、伤亡最惨重的冲突。",
         "enUS": "Germany invaded Poland, prompting Britain and France to declare war on Germany and marking the full-scale outbreak of World War II. This war was the largest and deadliest conflict in human history."
+      }
+    },
+    {
+      "id": "ee86f599-69a6-4227-9627-bdd1ed2358c3",
+      "date": "1940-08",
+      "title": {
+        "zhCN": "百团大战",
+        "enUS": "Hundred Regiments Offensive"
+      },
+      "description": {
+        "zhCN": "中国共产党领导的八路军在华北地区发动的对日大规模破袭战，沉重打击了日军，鼓舞了全国人民的抗战信心。",
+        "enUS": "The Eighth Route Army, led by the Chinese Communist Party, launched a large-scale offensive against the Japanese in North China. This dealt a heavy blow to the Japanese army and boosted the morale of the entire nation in the War of Resistance."
       }
     },
     {
@@ -6997,6 +7297,30 @@
       }
     },
     {
+      "id": "f5652f7b-2cb3-495f-aa51-c879fa61c301",
+      "date": "1946-06",
+      "title": {
+        "zhCN": "全面内战爆发",
+        "enUS": "Outbreak of the Full-Scale Civil War"
+      },
+      "description": {
+        "zhCN": "国民党军队大举进攻解放区，撕毁停战协定，标志着国共两党之间大规模内战的爆发。",
+        "enUS": "Kuomintang forces launched a large-scale attack on the Liberated Areas, tearing up the truce agreement and marking the outbreak of a full-scale civil war between the KMT and the CCP."
+      }
+    },
+    {
+      "id": "eb5b6c43-455d-4db6-afc1-596dca1cea67",
+      "date": "1947-02-28",
+      "title": {
+        "zhCN": "二二八事件",
+        "enUS": "February 28 Incident"
+      },
+      "description": {
+        "zhCN": "台湾省因查缉私烟引发民众与政府的冲突，随后演变成大规模的武装暴动和国民党当局的镇压，是台湾历史的重要转折点。",
+        "enUS": "A conflict over an illegal cigarette raid in Taiwan Province escalated into a large-scale armed uprising and subsequent suppression by the Kuomintang authorities, marking a significant turning point in Taiwan's history."
+      }
+    },
+    {
       "id": "9dc1a232-91a3-4460-ba12-d0f62c55eba0",
       "date": "1947-03-12",
       "title": {
@@ -7045,6 +7369,30 @@
       }
     },
     {
+      "id": "6f04c7fa-0183-492f-a5e1-41217bebdf21",
+      "date": "1948-09",
+      "title": {
+        "zhCN": "辽沈战役开始",
+        "enUS": "Start of the Liaoshen Campaign"
+      },
+      "description": {
+        "zhCN": "中国人民解放军在东北地区发动的战略决战，以解放军的胜利告终，基本解放了东北全境。",
+        "enUS": "The People's Liberation Army launched a decisive strategic campaign in Northeast China. The victory of the PLA fundamentally liberated the entire Northeast region."
+      }
+    },
+    {
+      "id": "dbc8c296-c797-41ee-88a0-edf248b4b5ee",
+      "date": "1949-01",
+      "title": {
+        "zhCN": "平津战役结束",
+        "enUS": "End of the Pingjin Campaign"
+      },
+      "description": {
+        "zhCN": "中国人民解放军与国民党军队在华北地区的战略决战，最终以和平方式解放了北平，奠定了新中国首都的基础。",
+        "enUS": "A decisive strategic campaign between the People's Liberation Army and the Kuomintang forces in North China ended with the peaceful liberation of Beiping, laying the foundation for the capital of New China."
+      }
+    },
+    {
       "id": "3f3217cf-bcc2-47e4-923f-2c9b4675208e",
       "date": "1949-04-04",
       "title": {
@@ -7057,6 +7405,18 @@
       }
     },
     {
+      "id": "dc516a9f-346b-4ec6-86e7-3b7549714726",
+      "date": "1949-04-23",
+      "title": {
+        "zhCN": "解放军占领南京",
+        "enUS": "The PLA Captures Nanjing"
+      },
+      "description": {
+        "zhCN": "中国人民解放军渡过长江并占领国民政府首都南京，标志着国民党政权在大陆统治的瓦解。",
+        "enUS": "The People's Liberation Army crossed the Yangtze River and captured Nanjing, the capital of the Nationalist government, signifying the collapse of the KMT regime's rule on the mainland."
+      }
+    },
+    {
       "id": "acd3a399-6510-4378-9b3d-66c368b33999",
       "date": "1949-08-29",
       "title": {
@@ -7066,6 +7426,18 @@
       "description": {
         "zhCN": "苏联成功试爆了其第一颗原子弹“第一道闪电”，代号为RDS-1。这一事件打破了美国在核武器领域的垄断，标志着核时代的全面开启和美苏“核竞赛”的开始。",
         "enUS": "The Soviet Union successfully detonated its first atomic bomb, 'First Lightning,' codenamed RDS-1. This event broke the U.S. monopoly on nuclear weapons, marking the full advent of the nuclear age and the beginning of the U.S.-Soviet 'nuclear arms race.'"
+      }
+    },
+    {
+      "id": "cbd50fa0-c9f8-4921-8acd-462758972031",
+      "date": "1949-10-01",
+      "title": {
+        "zhCN": "中华人民共和国成立",
+        "enUS": "Founding of the People's Republic of China"
+      },
+      "description": {
+        "zhCN": "毛泽东在北京天安门城楼庄严宣告中华人民共和国成立，标志着中国新民主主义革命取得了胜利，开启了中国历史的新纪元。",
+        "enUS": "Mao Zedong solemnly proclaimed the founding of the People's Republic of China on the rostrum of Tiananmen Square in Beijing, marking the victory of the New Democratic Revolution and ushering in a new era in Chinese history."
       }
     },
     {
@@ -7129,6 +7501,18 @@
       }
     },
     {
+      "id": "556d7149-7ec1-4de9-8617-e00eeb94fa2c",
+      "date": "1953-07",
+      "title": {
+        "zhCN": "第一个五年计划开始",
+        "enUS": "Start of the First Five-Year Plan"
+      },
+      "description": {
+        "zhCN": "中国开始执行第一个国民经济和社会发展五年计划，重点发展重工业，为国家的工业化奠定了基础。",
+        "enUS": "China began its first five-year plan for national economic and social development, focusing on the development of heavy industry and laying the foundation for the country's industrialization."
+      }
+    },
+    {
       "id": "73811bbd-fb26-4112-81ef-67c7daadc5f8",
       "date": "1954-05-17",
       "title": {
@@ -7138,6 +7522,18 @@
       "description": {
         "zhCN": "美国最高法院裁定公立学校中的种族隔离违宪。这项里程碑式的判决推翻了“隔离但平等”的原则，为后来的民权运动铺平了道路，成为废除种族隔离的法律基础。",
         "enUS": "The U.S. Supreme Court ruled that racial segregation in public schools was unconstitutional. This landmark decision overturned the principle of 'separate but equal,' paving the way for the Civil Rights Movement and serving as the legal basis for desegregation."
+      }
+    },
+    {
+      "id": "e08ea846-0adf-4989-988f-166c14e7e59c",
+      "date": "1954-09",
+      "title": {
+        "zhCN": "第一届全国人民代表大会召开",
+        "enUS": "First National People's Congress"
+      },
+      "description": {
+        "zhCN": "第一届全国人民代表大会在北京召开，会议通过了《中华人民共和国宪法》，确立了人民代表大会制度。",
+        "enUS": "The first National People's Congress was held in Beijing, where the 'Constitution of the People's Republic of China' was adopted, establishing the system of people's congresses."
       }
     },
     {
@@ -7186,6 +7582,18 @@
       "description": {
         "zhCN": "苏联作家鲍里斯·帕斯捷尔纳克凭借长篇小说《日瓦戈医生》获得诺贝尔文学奖。然而，苏联政府将此视为对国家的背叛，施加巨大压力迫使他拒绝了该奖项。",
         "enUS": "Soviet writer Boris Pasternak was awarded the Nobel Prize in Literature for his novel 'Doctor Zhivago.' However, the Soviet government viewed this as an act of betrayal and pressured him to decline the award."
+      }
+    },
+    {
+      "id": "318325bc-fb39-4272-9668-d2e44f8f05fb",
+      "date": "1958",
+      "title": {
+        "zhCN": "大跃进运动开始",
+        "enUS": "Start of the Great Leap Forward"
+      },
+      "description": {
+        "zhCN": "中国在全国范围内发动了旨在快速发展工农业生产的“大跃进”运动，但由于违背经济规律，造成了严重的经济困难。",
+        "enUS": "China launched the 'Great Leap Forward' movement nationwide, aiming for rapid development of industrial and agricultural production. However, it led to severe economic hardship due to its disregard for economic principles."
       }
     },
     {
@@ -7273,6 +7681,18 @@
       }
     },
     {
+      "id": "2bedce0e-8b6e-466a-8f34-3b88f9bb5036",
+      "date": "1964-10-16",
+      "title": {
+        "zhCN": "中国第一颗原子弹爆炸成功",
+        "enUS": "China's First Atomic Bomb Test"
+      },
+      "description": {
+        "zhCN": "中国在新疆罗布泊成功试爆第一颗原子弹，标志着中国国防事业取得了重大突破，提升了中国的国际地位。",
+        "enUS": "China successfully detonated its first atomic bomb at Lop Nur in Xinjiang, marking a major breakthrough in national defense and enhancing China's international standing."
+      }
+    },
+    {
       "id": "c2a4b6c2-7f45-49ec-b9e6-9765be06e97c",
       "date": "1966-02-03",
       "title": {
@@ -7282,6 +7702,18 @@
       "description": {
         "zhCN": "苏联的“月球9号”探测器在月球表面成功实现了软着陆，并传回了月球表面的第一张照片。这一成就再次证明了苏联在太空探测领域的领先地位。",
         "enUS": "The Soviet Luna 9 probe successfully made a soft landing on the Moon's surface and transmitted the first-ever photographs from the lunar surface. This achievement once again demonstrated the Soviet Union's leadership in space exploration."
+      }
+    },
+    {
+      "id": "985d93a6-be20-42f6-9e4f-49ac40c21f01",
+      "date": "1966-05",
+      "title": {
+        "zhCN": "文化大革命爆发",
+        "enUS": "Outbreak of the Cultural Revolution"
+      },
+      "description": {
+        "zhCN": "中国爆发了一场以“无产阶级专政下继续革命”为指导思想的政治运动，给国家和人民带来了严重的灾难。",
+        "enUS": "A political movement guided by the theory of 'continuing the revolution under the dictatorship of the proletariat' erupted in China, bringing severe disaster to the country and its people."
       }
     },
     {
@@ -7345,6 +7777,42 @@
       }
     },
     {
+      "id": "b61ec52c-5fb1-4f2c-bdd4-0cd2e0c79a78",
+      "date": "1970-04-24",
+      "title": {
+        "zhCN": "东方红一号卫星发射成功",
+        "enUS": "Successful Launch of Dong Fang Hong I Satellite"
+      },
+      "description": {
+        "zhCN": "中国成功发射第一颗人造地球卫星“东方红一号”，成为世界上第五个独立研制和发射人造地球卫星的国家。",
+        "enUS": "China successfully launched its first artificial satellite, 'Dong Fang Hong I,' becoming the fifth country in the world to independently develop and launch an artificial earth satellite."
+      }
+    },
+    {
+      "id": "909a6210-92a8-4bd1-915b-8afaa7c38e69",
+      "date": "1971-10-25",
+      "title": {
+        "zhCN": "中华人民共和国恢复联合国合法席位",
+        "enUS": "PRC's Lawful Seat in the UN Restored"
+      },
+      "description": {
+        "zhCN": "联合国大会通过决议，恢复中华人民共和国在联合国的一切合法权利，并将蒋介石集团的代表从联合国及其所属一切机构中驱逐出去。",
+        "enUS": "The UN General Assembly passed a resolution restoring all lawful rights of the People's Republic of China in the UN and expelling the representatives of the Chiang Kai-shek clique from the organization and all its affiliated bodies."
+      }
+    },
+    {
+      "id": "ff879661-9e1c-4df8-9a0a-670eeefaae20",
+      "date": "1972-02-21",
+      "title": {
+        "zhCN": "尼克松访华",
+        "enUS": "Nixon's Visit to China"
+      },
+      "description": {
+        "zhCN": "美国总统尼克松访问中国，与毛泽东、周恩来等领导人会晤，两国发表了《上海公报》，标志着中美关系正常化的开始。",
+        "enUS": "US President Nixon visited China and met with leaders such as Mao Zedong and Zhou Enlai. The two countries issued the Shanghai Communiqué, marking the beginning of the normalization of Sino-US relations."
+      }
+    },
+    {
       "id": "672c6b4f-ebd1-4e7d-9ad3-88007df0f93b",
       "date": "1973-01-27",
       "title": {
@@ -7381,6 +7849,18 @@
       }
     },
     {
+      "id": "76869980-f896-4e64-90ea-f9bc53aec6e9",
+      "date": "1976-07-28",
+      "title": {
+        "zhCN": "唐山大地震",
+        "enUS": "Tangshan Earthquake"
+      },
+      "description": {
+        "zhCN": "中国河北唐山发生里氏7.8级强烈地震，造成了巨大的生命财产损失，是20世纪以来世界范围内最严重的大地震之一。",
+        "enUS": "A magnitude 7.8 earthquake struck Tangshan, Hebei, China, causing immense loss of life and property. It was one of the most severe earthquakes in the world since the 20th century."
+      }
+    },
+    {
       "id": "0a7b8169-32a3-4963-b4c7-7038175a62ba",
       "date": "1978-07-25",
       "title": {
@@ -7393,15 +7873,27 @@
       }
     },
     {
+      "id": "46d6e848-c3b1-4b69-b7f4-bed7c24c2301",
+      "date": "1978-12",
+      "title": {
+        "zhCN": "十一届三中全会召开",
+        "enUS": "Third Plenary Session of the 11th Central Committee"
+      },
+      "description": {
+        "zhCN": "中国共产党第十一届中央委员会第三次全体会议召开，会议决定把党和国家的工作重点转移到经济建设上来，拉开了改革开放的序幕。",
+        "enUS": "The Third Plenary Session of the 11th Central Committee of the Communist Party of China was held. The meeting decided to shift the focus of the Party and the state's work to economic development, initiating the era of reform and opening up."
+      }
+    },
+    {
       "id": "72bc2d37-1ede-4277-a9ed-91729691972c",
       "date": "1979-01-01",
       "title": {
-        "zhCN": "美国与中华人民共和国建立外交关系",
-        "enUS": "U.S. Establishes Diplomatic Relations with the People's Republic of China"
+        "zhCN": "中美两国正式建交",
+        "enUS": "China and the U.S. Establish Diplomatic Relations"
       },
       "description": {
-        "zhCN": "美国与中华人民共和国正式建立外交关系，同时宣布与中华民国断交。这一历史性决定结束了数十年的外交孤立，为中美两国未来的经济和政治交流奠定了基础。",
-        "enUS": "The U.S. formally established diplomatic relations with the People's Republic of China while simultaneously announcing the severing of ties with the Republic of China. This historic decision ended decades of diplomatic isolation and laid the groundwork for future economic and political exchanges between the two nations."
+        "zhCN": "美国与中华人民共和国正式建立外交关系，同时宣布与中华民国断交。",
+        "enUS": "The U.S. formally established diplomatic relations with the People's Republic of China while simultaneously announcing the severing of ties with the Republic of China."
       }
     },
     {
@@ -7429,6 +7921,18 @@
       }
     },
     {
+      "id": "c21925e9-eb2a-42bd-af71-b9d1c1af886b",
+      "date": "1980",
+      "title": {
+        "zhCN": "深圳特区设立",
+        "enUS": "Establishment of the Shenzhen Special Economic Zone"
+      },
+      "description": {
+        "zhCN": "中国政府在深圳设立经济特区，实行特殊的经济政策和管理体制，成为中国改革开放的窗口和试验田。",
+        "enUS": "The Chinese government established a special economic zone in Shenzhen, implementing special economic policies and management systems. It became a window and testing ground for China's reform and opening up."
+      }
+    },
+    {
       "id": "c2aa9b52-ba0d-4983-a857-ff65fc76c38e",
       "date": "1980-04-22",
       "title": {
@@ -7453,6 +7957,18 @@
       }
     },
     {
+      "id": "38cfb38b-7e0b-46cc-a5bf-c0d3d7f19067",
+      "date": "1984",
+      "title": {
+        "zhCN": "中英关于香港问题联合声明签订",
+        "enUS": "Sino-British Joint Declaration on the Question of Hong Kong Signed"
+      },
+      "description": {
+        "zhCN": "中国和英国正式签署联合声明，确认中国于1997年恢复对香港行使主权，并提出了“一国两制”的构想。",
+        "enUS": "China and the United Kingdom officially signed a joint declaration, confirming that China would resume the exercise of sovereignty over Hong Kong in 1997 and proposing the concept of 'one country, two systems'."
+      }
+    },
+    {
       "id": "be6d4ac7-c21c-4924-a031-f3ccfff7efb0",
       "date": "1985-03-11",
       "title": {
@@ -7474,6 +7990,18 @@
       "description": {
         "zhCN": "苏联乌克兰切尔诺贝利核电站发生严重的核泄漏事故，向欧洲大部分地区释放出大量放射性物质。这场灾难是人类历史上最严重的核事故之一，暴露了苏联体制的官僚主义和信息不透明，加速了其衰落。",
         "enUS": "A severe nuclear meltdown occurred at the Chernobyl Nuclear Power Plant in Soviet Ukraine, releasing large amounts of radioactive material across much of Europe. The disaster was one of the worst nuclear accidents in human history, exposed the bureaucracy and lack of transparency of the Soviet system, and accelerated its decline."
+      }
+    },
+    {
+      "id": "00755fc7-ae21-4027-86ef-dd4986219b87",
+      "date": "1987",
+      "title": {
+        "zhCN": "中国恢复高考制度",
+        "enUS": "China's National College Entrance Examination Resumes"
+      },
+      "description": {
+        "zhCN": "中国恢复中断十年的全国普通高等学校招生考试，为数百万青年重新提供了接受高等教育的机会，对社会发展产生了深远影响。",
+        "enUS": "China resumed the national college entrance examination after a ten-year suspension, providing millions of young people with the opportunity to receive higher education and profoundly influencing social development."
       }
     },
     {
@@ -7573,6 +8101,18 @@
       }
     },
     {
+      "id": "07f6eaab-44bb-4473-870c-f6755020c0be",
+      "date": "1997-07-01",
+      "title": {
+        "zhCN": "香港回归",
+        "enUS": "Hong Kong's Handover to China"
+      },
+      "description": {
+        "zhCN": "中华人民共和国恢复对香港行使主权，香港特别行政区成立，实行“一国两制”方针，结束了英国对香港的殖民统治。",
+        "enUS": "The People's Republic of China resumed the exercise of sovereignty over Hong Kong. The Hong Kong Special Administrative Region was established under the 'one country, two systems' policy, ending British colonial rule."
+      }
+    },
+    {
       "id": "9901be37-b5f3-445a-aa33-94a3e7655e7b",
       "date": "2001-09-11",
       "title": {
@@ -7582,6 +8122,18 @@
       "description": {
         "zhCN": "基地组织在美国发动了协同恐怖袭击，导致近三千人死亡。这次事件深刻改变了美国国内安全政策、外交方针和民众的生活方式，开启了长达数十年的“反恐战争”。",
         "enUS": "Al-Qaeda launched coordinated terrorist attacks in the United States, killing nearly 3,000 people. The event fundamentally changed U.S. domestic security policy, foreign policy, and the American way of life, launching a decades-long 'War on Terror'."
+      }
+    },
+    {
+      "id": "fbd44cb5-2571-4fd6-8de2-fa3ab41e1460",
+      "date": "2001-12-11",
+      "title": {
+        "zhCN": "中国加入世界贸易组织",
+        "enUS": "China Joins the World Trade Organization"
+      },
+      "description": {
+        "zhCN": "中国正式加入世界贸易组织，标志着中国对外开放进入了新的阶段，深度融入了全球经济。",
+        "enUS": "China officially joined the World Trade Organization, marking a new stage in its opening-up to the world and its deeper integration into the global economy."
       }
     },
     {
@@ -7609,6 +8161,18 @@
       }
     },
     {
+      "id": "79426e2a-04e6-4b2e-87b4-f6500842997f",
+      "date": "2003-10-15",
+      "title": {
+        "zhCN": "神舟五号载人飞船成功发射",
+        "enUS": "Successful Launch of Shenzhou-5 Manned Spacecraft"
+      },
+      "description": {
+        "zhCN": "中国成功发射神舟五号载人飞船，航天员杨利伟成为首位进入太空的中国人，标志着中国成为世界上第三个掌握载人航天技术的国家。",
+        "enUS": "China successfully launched the Shenzhou-5 manned spacecraft, with astronaut Yang Liwei becoming the first Chinese person in space. This marked China's status as the third country in the world to master manned space technology."
+      }
+    },
+    {
       "id": "331d0835-71b8-4662-a9f1-3655734c3fa2",
       "date": "2004-05-01",
       "title": {
@@ -7618,6 +8182,30 @@
       "description": {
         "zhCN": "欧盟迎来了最大规模的一次东扩，包括波兰、捷克、匈牙利在内的10个中东欧国家加入，深刻改变了欧洲的政治和经济版图。",
         "enUS": "The European Union underwent its largest enlargement, with 10 Central and Eastern European countries, including Poland, the Czech Republic, and Hungary, joining. This profoundly changed the political and economic landscape of Europe."
+      }
+    },
+    {
+      "id": "1391d8f8-3341-4fe6-bd80-cbe7e693ecfd",
+      "date": "2008-05-12",
+      "title": {
+        "zhCN": "汶川大地震",
+        "enUS": "Wenchuan Earthquake"
+      },
+      "description": {
+        "zhCN": "中国四川省汶川县发生里氏8.0级强烈地震，造成了巨大的人员伤亡和财产损失，全国展开了大规模的抗震救灾工作。",
+        "enUS": "A magnitude 8.0 earthquake struck Wenchuan County in Sichuan Province, China, causing massive casualties and property damage. A large-scale disaster relief effort was launched nationwide."
+      }
+    },
+    {
+      "id": "cff97600-89d2-4633-818c-36217643905c",
+      "date": "2008-08-08",
+      "title": {
+        "zhCN": "北京奥运会开幕",
+        "enUS": "Opening of the Beijing Olympic Games"
+      },
+      "description": {
+        "zhCN": "第二十九届夏季奥林匹克运动会在北京开幕，这是中国首次举办夏季奥运会，向世界展示了中国的风采和发展成就。",
+        "enUS": "The 29th Summer Olympic Games opened in Beijing. This was the first time China hosted a Summer Olympics, showcasing its image and development achievements to the world."
       }
     },
     {
@@ -7705,6 +8293,18 @@
       }
     },
     {
+      "id": "b7ec47ca-9aa6-45b1-a4e4-53ac490b4d07",
+      "date": "2013",
+      "title": {
+        "zhCN": "“一带一路”倡议提出",
+        "enUS": "The Belt and Road Initiative Proposed"
+      },
+      "description": {
+        "zhCN": "中国提出“丝绸之路经济带”和“21世纪海上丝绸之路”的合作倡议，旨在促进沿线国家经济合作与共同发展。",
+        "enUS": "China proposed the 'Silk Road Economic Belt' and the '21st Century Maritime Silk Road' cooperation initiative, aiming to promote economic cooperation and common development among countries along the route."
+      }
+    },
+    {
       "id": "15db8aa2-3a6f-45e8-ba59-a0dc1e109878",
       "date": "2014-06-29",
       "title": {
@@ -7741,6 +8341,18 @@
       }
     },
     {
+      "id": "2f67b9a5-bd32-4f75-abd3-93f9a766fa72",
+      "date": "2015",
+      "title": {
+        "zhCN": "中国取消独生子女政策",
+        "enUS": "China Abolishes the One-Child Policy"
+      },
+      "description": {
+        "zhCN": "中国共产党第十八届中央委员会第五次全体会议决定，全面实施一对夫妇可生育两个孩子的政策，标志着实行三十多年的独生子女政策正式终结。",
+        "enUS": "The Fifth Plenary Session of the 18th Central Committee of the Communist Party of China decided to fully implement the policy allowing a couple to have two children, marking the official end of the one-child policy after more than thirty years."
+      }
+    },
+    {
       "id": "f26c66c4-f77c-4797-8b2c-b3aa51989209",
       "date": "2015-06-26",
       "title": {
@@ -7765,6 +8377,18 @@
       }
     },
     {
+      "id": "19740c39-5bb4-41b5-840f-3072cdb79aff",
+      "date": "2016-09-25",
+      "title": {
+        "zhCN": "FAST望远镜落成启用",
+        "enUS": "Inauguration of the FAST Telescope"
+      },
+      "description": {
+        "zhCN": "中国自主建造的500米口径球面射电望远镜（FAST）在贵州落成启用，成为世界上最大、最灵敏的单口径射电望远镜。",
+        "enUS": "China's independently built Five-hundred-meter Aperture Spherical Telescope (FAST) was completed and put into use in Guizhou, becoming the world's largest and most sensitive single-aperture radio telescope."
+      }
+    },
+    {
       "id": "7193b3a4-7522-4d09-bd7c-a8ae39118b2f",
       "date": "2019-05-01",
       "title": {
@@ -7786,6 +8410,18 @@
       "description": {
         "zhCN": "新冠病毒在美国大规模蔓延，导致数十万人死亡，社会经济遭受严重打击。疫情引发了公共卫生、经济和政治的巨大挑战，并加剧了社会的分裂。",
         "enUS": "The novel coronavirus spread extensively in the United States, leading to hundreds of thousands of deaths and severe damage to the socioeconomic landscape. The pandemic created immense challenges in public health, the economy, and politics, and exacerbated social divisions."
+      }
+    },
+    {
+      "id": "e76e44a7-417a-4a17-854a-1ca40ab6463e",
+      "date": "2020-01",
+      "title": {
+        "zhCN": "新冠疫情爆发",
+        "enUS": "Outbreak of the COVID-19 Pandemic"
+      },
+      "description": {
+        "zhCN": "一种新型冠状病毒在中国武汉被发现并迅速蔓延，引发了全球范围内的疫情，对人类社会造成了深远影响。",
+        "enUS": "A novel coronavirus was discovered in Wuhan, China, and quickly spread, triggering a global pandemic that had a profound impact on human society."
       }
     },
     {
@@ -8011,9 +8647,11 @@
         "848a0c2e-f31f-4da7-8410-613f2b9b824b",
         "efe61b75-57be-4634-a5e8-41400378f6fc",
         "69272b4b-639d-4461-9004-5c9be2bd563c",
+        "ce13e9d2-451b-46e2-8cb3-fd91253005fc",
         "cb0a1caa-6ee3-427a-830d-e7021f485aaf",
         "7b2f7940-100f-4c75-876b-311236581dfe",
         "b39da528-eda0-4e05-a6fa-ab9d3af30d75",
+        "3d329014-556d-461e-963d-7a96528890ad",
         "fb2394d7-e9a4-4f88-8af3-4479e0ed0ea4",
         "0b6c27e4-5a98-4c3c-a68a-a95ab51e35db",
         "8c75edf9-532e-48ba-ab59-9c28965b8ab9",
@@ -8369,26 +9007,57 @@
         "75116d2a-37b4-4e39-9388-480b074e2c83",
         "541436b5-22cf-446b-8912-3898d9bb1e06",
         "426bf008-283b-4870-bc06-921e72863e3d",
+        "41135e1c-ad2c-4062-9914-8d64fa30edc9",
         "3cf18ed8-c20e-4f6e-a03e-235b37270af3",
+        "f35853aa-250d-4d87-aa4b-ba6c839635a2",
+        "e17cbfa6-72ca-4403-a88f-ba8e8d7afb2c",
+        "3b82fa9d-3df8-49ef-a9e6-8f2d2b08d7b6",
+        "02e062e7-4de6-44d3-b7f8-307c2ac01f6e",
+        "331053a4-c517-4b39-88d2-fe451235d541",
         "bebc0c5f-bbd3-41cc-bcc4-7e87a97dc696",
+        "4f03ae35-c5d6-4547-9dde-05eff5cf3dc5",
+        "f27daf8d-b239-4146-90f3-7f5f60229b88",
         "848a0c2e-f31f-4da7-8410-613f2b9b824b",
         "efe61b75-57be-4634-a5e8-41400378f6fc",
+        "0cc6c669-d123-4bad-bc91-08880bfbfb4e",
         "847f688f-66f1-41d7-859d-3b0c7da129a0",
         "45fd0679-362f-4f51-be4a-3213b44cdd03",
         "ea411bd7-6b99-4e47-87ac-b9c066f40ab4",
+        "ce13e9d2-451b-46e2-8cb3-fd91253005fc",
+        "79d26d2f-2584-4181-a892-103aff3d8905",
         "5c224853-89f4-4f14-8fbd-191ee4cc0b44",
+        "fa25be28-7151-466f-a0b9-bf1cfebaf7c3",
         "931c70b6-9e36-4e3a-851b-804702ccfdea",
         "eba105e8-8edf-42eb-9729-7b424d4b5372",
         "49c4cfbd-63f1-477e-bbc6-1e1e7e2dd162",
         "37b5756b-05f6-4832-92b2-16f4e9b2de39",
         "fa288d7b-60b3-4ad2-a567-ef9d4f446cd4",
+        "b3e0c807-b53a-4fee-8b3e-5f7326624314",
         "18bf8c9e-9710-4d77-b79b-4d8425c1958f",
         "eb4ad88c-bcce-4d4d-ba9a-91584dc0dfd4",
         "f8a7d5b4-6a45-44dd-9106-c12b718cd9a4",
+        "d97addca-f4bc-4372-a80f-62503f15b5e1",
         "08bff2ca-1e11-4abf-a9b4-e74dfcb3f06d",
+        "a1696ddf-0626-4f02-a7f4-1ecd39e515c6",
+        "ce79fc5b-fca3-4ee7-852c-309cf076faa1",
+        "5c65cf14-b01d-46ba-8463-23e960683006",
+        "e4b76fcc-1d14-4c89-b2a6-162822f24f44",
+        "fb6a0f2a-9c89-4326-a89d-7646de1cb8d2",
+        "55c15638-8c21-4658-854f-4996526ab6a8",
+        "84da1ca2-f2b4-462f-b46d-7bb3d4568306",
         "7b2f7940-100f-4c75-876b-311236581dfe",
+        "e37ad990-8fd9-416f-87b5-a21c49f66c1b",
+        "e2f13875-5f85-46fa-887e-5c7d6c7b43fb",
         "b39da528-eda0-4e05-a6fa-ab9d3af30d75",
-        "530c2d24-b25f-45e1-a7b6-314857e15b7d"
+        "3d329014-556d-461e-963d-7a96528890ad",
+        "ee86f599-69a6-4227-9627-bdd1ed2358c3",
+        "530c2d24-b25f-45e1-a7b6-314857e15b7d",
+        "8c75edf9-532e-48ba-ab59-9c28965b8ab9",
+        "f5652f7b-2cb3-495f-aa51-c879fa61c301",
+        "eb5b6c43-455d-4db6-afc1-596dca1cea67",
+        "6f04c7fa-0183-492f-a5e1-41217bebdf21",
+        "dbc8c296-c797-41ee-88a0-edf248b4b5ee",
+        "dc516a9f-346b-4ec6-86e7-3b7549714726"
       ]
     },
     {
@@ -8786,12 +9455,19 @@
         "89c30f04-9394-415f-901a-01c6edcbe983",
         "a30e8d42-f7f6-4626-a208-cf1002a077e7",
         "0730c9c1-6cb7-40a4-a6a6-5d35c49f98a0",
+        "f35853aa-250d-4d87-aa4b-ba6c839635a2",
+        "02e062e7-4de6-44d3-b7f8-307c2ac01f6e",
         "bb67724c-e1a1-46d1-ba5b-612c14e02741",
         "b68e0311-b16e-4d14-b1f2-de66b7a10d36",
+        "0cc6c669-d123-4bad-bc91-08880bfbfb4e",
+        "79d26d2f-2584-4181-a892-103aff3d8905",
         "5c224853-89f4-4f14-8fbd-191ee4cc0b44",
         "570234a3-7c74-4e7a-9277-4cd318b2653b",
+        "b3e0c807-b53a-4fee-8b3e-5f7326624314",
+        "d97addca-f4bc-4372-a80f-62503f15b5e1",
         "08bff2ca-1e11-4abf-a9b4-e74dfcb3f06d",
         "84414327-5f09-4982-98c3-2aca47e07b36",
+        "ce79fc5b-fca3-4ee7-852c-309cf076faa1",
         "4a550350-8d51-4c0d-bb2d-8cf4fd78cac9",
         "1a3ae8b8-16a1-4e88-90c7-db91f8257cd0",
         "83831650-03b9-4f95-8273-8d87d9889945",
@@ -8799,6 +9475,8 @@
         "2d6c2738-6c98-4484-8179-9b832ceabc59",
         "c2aa9b52-ba0d-4983-a857-ff65fc76c38e",
         "ce920f7e-372c-487a-b89d-57937136fa4f",
+        "00755fc7-ae21-4027-86ef-dd4986219b87",
+        "cff97600-89d2-4633-818c-36217643905c",
         "1710f64f-760a-43df-b4f9-bae0604628f3",
         "f26c66c4-f77c-4797-8b2c-b3aa51989209",
         "d321b485-2c88-4f43-a155-3c6ff07d1327"
@@ -9231,10 +9909,13 @@
         "9a5902b2-1cec-498b-9432-ec07e6bd6059",
         "065243f4-6081-4086-ad42-9100d63c184d",
         "426bf008-283b-4870-bc06-921e72863e3d",
+        "41135e1c-ad2c-4062-9914-8d64fa30edc9",
         "347cd14d-749b-4b16-b973-080af6cea3fe",
         "b28f0758-97c6-4a87-8779-c6ab119a4e3e",
         "3cf18ed8-c20e-4f6e-a03e-235b37270af3",
+        "f35853aa-250d-4d87-aa4b-ba6c839635a2",
         "8253b0cb-cf44-4786-b4b4-99e4d879600e",
+        "e17cbfa6-72ca-4403-a88f-ba8e8d7afb2c",
         "313fc8b0-b858-418b-847f-fe180d686056",
         "eb85db57-fa75-4c28-87d9-d8d1fade51c8",
         "28beb860-fda5-4809-8d81-52853091a068",
@@ -9243,8 +9924,11 @@
         "b45ab877-9eb9-4988-b210-98b50615c635",
         "ea0e0f25-de8c-4a09-a5fa-3aa6ac2a41e2",
         "9b3b5c17-9ecf-4752-866f-21df70dac6da",
+        "02e062e7-4de6-44d3-b7f8-307c2ac01f6e",
+        "331053a4-c517-4b39-88d2-fe451235d541",
         "20e20661-7547-4069-ad69-a98790c515f1",
         "017e8d0a-d72b-43c5-8276-b6c4cbb35719",
+        "4f03ae35-c5d6-4547-9dde-05eff5cf3dc5",
         "b68e0311-b16e-4d14-b1f2-de66b7a10d36",
         "848a0c2e-f31f-4da7-8410-613f2b9b824b",
         "efe61b75-57be-4634-a5e8-41400378f6fc",
@@ -9253,8 +9937,10 @@
         "45fd0679-362f-4f51-be4a-3213b44cdd03",
         "ea411bd7-6b99-4e47-87ac-b9c066f40ab4",
         "69272b4b-639d-4461-9004-5c9be2bd563c",
+        "ce13e9d2-451b-46e2-8cb3-fd91253005fc",
         "5c224853-89f4-4f14-8fbd-191ee4cc0b44",
         "b3face8a-12a5-417f-abb6-97fb506f0677",
+        "fa25be28-7151-466f-a0b9-bf1cfebaf7c3",
         "931c70b6-9e36-4e3a-851b-804702ccfdea",
         "eba105e8-8edf-42eb-9729-7b424d4b5372",
         "49c4cfbd-63f1-477e-bbc6-1e1e7e2dd162",
@@ -9264,63 +9950,90 @@
         "31af3262-832c-4d9b-8dfd-0fb07808e45e",
         "5d62780d-51ac-4083-adb0-d0e2a6656ef2",
         "99282239-031c-402f-a77f-904c4d66cefa",
+        "b3e0c807-b53a-4fee-8b3e-5f7326624314",
         "18bf8c9e-9710-4d77-b79b-4d8425c1958f",
         "eb4ad88c-bcce-4d4d-ba9a-91584dc0dfd4",
         "f8a7d5b4-6a45-44dd-9106-c12b718cd9a4",
+        "d97addca-f4bc-4372-a80f-62503f15b5e1",
         "42b874da-c5e7-445e-851d-d358dbb2e04b",
         "fcee0841-411d-4aaf-92d0-f4811ed21d08",
         "8f550e86-7f25-48da-9077-09e7f2e588b0",
         "546b06a8-bfb8-4679-8dd0-596aeb890089",
         "08bff2ca-1e11-4abf-a9b4-e74dfcb3f06d",
         "527e542c-eb59-4bbb-b6aa-d4b76a153838",
+        "a1696ddf-0626-4f02-a7f4-1ecd39e515c6",
         "868dbf4f-af4b-44a3-9b25-12f90783a54f",
+        "5c65cf14-b01d-46ba-8463-23e960683006",
         "4febf90b-309f-498f-823a-e1dcc13109df",
         "acf71c54-b371-4aec-9655-994995d96204",
+        "e4b76fcc-1d14-4c89-b2a6-162822f24f44",
+        "fb6a0f2a-9c89-4326-a89d-7646de1cb8d2",
+        "55c15638-8c21-4658-854f-4996526ab6a8",
         "710f3f14-1fd7-485f-951c-76792423c83c",
         "2d927334-be11-4d01-b8f9-03f17c142ac9",
         "7b2f7940-100f-4c75-876b-311236581dfe",
         "15e3ea97-91f0-4522-b20b-f1ae37c747a8",
         "e6b2a2bf-81e1-4c85-88d7-f7e45a39ad30",
+        "e37ad990-8fd9-416f-87b5-a21c49f66c1b",
         "50c96dc8-3835-4e69-adec-adec21efe5dd",
+        "e2f13875-5f85-46fa-887e-5c7d6c7b43fb",
         "b39da528-eda0-4e05-a6fa-ab9d3af30d75",
         "fbdf3aac-30b2-4989-a771-071ed887120a",
         "14b35ec2-0867-4d6b-9991-e6690d6434bd",
+        "ee86f599-69a6-4227-9627-bdd1ed2358c3",
         "4498c60a-5e12-4fc2-9c02-dcb5915ba0c2",
         "0496712c-7616-4d84-a75b-f05207eae623",
         "8f7b5ef2-b390-4984-ac07-5d60074577ef",
         "530c2d24-b25f-45e1-a7b6-314857e15b7d",
         "8c75edf9-532e-48ba-ab59-9c28965b8ab9",
+        "f5652f7b-2cb3-495f-aa51-c879fa61c301",
+        "eb5b6c43-455d-4db6-afc1-596dca1cea67",
         "9dc1a232-91a3-4460-ba12-d0f62c55eba0",
         "a1c842da-691c-4021-bc9b-c67a4af8518d",
         "af7e80ed-604e-4bb8-ab04-d2eb800f1481",
         "b6baad34-f0bd-466f-afac-42c6e7e4af90",
+        "6f04c7fa-0183-492f-a5e1-41217bebdf21",
+        "dbc8c296-c797-41ee-88a0-edf248b4b5ee",
         "3f3217cf-bcc2-47e4-923f-2c9b4675208e",
+        "dc516a9f-346b-4ec6-86e7-3b7549714726",
         "acd3a399-6510-4378-9b3d-66c368b33999",
+        "cbd50fa0-c9f8-4921-8acd-462758972031",
         "661aa111-8ec0-45ba-8367-3229e3c72098",
         "349ecbbd-7b0a-4e98-b39f-fb6507d3d1f9",
         "1f192301-40e4-4f45-a343-46629f595e0f",
         "e785492c-fc22-4e6e-8c38-76c266d48a46",
+        "556d7149-7ec1-4de9-8617-e00eeb94fa2c",
         "73811bbd-fb26-4112-81ef-67c7daadc5f8",
+        "e08ea846-0adf-4989-988f-166c14e7e59c",
         "a00894a5-db2c-4b0e-8b89-d57b232e6719",
         "d764cd72-7f65-4e97-ab2e-fc1702ba2b10",
+        "318325bc-fb39-4272-9668-d2e44f8f05fb",
         "737e90d7-329e-4431-ae2d-600ac89f48a7",
         "f66084f5-db1b-4ff9-8602-036200857fc8",
         "1a3ae8b8-16a1-4e88-90c7-db91f8257cd0",
         "24e9b03d-35b7-4253-a415-83d9b5b1ccce",
         "eef3fde6-6382-4f5c-afb9-c954a6d02249",
+        "2bedce0e-8b6e-466a-8f34-3b88f9bb5036",
+        "985d93a6-be20-42f6-9e4f-49ac40c21f01",
         "0cda1eab-ad9b-419c-adc1-745d9d45159b",
         "aeec2f08-56fe-4f2b-8f4e-e89df7b0b202",
+        "909a6210-92a8-4bd1-915b-8afaa7c38e69",
+        "ff879661-9e1c-4df8-9a0a-670eeefaae20",
         "672c6b4f-ebd1-4e7d-9ad3-88007df0f93b",
         "486287bf-ca20-4380-9a23-2cbb838dda4f",
         "f64df8e2-a279-4768-ab03-f8efe674276c",
         "0a7b8169-32a3-4963-b4c7-7038175a62ba",
+        "46d6e848-c3b1-4b69-b7f4-bed7c24c2301",
         "72bc2d37-1ede-4277-a9ed-91729691972c",
         "a34f0823-5aaf-407b-9aec-76b0a6c889f7",
         "2e69e7df-09b9-4c8b-b6f5-513c80ea1f68",
+        "c21925e9-eb2a-42bd-af71-b9d1c1af886b",
         "c2aa9b52-ba0d-4983-a857-ff65fc76c38e",
         "ce920f7e-372c-487a-b89d-57937136fa4f",
+        "38cfb38b-7e0b-46cc-a5bf-c0d3d7f19067",
         "be6d4ac7-c21c-4924-a031-f3ccfff7efb0",
         "eaa32f4e-455e-4010-81fb-4641555d6d57",
+        "00755fc7-ae21-4027-86ef-dd4986219b87",
         "01f2dc92-a7bd-4648-90a6-58076d5479a0",
         "350e1133-cedf-4378-a336-7d879775de6e",
         "63712802-ffdf-4a6e-9479-1c331e757f63",
@@ -9328,22 +10041,28 @@
         "a64ef5e2-67c9-476e-be1e-1129f299c265",
         "a3b711d4-6da5-45a0-a4ab-6d7b06094a32",
         "82c26a57-636a-474b-93a8-39dd631c2961",
+        "07f6eaab-44bb-4473-870c-f6755020c0be",
         "9901be37-b5f3-445a-aa33-94a3e7655e7b",
+        "fbd44cb5-2571-4fd6-8de2-fa3ab41e1460",
         "e0f20178-11ba-4eba-a1a3-175a8ce300d0",
         "480cbfba-0fac-4612-8a3f-4485fb85d374",
         "331d0835-71b8-4662-a9f1-3655734c3fa2",
+        "cff97600-89d2-4633-818c-36217643905c",
         "0e2775ea-fb41-45ce-bbf0-1607309760f2",
         "1d110943-24f6-4ed5-b303-634ca98c97be",
         "1710f64f-760a-43df-b4f9-bae0604628f3",
         "34474a96-42ac-4a41-a009-2d2835a68724",
         "96b791e3-09ee-4d1f-8ddf-a2c518b364b6",
+        "b7ec47ca-9aa6-45b1-a4e4-53ac490b4d07",
         "15db8aa2-3a6f-45e8-ba59-a0dc1e109878",
         "fc0b734e-2e8f-4b38-bea0-3b1bea48f5c3",
         "a8617506-457b-4203-a20c-65eaea7b6a9c",
+        "2f67b9a5-bd32-4f75-abd3-93f9a766fa72",
         "f26c66c4-f77c-4797-8b2c-b3aa51989209",
         "5a8af578-4738-4469-b653-cae2acd55daa",
         "7193b3a4-7522-4d09-bd7c-a8ae39118b2f",
-        "1a658639-f8c1-4d38-a143-c275852deb18"
+        "1a658639-f8c1-4d38-a143-c275852deb18",
+        "e76e44a7-417a-4a17-854a-1ca40ab6463e"
       ]
     },
     {
@@ -9396,19 +10115,33 @@
         "9a5902b2-1cec-498b-9432-ec07e6bd6059",
         "28beb860-fda5-4809-8d81-52853091a068",
         "7652a6d3-a79a-483c-87b8-1954e9b8517b",
+        "3b82fa9d-3df8-49ef-a9e6-8f2d2b08d7b6",
+        "331053a4-c517-4b39-88d2-fe451235d541",
         "333774d3-e2e0-4417-af9e-0f4489001cab",
         "8307f36c-1e81-4013-ac94-913dca2508e5",
         "1ab8941b-a70e-41f1-93df-3d53244eb03c",
         "80c80d3c-b9fe-4c4d-b086-4d8b2ef72667",
         "c62842fd-4703-4dfe-bbd9-e2b05acd76fc",
         "2599a3e7-05a0-4fab-ae89-cdad1cf034a0",
+        "556d7149-7ec1-4de9-8617-e00eeb94fa2c",
         "bf99dfca-05e1-4805-94b4-78b69f2ae607",
+        "318325bc-fb39-4272-9668-d2e44f8f05fb",
         "a4dd3a17-e64d-4b8b-9038-649689a83b89",
         "c2a4b6c2-7f45-49ec-b9e6-9765be06e97c",
+        "985d93a6-be20-42f6-9e4f-49ac40c21f01",
         "5ec9eac4-3346-4edc-90ab-3b60db67c293",
+        "b61ec52c-5fb1-4f2c-bdd4-0cd2e0c79a78",
+        "ff879661-9e1c-4df8-9a0a-670eeefaae20",
         "f64df8e2-a279-4768-ab03-f8efe674276c",
         "0a7b8169-32a3-4963-b4c7-7038175a62ba",
-        "b15c4fd2-db5c-4761-ac62-f132d0da5339"
+        "46d6e848-c3b1-4b69-b7f4-bed7c24c2301",
+        "c21925e9-eb2a-42bd-af71-b9d1c1af886b",
+        "00755fc7-ae21-4027-86ef-dd4986219b87",
+        "fbd44cb5-2571-4fd6-8de2-fa3ab41e1460",
+        "79426e2a-04e6-4b2e-87b4-f6500842997f",
+        "b15c4fd2-db5c-4761-ac62-f132d0da5339",
+        "b7ec47ca-9aa6-45b1-a4e4-53ac490b4d07",
+        "19740c39-5bb4-41b5-840f-3072cdb79aff"
       ]
     },
     {
@@ -9469,10 +10202,16 @@
         "c43bc0ab-0f35-4b2c-a8c6-e686048f14c1",
         "d1f7c8b1-87b7-4d18-bab6-9cbde4db97f8",
         "0730c9c1-6cb7-40a4-a6a6-5d35c49f98a0",
+        "41135e1c-ad2c-4062-9914-8d64fa30edc9",
+        "f35853aa-250d-4d87-aa4b-ba6c839635a2",
+        "e17cbfa6-72ca-4403-a88f-ba8e8d7afb2c",
         "7652a6d3-a79a-483c-87b8-1954e9b8517b",
         "3468a378-0507-4b60-b8e4-44b7ac6ee7d6",
         "cf22709f-c35c-4d04-8099-a48eb39ad0bd",
         "333774d3-e2e0-4417-af9e-0f4489001cab",
+        "4f03ae35-c5d6-4547-9dde-05eff5cf3dc5",
+        "f27daf8d-b239-4146-90f3-7f5f60229b88",
+        "0cc6c669-d123-4bad-bc91-08880bfbfb4e",
         "8307f36c-1e81-4013-ac94-913dca2508e5",
         "1ab8941b-a70e-41f1-93df-3d53244eb03c",
         "70fc76e3-f8cb-407f-9962-d04a99fe180f",
@@ -9482,12 +10221,16 @@
         "acd3a399-6510-4378-9b3d-66c368b33999",
         "bf99dfca-05e1-4805-94b4-78b69f2ae607",
         "a4dd3a17-e64d-4b8b-9038-649689a83b89",
+        "2bedce0e-8b6e-466a-8f34-3b88f9bb5036",
         "c2a4b6c2-7f45-49ec-b9e6-9765be06e97c",
         "5ec9eac4-3346-4edc-90ab-3b60db67c293",
+        "b61ec52c-5fb1-4f2c-bdd4-0cd2e0c79a78",
         "f64df8e2-a279-4768-ab03-f8efe674276c",
         "0a7b8169-32a3-4963-b4c7-7038175a62ba",
         "350e1133-cedf-4378-a336-7d879775de6e",
-        "e0f20178-11ba-4eba-a1a3-175a8ce300d0"
+        "e0f20178-11ba-4eba-a1a3-175a8ce300d0",
+        "79426e2a-04e6-4b2e-87b4-f6500842997f",
+        "19740c39-5bb4-41b5-840f-3072cdb79aff"
       ]
     },
     {
@@ -9708,6 +10451,7 @@
         "d8edeaa6-faed-4213-b66c-a90df42bf4eb",
         "45fd0679-362f-4f51-be4a-3213b44cdd03",
         "69272b4b-639d-4461-9004-5c9be2bd563c",
+        "fa25be28-7151-466f-a0b9-bf1cfebaf7c3",
         "a4004e8f-5d94-4759-bb50-bd434695e15a",
         "31af3262-832c-4d9b-8dfd-0fb07808e45e",
         "99282239-031c-402f-a77f-904c4d66cefa",
@@ -9715,33 +10459,51 @@
         "cdcc828b-8236-492f-aeff-4fd0df78fef0",
         "42b874da-c5e7-445e-851d-d358dbb2e04b",
         "cb0a1caa-6ee3-427a-830d-e7021f485aaf",
+        "e4b76fcc-1d14-4c89-b2a6-162822f24f44",
+        "fb6a0f2a-9c89-4326-a89d-7646de1cb8d2",
+        "55c15638-8c21-4658-854f-4996526ab6a8",
         "2d927334-be11-4d01-b8f9-03f17c142ac9",
+        "84da1ca2-f2b4-462f-b46d-7bb3d4568306",
         "7b2f7940-100f-4c75-876b-311236581dfe",
         "15e3ea97-91f0-4522-b20b-f1ae37c747a8",
+        "e37ad990-8fd9-416f-87b5-a21c49f66c1b",
         "50c96dc8-3835-4e69-adec-adec21efe5dd",
+        "e2f13875-5f85-46fa-887e-5c7d6c7b43fb",
         "b39da528-eda0-4e05-a6fa-ab9d3af30d75",
+        "3d329014-556d-461e-963d-7a96528890ad",
         "14b35ec2-0867-4d6b-9991-e6690d6434bd",
+        "ee86f599-69a6-4227-9627-bdd1ed2358c3",
         "4498c60a-5e12-4fc2-9c02-dcb5915ba0c2",
         "fb2394d7-e9a4-4f88-8af3-4479e0ed0ea4",
         "0b6c27e4-5a98-4c3c-a68a-a95ab51e35db",
+        "f5652f7b-2cb3-495f-aa51-c879fa61c301",
+        "eb5b6c43-455d-4db6-afc1-596dca1cea67",
         "b6baad34-f0bd-466f-afac-42c6e7e4af90",
+        "6f04c7fa-0183-492f-a5e1-41217bebdf21",
+        "dbc8c296-c797-41ee-88a0-edf248b4b5ee",
+        "dc516a9f-346b-4ec6-86e7-3b7549714726",
         "349ecbbd-7b0a-4e98-b39f-fb6507d3d1f9",
+        "318325bc-fb39-4272-9668-d2e44f8f05fb",
+        "985d93a6-be20-42f6-9e4f-49ac40c21f01",
         "0cda1eab-ad9b-419c-adc1-745d9d45159b",
         "aeec2f08-56fe-4f2b-8f4e-e89df7b0b202",
         "ff64870d-b5c4-46f0-b76f-8122b1c56eae",
         "672c6b4f-ebd1-4e7d-9ad3-88007df0f93b",
+        "76869980-f896-4e64-90ea-f9bc53aec6e9",
         "2e69e7df-09b9-4c8b-b6f5-513c80ea1f68",
         "eaa32f4e-455e-4010-81fb-4641555d6d57",
         "a3b711d4-6da5-45a0-a4ab-6d7b06094a32",
         "87a9a69b-cbe1-458e-ad5d-030814f41c66",
         "9901be37-b5f3-445a-aa33-94a3e7655e7b",
         "480cbfba-0fac-4612-8a3f-4485fb85d374",
+        "1391d8f8-3341-4fe6-bd80-cbe7e693ecfd",
         "0e2775ea-fb41-45ce-bbf0-1607309760f2",
         "1d110943-24f6-4ed5-b303-634ca98c97be",
         "96b791e3-09ee-4d1f-8ddf-a2c518b364b6",
         "42b3f8ed-9ffc-489f-92bb-68c1d863a002",
         "a8617506-457b-4203-a20c-65eaea7b6a9c",
-        "1a658639-f8c1-4d38-a143-c275852deb18"
+        "1a658639-f8c1-4d38-a143-c275852deb18",
+        "e76e44a7-417a-4a17-854a-1ca40ab6463e"
       ]
     },
     {
@@ -9756,12 +10518,35 @@
         "enUS": "From 1949 (founding of PRC) to present, Chinese society has rapidly developed through socialist construction and reform and opening-up, achieving significant economic success and re-emerging as a major global power."
       },
       "events": [
+        "cbd50fa0-c9f8-4921-8acd-462758972031",
         "661aa111-8ec0-45ba-8367-3229e3c72098",
         "349ecbbd-7b0a-4e98-b39f-fb6507d3d1f9",
+        "556d7149-7ec1-4de9-8617-e00eeb94fa2c",
+        "e08ea846-0adf-4989-988f-166c14e7e59c",
+        "318325bc-fb39-4272-9668-d2e44f8f05fb",
         "737e90d7-329e-4431-ae2d-600ac89f48a7",
+        "2bedce0e-8b6e-466a-8f34-3b88f9bb5036",
+        "985d93a6-be20-42f6-9e4f-49ac40c21f01",
         "ff64870d-b5c4-46f0-b76f-8122b1c56eae",
+        "b61ec52c-5fb1-4f2c-bdd4-0cd2e0c79a78",
+        "909a6210-92a8-4bd1-915b-8afaa7c38e69",
+        "ff879661-9e1c-4df8-9a0a-670eeefaae20",
+        "76869980-f896-4e64-90ea-f9bc53aec6e9",
+        "46d6e848-c3b1-4b69-b7f4-bed7c24c2301",
         "72bc2d37-1ede-4277-a9ed-91729691972c",
-        "63712802-ffdf-4a6e-9479-1c331e757f63"
+        "c21925e9-eb2a-42bd-af71-b9d1c1af886b",
+        "38cfb38b-7e0b-46cc-a5bf-c0d3d7f19067",
+        "00755fc7-ae21-4027-86ef-dd4986219b87",
+        "63712802-ffdf-4a6e-9479-1c331e757f63",
+        "07f6eaab-44bb-4473-870c-f6755020c0be",
+        "fbd44cb5-2571-4fd6-8de2-fa3ab41e1460",
+        "79426e2a-04e6-4b2e-87b4-f6500842997f",
+        "1391d8f8-3341-4fe6-bd80-cbe7e693ecfd",
+        "cff97600-89d2-4633-818c-36217643905c",
+        "b7ec47ca-9aa6-45b1-a4e4-53ac490b4d07",
+        "2f67b9a5-bd32-4f75-abd3-93f9a766fa72",
+        "19740c39-5bb4-41b5-840f-3072cdb79aff",
+        "e76e44a7-417a-4a17-854a-1ca40ab6463e"
       ]
     },
     {
@@ -9810,5 +10595,5 @@
       ]
     }
   ],
-  "createdAt": 1754366365293
+  "createdAt": 1754370066029
 }
