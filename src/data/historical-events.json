@@ -6313,6 +6313,18 @@
       }
     },
     {
+      "id": "c648db0f-51ca-4e2c-bb2e-f01e54b43ee4",
+      "date": "1872",
+      "title": {
+        "zhCN": "学制颁布",
+        "enUS": "Promulgation of the Education System"
+      },
+      "description": {
+        "zhCN": "明治政府颁布《学制》，确立了近代的学校教育制度，规定不分身份、性别，人人都有受教育的权利和义务。这标志着日本义务教育的开始，为社会培养了大量人才。",
+        "enUS": "The Meiji government promulgated the Education System, establishing a modern school education system that stipulated the right and obligation for everyone to receive education, regardless of status or gender. This marked the beginning of compulsory education in Japan and trained a large number of talents for society."
+      }
+    },
+    {
       "id": "02e062e7-4de6-44d3-b7f8-307c2ac01f6e",
       "date": "1872-04-30",
       "title": {
@@ -6325,6 +6337,30 @@
       }
     },
     {
+      "id": "fa4b5258-6b2f-496a-afff-e6de1ec05432",
+      "date": "1873-01-01",
+      "title": {
+        "zhCN": "征兵令颁布",
+        "enUS": "Promulgation of the Conscription Law"
+      },
+      "description": {
+        "zhCN": "明治政府颁布《征兵令》，规定所有年满20岁的男子都有服兵役的义务。这项制度取代了旧有的武士募兵制，确立了以国民皆兵为基础的近代常备军，是军事改革的核心举措。",
+        "enUS": "The Meiji government issued the Conscription Law, which stipulated that all men over the age of 20 had the obligation to perform military service. This system replaced the old samurai recruitment system and established a modern standing army based on universal conscription, which was a core measure of military reform."
+      }
+    },
+    {
+      "id": "370d93e4-dfb1-498d-b51d-9cfec7e95855",
+      "date": "1873-07-28",
+      "title": {
+        "zhCN": "地税改革开始",
+        "enUS": "Start of Land Tax Reform"
+      },
+      "description": {
+        "zhCN": "明治政府开始进行地税改革，将旧有的以稻米实物缴纳改为以土地价格为基础的现金缴纳。这项改革确保了政府的稳定财政收入，并为工业化提供了资本积累。",
+        "enUS": "The Meiji government began land tax reform, changing the old system of paying taxes with rice to a cash payment system based on land prices. This reform ensured stable government revenue and provided capital accumulation for industrialization."
+      }
+    },
+    {
       "id": "331053a4-c517-4b39-88d2-fe451235d541",
       "date": "1875",
       "title": {
@@ -6334,6 +6370,18 @@
       "description": {
         "zhCN": "清政府任命郭嵩焘为首任驻英公使，是中国历史上首次向西方国家派出常驻外交使节，标志着清朝外交制度的转变。",
         "enUS": "The Qing government appointed Guo Songtao as the first resident minister to Britain. This was the first time in Chinese history that a permanent diplomatic envoy was sent to a Western country, marking a shift in the Qing dynasty's diplomatic system."
+      }
+    },
+    {
+      "id": "028d5e3d-8fcf-4aff-808a-f230a99f91f5",
+      "date": "1876-03-10",
+      "title": {
+        "zhCN": "贝尔首次实现电话通话",
+        "enUS": "Bell Makes the First Telephone Call"
+      },
+      "description": {
+        "zhCN": "\"亚历山大·格拉汉姆·贝尔在实验室中首次成功地通过电话向助手发出了清晰的语音，这项发明彻底改变了远距离沟通的方式。",
+        "enUS": "Alexander Graham Bell successfully made the first clear voice call to his assistant in a laboratory. This invention completely changed the way people communicated over long distances."
       }
     },
     {
@@ -6361,6 +6409,18 @@
       }
     },
     {
+      "id": "1506f3cb-f409-4afd-93f3-5a4a21b147dd",
+      "date": "1885-12-22",
+      "title": {
+        "zhCN": "内阁制度建立",
+        "enUS": "Establishment of the Cabinet System"
+      },
+      "description": {
+        "zhCN": "日本正式废除太政官制，建立内阁制度，由伊藤博文担任首任内阁总理大臣。这标志着日本政治体制从封建官僚体系向近代官僚体系的过渡，完善了中央集权。",
+        "enUS": "Japan officially abolished the Daijō-kan system and established the cabinet system, with Itō Hirobumi serving as the first Prime Minister. This marked the transition of Japan's political system from a feudal bureaucracy to a modern one, completing the centralization of power."
+      }
+    },
+    {
       "id": "017e8d0a-d72b-43c5-8276-b6c4cbb35719",
       "date": "1886-12-08",
       "title": {
@@ -6370,6 +6430,18 @@
       "description": {
         "zhCN": "在塞缪尔·冈珀斯的领导下，美国劳工联合会成立。这是一个由行业工会组成的联合体，旨在通过集体谈判和罢工等方式争取更好的工资和工作条件，成为美国劳工运动的重要组织。",
         "enUS": "Under the leadership of Samuel Gompers, the American Federation of Labor (AFL) was founded. It was a federation of trade unions that aimed to secure better wages and working conditions through collective bargaining and strikes, becoming a major organization in the American labor movement."
+      }
+    },
+    {
+      "id": "feb85e45-bcb9-478e-8f52-577f954ab4af",
+      "date": "1887",
+      "title": {
+        "zhCN": "东京美术学校建立",
+        "enUS": "Establishment of the Tokyo School of Fine Arts"
+      },
+      "description": {
+        "zhCN": "明治政府在东京创立了日本首个国立美术教育机构，旨在学习西方美术技法、振兴传统日本艺术。学校的建立标志着日本近代美术教育体系的形成。",
+        "enUS": "The Meiji government established the first national art education institution in Tokyo, aiming to learn Western art techniques and revitalize traditional Japanese art. Its establishment marked the formation of Japan's modern fine art education system."
       }
     },
     {
@@ -6430,6 +6502,18 @@
       "description": {
         "zhCN": "日本颁布了首部现代宪法，确立了天皇神圣不可侵犯的地位和君主立宪政体。虽然宪法赋予了议会权力，但仍将最高权力集中于天皇，为军国主义的崛起埋下了伏笔。",
         "enUS": "Japan promulgated its first modern constitution, establishing the Emperor's sacred and inviolable status and a constitutional monarchy. Although the constitution granted power to the parliament, supreme authority remained with the Emperor, laying the groundwork for the rise of militarism."
+      }
+    },
+    {
+      "id": "1de4c40b-414d-4501-a721-877b0ab863c6",
+      "date": "1894",
+      "title": {
+        "zhCN": "北里柴三郎发现鼠疫杆菌",
+        "enUS": "Shibasaburo Kitasato Discovers the Plague Bacillus"
+      },
+      "description": {
+        "zhCN": "日本细菌学家北里柴三郎在香港爆发鼠疫时，成功分离并确认了鼠疫杆菌。这一发现对于鼠疫的诊断、治疗和预防具有重要意义，为人类对抗传染病提供了关键线索。",
+        "enUS": "Japanese bacteriologist Shibasaburo Kitasato successfully isolated and identified the plague bacillus during a plague outbreak in Hong Kong. This discovery was of great significance for the diagnosis, treatment, and prevention of plague, providing a crucial clue for humanity's fight against infectious diseases."
       }
     },
     {
@@ -6517,6 +6601,18 @@
       }
     },
     {
+      "id": "27f44096-7c82-4825-ba0f-0fb834c71448",
+      "date": "1902-01-30",
+      "title": {
+        "zhCN": "英日同盟签订",
+        "enUS": "Signing of the Anglo-Japanese Alliance"
+      },
+      "description": {
+        "zhCN": "英国与日本在伦敦签订军事同盟。这一同盟是英国在远东政策的重大转变，使日本获得了对抗俄国的外交优势，也是日本首次与西方列强建立对等地位的同盟。",
+        "enUS": "The United Kingdom and Japan signed a military alliance in London. This alliance was a major shift in British policy in the Far East, giving Japan a diplomatic advantage against Russia and being Japan's first alliance with a Western power on an equal footing."
+      }
+    },
+    {
       "id": "8307f36c-1e81-4013-ac94-913dca2508e5",
       "date": "1903-12-17",
       "title": {
@@ -6565,6 +6661,18 @@
       }
     },
     {
+      "id": "c84bcfcd-1ee5-4963-8ff8-a1fa6c8a94dc",
+      "date": "1905",
+      "title": {
+        "zhCN": "池田菊苗发现谷氨酸钠",
+        "enUS": "Kikunae Ikeda Discovers Monosodium Glutamate (MSG)"
+      },
+      "description": {
+        "zhCN": "日本化学家池田菊苗从海带中提取出谷氨酸，并发现其特殊的鲜味，命名为“旨味”（umami）。随后，他成功制备出谷氨酸钠，并申请专利，开创了味精的工业化生产。",
+        "enUS": "Japanese chemist Kikunae Ikeda extracted glutamic acid from kelp and discovered its unique savory taste, which he named 'umami.' He then successfully prepared monosodium glutamate (MSG) and patented it, pioneering the industrial production of MSG."
+      }
+    },
+    {
       "id": "79d26d2f-2584-4181-a892-103aff3d8905",
       "date": "1905-08",
       "title": {
@@ -6589,6 +6697,18 @@
       }
     },
     {
+      "id": "cf94d757-4aba-4869-9c04-055b6509930a",
+      "date": "1907-10",
+      "title": {
+        "zhCN": "夏目漱石《我是猫》出版",
+        "enUS": "Natsume Sōseki's 'I Am a Cat' Is Published"
+      },
+      "description": {
+        "zhCN": "日本作家夏目漱石的长篇小说《我是猫》出版，小说以猫的视角讽刺明治时代中产阶级的虚伪与自大。该作品被认为是日本近代文学的开端。",
+        "enUS": "The novel 'I Am a Cat' by Japanese author Natsume Sōseki was published. It satirizes the hypocrisy and arrogance of the Meiji era middle class from the perspective of a cat. The work is considered the beginning of modern Japanese literature."
+      }
+    },
+    {
       "id": "b3face8a-12a5-417f-abb6-97fb506f0677",
       "date": "1908",
       "title": {
@@ -6598,6 +6718,30 @@
       "description": {
         "zhCN": "奥斯曼帝国的改革派官员和知识分子发动革命，迫使苏丹阿卜杜勒-哈米德二世恢复了1876年宪法，标志着奥斯曼帝国走向立宪制和世俗化，但未能阻止帝国的最终解体。",
         "enUS": "Reformist officials and intellectuals of the Ottoman Empire launched a revolution, forcing Sultan Abdul Hamid II to restore the 1876 constitution. This marked the Ottoman Empire's move toward constitutionalism and secularism, but ultimately failed to prevent its final dissolution."
+      }
+    },
+    {
+      "id": "c394d824-f613-48f7-9628-a57cfc79f64a",
+      "date": "1908",
+      "title": {
+        "zhCN": "福特T型车量产",
+        "enUS": "Ford Model T Production"
+      },
+      "description": {
+        "zhCN": "福特汽车公司开始大规模生产T型车，首次在汽车制造中引入流水线生产模式，大幅降低了汽车成本，使汽车成为普通家庭的交通工具。",
+        "enUS": "Ford Motor Company began mass-producing the Model T, introducing the assembly line to automotive manufacturing. This greatly reduced costs and made the car a vehicle for the average family."
+      }
+    },
+    {
+      "id": "7d2367bd-58dd-43e2-b5f6-6cf467617eec",
+      "date": "1910",
+      "title": {
+        "zhCN": "武者小路实笃创办《白桦》杂志",
+        "enUS": "Mushakōji Saneatsu Founds 'Shirakaba' Magazine"
+      },
+      "description": {
+        "zhCN": "作家武者小路实笃等人创办文学杂志《白桦》，提倡人道主义和理想主义，反对自然主义文学。白桦派作家的活动对日本大正时期的文学和艺术产生了重要影响。",
+        "enUS": "The writer Mushakōji Saneatsu and others founded the literary magazine 'Shirakaba,' advocating for humanism and idealism in opposition to naturalistic literature. The activities of the Shirakaba school had a significant impact on Japanese literature and art during the Taishō period."
       }
     },
     {
@@ -6877,6 +7021,18 @@
       }
     },
     {
+      "id": "b12c8fc7-5b20-4a53-b475-e79cf84b53f9",
+      "date": "1920",
+      "title": {
+        "zhCN": "日本加入国际联盟",
+        "enUS": "Japan Joins the League of Nations"
+      },
+      "description": {
+        "zhCN": "作为第一次世界大战的战胜国之一，日本成为国际联盟的创始成员国，并在国联理事会中获得常任理事国席位。这进一步提升了日本的国际地位，使其跻身于世界强国之列。",
+        "enUS": "As one of the victorious powers in World War I, Japan became a founding member of the League of Nations and secured a permanent seat on its council. This further elevated Japan's international status, placing it among the world's great powers."
+      }
+    },
+    {
       "id": "527e542c-eb59-4bbb-b6aa-d4b76a153838",
       "date": "1920-08-18",
       "title": {
@@ -7093,6 +7249,18 @@
       }
     },
     {
+      "id": "0a5c1c38-f13f-44b4-95ef-ab414cc2ebcd",
+      "date": "1932",
+      "title": {
+        "zhCN": "汤川秀树提出介子理论",
+        "enUS": "Hideki Yukawa Proposes the Meson Theory"
+      },
+      "description": {
+        "zhCN": "日本理论物理学家汤川秀树提出“介子理论”，解释了原子核内质子和中子之间的强相互作用。这一理论预言了介子的存在，为粒子物理学的发展开辟了新方向，并使其获得了诺贝尔物理学奖。",
+        "enUS": "Japanese theoretical physicist Hideki Yukawa proposed the 'meson theory' to explain the strong interaction between protons and neutrons inside the atomic nucleus. This theory predicted the existence of mesons, opened a new direction for the development of particle physics, and earned him the Nobel Prize in Physics."
+      }
+    },
+    {
       "id": "e6b2a2bf-81e1-4c85-88d7-f7e45a39ad30",
       "date": "1933-03-04",
       "title": {
@@ -7114,6 +7282,18 @@
       "description": {
         "zhCN": "中央红军为摆脱国民党军队的围剿，从江西瑞金等地出发进行战略转移，是一次史诗般的远征。",
         "enUS": "To escape the encirclement of the Kuomintang army, the Central Red Army began a strategic retreat from Ruijin, Jiangxi. It was an epic expedition."
+      }
+    },
+    {
+      "id": "e4dd6235-aad8-443b-963b-095fe03e0dd5",
+      "date": "1935",
+      "title": {
+        "zhCN": "杜邦公司发明尼龙",
+        "enUS": "DuPont invents nylon"
+      },
+      "description": {
+        "zhCN": "华莱士·卡罗瑟斯领导的杜邦公司研究团队，成功合成出一种新型人造聚合物——尼龙。这是一种全新的合成纤维，开创了高分子化学的新纪元，并很快被应用于牙刷、降落伞等多个领域。",
+        "enUS": "The DuPont research team led by Wallace Carothers successfully synthesized a new type of artificial polymer called nylon. This was a completely new synthetic fiber that started a new era in polymer chemistry and was soon used in various applications like toothbrushes and parachutes."
       }
     },
     {
@@ -7213,6 +7393,18 @@
       }
     },
     {
+      "id": "b6bb39cb-d772-47a5-9847-a226c42abeb3",
+      "date": "1940-09-27",
+      "title": {
+        "zhCN": "德意日三国同盟条约签订",
+        "enUS": "Signing of the Tripartite Pact"
+      },
+      "description": {
+        "zhCN": "德国、意大利和日本在柏林签订军事同盟条约，结成轴心国集团。该条约旨在互相支持，对抗以英美为首的同盟国，标志着法西斯主义势力在全球范围内的联合。",
+        "enUS": "Germany, Italy, and Japan signed a military alliance treaty in Berlin, forming the Axis powers. The pact aimed to mutually support each other against the Allied powers led by Britain and the United States, marking the global coalition of fascist forces."
+      }
+    },
+    {
       "id": "4498c60a-5e12-4fc2-9c02-dcb5915ba0c2",
       "date": "1941-06-22",
       "title": {
@@ -7297,6 +7489,18 @@
       }
     },
     {
+      "id": "65f23d72-7c8b-43d4-a696-50ecfcee2d23",
+      "date": "1946-02-14",
+      "title": {
+        "zhCN": "ENIAC计算机问世",
+        "enUS": "ENIAC Computer is Unveiled"
+      },
+      "description": {
+        "zhCN": "世界上第一台通用电子数字计算机ENIAC正式公开。它主要用于军事计算，虽然体积庞大且能耗高，但其可编程性奠定了现代计算机的基础。",
+        "enUS": "The world's first general-purpose electronic digital computer, ENIAC, was officially unveiled. Primarily used for military calculations, its programmability laid the foundation for modern computers despite its size and high energy consumption."
+      }
+    },
+    {
       "id": "f5652f7b-2cb3-495f-aa51-c879fa61c301",
       "date": "1946-06",
       "title": {
@@ -7342,6 +7546,30 @@
       "description": {
         "zhCN": "《日本国宪法》正式实施，取代了旧有的《大日本帝国宪法》。新宪法确立了主权在民、和平主义和基本人权保障的原则，将天皇的地位从神圣的统治者变为象征性的元首，并规定日本永远放弃战争。",
         "enUS": "The Constitution of Japan was formally enacted, replacing the old Constitution of the Empire of Japan. The new constitution established the principles of popular sovereignty, pacifism, and fundamental human rights, transforming the Emperor from a divine ruler into a symbolic head of state and stipulating that Japan would forever renounce war."
+      }
+    },
+    {
+      "id": "de987500-bc1d-42f6-b889-89bd37e6fae6",
+      "date": "1947-12-16",
+      "title": {
+        "zhCN": "晶体管发明",
+        "enUS": "Invention of the Transistor"
+      },
+      "description": {
+        "zhCN": "贝尔实验室的三位科学家发明了晶体管。它取代了体积庞大、能耗高的真空管，为电子设备的微型化、低功耗化奠定了基础，是现代电子技术的核心。",
+        "enUS": "Three scientists at Bell Labs invented the transistor. It replaced large, power-hungry vacuum tubes, laying the foundation for the miniaturization and low power consumption of electronic devices and becoming the core of modern electronics."
+      }
+    },
+    {
+      "id": "4f8a6701-be2c-46a1-a267-2b8089bda6e4",
+      "date": "1948",
+      "title": {
+        "zhCN": "索尼推出磁带录音机",
+        "enUS": "Sony Launches its Magnetic Tape Recorder"
+      },
+      "description": {
+        "zhCN": "日本东京通信工业公司（索尼前身）研制出日本首台磁带录音机“G-type”。这一发明标志着日本在电子产品领域的崛起，为后来的Walkman、CD机等便携式音频设备奠定了基础。",
+        "enUS": "Tokyo Tsushin Kogyo (the predecessor of Sony) developed Japan's first magnetic tape recorder, the 'G-type.' This invention marked Japan's rise in the field of electronics and laid the foundation for later portable audio devices such as the Walkman and CD players."
       }
     },
     {
@@ -7465,6 +7693,18 @@
       }
     },
     {
+      "id": "f3b4f49d-9da2-4ff9-9a86-e2283adf57d1",
+      "date": "1951-09-08",
+      "title": {
+        "zhCN": "《旧金山和约》签订",
+        "enUS": "Signing of the Treaty of San Francisco"
+      },
+      "description": {
+        "zhCN": "日本与包括美国在内的48个国家签订和约，正式结束了二战状态。和约恢复了日本的主权，但同时也使其放弃了对朝鲜、台湾、澎湖列岛和南沙群岛等地的所有权利。",
+        "enUS": "Japan signed a peace treaty with 48 countries, including the United States, officially ending its state of war from World War II. The treaty restored Japan's sovereignty but also required it to renounce all rights to Korea, Taiwan, the Pescadores Islands, and the Spratly Islands."
+      }
+    },
+    {
       "id": "1f192301-40e4-4f45-a343-46629f595e0f",
       "date": "1953",
       "title": {
@@ -7513,6 +7753,18 @@
       }
     },
     {
+      "id": "02b277ab-01c0-4003-9cfa-9dd3523acdf4",
+      "date": "1954",
+      "title": {
+        "zhCN": "黑泽明执导电影《七武士》上映",
+        "enUS": "Akira Kurosawa's Film 'Seven Samurai' Is Released"
+      },
+      "description": {
+        "zhCN": "日本导演黑泽明的电影《七武士》上映。该片以其独特的叙事结构和镜头语言，对后世的电影，尤其是西方的西部片产生了深远影响，被誉为世界电影史上的杰作。",
+        "enUS": "The film 'Seven Samurai' by Japanese director Akira Kurosawa was released. With its unique narrative structure and cinematic language, the film had a profound impact on later cinema, especially on Westerns, and is hailed as a masterpiece in the history of world cinema."
+      }
+    },
+    {
       "id": "73811bbd-fb26-4112-81ef-67c7daadc5f8",
       "date": "1954-05-17",
       "title": {
@@ -7546,6 +7798,30 @@
       "description": {
         "zhCN": "为对抗北大西洋公约组织（北约），苏联与东欧社会主义阵营国家签署了《华沙条约》，成立了华沙条约组织。这标志着冷战两大军事集团正式形成，加剧了东西方之间的对峙。",
         "enUS": "In response to NATO, the Soviet Union and its Eastern Bloc allies signed the Warsaw Treaty, establishing the Warsaw Pact. This marked the formal creation of the two major military blocs of the Cold War, escalating the standoff between East and West."
+      }
+    },
+    {
+      "id": "6f910867-3bd7-4258-bb5e-e91837b3aa33",
+      "date": "1956-04-26",
+      "title": {
+        "zhCN": "第一艘集装箱船航行",
+        "enUS": "First container ship voyage"
+      },
+      "description": {
+        "zhCN": "马尔科姆·麦克莱恩将油轮“理想X”号改装成世界第一艘集装箱船，从新泽西州纽瓦克港驶往得克萨斯州休斯敦。这标志着标准化集装箱运输时代的开始，极大提高了货物运输的效率。",
+        "enUS": "Malcolm McLean converted the tanker 'Ideal X' into the world's first container ship, which sailed from Newark, New Jersey to Houston, Texas. This marked the beginning of the standardized container shipping era, which greatly improved the efficiency of cargo transportation."
+      }
+    },
+    {
+      "id": "c0af9fec-73a5-4825-81d3-8da088a4e4ed",
+      "date": "1956-12-18",
+      "title": {
+        "zhCN": "日本加入联合国",
+        "enUS": "Japan Joins the United Nations"
+      },
+      "description": {
+        "zhCN": "在结束二战后的占领时期并恢复主权后，日本获准加入联合国。这标志着日本重新被国际社会接纳，并以和平主义国家的形象重返国际舞台。",
+        "enUS": "After the post-World War II occupation period ended and its sovereignty was restored, Japan was admitted to the United Nations. This marked Japan's re-acceptance into the international community and its return to the global stage as a pacifist nation."
       }
     },
     {
@@ -7597,6 +7873,18 @@
       }
     },
     {
+      "id": "240b0352-481e-452a-beeb-085e26c44fff",
+      "date": "1958",
+      "title": {
+        "zhCN": "日清食品发明方便面",
+        "enUS": "Nissin Foods Invents Instant Noodles"
+      },
+      "description": {
+        "zhCN": "日本企业家安藤百福发明了世界上第一款方便面“鸡肉拉面”。这种即食食品解决了战后粮食短缺问题，并以其便捷性风靡全球，深刻改变了现代人的饮食方式。",
+        "enUS": "Japanese entrepreneur Momofuku Ando invented the world's first instant noodles, 'Chikin Ramen.' This ready-to-eat food solved post-war food shortages and became a global sensation due to its convenience, profoundly changing modern eating habits."
+      }
+    },
+    {
       "id": "737e90d7-329e-4431-ae2d-600ac89f48a7",
       "date": "1960",
       "title": {
@@ -7606,6 +7894,30 @@
       "description": {
         "zhCN": "苏联赫鲁晓夫与中国毛泽东在意识形态和国家利益上的分歧日益加剧，最终导致双方关系全面破裂。苏联撤回了在华专家，并中断了所有经济和技术援助项目，中苏关系进入了长达二十多年的敌对状态。",
         "enUS": "Deepening ideological and national interest differences between Soviet leader Nikita Khrushchev and Chinese leader Mao Zedong led to a complete breakdown in relations. The Soviet Union withdrew its experts from China and halted all economic and technical aid, plunging Sino-Soviet relations into a hostile state that lasted over two decades."
+      }
+    },
+    {
+      "id": "96e06458-f785-403b-92f9-22a5a9dc8d64",
+      "date": "1960-01-19",
+      "title": {
+        "zhCN": "《日美安保条约》修订",
+        "enUS": "Revision of the Treaty of Mutual Cooperation and Security between the United States and Japan"
+      },
+      "description": {
+        "zhCN": "日本与美国修订《日美安保条约》，将同盟关系从单纯的军事协定扩展到经济、政治等多方面合作。这奠定了战后日美同盟的基础，并对日本的防卫政策产生深远影响。",
+        "enUS": "Japan and the United States revised the Treaty of Mutual Cooperation and Security, expanding their alliance from a purely military agreement to a multi-faceted cooperation in economic and political fields. This laid the foundation for the post-war Japan-U.S. alliance and had a profound impact on Japan's defense policy."
+      }
+    },
+    {
+      "id": "22f32678-14c8-4cff-bcbb-94ea5ff4a32d",
+      "date": "1960-03-01",
+      "title": {
+        "zhCN": "三岛由纪夫《金阁寺》出版",
+        "enUS": "Yukio Mishima's 'The Temple of the Golden Pavilion' Is Published"
+      },
+      "description": {
+        "zhCN": "日本作家三岛由纪夫的长篇小说《金阁寺》出版。该作品深刻探讨了美、毁灭与人性的复杂关系，成为日本战后文学的重要代表作之一，奠定了三岛在文坛的地位。",
+        "enUS": "The novel 'The Temple of the Golden Pavilion' by Japanese author Yukio Mishima was published. The work deeply explores the complex relationship between beauty, destruction, and human nature, becoming one of the most important representatives of post-war Japanese literature and cementing Mishima's status in the literary world."
       }
     },
     {
@@ -7693,6 +8005,18 @@
       }
     },
     {
+      "id": "bf26a7d6-3b99-4c2f-8070-3ab3b3e6ee75",
+      "date": "1965-09-17",
+      "title": {
+        "zhCN": "中国首次人工合成结晶牛胰岛素",
+        "enUS": "China's First Artificial Synthesis of Crystalline Bovine Insulin"
+      },
+      "description": {
+        "zhCN": "中国科学家在世界上首次人工合成了具有全部生物活力的结晶牛胰岛素，这是一项重要的生命科学研究成果，标志着中国在生物化学领域取得重大突破。",
+        "enUS": "Chinese scientists achieved the world's first artificial synthesis of crystalline bovine insulin with full biological activity. This was a major achievement in life sciences and a significant breakthrough for China in the field of biochemistry."
+      }
+    },
+    {
       "id": "c2a4b6c2-7f45-49ec-b9e6-9765be06e97c",
       "date": "1966-02-03",
       "title": {
@@ -7729,6 +8053,18 @@
       }
     },
     {
+      "id": "a393d53a-aae8-4374-8e44-add1bb340dd2",
+      "date": "1968",
+      "title": {
+        "zhCN": "日本经济超越西德，成为世界第二大经济体",
+        "enUS": "Japan's Economy Surpasses West Germany's, Becoming the Second Largest in the World"
+      },
+      "description": {
+        "zhCN": "凭借战后重建、技术引进和出口导向型经济政策，日本经济实现了高速增长，国内生产总值超过西德，成为仅次于美国的第二大经济体。这标志着日本经济奇迹的达成。",
+        "enUS": "With post-war reconstruction, technology imports, and an export-oriented economic policy, Japan's economy achieved high-speed growth. Its GDP surpassed that of West Germany, making it the second-largest economy in the world after the United States. This marked the achievement of the Japanese economic miracle."
+      }
+    },
+    {
       "id": "0cda1eab-ad9b-419c-adc1-745d9d45159b",
       "date": "1968-05",
       "title": {
@@ -7750,6 +8086,18 @@
       "description": {
         "zhCN": "华沙条约组织军队入侵捷克斯洛伐克，镇压了旨在实现“有自由面貌的社会主义”的“布拉格之春”改革运动。此次事件表明苏联不会容忍其卫星国的独立改革，并正式提出了“勃列日涅夫主义”，即有限主权论。",
         "enUS": "Warsaw Pact troops invaded Czechoslovakia to suppress the 'Prague Spring' reform movement, which aimed to create 'socialism with a human face.' The event demonstrated that the Soviet Union would not tolerate independent reforms in its satellite states and formally introduced the 'Brezhnev Doctrine,' or the theory of limited sovereignty."
+      }
+    },
+    {
+      "id": "3ef67dce-8f41-4949-8527-f0dfb702032a",
+      "date": "1969",
+      "title": {
+        "zhCN": "ARPANET成功连接",
+        "enUS": "ARPANET Successfully Connects"
+      },
+      "description": {
+        "zhCN": "美国国防部高级研究计划局建立的ARPANET连接了四所大学的计算机。这是互联网的雏形，为后来的计算机网络发展提供了实验基础。",
+        "enUS": "The ARPANET, established by the U.S. Department of Defense's Advanced Research Projects Agency, connected computers at four universities. This was the prototype of the internet and provided an experimental foundation for later computer network development."
       }
     },
     {
@@ -7777,6 +8125,18 @@
       }
     },
     {
+      "id": "c9d3b2c7-cf89-426b-b707-7926d62792b1",
+      "date": "1969-10-01",
+      "title": {
+        "zhCN": "北京地铁一号线通车",
+        "enUS": "Opening of Beijing Subway Line 1"
+      },
+      "description": {
+        "zhCN": "中国第一条城市地铁线路——北京地铁一号线建成通车，标志着中国城市公共交通进入一个新的发展阶段。",
+        "enUS": "China's first urban subway line, Beijing Subway Line 1, was completed and opened to traffic, marking a new stage of development for China's urban public transportation."
+      }
+    },
+    {
       "id": "b61ec52c-5fb1-4f2c-bdd4-0cd2e0c79a78",
       "date": "1970-04-24",
       "title": {
@@ -7786,6 +8146,30 @@
       "description": {
         "zhCN": "中国成功发射第一颗人造地球卫星“东方红一号”，成为世界上第五个独立研制和发射人造地球卫星的国家。",
         "enUS": "China successfully launched its first artificial satellite, 'Dong Fang Hong I,' becoming the fifth country in the world to independently develop and launch an artificial earth satellite."
+      }
+    },
+    {
+      "id": "b9c200ac-4974-451f-9d96-c119beb957d2",
+      "date": "1971",
+      "title": {
+        "zhCN": "井上大佑发明卡拉OK",
+        "enUS": "Daisuke Inoue Creates Karaoke"
+      },
+      "description": {
+        "zhCN": "井上大佑发明了卡拉OK。这项发明让普通人有机会成为“歌手”，极大地丰富了人们的娱乐生活，并成为一种全球性的文化现象。",
+        "enUS": "Daisuke Inoue invented karaoke. This invention gave ordinary people the chance to become 'singers,' greatly enriching people's entertainment lives and becoming a global cultural phenomenon."
+      }
+    },
+    {
+      "id": "41c61c9f-0221-49a4-8e35-12cf5f35a951",
+      "date": "1971",
+      "title": {
+        "zhCN": "英特尔发布首款微处理器",
+        "enUS": "Intel Releases the First Microprocessor"
+      },
+      "description": {
+        "zhCN": "英特尔公司推出了4004微处理器，这是首款集成在单个芯片上的中央处理器。它的出现极大地降低了计算机的尺寸和成本，为个人电脑的兴起铺平了道路。",
+        "enUS": "Intel Corporation released the 4004 microprocessor, the first CPU integrated onto a single chip. Its emergence significantly reduced the size and cost of computers, paving the way for the rise of personal computers."
       }
     },
     {
@@ -7813,6 +8197,18 @@
       }
     },
     {
+      "id": "950d585f-782e-47a1-a561-aa25b7871044",
+      "date": "1972-09-29",
+      "title": {
+        "zhCN": "中日邦交正常化",
+        "enUS": "Normalization of Sino-Japanese Relations"
+      },
+      "description": {
+        "zhCN": "日本首相田中角荣访问中国，与中国签署《中日联合声明》，正式建立外交关系。两国长期以来的敌对状态结束，开启了新的合作与交流时代，对东亚地区产生了重要影响。",
+        "enUS": "Japanese Prime Minister Kakuei Tanaka visited China and signed the Joint Communiqué of the Government of Japan and the Government of the People's Republic of China, officially establishing diplomatic relations. The long-standing hostility between the two countries ended, opening a new era of cooperation and exchange and having a significant impact on the East Asian region."
+      }
+    },
+    {
       "id": "672c6b4f-ebd1-4e7d-9ad3-88007df0f93b",
       "date": "1973-01-27",
       "title": {
@@ -7822,6 +8218,30 @@
       "description": {
         "zhCN": "美国与北越在巴黎签署和平协约，标志着美国正式结束在越南的军事介入，并在不久后撤出了所有作战部队。越南战争的结束在美国国内引发了深刻的反思和分歧。",
         "enUS": "The U.S. and North Vietnam signed a peace treaty in Paris, officially ending America's military involvement in Vietnam and leading to the withdrawal of all U.S. combat troops shortly after. The end of the Vietnam War prompted deep introspection and division within the United States."
+      }
+    },
+    {
+      "id": "20a5a7a2-0c61-46ce-923c-fd3613fda2a9",
+      "date": "1973-04-03",
+      "title": {
+        "zhCN": "首次手持移动电话通话",
+        "enUS": "First Handheld Mobile Phone Call"
+      },
+      "description": {
+        "zhCN": "摩托罗拉工程师马丁·库珀在纽约街头使用DynaTAC原型机拨通了第一个公开的移动电话。这标志着移动通信从车载向手持设备的转变。",
+        "enUS": "Motorola engineer Martin Cooper made the first public mobile phone call on a New York City street using a DynaTAC prototype. This marked the transition of mobile communication from car-based to handheld devices."
+      }
+    },
+    {
+      "id": "067058f9-0c4f-4df4-a19c-124836987172",
+      "date": "1973-10",
+      "title": {
+        "zhCN": "第一次石油危机冲击日本",
+        "enUS": "The First Oil Crisis Hits Japan"
+      },
+      "description": {
+        "zhCN": "第一次石油危机爆发，中东产油国大幅提高石油价格并减少产量，对严重依赖石油进口的日本经济造成巨大冲击，结束了其长达数十年的高速增长。",
+        "enUS": "The first oil crisis erupted. Middle Eastern oil-producing countries sharply raised oil prices and reduced production, causing a huge impact on Japan's economy, which heavily relied on oil imports, and ending its decades-long high-speed growth."
       }
     },
     {
@@ -7849,6 +8269,18 @@
       }
     },
     {
+      "id": "ca761385-4d81-4972-9a93-aa2813c64506",
+      "date": "1976",
+      "title": {
+        "zhCN": "杂交水稻开始大面积推广",
+        "enUS": "Large-Scale Promotion of Hybrid Rice Begins"
+      },
+      "description": {
+        "zhCN": "袁隆平院士的杂交水稻研究成果开始在全国大面积推广，显著提高了中国的水稻产量，为解决粮食安全问题作出了重要贡献。",
+        "enUS": "The hybrid rice research achievements of academician Yuan Longping began to be widely promoted across the country, significantly increasing China's rice yield and making a crucial contribution to solving food security issues."
+      }
+    },
+    {
       "id": "76869980-f896-4e64-90ea-f9bc53aec6e9",
       "date": "1976-07-28",
       "title": {
@@ -7858,6 +8290,18 @@
       "description": {
         "zhCN": "中国河北唐山发生里氏7.8级强烈地震，造成了巨大的生命财产损失，是20世纪以来世界范围内最严重的大地震之一。",
         "enUS": "A magnitude 7.8 earthquake struck Tangshan, Hebei, China, causing immense loss of life and property. It was one of the most severe earthquakes in the world since the 20th century."
+      }
+    },
+    {
+      "id": "0066b4c8-0d7c-41e6-a7c2-e6dad17784ef",
+      "date": "1978-02-22",
+      "title": {
+        "zhCN": "GPS首颗卫星发射",
+        "enUS": "First GPS satellite launched"
+      },
+      "description": {
+        "zhCN": "美国空军将第一颗GPS导航卫星“导航星-1号”送入轨道。它最初是为军事目的而设计的，为全球卫星定位系统的发展奠定了基础。",
+        "enUS": "The U.S. Air Force launched the first GPS navigation satellite, 'Navstar 1,' into orbit. It was initially designed for military purposes and laid the foundation for the development of the Global Positioning System."
       }
     },
     {
@@ -7882,6 +8326,18 @@
       "description": {
         "zhCN": "中国共产党第十一届中央委员会第三次全体会议召开，会议决定把党和国家的工作重点转移到经济建设上来，拉开了改革开放的序幕。",
         "enUS": "The Third Plenary Session of the 11th Central Committee of the Communist Party of China was held. The meeting decided to shift the focus of the Party and the state's work to economic development, initiating the era of reform and opening up."
+      }
+    },
+    {
+      "id": "6a13ee2a-2e0a-477e-b693-1cb441054efd",
+      "date": "1979",
+      "title": {
+        "zhCN": "索尼公司推出了第一款随身听",
+        "enUS": "Sony Launches the First Walkman"
+      },
+      "description": {
+        "zhCN": "日本索尼公司推出了第一款随身听“Walkman”。它改变了人们听音乐的方式，使个人音乐体验成为可能，对全球流行文化产生了巨大影响。",
+        "enUS": "Japanese company Sony launched the first Walkman. It changed the way people listened to music, making personal music experiences possible and having a huge impact on global popular culture."
       }
     },
     {
@@ -7957,6 +8413,66 @@
       }
     },
     {
+      "id": "60df7d2c-7913-40f8-8eb8-99b2fc2f428d",
+      "date": "1981-08-12",
+      "title": {
+        "zhCN": "IBM发布首台个人电脑",
+        "enUS": "IBM Releases the First Personal Computer"
+      },
+      "description": {
+        "zhCN": "IBM公司发布了其第一款个人电脑，型号为IBM PC 5150。它采用开放架构，催生了庞大的兼容机市场，使得个人电脑得以迅速普及。",
+        "enUS": "IBM Corporation released its first personal computer, the IBM PC 5150. It adopted an open architecture, which gave rise to a large market of compatible machines and led to the rapid popularization of personal computers."
+      }
+    },
+    {
+      "id": "4ded0b80-f489-4636-9aa1-9733da38b628",
+      "date": "1982",
+      "title": {
+        "zhCN": "索尼推出首款CD播放机",
+        "enUS": "Sony Releases the First CD Player"
+      },
+      "description": {
+        "zhCN": "索尼公司与飞利浦公司合作，推出全球首款商用CD播放机“CDP-101”。CD的数字音频格式和播放机技术的普及，革新了音乐的存储和消费方式，宣告了数字音乐时代的来临。",
+        "enUS": "In collaboration with Philips, Sony released the world's first commercial CD player, the 'CDP-101.' The popularization of the CD's digital audio format and player technology revolutionized the way music was stored and consumed, announcing the arrival of the digital music era."
+      }
+    },
+    {
+      "id": "a18174f9-79cd-4e27-9ea5-31a6c71eff65",
+      "date": "1983",
+      "title": {
+        "zhCN": "任天堂发布“Family Computer”游戏机",
+        "enUS": "Nintendo Releases the 'Family Computer' (Famicom)"
+      },
+      "description": {
+        "zhCN": "日本任天堂公司发布了“家庭电脑”游戏机，简称Famicom（欧美版称为NES）。该主机以其出色的游戏内容和性价比迅速普及，奠定了任天堂在电子游戏产业中的霸主地位，并推动了全球家用游戏机市场的发展。",
+        "enUS": "Nintendo released the 'Family Computer' (Famicom), also known as the Nintendo Entertainment System (NES) in the West. With its excellent games and affordable price, the console quickly became popular, cementing Nintendo's dominant position in the video game industry and driving the development of the global home console market."
+      }
+    },
+    {
+      "id": "a40f2f8b-5942-4e01-8f9a-c57564b271fd",
+      "date": "1983",
+      "title": {
+        "zhCN": "中国科学家发明汉字输入法",
+        "enUS": "Chinese Scientist Invents a Chinese Character Input Method"
+      },
+      "description": {
+        "zhCN": "中国科学家王永民发明了五笔字型输入法。这项发明解决了汉字在计算机上的输入难题，极大地推动了中文信息处理技术的发展。",
+        "enUS": "Chinese scientist Wang Yongmin invented the Wubi input method. This invention solved the problem of Chinese character input on computers and greatly promoted the development of Chinese information processing technology."
+      }
+    },
+    {
+      "id": "00828fab-c5e7-4ed9-90fe-7a7df8edffa4",
+      "date": "1983-01-01",
+      "title": {
+        "zhCN": "互联网协议TCP/IP正式启用",
+        "enUS": "Internet Protocol TCP/IP is Formally Activated"
+      },
+      "description": {
+        "zhCN": "互联网协议TCP/IP正式启用，所有连接到ARPANET的计算机都必须采用此协议。这为全球范围内的计算机网络互联提供了统一的技术基础。",
+        "enUS": "The Internet Protocol TCP/IP was formally activated, requiring all computers connected to ARPANET to adopt it. This provided a unified technical foundation for global computer network interconnections."
+      }
+    },
+    {
       "id": "38cfb38b-7e0b-46cc-a5bf-c0d3d7f19067",
       "date": "1984",
       "title": {
@@ -7969,6 +8485,18 @@
       }
     },
     {
+      "id": "5f982f97-15e2-40cf-97c2-8ff5577b8144",
+      "date": "1984-01-24",
+      "title": {
+        "zhCN": "苹果公司发布Macintosh",
+        "enUS": "Apple Releases the Macintosh"
+      },
+      "description": {
+        "zhCN": "苹果公司发布了首款带有图形用户界面和鼠标的个人电脑。它使计算机操作变得更加直观和友好，被认为是个人计算发展史上的重要里程碑。",
+        "enUS": "Apple released the first personal computer with a graphical user interface and a mouse. It made computer operation more intuitive and user-friendly, and is considered a major milestone in the history of personal computing."
+      }
+    },
+    {
       "id": "be6d4ac7-c21c-4924-a031-f3ccfff7efb0",
       "date": "1985-03-11",
       "title": {
@@ -7978,6 +8506,18 @@
       "description": {
         "zhCN": "米哈伊尔·戈尔巴乔夫当选为苏联共产党中央委员会总书记。他的上台标志着苏联改革的开始，随后他推行了“公开性”和“经济改革”（Perestroika）政策，试图振兴苏联，但最终加速了国家的瓦解。",
         "enUS": "Mikhail Gorbachev was elected General Secretary of the Communist Party of the Soviet Union. His rise to power marked the beginning of Soviet reforms, as he pursued policies of 'glasnost' (openness) and 'perestroika' (economic restructuring) to revitalize the country, which ultimately accelerated its dissolution."
+      }
+    },
+    {
+      "id": "b043ca89-64c4-4563-85fe-ee0cdbcd590a",
+      "date": "1985-09-22",
+      "title": {
+        "zhCN": "《广场协议》签订",
+        "enUS": "Signing of the Plaza Accord"
+      },
+      "description": {
+        "zhCN": "日本、美国等五国在纽约广场饭店签订协议，同意让美元贬值。此协议导致日元大幅升值，对日本的出口产业造成打击，并间接催生了后来的房地产和股市泡沫。",
+        "enUS": "Japan, the United States, and three other countries signed an agreement at the Plaza Hotel in New York to depreciate the U.S. dollar. This accord led to a sharp appreciation of the Japanese yen, which hit Japan's export industry and indirectly fueled the subsequent real estate and stock market bubbles."
       }
     },
     {
@@ -8002,6 +8542,18 @@
       "description": {
         "zhCN": "中国恢复中断十年的全国普通高等学校招生考试，为数百万青年重新提供了接受高等教育的机会，对社会发展产生了深远影响。",
         "enUS": "China resumed the national college entrance examination after a ten-year suspension, providing millions of young people with the opportunity to receive higher education and profoundly influencing social development."
+      }
+    },
+    {
+      "id": "875c8c57-dad3-4475-8aa3-db877ead82bb",
+      "date": "1988",
+      "title": {
+        "zhCN": "宫崎骏《龙猫》上映",
+        "enUS": "Hayao Miyazaki's 'My Neighbor Totoro' Is Released"
+      },
+      "description": {
+        "zhCN": "日本动画导演宫崎骏的动画电影《龙猫》上映。该片以其充满想象力的奇幻故事、对自然和童真的赞美，成为日本动画电影的代表作，也获得了国际声誉。",
+        "enUS": "The animated film 'My Neighbor Totoro' by Japanese animation director Hayao Miyazaki was released. With its imaginative fantasy story and its praise for nature and childhood innocence, the film became a representative work of Japanese animation and gained international acclaim."
       }
     },
     {
@@ -8089,6 +8641,30 @@
       }
     },
     {
+      "id": "7c1c8632-ae2c-4dbc-adab-cd7b13da92f6",
+      "date": "1992-12-03",
+      "title": {
+        "zhCN": "首条短信发送成功",
+        "enUS": "First SMS Sent Successfully"
+      },
+      "description": {
+        "zhCN": "英国沃达丰公司的工程师尼尔·帕普沃斯向同事发送了历史上第一条短信“Merry Christmas”，开启了短信作为一种新沟通方式的时代。",
+        "enUS": "Neil Papworth, an engineer at Vodafone UK, sent the first-ever SMS message, 'Merry Christmas,' to a colleague. This launched the era of texting as a new form of communication."
+      }
+    },
+    {
+      "id": "b95b1427-0fb3-442f-b3c5-db660a9bdac7",
+      "date": "1994",
+      "title": {
+        "zhCN": "芬兰公司诺基亚推出第一款智能手机",
+        "enUS": "Finnish Company Nokia Launches the First Smartphone"
+      },
+      "description": {
+        "zhCN": "诺基亚公司推出了“诺基亚9000 Communicator”，这是第一款被广泛认可为智能手机的设备。它整合了电子邮件、传真、网页浏览等功能，将手机功能扩展到通话以外的领域。",
+        "enUS": "Nokia launched the 'Nokia 9000 Communicator,' the first device widely recognized as a smartphone. It integrated features like email, fax, and web Browse, expanding the functionality of a mobile phone beyond just calls."
+      }
+    },
+    {
       "id": "87a9a69b-cbe1-458e-ad5d-030814f41c66",
       "date": "1995-01-17",
       "title": {
@@ -8098,6 +8674,30 @@
       "description": {
         "zhCN": "日本兵库县南部发生里氏7.3级大地震，对神户地区造成巨大破坏，造成超过6000人死亡。这场灾难暴露了日本在防灾和救援体系上的不足，也促使政府和民众反思。",
         "enUS": "A magnitude 7.3 earthquake struck the southern part of Hyogo Prefecture, causing immense devastation to the Kobe area and resulting in over 6,000 deaths. The disaster exposed shortcomings in Japan's disaster prevention and relief systems and prompted reflection from the government and the public."
+      }
+    },
+    {
+      "id": "ec044297-691d-4bc4-9a37-d348433e4b2c",
+      "date": "1995-03-20",
+      "title": {
+        "zhCN": "东京地铁沙林毒气事件",
+        "enUS": "Tokyo Subway Sarin Attack"
+      },
+      "description": {
+        "zhCN": "日本邪教组织奥姆真理教在东京地铁实施沙林毒气袭击，造成多人死亡和数千人受伤。这起事件震撼了日本社会，暴露了恐怖主义对现代都市的潜在威胁。",
+        "enUS": "The Japanese cult Aum Shinrikyo carried out a sarin gas attack on the Tokyo subway, killing and injuring thousands. This incident shocked Japanese society and exposed the potential threat of terrorism to modern cities."
+      }
+    },
+    {
+      "id": "de138478-497d-4286-bb97-b0681592cf39",
+      "date": "1995-08-24",
+      "title": {
+        "zhCN": "微软发布Windows 95",
+        "enUS": "Microsoft Releases Windows 95"
+      },
+      "description": {
+        "zhCN": "微软发布了具有图形用户界面和“开始”按钮的操作系统。它简化了计算机操作，将个人电脑从专业工具变为家庭用户也能轻松使用的设备。",
+        "enUS": "Microsoft released an operating system with a graphical user interface and the 'Start' button. It simplified computer operations, turning the personal computer from a professional tool into a device that even home users could easily use."
       }
     },
     {
@@ -8161,6 +8761,18 @@
       }
     },
     {
+      "id": "599ef75d-4b49-488d-a251-a973c43cbeb7",
+      "date": "2003-06-01",
+      "title": {
+        "zhCN": "三峡大坝正式蓄水",
+        "enUS": "Three Gorges Dam Begins Water Storage"
+      },
+      "description": {
+        "zhCN": "三峡水利枢纽工程开始下闸蓄水，长江水位由66米提升至135米。这标志着三峡工程二期建设任务完成，并开始发挥发电、防洪、航运等效益。",
+        "enUS": "The Three Gorges Dam began to store water, with the Yangtze River water level rising from 66 to 135 meters. This marked the completion of the second phase of the project, which began to provide benefits such as power generation, flood control, and navigation."
+      }
+    },
+    {
       "id": "79426e2a-04e6-4b2e-87b4-f6500842997f",
       "date": "2003-10-15",
       "title": {
@@ -8182,6 +8794,18 @@
       "description": {
         "zhCN": "欧盟迎来了最大规模的一次东扩，包括波兰、捷克、匈牙利在内的10个中东欧国家加入，深刻改变了欧洲的政治和经济版图。",
         "enUS": "The European Union underwent its largest enlargement, with 10 Central and Eastern European countries, including Poland, the Czech Republic, and Hungary, joining. This profoundly changed the political and economic landscape of Europe."
+      }
+    },
+    {
+      "id": "dd566265-7989-4f42-9153-8a512b29131a",
+      "date": "2007-01-09",
+      "title": {
+        "zhCN": "苹果公司发布第一代iPhone",
+        "enUS": "Apple Releases the First iPhone"
+      },
+      "description": {
+        "zhCN": "史蒂夫·乔布斯发布了结合手机、iPod和互联网通信器的首款iPhone。它首次将多点触控技术和移动应用商店引入主流市场，重塑了手机行业。",
+        "enUS": "Steve Jobs introduced the first iPhone, which combined a phone, iPod, and internet communicator. It brought multi-touch technology and a mobile app store to the mainstream, reshaping the mobile industry."
       }
     },
     {
@@ -8643,22 +9267,52 @@
       "events": [
         "62af453b-4640-463c-bedf-6bb200199920",
         "9b3b5c17-9ecf-4752-866f-21df70dac6da",
+        "c648db0f-51ca-4e2c-bb2e-f01e54b43ee4",
+        "fa4b5258-6b2f-496a-afff-e6de1ec05432",
+        "370d93e4-dfb1-498d-b51d-9cfec7e95855",
+        "1506f3cb-f409-4afd-93f3-5a4a21b147dd",
+        "feb85e45-bcb9-478e-8f52-577f954ab4af",
         "b68e0311-b16e-4d14-b1f2-de66b7a10d36",
+        "1de4c40b-414d-4501-a721-877b0ab863c6",
         "848a0c2e-f31f-4da7-8410-613f2b9b824b",
         "efe61b75-57be-4634-a5e8-41400378f6fc",
+        "27f44096-7c82-4825-ba0f-0fb834c71448",
         "69272b4b-639d-4461-9004-5c9be2bd563c",
         "ce13e9d2-451b-46e2-8cb3-fd91253005fc",
+        "c84bcfcd-1ee5-4963-8ff8-a1fa6c8a94dc",
+        "cf94d757-4aba-4869-9c04-055b6509930a",
+        "7d2367bd-58dd-43e2-b5f6-6cf467617eec",
+        "b12c8fc7-5b20-4a53-b475-e79cf84b53f9",
         "cb0a1caa-6ee3-427a-830d-e7021f485aaf",
         "7b2f7940-100f-4c75-876b-311236581dfe",
+        "0a5c1c38-f13f-44b4-95ef-ab414cc2ebcd",
         "b39da528-eda0-4e05-a6fa-ab9d3af30d75",
         "3d329014-556d-461e-963d-7a96528890ad",
+        "b6bb39cb-d772-47a5-9847-a226c42abeb3",
         "fb2394d7-e9a4-4f88-8af3-4479e0ed0ea4",
         "0b6c27e4-5a98-4c3c-a68a-a95ab51e35db",
         "8c75edf9-532e-48ba-ab59-9c28965b8ab9",
         "a1c842da-691c-4021-bc9b-c67a4af8518d",
+        "4f8a6701-be2c-46a1-a267-2b8089bda6e4",
+        "f3b4f49d-9da2-4ff9-9a86-e2283adf57d1",
+        "02b277ab-01c0-4003-9cfa-9dd3523acdf4",
+        "c0af9fec-73a5-4825-81d3-8da088a4e4ed",
+        "240b0352-481e-452a-beeb-085e26c44fff",
+        "96e06458-f785-403b-92f9-22a5a9dc8d64",
+        "22f32678-14c8-4cff-bcbb-94ea5ff4a32d",
         "eef3fde6-6382-4f5c-afb9-c954a6d02249",
+        "a393d53a-aae8-4374-8e44-add1bb340dd2",
+        "b9c200ac-4974-451f-9d96-c119beb957d2",
+        "950d585f-782e-47a1-a561-aa25b7871044",
+        "067058f9-0c4f-4df4-a19c-124836987172",
+        "6a13ee2a-2e0a-477e-b693-1cb441054efd",
+        "4ded0b80-f489-4636-9aa1-9733da38b628",
+        "a18174f9-79cd-4e27-9ea5-31a6c71eff65",
+        "b043ca89-64c4-4563-85fe-ee0cdbcd590a",
+        "875c8c57-dad3-4475-8aa3-db877ead82bb",
         "01f2dc92-a7bd-4648-90a6-58076d5479a0",
         "87a9a69b-cbe1-458e-ad5d-030814f41c66",
+        "ec044297-691d-4bc4-9a37-d348433e4b2c",
         "42b3f8ed-9ffc-489f-92bb-68c1d863a002",
         "7193b3a4-7522-4d09-bd7c-a8ae39118b2f",
         "d321b485-2c88-4f43-a155-3c6ff07d1327"
@@ -9057,7 +9711,8 @@
         "eb5b6c43-455d-4db6-afc1-596dca1cea67",
         "6f04c7fa-0183-492f-a5e1-41217bebdf21",
         "dbc8c296-c797-41ee-88a0-edf248b4b5ee",
-        "dc516a9f-346b-4ec6-86e7-3b7549714726"
+        "dc516a9f-346b-4ec6-86e7-3b7549714726",
+        "cbd50fa0-c9f8-4921-8acd-462758972031"
       ]
     },
     {
@@ -9087,33 +9742,52 @@
         "eb85db57-fa75-4c28-87d9-d8d1fade51c8",
         "28beb860-fda5-4809-8d81-52853091a068",
         "3468a378-0507-4b60-b8e4-44b7ac6ee7d6",
+        "028d5e3d-8fcf-4aff-808a-f230a99f91f5",
         "017e8d0a-d72b-43c5-8276-b6c4cbb35719",
         "d8edeaa6-faed-4213-b66c-a90df42bf4eb",
         "8307f36c-1e81-4013-ac94-913dca2508e5",
+        "c394d824-f613-48f7-9628-a57cfc79f64a",
         "70fc76e3-f8cb-407f-9962-d04a99fe180f",
         "5d62780d-51ac-4083-adb0-d0e2a6656ef2",
         "42b874da-c5e7-445e-851d-d358dbb2e04b",
         "527e542c-eb59-4bbb-b6aa-d4b76a153838",
         "2d927334-be11-4d01-b8f9-03f17c142ac9",
         "e6b2a2bf-81e1-4c85-88d7-f7e45a39ad30",
+        "e4dd6235-aad8-443b-963b-095fe03e0dd5",
         "fb2394d7-e9a4-4f88-8af3-4479e0ed0ea4",
         "0b6c27e4-5a98-4c3c-a68a-a95ab51e35db",
+        "65f23d72-7c8b-43d4-a696-50ecfcee2d23",
         "9dc1a232-91a3-4460-ba12-d0f62c55eba0",
+        "de987500-bc1d-42f6-b889-89bd37e6fae6",
         "af7e80ed-604e-4bb8-ab04-d2eb800f1481",
         "3f3217cf-bcc2-47e4-923f-2c9b4675208e",
         "349ecbbd-7b0a-4e98-b39f-fb6507d3d1f9",
+        "f3b4f49d-9da2-4ff9-9a86-e2283adf57d1",
         "73811bbd-fb26-4112-81ef-67c7daadc5f8",
+        "6f910867-3bd7-4258-bb5e-e91837b3aa33",
+        "96e06458-f785-403b-92f9-22a5a9dc8d64",
         "f66084f5-db1b-4ff9-8602-036200857fc8",
         "1a3ae8b8-16a1-4e88-90c7-db91f8257cd0",
         "24e9b03d-35b7-4253-a415-83d9b5b1ccce",
+        "3ef67dce-8f41-4949-8527-f0dfb702032a",
         "5ec9eac4-3346-4edc-90ab-3b60db67c293",
+        "41c61c9f-0221-49a4-8e35-12cf5f35a951",
         "672c6b4f-ebd1-4e7d-9ad3-88007df0f93b",
+        "20a5a7a2-0c61-46ce-923c-fd3613fda2a9",
         "486287bf-ca20-4380-9a23-2cbb838dda4f",
+        "f64df8e2-a279-4768-ab03-f8efe674276c",
+        "0066b4c8-0d7c-41e6-a7c2-e6dad17784ef",
         "72bc2d37-1ede-4277-a9ed-91729691972c",
         "c2aa9b52-ba0d-4983-a857-ff65fc76c38e",
+        "60df7d2c-7913-40f8-8eb8-99b2fc2f428d",
+        "00828fab-c5e7-4ed9-90fe-7a7df8edffa4",
+        "5f982f97-15e2-40cf-97c2-8ff5577b8144",
+        "b043ca89-64c4-4563-85fe-ee0cdbcd590a",
         "a3b711d4-6da5-45a0-a4ab-6d7b06094a32",
+        "de138478-497d-4286-bb97-b0681592cf39",
         "9901be37-b5f3-445a-aa33-94a3e7655e7b",
         "480cbfba-0fac-4612-8a3f-4485fb85d374",
+        "dd566265-7989-4f42-9153-8a512b29131a",
         "0e2775ea-fb41-45ce-bbf0-1607309760f2",
         "1d110943-24f6-4ed5-b303-634ca98c97be",
         "1710f64f-760a-43df-b4f9-bae0604628f3",
@@ -9331,15 +10005,20 @@
         "c62842fd-4703-4dfe-bbd9-e2b05acd76fc",
         "fbdf3aac-30b2-4989-a771-071ed887120a",
         "14b35ec2-0867-4d6b-9991-e6690d6434bd",
+        "b6bb39cb-d772-47a5-9847-a226c42abeb3",
         "4498c60a-5e12-4fc2-9c02-dcb5915ba0c2",
         "0496712c-7616-4d84-a75b-f05207eae623",
         "3f3217cf-bcc2-47e4-923f-2c9b4675208e",
+        "f3b4f49d-9da2-4ff9-9a86-e2283adf57d1",
         "2599a3e7-05a0-4fab-ae89-cdad1cf034a0",
         "d764cd72-7f65-4e97-ab2e-fc1702ba2b10",
         "0cda1eab-ad9b-419c-adc1-745d9d45159b",
         "0a7b8169-32a3-4963-b4c7-7038175a62ba",
+        "b043ca89-64c4-4563-85fe-ee0cdbcd590a",
         "350e1133-cedf-4378-a336-7d879775de6e",
         "ce090b8a-e074-45b1-b0b4-7f08320b3776",
+        "7c1c8632-ae2c-4dbc-adab-cd7b13da92f6",
+        "b95b1427-0fb3-442f-b3c5-db660a9bdac7",
         "e0f20178-11ba-4eba-a1a3-175a8ce300d0",
         "331d0835-71b8-4662-a9f1-3655734c3fa2",
         "0e2775ea-fb41-45ce-bbf0-1607309760f2",
@@ -9380,6 +10059,7 @@
         "b483c34c-a127-4a4e-8136-27c70b661623",
         "06d7d4a0-8ea4-410d-84dc-4bdbcfb467ff",
         "d9af4790-850b-4e82-8f83-2982180ebe11",
+        "cd8a5197-e583-4bbb-892d-c8b8dd3974e6",
         "6d0f43a9-775d-46e3-b4da-033de2a9bda9",
         "41cf7676-135e-4f24-b2f4-6ebde6a91dea",
         "1fb5fe94-917e-4b8f-be9a-cab9bdb9ce4c",
@@ -9419,10 +10099,12 @@
         "44574cf8-5a66-493b-ac08-8578f2e50a35",
         "501ee94e-31f6-4644-a057-a123799cc6f8",
         "dc48a688-08d8-4268-84fe-6533f33fd8af",
+        "1b40acf6-e396-49e6-bb02-3661b3a951dd",
         "610977d0-776d-4fe2-869a-845918322433",
         "2af782aa-ac94-4302-be5e-dd95db1f2925",
         "9a1914a3-0fcb-4a8a-ad39-316ea65d945f",
         "51283acf-21ad-42cb-8110-46bb72e8b4a9",
+        "e74e71a0-4c2e-4e8f-a1b4-4fba312e30d7",
         "3817839b-caac-44ee-8ba8-2768bd8d5e8a",
         "2009fe18-759b-482e-9fda-c3c781393921",
         "4a9596a2-f657-451f-834a-dcc550528949",
@@ -9447,6 +10129,7 @@
         "55d99876-e4b7-4879-a172-6a1517ee9783",
         "00726820-c1b5-48cb-96df-8bc42a7dd2c4",
         "878e292e-599d-466d-9136-cd709b205e09",
+        "ae20cfa3-6501-4599-90f0-e5e998bf3b0f",
         "bc6883c3-c94a-4fa7-b5e4-75c89a61f5b4",
         "7005914e-89fe-4a7c-99d3-a8137b85ce0d",
         "a0800db8-f0ad-47cd-866d-b12182c88d48",
@@ -9457,25 +10140,34 @@
         "0730c9c1-6cb7-40a4-a6a6-5d35c49f98a0",
         "f35853aa-250d-4d87-aa4b-ba6c839635a2",
         "02e062e7-4de6-44d3-b7f8-307c2ac01f6e",
+        "feb85e45-bcb9-478e-8f52-577f954ab4af",
         "bb67724c-e1a1-46d1-ba5b-612c14e02741",
         "b68e0311-b16e-4d14-b1f2-de66b7a10d36",
         "0cc6c669-d123-4bad-bc91-08880bfbfb4e",
         "79d26d2f-2584-4181-a892-103aff3d8905",
         "5c224853-89f4-4f14-8fbd-191ee4cc0b44",
+        "cf94d757-4aba-4869-9c04-055b6509930a",
+        "7d2367bd-58dd-43e2-b5f6-6cf467617eec",
         "570234a3-7c74-4e7a-9277-4cd318b2653b",
         "b3e0c807-b53a-4fee-8b3e-5f7326624314",
         "d97addca-f4bc-4372-a80f-62503f15b5e1",
         "08bff2ca-1e11-4abf-a9b4-e74dfcb3f06d",
         "84414327-5f09-4982-98c3-2aca47e07b36",
         "ce79fc5b-fca3-4ee7-852c-309cf076faa1",
+        "02b277ab-01c0-4003-9cfa-9dd3523acdf4",
         "4a550350-8d51-4c0d-bb2d-8cf4fd78cac9",
+        "22f32678-14c8-4cff-bcbb-94ea5ff4a32d",
         "1a3ae8b8-16a1-4e88-90c7-db91f8257cd0",
         "83831650-03b9-4f95-8273-8d87d9889945",
         "eef3fde6-6382-4f5c-afb9-c954a6d02249",
         "2d6c2738-6c98-4484-8179-9b832ceabc59",
+        "b9c200ac-4974-451f-9d96-c119beb957d2",
+        "6a13ee2a-2e0a-477e-b693-1cb441054efd",
         "c2aa9b52-ba0d-4983-a857-ff65fc76c38e",
         "ce920f7e-372c-487a-b89d-57937136fa4f",
+        "a18174f9-79cd-4e27-9ea5-31a6c71eff65",
         "00755fc7-ae21-4027-86ef-dd4986219b87",
+        "875c8c57-dad3-4475-8aa3-db877ead82bb",
         "cff97600-89d2-4633-818c-36217643905c",
         "1710f64f-760a-43df-b4f9-bae0604628f3",
         "f26c66c4-f77c-4797-8b2c-b3aa51989209",
@@ -9924,9 +10616,14 @@
         "b45ab877-9eb9-4988-b210-98b50615c635",
         "ea0e0f25-de8c-4a09-a5fa-3aa6ac2a41e2",
         "9b3b5c17-9ecf-4752-866f-21df70dac6da",
+        "c648db0f-51ca-4e2c-bb2e-f01e54b43ee4",
         "02e062e7-4de6-44d3-b7f8-307c2ac01f6e",
+        "fa4b5258-6b2f-496a-afff-e6de1ec05432",
+        "370d93e4-dfb1-498d-b51d-9cfec7e95855",
         "331053a4-c517-4b39-88d2-fe451235d541",
+        "028d5e3d-8fcf-4aff-808a-f230a99f91f5",
         "20e20661-7547-4069-ad69-a98790c515f1",
+        "1506f3cb-f409-4afd-93f3-5a4a21b147dd",
         "017e8d0a-d72b-43c5-8276-b6c4cbb35719",
         "4f03ae35-c5d6-4547-9dde-05eff5cf3dc5",
         "b68e0311-b16e-4d14-b1f2-de66b7a10d36",
@@ -9936,10 +10633,12 @@
         "847f688f-66f1-41d7-859d-3b0c7da129a0",
         "45fd0679-362f-4f51-be4a-3213b44cdd03",
         "ea411bd7-6b99-4e47-87ac-b9c066f40ab4",
+        "27f44096-7c82-4825-ba0f-0fb834c71448",
         "69272b4b-639d-4461-9004-5c9be2bd563c",
         "ce13e9d2-451b-46e2-8cb3-fd91253005fc",
         "5c224853-89f4-4f14-8fbd-191ee4cc0b44",
         "b3face8a-12a5-417f-abb6-97fb506f0677",
+        "c394d824-f613-48f7-9628-a57cfc79f64a",
         "fa25be28-7151-466f-a0b9-bf1cfebaf7c3",
         "931c70b6-9e36-4e3a-851b-804702ccfdea",
         "eba105e8-8edf-42eb-9729-7b424d4b5372",
@@ -9960,6 +10659,7 @@
         "8f550e86-7f25-48da-9077-09e7f2e588b0",
         "546b06a8-bfb8-4679-8dd0-596aeb890089",
         "08bff2ca-1e11-4abf-a9b4-e74dfcb3f06d",
+        "b12c8fc7-5b20-4a53-b475-e79cf84b53f9",
         "527e542c-eb59-4bbb-b6aa-d4b76a153838",
         "a1696ddf-0626-4f02-a7f4-1ecd39e515c6",
         "868dbf4f-af4b-44a3-9b25-12f90783a54f",
@@ -9975,12 +10675,14 @@
         "15e3ea97-91f0-4522-b20b-f1ae37c747a8",
         "e6b2a2bf-81e1-4c85-88d7-f7e45a39ad30",
         "e37ad990-8fd9-416f-87b5-a21c49f66c1b",
+        "e4dd6235-aad8-443b-963b-095fe03e0dd5",
         "50c96dc8-3835-4e69-adec-adec21efe5dd",
         "e2f13875-5f85-46fa-887e-5c7d6c7b43fb",
         "b39da528-eda0-4e05-a6fa-ab9d3af30d75",
         "fbdf3aac-30b2-4989-a771-071ed887120a",
         "14b35ec2-0867-4d6b-9991-e6690d6434bd",
         "ee86f599-69a6-4227-9627-bdd1ed2358c3",
+        "b6bb39cb-d772-47a5-9847-a226c42abeb3",
         "4498c60a-5e12-4fc2-9c02-dcb5915ba0c2",
         "0496712c-7616-4d84-a75b-f05207eae623",
         "8f7b5ef2-b390-4984-ac07-5d60074577ef",
@@ -10000,28 +10702,37 @@
         "cbd50fa0-c9f8-4921-8acd-462758972031",
         "661aa111-8ec0-45ba-8367-3229e3c72098",
         "349ecbbd-7b0a-4e98-b39f-fb6507d3d1f9",
+        "f3b4f49d-9da2-4ff9-9a86-e2283adf57d1",
         "1f192301-40e4-4f45-a343-46629f595e0f",
         "e785492c-fc22-4e6e-8c38-76c266d48a46",
         "556d7149-7ec1-4de9-8617-e00eeb94fa2c",
         "73811bbd-fb26-4112-81ef-67c7daadc5f8",
         "e08ea846-0adf-4989-988f-166c14e7e59c",
         "a00894a5-db2c-4b0e-8b89-d57b232e6719",
+        "6f910867-3bd7-4258-bb5e-e91837b3aa33",
+        "c0af9fec-73a5-4825-81d3-8da088a4e4ed",
         "d764cd72-7f65-4e97-ab2e-fc1702ba2b10",
         "318325bc-fb39-4272-9668-d2e44f8f05fb",
         "737e90d7-329e-4431-ae2d-600ac89f48a7",
+        "96e06458-f785-403b-92f9-22a5a9dc8d64",
         "f66084f5-db1b-4ff9-8602-036200857fc8",
         "1a3ae8b8-16a1-4e88-90c7-db91f8257cd0",
         "24e9b03d-35b7-4253-a415-83d9b5b1ccce",
         "eef3fde6-6382-4f5c-afb9-c954a6d02249",
         "2bedce0e-8b6e-466a-8f34-3b88f9bb5036",
         "985d93a6-be20-42f6-9e4f-49ac40c21f01",
+        "a393d53a-aae8-4374-8e44-add1bb340dd2",
         "0cda1eab-ad9b-419c-adc1-745d9d45159b",
         "aeec2f08-56fe-4f2b-8f4e-e89df7b0b202",
         "909a6210-92a8-4bd1-915b-8afaa7c38e69",
         "ff879661-9e1c-4df8-9a0a-670eeefaae20",
+        "950d585f-782e-47a1-a561-aa25b7871044",
         "672c6b4f-ebd1-4e7d-9ad3-88007df0f93b",
+        "20a5a7a2-0c61-46ce-923c-fd3613fda2a9",
+        "067058f9-0c4f-4df4-a19c-124836987172",
         "486287bf-ca20-4380-9a23-2cbb838dda4f",
         "f64df8e2-a279-4768-ab03-f8efe674276c",
+        "ca761385-4d81-4972-9a93-aa2813c64506",
         "0a7b8169-32a3-4963-b4c7-7038175a62ba",
         "46d6e848-c3b1-4b69-b7f4-bed7c24c2301",
         "72bc2d37-1ede-4277-a9ed-91729691972c",
@@ -10030,8 +10741,12 @@
         "c21925e9-eb2a-42bd-af71-b9d1c1af886b",
         "c2aa9b52-ba0d-4983-a857-ff65fc76c38e",
         "ce920f7e-372c-487a-b89d-57937136fa4f",
+        "60df7d2c-7913-40f8-8eb8-99b2fc2f428d",
+        "a40f2f8b-5942-4e01-8f9a-c57564b271fd",
         "38cfb38b-7e0b-46cc-a5bf-c0d3d7f19067",
+        "5f982f97-15e2-40cf-97c2-8ff5577b8144",
         "be6d4ac7-c21c-4924-a031-f3ccfff7efb0",
+        "b043ca89-64c4-4563-85fe-ee0cdbcd590a",
         "eaa32f4e-455e-4010-81fb-4641555d6d57",
         "00755fc7-ae21-4027-86ef-dd4986219b87",
         "01f2dc92-a7bd-4648-90a6-58076d5479a0",
@@ -10041,12 +10756,17 @@
         "a64ef5e2-67c9-476e-be1e-1129f299c265",
         "a3b711d4-6da5-45a0-a4ab-6d7b06094a32",
         "82c26a57-636a-474b-93a8-39dd631c2961",
+        "7c1c8632-ae2c-4dbc-adab-cd7b13da92f6",
+        "b95b1427-0fb3-442f-b3c5-db660a9bdac7",
+        "de138478-497d-4286-bb97-b0681592cf39",
         "07f6eaab-44bb-4473-870c-f6755020c0be",
         "9901be37-b5f3-445a-aa33-94a3e7655e7b",
         "fbd44cb5-2571-4fd6-8de2-fa3ab41e1460",
         "e0f20178-11ba-4eba-a1a3-175a8ce300d0",
         "480cbfba-0fac-4612-8a3f-4485fb85d374",
+        "599ef75d-4b49-488d-a251-a973c43cbeb7",
         "331d0835-71b8-4662-a9f1-3655734c3fa2",
+        "dd566265-7989-4f42-9153-8a512b29131a",
         "cff97600-89d2-4633-818c-36217643905c",
         "0e2775ea-fb41-45ce-bbf0-1607309760f2",
         "1d110943-24f6-4ed5-b303-634ca98c97be",
@@ -10078,6 +10798,7 @@
       },
       "events": [
         "1898406e-e27e-42b9-9d50-d4b831e399db",
+        "424f113d-4286-44b8-a41c-899ddb91a340",
         "775b5d42-7cdf-49ea-8cbd-7beaa5f2a069",
         "ff36e4be-eefa-43a9-b3d0-4c8a8a6f6047",
         "134ebc61-85a8-496e-b408-86c5ef72101f",
@@ -10118,15 +10839,19 @@
         "3b82fa9d-3df8-49ef-a9e6-8f2d2b08d7b6",
         "331053a4-c517-4b39-88d2-fe451235d541",
         "333774d3-e2e0-4417-af9e-0f4489001cab",
+        "1de4c40b-414d-4501-a721-877b0ab863c6",
         "8307f36c-1e81-4013-ac94-913dca2508e5",
         "1ab8941b-a70e-41f1-93df-3d53244eb03c",
+        "c84bcfcd-1ee5-4963-8ff8-a1fa6c8a94dc",
         "80c80d3c-b9fe-4c4d-b086-4d8b2ef72667",
+        "0a5c1c38-f13f-44b4-95ef-ab414cc2ebcd",
         "c62842fd-4703-4dfe-bbd9-e2b05acd76fc",
         "2599a3e7-05a0-4fab-ae89-cdad1cf034a0",
         "556d7149-7ec1-4de9-8617-e00eeb94fa2c",
         "bf99dfca-05e1-4805-94b4-78b69f2ae607",
         "318325bc-fb39-4272-9668-d2e44f8f05fb",
         "a4dd3a17-e64d-4b8b-9038-649689a83b89",
+        "bf26a7d6-3b99-4c2f-8070-3ab3b3e6ee75",
         "c2a4b6c2-7f45-49ec-b9e6-9765be06e97c",
         "985d93a6-be20-42f6-9e4f-49ac40c21f01",
         "5ec9eac4-3346-4edc-90ab-3b60db67c293",
@@ -10164,7 +10889,6 @@
         "23080936-6c43-40a4-b91a-67d957f0c009",
         "2023d0a5-fbf6-42a9-9398-f229c74cee81",
         "05c5ec6f-51bb-4e90-ac6a-bc7cd2047e16",
-        "424f113d-4286-44b8-a41c-899ddb91a340",
         "a49327ef-73a6-4c51-8720-3bad96299bbc",
         "775b5d42-7cdf-49ea-8cbd-7beaa5f2a069",
         "121edda3-da00-4872-91a9-b78331ea33c5",
@@ -10179,57 +10903,77 @@
         "5a9ccdad-787a-4df6-a226-313251a029d6",
         "0752a6e8-4f45-42ec-9f90-020ac6e3adce",
         "11f13d86-2b5b-4117-8e1a-92cf2dad5b5c",
-        "cd8a5197-e583-4bbb-892d-c8b8dd3974e6",
         "0381ef34-57ba-4ec3-a229-14adeb192363",
         "3770d6f1-a53c-4a8f-9c7b-a901b283b4fe",
         "6c839b34-ec8c-40e1-928d-3b05b2e21065",
         "6db0b224-8d21-464a-a036-de6c671303ba",
         "a268f1c5-804f-450b-9c74-eb037158b107",
         "f2e6b461-5313-4d0d-ac9d-56c137f6147f",
-        "1b40acf6-e396-49e6-bb02-3661b3a951dd",
         "42ae247e-1902-43ce-b886-00c4be30c11a",
-        "51283acf-21ad-42cb-8110-46bb72e8b4a9",
-        "e74e71a0-4c2e-4e8f-a1b4-4fba312e30d7",
         "4a9596a2-f657-451f-834a-dcc550528949",
         "ff0be242-c000-4915-8500-ef1d9095439e",
         "f1fb6eaa-7397-47dc-a088-cc49ac8d64bc",
         "95a5bb32-2301-4b4c-a491-6f7157d17ce6",
         "480015ab-1b11-43ed-b160-d9c8892e20a7",
         "774b31e2-b83f-4a07-9a62-bc29f75beb3f",
-        "ae20cfa3-6501-4599-90f0-e5e998bf3b0f",
         "a0800db8-f0ad-47cd-866d-b12182c88d48",
         "cbc48227-5d6a-447b-babf-ca62d2eb4651",
         "c43bc0ab-0f35-4b2c-a8c6-e686048f14c1",
         "d1f7c8b1-87b7-4d18-bab6-9cbde4db97f8",
         "0730c9c1-6cb7-40a4-a6a6-5d35c49f98a0",
-        "41135e1c-ad2c-4062-9914-8d64fa30edc9",
-        "f35853aa-250d-4d87-aa4b-ba6c839635a2",
-        "e17cbfa6-72ca-4403-a88f-ba8e8d7afb2c",
         "7652a6d3-a79a-483c-87b8-1954e9b8517b",
         "3468a378-0507-4b60-b8e4-44b7ac6ee7d6",
         "cf22709f-c35c-4d04-8099-a48eb39ad0bd",
+        "028d5e3d-8fcf-4aff-808a-f230a99f91f5",
         "333774d3-e2e0-4417-af9e-0f4489001cab",
         "4f03ae35-c5d6-4547-9dde-05eff5cf3dc5",
         "f27daf8d-b239-4146-90f3-7f5f60229b88",
         "0cc6c669-d123-4bad-bc91-08880bfbfb4e",
         "8307f36c-1e81-4013-ac94-913dca2508e5",
         "1ab8941b-a70e-41f1-93df-3d53244eb03c",
+        "c84bcfcd-1ee5-4963-8ff8-a1fa6c8a94dc",
+        "c394d824-f613-48f7-9628-a57cfc79f64a",
         "70fc76e3-f8cb-407f-9962-d04a99fe180f",
         "5d62780d-51ac-4083-adb0-d0e2a6656ef2",
         "80c80d3c-b9fe-4c4d-b086-4d8b2ef72667",
+        "e4dd6235-aad8-443b-963b-095fe03e0dd5",
         "c62842fd-4703-4dfe-bbd9-e2b05acd76fc",
+        "65f23d72-7c8b-43d4-a696-50ecfcee2d23",
+        "de987500-bc1d-42f6-b889-89bd37e6fae6",
+        "4f8a6701-be2c-46a1-a267-2b8089bda6e4",
         "acd3a399-6510-4378-9b3d-66c368b33999",
+        "6f910867-3bd7-4258-bb5e-e91837b3aa33",
         "bf99dfca-05e1-4805-94b4-78b69f2ae607",
+        "240b0352-481e-452a-beeb-085e26c44fff",
         "a4dd3a17-e64d-4b8b-9038-649689a83b89",
         "2bedce0e-8b6e-466a-8f34-3b88f9bb5036",
+        "bf26a7d6-3b99-4c2f-8070-3ab3b3e6ee75",
         "c2a4b6c2-7f45-49ec-b9e6-9765be06e97c",
+        "3ef67dce-8f41-4949-8527-f0dfb702032a",
         "5ec9eac4-3346-4edc-90ab-3b60db67c293",
+        "c9d3b2c7-cf89-426b-b707-7926d62792b1",
         "b61ec52c-5fb1-4f2c-bdd4-0cd2e0c79a78",
-        "f64df8e2-a279-4768-ab03-f8efe674276c",
+        "b9c200ac-4974-451f-9d96-c119beb957d2",
+        "41c61c9f-0221-49a4-8e35-12cf5f35a951",
+        "20a5a7a2-0c61-46ce-923c-fd3613fda2a9",
+        "ca761385-4d81-4972-9a93-aa2813c64506",
+        "0066b4c8-0d7c-41e6-a7c2-e6dad17784ef",
         "0a7b8169-32a3-4963-b4c7-7038175a62ba",
+        "6a13ee2a-2e0a-477e-b693-1cb441054efd",
+        "60df7d2c-7913-40f8-8eb8-99b2fc2f428d",
+        "4ded0b80-f489-4636-9aa1-9733da38b628",
+        "a18174f9-79cd-4e27-9ea5-31a6c71eff65",
+        "a40f2f8b-5942-4e01-8f9a-c57564b271fd",
+        "00828fab-c5e7-4ed9-90fe-7a7df8edffa4",
+        "5f982f97-15e2-40cf-97c2-8ff5577b8144",
         "350e1133-cedf-4378-a336-7d879775de6e",
+        "7c1c8632-ae2c-4dbc-adab-cd7b13da92f6",
+        "b95b1427-0fb3-442f-b3c5-db660a9bdac7",
+        "de138478-497d-4286-bb97-b0681592cf39",
         "e0f20178-11ba-4eba-a1a3-175a8ce300d0",
+        "599ef75d-4b49-488d-a251-a973c43cbeb7",
         "79426e2a-04e6-4b2e-87b4-f6500842997f",
+        "dd566265-7989-4f42-9153-8a512b29131a",
         "19740c39-5bb4-41b5-840f-3072cdb79aff"
       ]
     },
@@ -10494,6 +11238,7 @@
         "eaa32f4e-455e-4010-81fb-4641555d6d57",
         "a3b711d4-6da5-45a0-a4ab-6d7b06094a32",
         "87a9a69b-cbe1-458e-ad5d-030814f41c66",
+        "ec044297-691d-4bc4-9a37-d348433e4b2c",
         "9901be37-b5f3-445a-aa33-94a3e7655e7b",
         "480cbfba-0fac-4612-8a3f-4485fb85d374",
         "1391d8f8-3341-4fe6-bd80-cbe7e693ecfd",
@@ -10526,20 +11271,26 @@
         "318325bc-fb39-4272-9668-d2e44f8f05fb",
         "737e90d7-329e-4431-ae2d-600ac89f48a7",
         "2bedce0e-8b6e-466a-8f34-3b88f9bb5036",
+        "bf26a7d6-3b99-4c2f-8070-3ab3b3e6ee75",
         "985d93a6-be20-42f6-9e4f-49ac40c21f01",
         "ff64870d-b5c4-46f0-b76f-8122b1c56eae",
+        "c9d3b2c7-cf89-426b-b707-7926d62792b1",
         "b61ec52c-5fb1-4f2c-bdd4-0cd2e0c79a78",
         "909a6210-92a8-4bd1-915b-8afaa7c38e69",
         "ff879661-9e1c-4df8-9a0a-670eeefaae20",
+        "950d585f-782e-47a1-a561-aa25b7871044",
+        "ca761385-4d81-4972-9a93-aa2813c64506",
         "76869980-f896-4e64-90ea-f9bc53aec6e9",
         "46d6e848-c3b1-4b69-b7f4-bed7c24c2301",
         "72bc2d37-1ede-4277-a9ed-91729691972c",
         "c21925e9-eb2a-42bd-af71-b9d1c1af886b",
+        "a40f2f8b-5942-4e01-8f9a-c57564b271fd",
         "38cfb38b-7e0b-46cc-a5bf-c0d3d7f19067",
         "00755fc7-ae21-4027-86ef-dd4986219b87",
         "63712802-ffdf-4a6e-9479-1c331e757f63",
         "07f6eaab-44bb-4473-870c-f6755020c0be",
         "fbd44cb5-2571-4fd6-8de2-fa3ab41e1460",
+        "599ef75d-4b49-488d-a251-a973c43cbeb7",
         "79426e2a-04e6-4b2e-87b4-f6500842997f",
         "1391d8f8-3341-4fe6-bd80-cbe7e693ecfd",
         "cff97600-89d2-4633-818c-36217643905c",
@@ -10595,5 +11346,5 @@
       ]
     }
   ],
-  "createdAt": 1754370066029
+  "createdAt": 1754402946401
 }
