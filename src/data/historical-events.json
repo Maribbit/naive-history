@@ -4837,6 +4837,18 @@
       }
     },
     {
+      "id": "8395fbb9-a71d-451a-a199-17c06b8c37fa",
+      "date": "1508",
+      "title": {
+        "zhCN": "米开朗基罗开始绘制西斯廷教堂天顶画",
+        "enUS": "Michelangelo Begins Painting the Sistine Chapel Ceiling"
+      },
+      "description": {
+        "zhCN": "意大利文艺复兴艺术家米开朗基罗受教皇尤利乌斯二世委托，开始绘制罗马西斯廷教堂天顶画。这项杰作历时四年完成，以其宏伟的构图和对人体的精湛描绘，成为文艺复兴盛期艺术的典范，体现了人文主义思想的辉煌成就。",
+        "enUS": "Italian Renaissance artist Michelangelo was commissioned by Pope Julius II to begin painting the ceiling of the Sistine Chapel in Rome. This masterpiece, completed in four years, with its magnificent composition and masterful depiction of the human form, became a prime example of High Renaissance art and a glorious achievement of humanist thought."
+      }
+    },
+    {
       "id": "56138dba-36d5-436d-960c-c55e6935666b",
       "date": "1514-08-23",
       "title": {
@@ -4846,6 +4858,18 @@
       "description": {
         "zhCN": "奥斯曼帝国在查尔迪兰战役中击败了萨法维王朝，遏制了萨法维在安纳托利亚的扩张，并巩固了奥斯曼对东部边境的控制，确定了两大帝国之间的界限。",
         "enUS": "The Ottoman Empire defeated the Safavid Dynasty at the Battle of Chaldiran, halting Safavid expansion into Anatolia and solidifying Ottoman control over its eastern borders, thus defining the boundaries between the two great empires."
+      }
+    },
+    {
+      "id": "e875911c-4a18-441d-be5f-7ef7e981b417",
+      "date": "1516",
+      "title": {
+        "zhCN": "托马斯·莫尔《乌托邦》出版",
+        "enUS": "Thomas More's 'Utopia' Is Published"
+      },
+      "description": {
+        "zhCN": "英国人文主义思想家托马斯·莫尔的著作《乌托邦》出版。该书虚构了一个理想的岛屿社会，对当时的社会弊病进行了深刻批判，开启了“乌托邦”文学的先河，并对后世的政治哲学产生了重要影响。",
+        "enUS": "The work 'Utopia' by English humanist thinker Thomas More was published. The book imagined an ideal island society, offering a profound critique of the social ills of the time, pioneering the genre of 'utopian' literature, and significantly influencing later political philosophy."
       }
     },
     {
@@ -5053,6 +5077,18 @@
       }
     },
     {
+      "id": "95a5bb32-2301-4b4c-a491-6f7157d17ce6",
+      "date": "1600-12-31",
+      "title": {
+        "zhCN": "英国东印度公司成立",
+        "enUS": "The English East India Company Is Established"
+      },
+      "description": {
+        "zhCN": "英国女王伊丽莎白一世授予英国商人皇家特许状，成立了东印度公司。该公司起初是一家贸易公司，但随着时间的推移，逐渐获得了军事和行政权力，并成为英国在印度和亚洲殖民统治的工具。",
+        "enUS": "Queen Elizabeth I of England granted a royal charter to a group of merchants, establishing the East India Company. Initially a trading company, it gradually acquired military and administrative powers over time, becoming an instrument of British colonial rule in India and Asia."
+      }
+    },
+    {
       "id": "8aaac846-dd3d-42b8-9b6b-38e09f716d31",
       "date": "1603-03-24",
       "title": {
@@ -5149,6 +5185,18 @@
       }
     },
     {
+      "id": "dfd53555-bd21-4d54-acec-b802a793b3f3",
+      "date": "1633",
+      "title": {
+        "zhCN": "伽利略因支持日心说受审",
+        "enUS": "Galileo Is Tried for Supporting Heliocentrism"
+      },
+      "description": {
+        "zhCN": "意大利天文学家伽利略·伽利莱因其著作支持哥白尼的日心说，被罗马宗教裁判所审判。他被迫公开认错，并在软禁中度过余生。这一事件揭示了新旧思想之间的冲突，但未能阻止科学革命的进程。",
+        "enUS": "Italian astronomer Galileo Galilei was tried by the Roman Inquisition for his writings in support of Copernicus's heliocentric theory. He was forced to publicly recant and spent the rest of his life under house arrest. This event highlighted the conflict between old and new ideas but failed to halt the progress of the Scientific Revolution."
+      }
+    },
+    {
       "id": "2ab76e29-7290-409e-8a1e-f8c6557d5cd9",
       "date": "1636-04",
       "title": {
@@ -5158,6 +5206,18 @@
       "description": {
         "zhCN": "后金汗皇太极在盛京称帝，改国号为大清，标志着清朝的正式建立，为清军入关取代明朝奠定基础。",
         "enUS": "Hong Taiji, Khan of Later Jin, proclaimed himself emperor in Shengjing, changing the dynastic name to Great Qing. This marked the formal establishment of the Qing Dynasty, laying the groundwork for the Qing army's entry into China proper and replacement of the Ming."
+      }
+    },
+    {
+      "id": "8a992ac1-98ea-47d2-9202-2d9f2a6a20d3",
+      "date": "1637",
+      "title": {
+        "zhCN": "笛卡尔出版《方法论》",
+        "enUS": "Descartes Publishes 'Discourse on the Method'"
+      },
+      "description": {
+        "zhCN": "法国哲学家、数学家勒内·笛卡尔出版了《方法论》。在这部著作中，他提出了著名的“我思故我在”的哲学命题，并阐述了一种以怀疑一切为起点的理性主义哲学体系。这部著作被视为现代哲学的开端，对启蒙运动和科学发展产生了深远影响。",
+        "enUS": "French philosopher and mathematician René Descartes published 'Discourse on the Method.' In this work, he put forth the famous philosophical proposition, 'I think, therefore I am,' and articulated a system of rationalist philosophy that began with doubting everything. This work is considered the beginning of modern philosophy and had a profound impact on the Enlightenment and scientific development."
       }
     },
     {
@@ -5221,6 +5281,18 @@
       }
     },
     {
+      "id": "55d99876-e4b7-4879-a172-6a1517ee9783",
+      "date": "1651",
+      "title": {
+        "zhCN": "霍布斯《利维坦》出版",
+        "enUS": "Hobbes's 'Leviathan' Is Published"
+      },
+      "description": {
+        "zhCN": "英国哲学家托马斯·霍布斯出版了政治哲学著作《利维坦》。该书提出了社会契约论，主张公民为避免“所有人对所有人的战争”而将权力让渡给一个强大的主权者，对后世的政治思想产生了深远影响。",
+        "enUS": "English philosopher Thomas Hobbes published his work of political philosophy, 'Leviathan.' The book proposed the theory of a social contract, arguing that citizens should cede power to a powerful sovereign to avoid a 'war of all against all.' It had a profound impact on later political thought."
+      }
+    },
+    {
       "id": "f99cbea0-c0d7-404b-bd75-66f59adcbc32",
       "date": "1660-05-25",
       "title": {
@@ -5254,6 +5326,42 @@
       "description": {
         "zhCN": "明末抗清将领郑成功率军渡海攻打台湾，迫使荷兰殖民者投降，收复台湾，使台湾回归中国。",
         "enUS": "Zheng Chenggong, a Ming general who resisted the Qing, led his army across the sea to attack Taiwan, forcing the Dutch colonists to surrender and recovering Taiwan, thus bringing it back under Chinese rule."
+      }
+    },
+    {
+      "id": "b896ea06-5498-4944-9564-b7052b99265f",
+      "date": "1665",
+      "title": {
+        "zhCN": "伦敦大瘟疫",
+        "enUS": "The Great Plague of London"
+      },
+      "description": {
+        "zhCN": "伦敦爆发了大规模的腺鼠疫，导致约10万人死亡。这场瘟疫对伦敦的社会和经济造成了毁灭性打击，但也是城市重建和公共卫生改革的催化剂。",
+        "enUS": "A large-scale bubonic plague outbreak in London killed an estimated 100,000 people. The plague had a devastating impact on London's society and economy but also served as a catalyst for urban reconstruction and public health reforms."
+      }
+    },
+    {
+      "id": "50f7cba3-b449-4354-90b6-7e18ef67165f",
+      "date": "1666-09-02",
+      "title": {
+        "zhCN": "伦敦大火",
+        "enUS": "The Great Fire of London"
+      },
+      "description": {
+        "zhCN": "伦敦发生了一场持续四天的大火，烧毁了城市的大部分地区，包括圣保罗大教堂。这场灾难彻底改变了伦敦的面貌，为城市规划和建筑法规的现代化提供了机会。",
+        "enUS": "A fire broke out in London that lasted for four days, destroying a large part of the city, including St Paul's Cathedral. The disaster completely transformed London's appearance and provided an opportunity for modern urban planning and building regulations."
+      }
+    },
+    {
+      "id": "00726820-c1b5-48cb-96df-8bc42a7dd2c4",
+      "date": "1678",
+      "title": {
+        "zhCN": "哈维尔出版《天路历程》",
+        "enUS": "Bunyan Publishes 'The Pilgrim's Progress'"
+      },
+      "description": {
+        "zhCN": "英国清教徒作家约翰·班扬的寓言小说《天路历程》出版。这部作品以其简单的语言和深刻的宗教寓意，成为西方文学史上最畅销的书籍之一，反映了清教徒文化对世俗世界的批判和对灵魂救赎的追求。",
+        "enUS": "The allegorical novel 'The Pilgrim's Progress' by English Puritan writer John Bunyan was published. With its simple language and profound religious allegory, it became one of the best-selling books in Western literary history, reflecting the Puritan critique of the secular world and the quest for spiritual salvation."
       }
     },
     {
@@ -5341,6 +5449,18 @@
       }
     },
     {
+      "id": "bc6883c3-c94a-4fa7-b5e4-75c89a61f5b4",
+      "date": "1690",
+      "title": {
+        "zhCN": "洛克出版《政府论》",
+        "enUS": "Locke Publishes 'Two Treatises of Government'"
+      },
+      "description": {
+        "zhCN": "英国哲学家约翰·洛克出版了《政府论》。他在此书中提出了自然权利、社会契约和分权制衡等重要思想，主张政府的权力源于被统治者的同意，为后来的启蒙运动和美国《独立宣言》提供了重要的理论基础。",
+        "enUS": "English philosopher John Locke published 'Two Treatises of Government.' In this book, he put forward important ideas such as natural rights, the social contract, and the separation of powers. He argued that government's power derives from the consent of the governed, providing a crucial theoretical foundation for the later Enlightenment and the American Declaration of Independence."
+      }
+    },
+    {
       "id": "d0a81817-c4c2-4ffb-932b-a0e970c4c1a4",
       "date": "1701-09-07",
       "title": {
@@ -5425,6 +5545,30 @@
       }
     },
     {
+      "id": "7005914e-89fe-4a7c-99d3-a8137b85ce0d",
+      "date": "1749",
+      "title": {
+        "zhCN": "孟德斯鸠出版《论法的精神》",
+        "enUS": "Montesquieu Publishes 'The Spirit of the Laws'"
+      },
+      "description": {
+        "zhCN": "法国启蒙思想家孟德斯鸠出版了《论法的精神》。他在这部著作中系统地阐述了三权分立（立法、行政、司法）的政治学说，认为这是防止专制、保障公民自由的最佳途径。他的思想对美国宪法和后来的现代民主制度产生了深远影响。",
+        "enUS": "French Enlightenment thinker Montesquieu published 'The Spirit of the Laws.' In this work, he systematically explained the political doctrine of the separation of powers (legislative, executive, and judicial), arguing it was the best way to prevent despotism and protect civil liberties. His ideas profoundly influenced the U.S. Constitution and later modern democratic systems."
+      }
+    },
+    {
+      "id": "a0800db8-f0ad-47cd-866d-b12182c88d48",
+      "date": "1751",
+      "title": {
+        "zhCN": "法国《百科全书》第一卷出版",
+        "enUS": "First Volume of the French 'Encyclopédie' Is Published"
+      },
+      "description": {
+        "zhCN": "狄德罗和达朗贝尔主编的《百科全书》第一卷出版。这部巨著汇集了当时最先进的科学、技术和哲学知识，是启蒙运动的代表性成果，旨在传播理性、批判神学和迷信，对后来的法国大革命产生了重要影响。",
+        "enUS": "The first volume of the 'Encyclopédie,' edited by Diderot and D'Alembert, was published. This monumental work compiled the most advanced scientific, technological, and philosophical knowledge of the time, serving as a landmark achievement of the Enlightenment. It aimed to spread reason and critique theology and superstition, profoundly influencing the later French Revolution."
+      }
+    },
+    {
       "id": "17a4aeff-1b2c-4e64-9b16-360bb89590ba",
       "date": "1756-08-29",
       "title": {
@@ -5461,6 +5605,18 @@
       }
     },
     {
+      "id": "1b281293-f53a-4ac8-957b-340f6d7a36b1",
+      "date": "1762",
+      "title": {
+        "zhCN": "卢梭出版《社会契约论》",
+        "enUS": "Rousseau Publishes 'The Social Contract'"
+      },
+      "description": {
+        "zhCN": "法国启蒙思想家让-雅克·卢梭出版了《社会契约论》。他在这部著作中提出了“人民主权”和“公意”等核心概念，主张个人通过社会契约将权利让渡给集体，从而实现真正的自由。他的思想直接影响了法国大革命的激进派，是现代民主理论的重要来源之一。",
+        "enUS": "French Enlightenment thinker Jean-Jacques Rousseau published 'The Social Contract.' In this work, he introduced core concepts such as 'popular sovereignty' and the 'general will,' arguing that individuals cede their rights to the collective through a social contract to achieve true freedom. His ideas directly influenced the radical faction of the French Revolution and are a crucial source of modern democratic theory."
+      }
+    },
+    {
       "id": "c9282457-f3af-4676-87b3-225fd34aa97a",
       "date": "1762-07-09",
       "title": {
@@ -5473,6 +5629,54 @@
       }
     },
     {
+      "id": "cbc48227-5d6a-447b-babf-ca62d2eb4651",
+      "date": "1764",
+      "title": {
+        "zhCN": "哈格里夫斯发明珍妮纺纱机",
+        "enUS": "Hargreaves Invents the Spinning Jenny"
+      },
+      "description": {
+        "zhCN": "英国织工詹姆斯·哈格里夫斯发明了珍妮纺纱机，这是一种能同时纺出多根纱线的纺纱机。它的出现极大地提高了纺纱效率，标志着工业革命在英国纺织业中的正式开端。",
+        "enUS": "English weaver James Hargreaves invented the spinning jenny, a machine capable of spinning multiple threads at once. Its creation dramatically increased spinning efficiency and marked the official beginning of the Industrial Revolution in the British textile industry."
+      }
+    },
+    {
+      "id": "c43bc0ab-0f35-4b2c-a8c6-e686048f14c1",
+      "date": "1769",
+      "title": {
+        "zhCN": "瓦特改良蒸汽机",
+        "enUS": "Watt Improves the Steam Engine"
+      },
+      "description": {
+        "zhCN": "苏格兰工程师詹姆斯·瓦特在纽科门蒸汽机的基础上进行了革命性改良，大幅提高了蒸汽机的效率。瓦特的蒸汽机成为了工业革命的标志性技术，被广泛应用于纺织、采矿和交通等领域，彻底改变了生产和生活方式。",
+        "enUS": "Scottish engineer James Watt made revolutionary improvements to the Newcomen steam engine, significantly increasing its efficiency. Watt's steam engine became the iconic technology of the Industrial Revolution, was widely used in textiles, mining, and transportation, and fundamentally changed production and lifestyles."
+      }
+    },
+    {
+      "id": "11833d5f-62c9-4862-a116-d8badbabb5cb",
+      "date": "1774-09-05",
+      "title": {
+        "zhCN": "第一届大陆会议召开",
+        "enUS": "First Continental Congress Convenes"
+      },
+      "description": {
+        "zhCN": "北美殖民地代表在费城召开第一届大陆会议，旨在协调对英国压迫性法律（《不可容忍法案》）的集体抵制。尽管会议没有要求独立，但它标志着殖民地团结一致的开始，为后来的独立战争奠定了基础。",
+        "enUS": "Representatives from the North American colonies convened the First Continental Congress in Philadelphia to coordinate a collective boycott against Britain's oppressive laws (the Intolerable Acts). Although the meeting did not call for independence, it marked the beginning of colonial unity and laid the groundwork for the subsequent Revolutionary War."
+      }
+    },
+    {
+      "id": "55c4af5c-3b84-44f7-955b-a4b041f090dd",
+      "date": "1776-03-09",
+      "title": {
+        "zhCN": "亚当·斯密《国富论》出版",
+        "enUS": "Adam Smith's 'The Wealth of Nations' Is Published"
+      },
+      "description": {
+        "zhCN": "苏格兰经济学家亚当·斯密的《国富论》出版。该书首次系统地阐述了自由市场和劳动分工的原理，被认为是现代经济学的奠基之作，对后世的经济政策和思想产生了深远影响。",
+        "enUS": "Scottish economist Adam Smith's 'The Wealth of Nations' was published. The book systematically laid out the principles of the free market and the division of labor for the first time. It is considered the foundational work of modern economics and had a profound impact on subsequent economic policy and thought."
+      }
+    },
+    {
       "id": "c1494622-a854-4db1-b81d-40dba301b21d",
       "date": "1776-07-04",
       "title": {
@@ -5482,6 +5686,18 @@
       "description": {
         "zhCN": "北美13个殖民地通过并签署了《独立宣言》，正式宣告脱离大英帝国而独立。这份文件阐述了天赋人权、自由和平等的理念，对后来的法国大革命和世界各地的独立运动产生了深远影响。",
         "enUS": "The 13 North American colonies adopted and signed the Declaration of Independence, formally declaring their separation from the British Empire. This document articulated the ideals of natural rights, liberty, and equality, and profoundly influenced the subsequent French Revolution and independence movements worldwide."
+      }
+    },
+    {
+      "id": "89c30f04-9394-415f-901a-01c6edcbe983",
+      "date": "1781",
+      "title": {
+        "zhCN": "康德出版《纯粹理性批判》",
+        "enUS": "Kant Publishes 'Critique of Pure Reason'"
+      },
+      "description": {
+        "zhCN": "德国哲学家伊曼努尔·康德出版了《纯粹理性批判》。该书试图调和经验主义与理性主义的矛盾，奠定了现代认识论的基础，并开启了德国古典哲学的时代。康德的思想被认为是启蒙运动的集大成者，对后世哲学产生了深远影响。",
+        "enUS": "German philosopher Immanuel Kant published 'Critique of Pure Reason.' The book sought to reconcile the contradictions between empiricism and rationalism, laying the foundation for modern epistemology and ushering in the era of German classical philosophy. Kant's ideas are considered the culmination of the Enlightenment and had a profound impact on subsequent philosophy."
       }
     },
     {
@@ -5605,6 +5821,18 @@
       }
     },
     {
+      "id": "a30e8d42-f7f6-4626-a208-cf1002a077e7",
+      "date": "1807",
+      "title": {
+        "zhCN": "黑格尔出版《精神现象学》",
+        "enUS": "Hegel Publishes 'Phenomenology of Spirit'"
+      },
+      "description": {
+        "zhCN": "德国哲学家黑格尔的哲学巨著《精神现象学》出版。这部作品被视为德国古典哲学的顶峰，它通过对意识、自我意识、理性和精神的辩证发展过程进行描述，为后来的唯心主义、马克思主义和存在主义等哲学流派奠定了基础。",
+        "enUS": "German philosopher G.W.F. Hegel's monumental work 'Phenomenology of Spirit' was published. Considered the pinnacle of German classical philosophy, it describes the dialectical development of consciousness, self-consciousness, reason, and spirit, laying the foundation for later philosophical schools such as Idealism, Marxism, and Existentialism."
+      }
+    },
+    {
       "id": "6665491b-8700-4449-95ff-0bb6358226c2",
       "date": "1815-06-18",
       "title": {
@@ -5665,6 +5893,18 @@
       }
     },
     {
+      "id": "d1f7c8b1-87b7-4d18-bab6-9cbde4db97f8",
+      "date": "1831",
+      "title": {
+        "zhCN": "法拉第发现电磁感应现象",
+        "enUS": "Faraday Discovers Electromagnetic Induction"
+      },
+      "description": {
+        "zhCN": "英国科学家迈克尔·法拉第发现了电磁感应现象，即磁场的变化可以产生电流。这一发现为发电机、电动机和变压器的发明提供了理论基础，彻底改变了人类利用电能的方式，是第二次工业革命的开端。",
+        "enUS": "British scientist Michael Faraday discovered electromagnetic induction, the principle that a changing magnetic field can produce an electric current. This discovery provided the theoretical basis for the invention of generators, electric motors, and transformers, fundamentally changing how humanity harnessed electrical energy and marking the beginning of the Second Industrial Revolution."
+      }
+    },
+    {
       "id": "ddfd96b0-2cad-44a3-b47e-f54be7ce10f6",
       "date": "1837",
       "title": {
@@ -5674,6 +5914,18 @@
       "description": {
         "zhCN": "前大阪町奉行所与力大盐平八郎为救济贫困民众，在大阪发动武装起义，但很快被幕府镇压。这次起义暴露了江户幕府统治的腐败和无能，成为幕府末期社会动荡的标志性事件。",
         "enUS": "Ōshio Heihachirō, a former yoriki (police officer) of the Osaka magistrate's office, launched an armed rebellion in Osaka to aid the impoverished populace. The rebellion was quickly suppressed by the shogunate. It exposed the corruption and ineffectiveness of the shogunate's rule and became a landmark event of social unrest in the late Edo period."
+      }
+    },
+    {
+      "id": "0730c9c1-6cb7-40a4-a6a6-5d35c49f98a0",
+      "date": "1839",
+      "title": {
+        "zhCN": "达盖尔发明摄影术",
+        "enUS": "Daguerre Invents Photography"
+      },
+      "description": {
+        "zhCN": "法国画家路易·达盖尔公布了他发明的“达盖尔摄影法”，这是世界上第一个成功的摄影术。这项发明使得人们能够以更真实的方式记录瞬间，对艺术、科学和新闻传播产生了革命性影响，开启了视觉文化的新纪元。",
+        "enUS": "French painter Louis Daguerre announced his invention of the 'Daguerreotype,' the world's first successful photographic process. This invention allowed people to record moments more realistically, having a revolutionary impact on art, science, and journalism, and ushering in a new era of visual culture."
       }
     },
     {
@@ -5809,6 +6061,18 @@
       }
     },
     {
+      "id": "9a5902b2-1cec-498b-9432-ec07e6bd6059",
+      "date": "1859-11-24",
+      "title": {
+        "zhCN": "达尔文《物种起源》出版",
+        "enUS": "Darwin's 'On the Origin of Species' Is Published"
+      },
+      "description": {
+        "zhCN": "英国博物学家查尔斯·达尔文出版了《物种起源》，提出了以自然选择为核心的进化论。这一理论彻底改变了人类对生物起源和自身地位的认识，引发了巨大的科学和宗教争议，是现代生物学的基础。",
+        "enUS": "British naturalist Charles Darwin published 'On the Origin of Species,' in which he proposed the theory of evolution by natural selection. The theory fundamentally changed humanity's understanding of the origin of life and its place in the world, sparking immense scientific and religious controversy, and forming the foundation of modern biology."
+      }
+    },
+    {
       "id": "065243f4-6081-4086-ad42-9100d63c184d",
       "date": "1860-03-24",
       "title": {
@@ -5929,6 +6193,18 @@
       }
     },
     {
+      "id": "7652a6d3-a79a-483c-87b8-1954e9b8517b",
+      "date": "1869",
+      "title": {
+        "zhCN": "门捷列夫提出元素周期表",
+        "enUS": "Mendeleev Proposes the Periodic Table of Elements"
+      },
+      "description": {
+        "zhCN": "俄国化学家德米特里·门捷列夫发表了他的元素周期表。他根据元素的原子量和化学性质排列了已知的元素，并预言了当时尚未发现的元素的存在。这个表格为化学科学提供了一个统一的框架，是化学史上的里程碑。",
+        "enUS": "Russian chemist Dmitri Mendeleev published his periodic table of elements. He arranged known elements according to their atomic weight and chemical properties, and predicted the existence of elements that had not yet been discovered. The table provided a unifying framework for the science of chemistry and was a milestone in its history."
+      }
+    },
+    {
       "id": "3468a378-0507-4b60-b8e4-44b7ac6ee7d6",
       "date": "1869-05-10",
       "title": {
@@ -5962,6 +6238,18 @@
       "description": {
         "zhCN": "普鲁士在普法战争中击败法国后，德意志各邦国在凡尔赛宫宣布成立德意志帝国，威廉一世加冕为皇帝，标志着德国在俾斯麦的领导下完成统一，成为欧洲新的强大力量。",
         "enUS": "After Prussia defeated France in the Franco-Prussian War, the German states proclaimed the establishment of the German Empire at the Palace of Versailles, with Wilhelm I crowned as Emperor. This marked Germany's unification under Bismarck's leadership and its emergence as a new major power in Europe."
+      }
+    },
+    {
+      "id": "ea0e0f25-de8c-4a09-a5fa-3aa6ac2a41e2",
+      "date": "1871-03-18",
+      "title": {
+        "zhCN": "巴黎公社成立",
+        "enUS": "The Paris Commune Is Established"
+      },
+      "description": {
+        "zhCN": "在普法战争失败后，巴黎工人和平民发动起义，建立了巴黎公社。尽管仅存在了两个多月，但它是历史上第一个由工人阶级建立的政权，对后来的共产主义运动产生了深远影响。",
+        "enUS": "Following the defeat in the Franco-Prussian War, workers and common people in Paris revolted and established the Paris Commune. Although it lasted for only a little over two months, it was the first government in history to be established by the working class and had a profound impact on subsequent communist movements."
       }
     },
     {
@@ -6010,6 +6298,30 @@
       "description": {
         "zhCN": "在塞缪尔·冈珀斯的领导下，美国劳工联合会成立。这是一个由行业工会组成的联合体，旨在通过集体谈判和罢工等方式争取更好的工资和工作条件，成为美国劳工运动的重要组织。",
         "enUS": "Under the leadership of Samuel Gompers, the American Federation of Labor (AFL) was founded. It was a federation of trade unions that aimed to secure better wages and working conditions through collective bargaining and strikes, becoming a major organization in the American labor movement."
+      }
+    },
+    {
+      "id": "bb67724c-e1a1-46d1-ba5b-612c14e02741",
+      "date": "1888",
+      "title": {
+        "zhCN": "凡·高创作《向日葵》系列",
+        "enUS": "Van Gogh Creates the 'Sunflowers' Series"
+      },
+      "description": {
+        "zhCN": "荷兰后印象派画家文森特·凡·高在法国阿尔勒创作了著名的《向日葵》系列。这些作品以其强烈的色彩和充满情感的笔触，成为凡·高最具代表性的作品，对20世纪的现代艺术产生了深远影响。",
+        "enUS": "Dutch post-impressionist painter Vincent van Gogh created his famous 'Sunflowers' series in Arles, France. With their intense colors and emotional brushwork, these works became some of Van Gogh's most representative pieces and had a profound impact on 20th-century modern art."
+      }
+    },
+    {
+      "id": "333774d3-e2e0-4417-af9e-0f4489001cab",
+      "date": "1888",
+      "title": {
+        "zhCN": "赫兹证实电磁波存在",
+        "enUS": "Hertz Proves the Existence of Electromagnetic Waves"
+      },
+      "description": {
+        "zhCN": "德国物理学家海因里希·赫兹通过实验证实了电磁波的存在，验证了詹姆斯·克拉克·麦克斯韦的电磁理论。这项发现为后来的无线电、电视和手机等无线通信技术的发展奠定了基础。",
+        "enUS": "German physicist Heinrich Hertz experimentally proved the existence of electromagnetic waves, confirming James Clerk Maxwell's theory of electromagnetism. This discovery laid the foundation for the later development of wireless communication technologies such as radio, television, and mobile phones."
       }
     },
     {
@@ -6121,6 +6433,18 @@
       }
     },
     {
+      "id": "1ab8941b-a70e-41f1-93df-3d53244eb03c",
+      "date": "1905",
+      "title": {
+        "zhCN": "爱因斯坦发表“奇迹年”论文",
+        "enUS": "Einstein Publishes His 'Annus Mirabilis' Papers"
+      },
+      "description": {
+        "zhCN": "阿尔伯特·爱因斯坦在德国《物理学年鉴》上发表了四篇具有划时代意义的论文，涵盖了光电效应、布朗运动、狭义相对论和质能方程（E=mc²）。这些研究彻底改变了物理学的面貌，奠定了现代物理学的基础。",
+        "enUS": "Albert Einstein published four groundbreaking papers in the German journal 'Annalen der Physik.' These papers covered the photoelectric effect, Brownian motion, the special theory of relativity, and the mass-energy equivalence formula (E=mc²). His research fundamentally changed the face of physics and laid the foundation for modern physics."
+      }
+    },
+    {
       "id": "5c224853-89f4-4f14-8fbd-191ee4cc0b44",
       "date": "1905-09-02",
       "title": {
@@ -6190,6 +6514,30 @@
       "description": {
         "zhCN": "孙中山履行承诺向南京临时参议院提交辞职咨文，正式辞去中华民国临时大总统职务，并举荐袁世凯继任。同时提出三项附加条件：临时政府须设于南京、新总统须到南京就职、新总统必须遵守《中华民国临时约法》。此举标志着辛亥革命的成果正式移交袁世凯，开启共和政权过渡阶段。",
         "enUS": "Sun Yat-sen submitted his resignation as Provisional President to the Nanjing Provisional Senate, recommending Yuan Shikai as his successor. He stipulated three conditions: the provisional government must be located in Nanjing, the new president must be inaugurated in Nanjing, and must abide by the Provisional Constitution. This marked the formal transfer of the fruits of the Xinhai Revolution to Yuan Shikai, initiating the transition of the republican regime."
+      }
+    },
+    {
+      "id": "a4004e8f-5d94-4759-bb50-bd434695e15a",
+      "date": "1912-04-14",
+      "title": {
+        "zhCN": "泰坦尼克号沉没",
+        "enUS": "The RMS Titanic Sinks"
+      },
+      "description": {
+        "zhCN": "当时世界上最大的豪华邮轮泰坦尼克号在首航时撞上冰山沉没，造成超过1500人遇难。这场灾难是和平时期最严重的海难之一，也暴露了当时社会阶级差异以及技术进步背后的盲目乐观。",
+        "enUS": "The RMS Titanic, the largest luxury liner of its time, struck an iceberg on its maiden voyage and sank, resulting in the deaths of over 1,500 people. The disaster was one of the deadliest maritime catastrophes in peacetime, exposing social class disparities and the blind optimism that sometimes accompanied technological progress."
+      }
+    },
+    {
+      "id": "570234a3-7c74-4e7a-9277-4cd318b2653b",
+      "date": "1913",
+      "title": {
+        "zhCN": "斯特拉文斯基《春之祭》首演",
+        "enUS": "Stravinsky's 'The Rite of Spring' Premieres"
+      },
+      "description": {
+        "zhCN": "伊戈尔·斯特拉文斯基的芭蕾舞剧《春之祭》在巴黎香榭丽舍剧院首演，其激进的音乐和舞蹈引起了观众的巨大争议，甚至引发骚乱。该作品被认为是20世纪现代主义音乐的里程碑，对后来的音乐和艺术产生了深远影响。",
+        "enUS": "Igor Stravinsky's ballet 'The Rite of Spring' premiered at the Théâtre des Champs-Élysées in Paris. Its radical music and choreography caused a major scandal and even a riot. The work is considered a milestone of 20th-century modernist music and had a profound impact on subsequent music and art."
       }
     },
     {
@@ -6289,6 +6637,18 @@
       }
     },
     {
+      "id": "cdcc828b-8236-492f-aeff-4fd0df78fef0",
+      "date": "1916-07-01",
+      "title": {
+        "zhCN": "索姆河战役开始",
+        "enUS": "The Battle of the Somme Begins"
+      },
+      "description": {
+        "zhCN": "第一次世界大战期间，英法联军在法国索姆河地区对德军发起大规模进攻。这场战役持续数月，造成超过一百万士兵伤亡，是人类历史上最血腥的战役之一，也成为堑壕战残酷性的象征。",
+        "enUS": "During World War I, British and French forces launched a massive offensive against German troops in the Somme region of France. The battle lasted for months and resulted in over a million casualties, making it one of the bloodiest battles in human history and a symbol of the brutality of trench warfare."
+      }
+    },
+    {
       "id": "42b874da-c5e7-445e-851d-d358dbb2e04b",
       "date": "1917-04-06",
       "title": {
@@ -6361,6 +6721,30 @@
       }
     },
     {
+      "id": "84414327-5f09-4982-98c3-2aca47e07b36",
+      "date": "1922",
+      "title": {
+        "zhCN": "詹姆斯·乔伊斯《尤利西斯》出版",
+        "enUS": "James Joyce's 'Ulysses' Is Published"
+      },
+      "description": {
+        "zhCN": "爱尔兰作家詹姆斯·乔伊斯的长篇小说《尤利西斯》出版。这部小说以其意识流写作手法和复杂的文学结构，被认为是现代主义文学的代表作，对20世纪的文学创作产生了革命性的影响。",
+        "enUS": "Irish writer James Joyce's novel 'Ulysses' was published. With its stream-of-consciousness narrative and complex literary structure, the novel is considered a masterpiece of modernist literature and had a revolutionary impact on 20th-century writing."
+      }
+    },
+    {
+      "id": "868dbf4f-af4b-44a3-9b25-12f90783a54f",
+      "date": "1922-12-30",
+      "title": {
+        "zhCN": "苏联成立",
+        "enUS": "The Soviet Union Is Established"
+      },
+      "description": {
+        "zhCN": "俄罗斯、乌克兰、白俄罗斯和外高加索联邦的代表在莫斯科签署了《苏联成立条约》，正式成立苏维埃社会主义共和国联盟（苏联）。这标志着十月革命成果的巩固，并建立了一个由共产党领导的多民族联邦国家。",
+        "enUS": "Representatives from Russia, Ukraine, Belarus, and the Transcaucasian Federation signed the Treaty on the Creation of the USSR in Moscow, officially forming the Union of Soviet Socialist Republics. This event solidified the achievements of the October Revolution and established a multi-ethnic federal state led by the Communist Party."
+      }
+    },
+    {
       "id": "cb0a1caa-6ee3-427a-830d-e7021f485aaf",
       "date": "1923-09-01",
       "title": {
@@ -6373,6 +6757,18 @@
       }
     },
     {
+      "id": "4febf90b-309f-498f-823a-e1dcc13109df",
+      "date": "1924-01-21",
+      "title": {
+        "zhCN": "列宁逝世",
+        "enUS": "Lenin Dies"
+      },
+      "description": {
+        "zhCN": "苏联的缔造者弗拉基米尔·列宁逝世。他的去世引发了党内高层围绕权力继承的激烈斗争，最终由约瑟夫·斯大林脱颖而出，掌握了国家最高权力。",
+        "enUS": "Vladimir Lenin, the founder of the Soviet Union, passed away. His death triggered a fierce power struggle among the party elite for succession, from which Joseph Stalin ultimately emerged to seize supreme power of the state."
+      }
+    },
+    {
       "id": "acf71c54-b371-4aec-9655-994995d96204",
       "date": "1924-03-03",
       "title": {
@@ -6382,6 +6778,30 @@
       "description": {
         "zhCN": "土耳其大国民议会在凯末尔的领导下，废除了哈里发制度，彻底终结了延续千年的哈里发传统，标志着土耳其成为一个世俗化共和国。",
         "enUS": "Under the leadership of Mustafa Kemal Atatürk, the Turkish Grand National Assembly abolished the Caliphate, bringing an end to the centuries-old tradition and marking Turkey's transformation into a secular republic."
+      }
+    },
+    {
+      "id": "710f3f14-1fd7-485f-951c-76792423c83c",
+      "date": "1928",
+      "title": {
+        "zhCN": "第一个五年计划开始",
+        "enUS": "First Five-Year Plan Begins"
+      },
+      "description": {
+        "zhCN": "斯大林政府开始实施第一个五年计划，旨在通过大规模工业化和农业集体化，将苏联从一个落后的农业国转变为强大的工业国。",
+        "enUS": "The Stalinist government began implementing the First Five-Year Plan, a series of economic policies aimed at transforming the Soviet Union from a backward agrarian country into a powerful industrial nation through large-scale industrialization and agricultural collectivization."
+      }
+    },
+    {
+      "id": "80c80d3c-b9fe-4c4d-b086-4d8b2ef72667",
+      "date": "1928",
+      "title": {
+        "zhCN": "弗莱明发现青霉素",
+        "enUS": "Fleming Discovers Penicillin"
+      },
+      "description": {
+        "zhCN": "英国细菌学家亚历山大·弗莱明意外发现青霉菌具有抑制细菌生长的能力，从而发现了世界上第一种抗生素——青霉素。这项发现为后来的大规模生产和应用奠定了基础，彻底改变了人类治疗细菌感染的方式。",
+        "enUS": "British bacteriologist Alexander Fleming accidentally discovered that the fungus Penicillium could inhibit the growth of bacteria, leading to the discovery of the world's first antibiotic, penicillin. This discovery laid the groundwork for its later mass production and application, fundamentally changing how humanity treats bacterial infections."
       }
     },
     {
@@ -6409,6 +6829,18 @@
       }
     },
     {
+      "id": "15e3ea97-91f0-4522-b20b-f1ae37c747a8",
+      "date": "1932",
+      "title": {
+        "zhCN": "苏联大饥荒",
+        "enUS": "Soviet Famine of 1932–1933"
+      },
+      "description": {
+        "zhCN": "由于强制推行的农业集体化政策、强硬的粮食征收和对富农的镇压，苏联多地爆发了严重的饥荒，其中乌克兰受灾最为严重，造成数百万人死亡。这场饥荒被普遍认为是斯大林政策造成的灾难。",
+        "enUS": "A severe famine broke out in many parts of the Soviet Union, with Ukraine being the hardest hit, leading to millions of deaths. The famine was a result of forced agricultural collectivization, harsh grain requisition policies, and the repression of kulaks, and is widely considered a disaster caused by Stalin's policies."
+      }
+    },
+    {
       "id": "e6b2a2bf-81e1-4c85-88d7-f7e45a39ad30",
       "date": "1933-03-04",
       "title": {
@@ -6418,6 +6850,30 @@
       "description": {
         "zhCN": "富兰克林·罗斯福就任总统，并开始推行“新政”，旨在通过大规模的公共工程项目、金融改革和福利政策来应对大萧条。新政深刻改变了美国政府与经济和社会的关系。",
         "enUS": "Franklin D. Roosevelt was inaugurated as president and began implementing the 'New Deal,' a series of programs aimed at combating the Great Depression through large-scale public works projects, financial reforms, and welfare policies. The New Deal fundamentally changed the relationship between the U.S. government, the economy, and society."
+      }
+    },
+    {
+      "id": "50c96dc8-3835-4e69-adec-adec21efe5dd",
+      "date": "1936",
+      "title": {
+        "zhCN": "大清洗运动",
+        "enUS": "The Great Purge"
+      },
+      "description": {
+        "zhCN": "斯大林发起了一场大规模的政治清洗运动，旨在清除党内、军方和知识分子中的“敌人”和“叛徒”。数十万人在没有正当程序的情况下被处决或送往劳改营（古拉格），严重削弱了苏联的精英阶层，但也巩固了斯大林的个人统治。",
+        "enUS": "Stalin launched a massive political purge aimed at eliminating 'enemies' and 'traitors' within the party, military, and intellectual circles. Hundreds of thousands were executed or sent to labor camps (Gulags) without due process, severely weakening the Soviet elite but consolidating Stalin's personal rule."
+      }
+    },
+    {
+      "id": "c62842fd-4703-4dfe-bbd9-e2b05acd76fc",
+      "date": "1936",
+      "title": {
+        "zhCN": "图灵提出“图灵机”概念",
+        "enUS": "Turing Proposes the 'Turing Machine' Concept"
+      },
+      "description": {
+        "zhCN": "英国数学家阿兰·图灵发表论文《论可计算数》，首次提出了“图灵机”的理论模型。这一抽象的计算模型为现代计算机科学奠定了理论基础，对后来的计算机发展产生了决定性影响。",
+        "enUS": "British mathematician Alan Turing published his paper 'On Computable Numbers,' in which he first proposed the theoretical model of the 'Turing machine.' This abstract model of computation laid the theoretical foundation for modern computer science and had a decisive impact on the later development of computers."
       }
     },
     {
@@ -6433,6 +6889,18 @@
       }
     },
     {
+      "id": "fbdf3aac-30b2-4989-a771-071ed887120a",
+      "date": "1939-08-23",
+      "title": {
+        "zhCN": "《苏德互不侵犯条约》签署",
+        "enUS": "Molotov–Ribbentrop Pact Signed"
+      },
+      "description": {
+        "zhCN": "苏联与纳粹德国签署了《苏德互不侵犯条约》，其中包含一项秘密附加议定书，划分了东欧的势力范围。该条约使得德国在没有后顾之忧的情况下入侵波兰，从而引爆了第二次世界大战。",
+        "enUS": "The Soviet Union and Nazi Germany signed the Molotov–Ribbentrop Pact, which included a secret protocol dividing spheres of influence in Eastern Europe. The pact allowed Germany to invade Poland without fear of Soviet intervention, thus igniting World War II."
+      }
+    },
+    {
       "id": "14b35ec2-0867-4d6b-9991-e6690d6434bd",
       "date": "1939-09-01",
       "title": {
@@ -6442,6 +6910,18 @@
       "description": {
         "zhCN": "德国入侵波兰，引发了英国和法国对德宣战，标志着第二次世界大战的全面爆发。这场战争是人类历史上规模最大、伤亡最惨重的冲突。",
         "enUS": "Germany invaded Poland, prompting Britain and France to declare war on Germany and marking the full-scale outbreak of World War II. This war was the largest and deadliest conflict in human history."
+      }
+    },
+    {
+      "id": "4498c60a-5e12-4fc2-9c02-dcb5915ba0c2",
+      "date": "1941-06-22",
+      "title": {
+        "zhCN": "苏德战争爆发",
+        "enUS": "The Soviet-German War Begins"
+      },
+      "description": {
+        "zhCN": "纳粹德国撕毁《苏德互不侵犯条约》，发动“巴巴罗萨计划”，大规模入侵苏联。苏联因此加入反法西斯同盟，苏德战争成为二战中最具决定性和最残酷的战场。",
+        "enUS": "Nazi Germany broke the Molotov–Ribbentrop Pact and launched 'Operation Barbarossa,' a massive invasion of the Soviet Union. The Soviet Union thus joined the anti-fascist coalition, and the Soviet-German front became the most decisive and brutal theater of World War II."
       }
     },
     {
@@ -6469,6 +6949,18 @@
       }
     },
     {
+      "id": "8f7b5ef2-b390-4984-ac07-5d60074577ef",
+      "date": "1945-05-09",
+      "title": {
+        "zhCN": "苏联卫国战争胜利日",
+        "enUS": "Soviet Victory Day in the Great Patriotic War"
+      },
+      "description": {
+        "zhCN": "纳粹德国向盟军投降后，苏联将5月9日定为卫国战争胜利日。尽管付出了巨大的生命代价，但苏联在战争中的胜利使其成为世界两大超级大国之一，并获得了对东欧的控制权。",
+        "enUS": "After Nazi Germany's surrender to the Allied Powers, the Soviet Union designated May 9 as Victory Day in the Great Patriotic War. Despite immense human costs, the Soviet victory in the war established it as one of the world's two superpowers and gave it control over Eastern Europe."
+      }
+    },
+    {
       "id": "0b6c27e4-5a98-4c3c-a68a-a95ab51e35db",
       "date": "1945-08-06",
       "title": {
@@ -6478,6 +6970,18 @@
       "description": {
         "zhCN": "美国在日本广岛投下第一颗用于实战的原子弹，造成数万人瞬间死亡，城市遭受毁灭性打击。三天后，美国又在长崎投下第二颗原子弹。",
         "enUS": "The United States dropped the first atomic bomb used in combat on Hiroshima, Japan. It caused tens of thousands of deaths instantly and resulted in the city's devastating destruction. Three days later, a second atomic bomb was dropped on Nagasaki."
+      }
+    },
+    {
+      "id": "530c2d24-b25f-45e1-a7b6-314857e15b7d",
+      "date": "1945-08-14",
+      "title": {
+        "zhCN": "《中苏友好同盟条约》签署",
+        "enUS": "Sino-Soviet Treaty of Friendship and Alliance Signed"
+      },
+      "description": {
+        "zhCN": "在日本投降前夕，中华民国国民政府与苏联在莫斯科签署了《中苏友好同盟条约》。苏联承诺支持国民政府，但同时也获得了对外蒙古的控制权和在中国东北的特权，为战后中国的内战和国共关系埋下伏笔。",
+        "enUS": "On the eve of Japan's surrender, the Nationalist Government of the Republic of China and the Soviet Union signed the Sino-Soviet Treaty of Friendship and Alliance in Moscow. The Soviet Union pledged support to the Nationalist Government but also gained control over Outer Mongolia and special privileges in Northeast China, setting the stage for China's post-war civil war and the relationship between the Nationalists and Communists."
       }
     },
     {
@@ -6553,6 +7057,30 @@
       }
     },
     {
+      "id": "acd3a399-6510-4378-9b3d-66c368b33999",
+      "date": "1949-08-29",
+      "title": {
+        "zhCN": "苏联成功试爆第一颗原子弹",
+        "enUS": "Soviet Union Successfully Tests First Atomic Bomb"
+      },
+      "description": {
+        "zhCN": "苏联成功试爆了其第一颗原子弹“第一道闪电”，代号为RDS-1。这一事件打破了美国在核武器领域的垄断，标志着核时代的全面开启和美苏“核竞赛”的开始。",
+        "enUS": "The Soviet Union successfully detonated its first atomic bomb, 'First Lightning,' codenamed RDS-1. This event broke the U.S. monopoly on nuclear weapons, marking the full advent of the nuclear age and the beginning of the U.S.-Soviet 'nuclear arms race.'"
+      }
+    },
+    {
+      "id": "661aa111-8ec0-45ba-8367-3229e3c72098",
+      "date": "1950-02-14",
+      "title": {
+        "zhCN": "《中苏友好同盟互助条约》签署",
+        "enUS": "Sino-Soviet Treaty of Friendship, Alliance and Mutual Assistance Signed"
+      },
+      "description": {
+        "zhCN": "新成立的中华人民共和国与苏联在莫斯科签署了新的《中苏友好同盟互助条约》，取代了旧条约。该条约建立了军事同盟关系，苏联承诺向中国提供经济和技术援助，帮助其进行工业化建设，标志着中苏关系的“蜜月期”开始。",
+        "enUS": "The newly established People's Republic of China and the Soviet Union signed a new treaty in Moscow, replacing the old one. The treaty established a military alliance, and the Soviet Union pledged economic and technical assistance to China for its industrialization. This marked the beginning of the 'honeymoon period' in Sino-Soviet relations."
+      }
+    },
+    {
       "id": "349ecbbd-7b0a-4e98-b39f-fb6507d3d1f9",
       "date": "1950-06-25",
       "title": {
@@ -6577,6 +7105,30 @@
       }
     },
     {
+      "id": "2599a3e7-05a0-4fab-ae89-cdad1cf034a0",
+      "date": "1953",
+      "title": {
+        "zhCN": "沃森和克里克发现DNA双螺旋结构",
+        "enUS": "Watson and Crick Discover the Double Helix Structure of DNA"
+      },
+      "description": {
+        "zhCN": "詹姆斯·沃森和弗朗西斯·克里克在英国剑桥大学基于X射线衍射数据，共同提出了脱氧核糖核酸（DNA）的双螺旋结构模型。这项发现揭示了遗传的物质基础，是生物学领域最重要的发现之一，开启了分子生物学的新时代。",
+        "enUS": "At the University of Cambridge in the UK, James Watson and Francis Crick, based on X-ray diffraction data, proposed the double helix structure of deoxyribonucleic acid (DNA). This discovery revealed the material basis of heredity and is one of the most important findings in biology, ushering in a new era of molecular biology."
+      }
+    },
+    {
+      "id": "e785492c-fc22-4e6e-8c38-76c266d48a46",
+      "date": "1953-03-05",
+      "title": {
+        "zhCN": "斯大林逝世",
+        "enUS": "Stalin Dies"
+      },
+      "description": {
+        "zhCN": "约瑟夫·斯大林逝世，结束了他长达近三十年的统治。他的去世引发了苏联内部的权力斗争，最终由赫鲁晓夫上台，并开启了旨在清除斯大林个人崇拜和恐怖统治的“去斯大林化”运动。",
+        "enUS": "Joseph Stalin passed away, ending his rule of nearly three decades. His death triggered a power struggle within the Soviet Union, which ultimately saw Nikita Khrushchev rise to power and launch a campaign of 'de-Stalinization' aimed at dismantling Stalin's personality cult and reign of terror."
+      }
+    },
+    {
       "id": "73811bbd-fb26-4112-81ef-67c7daadc5f8",
       "date": "1954-05-17",
       "title": {
@@ -6589,6 +7141,18 @@
       }
     },
     {
+      "id": "a00894a5-db2c-4b0e-8b89-d57b232e6719",
+      "date": "1955-05-14",
+      "title": {
+        "zhCN": "华约成立",
+        "enUS": "Warsaw Pact Established"
+      },
+      "description": {
+        "zhCN": "为对抗北大西洋公约组织（北约），苏联与东欧社会主义阵营国家签署了《华沙条约》，成立了华沙条约组织。这标志着冷战两大军事集团正式形成，加剧了东西方之间的对峙。",
+        "enUS": "In response to NATO, the Soviet Union and its Eastern Bloc allies signed the Warsaw Treaty, establishing the Warsaw Pact. This marked the formal creation of the two major military blocs of the Cold War, escalating the standoff between East and West."
+      }
+    },
+    {
       "id": "d764cd72-7f65-4e97-ab2e-fc1702ba2b10",
       "date": "1957-03-25",
       "title": {
@@ -6598,6 +7162,54 @@
       "description": {
         "zhCN": "西德、法国、意大利、荷兰、比利时和卢森堡签署《罗马条约》，成立欧洲经济共同体（EEC），为日后的欧盟奠定了基础，标志着欧洲一体化进程的开始。",
         "enUS": "West Germany, France, Italy, the Netherlands, Belgium, and Luxembourg signed the Treaty of Rome, establishing the European Economic Community (EEC). This laid the foundation for the future European Union and marked the beginning of the process of European integration."
+      }
+    },
+    {
+      "id": "bf99dfca-05e1-4805-94b4-78b69f2ae607",
+      "date": "1957-10-04",
+      "title": {
+        "zhCN": "苏联发射第一颗人造卫星",
+        "enUS": "Soviet Union Launches First Artificial Satellite"
+      },
+      "description": {
+        "zhCN": "苏联成功发射了世界上第一颗人造地球卫星“斯普特尼克1号”，它在轨道上运行了三个月。这一事件震惊了美国，引发了“太空竞赛”，促使美国加大对科技和教育的投入。",
+        "enUS": "The Soviet Union successfully launched the world's first artificial satellite, 'Sputnik 1,' which orbited Earth for three months. This event shocked the United States, sparked the 'Space Race,' and prompted the U.S. to increase its investment in science and education."
+      }
+    },
+    {
+      "id": "4a550350-8d51-4c0d-bb2d-8cf4fd78cac9",
+      "date": "1958",
+      "title": {
+        "zhCN": "帕斯捷尔纳克获得诺贝尔文学奖",
+        "enUS": "Pasternak Wins Nobel Prize in Literature"
+      },
+      "description": {
+        "zhCN": "苏联作家鲍里斯·帕斯捷尔纳克凭借长篇小说《日瓦戈医生》获得诺贝尔文学奖。然而，苏联政府将此视为对国家的背叛，施加巨大压力迫使他拒绝了该奖项。",
+        "enUS": "Soviet writer Boris Pasternak was awarded the Nobel Prize in Literature for his novel 'Doctor Zhivago.' However, the Soviet government viewed this as an act of betrayal and pressured him to decline the award."
+      }
+    },
+    {
+      "id": "737e90d7-329e-4431-ae2d-600ac89f48a7",
+      "date": "1960",
+      "title": {
+        "zhCN": "中苏关系破裂",
+        "enUS": "Sino-Soviet Split"
+      },
+      "description": {
+        "zhCN": "苏联赫鲁晓夫与中国毛泽东在意识形态和国家利益上的分歧日益加剧，最终导致双方关系全面破裂。苏联撤回了在华专家，并中断了所有经济和技术援助项目，中苏关系进入了长达二十多年的敌对状态。",
+        "enUS": "Deepening ideological and national interest differences between Soviet leader Nikita Khrushchev and Chinese leader Mao Zedong led to a complete breakdown in relations. The Soviet Union withdrew its experts from China and halted all economic and technical aid, plunging Sino-Soviet relations into a hostile state that lasted over two decades."
+      }
+    },
+    {
+      "id": "a4dd3a17-e64d-4b8b-9038-649689a83b89",
+      "date": "1961-04-12",
+      "title": {
+        "zhCN": "尤里·加加林成为第一位进入太空的人类",
+        "enUS": "Yuri Gagarin Becomes the First Human in Space"
+      },
+      "description": {
+        "zhCN": "苏联宇航员尤里·加加林乘坐“东方一号”宇宙飞船成功进入太空并绕地球轨道飞行一圈，成为人类历史上第一位进入太空的人。这次壮举是苏联在太空竞赛中的又一次重大胜利。",
+        "enUS": "Soviet cosmonaut Yuri Gagarin successfully entered space aboard the Vostok 1 spacecraft and completed one orbit of Earth, becoming the first human in history to travel into space. This feat was another major victory for the Soviet Union in the Space Race."
       }
     },
     {
@@ -6625,6 +7237,18 @@
       }
     },
     {
+      "id": "83831650-03b9-4f95-8273-8d87d9889945",
+      "date": "1964",
+      "title": {
+        "zhCN": "塔科夫斯基执导《伊万的童年》",
+        "enUS": "Tarkovsky Directs 'Ivan's Childhood'"
+      },
+      "description": {
+        "zhCN": "安德烈·塔科夫斯基执导的电影《伊万的童年》获得威尼斯电影节金狮奖，标志着苏联电影艺术在国际上获得了高度认可。该片以其独特的诗意风格和深刻的主题，成为世界电影史上的经典之作。",
+        "enUS": "Andrei Tarkovsky's film 'Ivan's Childhood' won the Golden Lion at the Venice Film Festival, signifying high international recognition for Soviet cinema. The film, with its unique poetic style and profound themes, became a classic in the history of world cinema."
+      }
+    },
+    {
       "id": "24e9b03d-35b7-4253-a415-83d9b5b1ccce",
       "date": "1964-08-07",
       "title": {
@@ -6646,6 +7270,66 @@
       "description": {
         "zhCN": "东京奥运会开幕，这是亚洲国家首次举办奥运会。这次盛会不仅向世界展示了日本从战后废墟中迅速复兴的成就，也标志着日本进入经济高速增长的黄金时期。",
         "enUS": "The Tokyo Olympic Games opened, marking the first time an Asian country hosted the event. The games showcased Japan's rapid recovery from the devastation of World War II and symbolized its entry into a golden age of high economic growth."
+      }
+    },
+    {
+      "id": "c2a4b6c2-7f45-49ec-b9e6-9765be06e97c",
+      "date": "1966-02-03",
+      "title": {
+        "zhCN": "苏联成功在月球软着陆",
+        "enUS": "Soviet Union Achieves First Soft Landing on the Moon"
+      },
+      "description": {
+        "zhCN": "苏联的“月球9号”探测器在月球表面成功实现了软着陆，并传回了月球表面的第一张照片。这一成就再次证明了苏联在太空探测领域的领先地位。",
+        "enUS": "The Soviet Luna 9 probe successfully made a soft landing on the Moon's surface and transmitted the first-ever photographs from the lunar surface. This achievement once again demonstrated the Soviet Union's leadership in space exploration."
+      }
+    },
+    {
+      "id": "2d6c2738-6c98-4484-8179-9b832ceabc59",
+      "date": "1968",
+      "title": {
+        "zhCN": "索尔仁尼琴出版《癌症病房》",
+        "enUS": "Solzhenitsyn Publishes 'Cancer Ward'"
+      },
+      "description": {
+        "zhCN": "作家亚历山大·索尔仁尼琴的小说《癌症病房》在海外出版，书中以批判的眼光描绘了苏联社会。这部作品以及后来的《古拉格群岛》揭露了斯大林时代的恐怖统治，使他成为苏联最著名的持不同政见者。",
+        "enUS": "Author Aleksandr Solzhenitsyn's novel 'Cancer Ward' was published abroad, offering a critical portrayal of Soviet society. This work, along with his later book 'The Gulag Archipelago,' exposed the horrors of the Stalinist era, making him the most famous dissident in the Soviet Union."
+      }
+    },
+    {
+      "id": "0cda1eab-ad9b-419c-adc1-745d9d45159b",
+      "date": "1968-05",
+      "title": {
+        "zhCN": "法国“五月风暴”",
+        "enUS": "The 'May 1968' Protests in France"
+      },
+      "description": {
+        "zhCN": "法国爆发了一场由学生罢课、工人罢工和大规模示威组成的社会运动。这场运动挑战了传统的社会权威和资本主义制度，虽然没有直接推翻政府，但对法国和欧洲的社会、文化和政治产生了深远影响。",
+        "enUS": "France saw a social movement consisting of student strikes, worker strikes, and massive demonstrations. The movement challenged traditional social authority and the capitalist system. Although it didn't directly topple the government, it had a profound impact on French and European society, culture, and politics."
+      }
+    },
+    {
+      "id": "aeec2f08-56fe-4f2b-8f4e-e89df7b0b202",
+      "date": "1968-08-20",
+      "title": {
+        "zhCN": "华约入侵捷克斯洛伐克",
+        "enUS": "Warsaw Pact Invasion of Czechoslovakia"
+      },
+      "description": {
+        "zhCN": "华沙条约组织军队入侵捷克斯洛伐克，镇压了旨在实现“有自由面貌的社会主义”的“布拉格之春”改革运动。此次事件表明苏联不会容忍其卫星国的独立改革，并正式提出了“勃列日涅夫主义”，即有限主权论。",
+        "enUS": "Warsaw Pact troops invaded Czechoslovakia to suppress the 'Prague Spring' reform movement, which aimed to create 'socialism with a human face.' The event demonstrated that the Soviet Union would not tolerate independent reforms in its satellite states and formally introduced the 'Brezhnev Doctrine,' or the theory of limited sovereignty."
+      }
+    },
+    {
+      "id": "ff64870d-b5c4-46f0-b76f-8122b1c56eae",
+      "date": "1969-03",
+      "title": {
+        "zhCN": "中苏边界冲突",
+        "enUS": "Sino-Soviet Border Conflict"
+      },
+      "description": {
+        "zhCN": "中苏两国军队在乌苏里江的珍宝岛（达曼斯基岛）爆发了多次武装冲突，造成了人员伤亡。这次冲突将中苏之间的矛盾推向了高潮，两国关系一度濒临战争边缘。",
+        "enUS": "Chinese and Soviet troops clashed several times over Zhenbao Island (Damansky Island) in the Ussuri River, resulting in casualties. This conflict brought the tensions between the two countries to a peak, pushing their relationship to the brink of war."
       }
     },
     {
@@ -6685,6 +7369,30 @@
       }
     },
     {
+      "id": "f64df8e2-a279-4768-ab03-f8efe674276c",
+      "date": "1975",
+      "title": {
+        "zhCN": "苏联与美国进行阿波罗-联盟号对接任务",
+        "enUS": "Apollo–Soyuz Test Project"
+      },
+      "description": {
+        "zhCN": "美国“阿波罗”号飞船和苏联“联盟”号飞船在太空中成功对接。这是美苏两国在太空竞赛中的首次国际合作，被视为两国关系缓和的象征，也是冷战时期外交与科技合作的重要里程碑。",
+        "enUS": "The American Apollo spacecraft and the Soviet Soyuz spacecraft successfully docked in space. This was the first international collaboration between the U.S. and the Soviet Union in the Space Race, a symbolic moment of détente, and a significant milestone for diplomatic and technological cooperation during the Cold War."
+      }
+    },
+    {
+      "id": "0a7b8169-32a3-4963-b4c7-7038175a62ba",
+      "date": "1978-07-25",
+      "title": {
+        "zhCN": "世界上第一例试管婴儿诞生",
+        "enUS": "First 'Test-Tube Baby' Is Born"
+      },
+      "description": {
+        "zhCN": "世界上第一个通过体外受精（IVF）技术出生的婴儿路易丝·布朗在英国诞生。这项医学突破为数百万不孕不育夫妇带来了希望，也引发了关于生殖伦理的广泛讨论。",
+        "enUS": "The world's first baby conceived via in vitro fertilization (IVF), Louise Brown, was born in the UK. This medical breakthrough offered hope to millions of infertile couples and sparked widespread discussions about reproductive ethics."
+      }
+    },
+    {
       "id": "72bc2d37-1ede-4277-a9ed-91729691972c",
       "date": "1979-01-01",
       "title": {
@@ -6709,6 +7417,18 @@
       }
     },
     {
+      "id": "2e69e7df-09b9-4c8b-b6f5-513c80ea1f68",
+      "date": "1979-12-24",
+      "title": {
+        "zhCN": "苏联入侵阿富汗",
+        "enUS": "Soviet Invasion of Afghanistan"
+      },
+      "description": {
+        "zhCN": "苏联出兵入侵阿富汗，扶植了一个亲苏政权，但遭遇了长期的游击战抵抗。这场旷日持久的战争给苏联带来了巨大的经济和军事负担，并被普遍认为是导致苏联解体的重要因素之一。",
+        "enUS": "The Soviet Union invaded Afghanistan to prop up a pro-Soviet regime but became bogged down in a protracted guerrilla war. The long and costly conflict placed a huge economic and military burden on the USSR and is widely considered one of the key factors that led to its collapse."
+      }
+    },
+    {
       "id": "c2aa9b52-ba0d-4983-a857-ff65fc76c38e",
       "date": "1980-04-22",
       "title": {
@@ -6718,6 +7438,42 @@
       "description": {
         "zhCN": "为抗议苏联入侵阿富汗，吉米·卡特总统宣布美国抵制在莫斯科举行的夏季奥运会。这是冷战时期双方通过体育赛事进行政治角力的标志性事件。",
         "enUS": "In protest of the Soviet invasion of Afghanistan, President Jimmy Carter announced that the U.S. would boycott the Summer Olympics held in Moscow. This was a landmark event of political maneuvering through sports during the Cold War."
+      }
+    },
+    {
+      "id": "ce920f7e-372c-487a-b89d-57937136fa4f",
+      "date": "1980-07-19",
+      "title": {
+        "zhCN": "莫斯科奥运会开幕",
+        "enUS": "Moscow Olympic Games Open"
+      },
+      "description": {
+        "zhCN": "第22届夏季奥运会在莫斯科开幕，但由于苏联入侵阿富汗，美国等多个西方国家进行了抵制。这届奥运会成为了冷战时期政治冲突的象征，但也展示了苏联的组织能力和体育成就。",
+        "enUS": "The XXII Summer Olympic Games opened in Moscow, but they were boycotted by the U.S. and many other Western countries in protest of the Soviet invasion of Afghanistan. The games became a symbol of Cold War political conflict but also showcased Soviet organizational capabilities and sporting achievements."
+      }
+    },
+    {
+      "id": "be6d4ac7-c21c-4924-a031-f3ccfff7efb0",
+      "date": "1985-03-11",
+      "title": {
+        "zhCN": "戈尔巴乔夫上台",
+        "enUS": "Mikhail Gorbachev Rises to Power"
+      },
+      "description": {
+        "zhCN": "米哈伊尔·戈尔巴乔夫当选为苏联共产党中央委员会总书记。他的上台标志着苏联改革的开始，随后他推行了“公开性”和“经济改革”（Perestroika）政策，试图振兴苏联，但最终加速了国家的瓦解。",
+        "enUS": "Mikhail Gorbachev was elected General Secretary of the Communist Party of the Soviet Union. His rise to power marked the beginning of Soviet reforms, as he pursued policies of 'glasnost' (openness) and 'perestroika' (economic restructuring) to revitalize the country, which ultimately accelerated its dissolution."
+      }
+    },
+    {
+      "id": "eaa32f4e-455e-4010-81fb-4641555d6d57",
+      "date": "1986-04-26",
+      "title": {
+        "zhCN": "切尔诺贝利核电站事故",
+        "enUS": "Chernobyl Nuclear Disaster"
+      },
+      "description": {
+        "zhCN": "苏联乌克兰切尔诺贝利核电站发生严重的核泄漏事故，向欧洲大部分地区释放出大量放射性物质。这场灾难是人类历史上最严重的核事故之一，暴露了苏联体制的官僚主义和信息不透明，加速了其衰落。",
+        "enUS": "A severe nuclear meltdown occurred at the Chernobyl Nuclear Power Plant in Soviet Ukraine, releasing large amounts of radioactive material across much of Europe. The disaster was one of the worst nuclear accidents in human history, exposed the bureaucracy and lack of transparency of the Soviet system, and accelerated its decline."
       }
     },
     {
@@ -6733,6 +7489,30 @@
       }
     },
     {
+      "id": "350e1133-cedf-4378-a336-7d879775de6e",
+      "date": "1989-03-12",
+      "title": {
+        "zhCN": "万维网诞生",
+        "enUS": "Birth of the World Wide Web"
+      },
+      "description": {
+        "zhCN": "英国科学家蒂姆·伯纳斯-李在欧洲核子研究中心（CERN）提交了一份题为《关于信息管理的建议》的报告，提出了万维网的早期构想。这项发明后来彻底改变了信息共享和人类交流的方式，是20世纪末最重要的技术突破之一。",
+        "enUS": "British scientist Tim Berners-Lee submitted a proposal titled 'Information Management: A Proposal' at CERN, outlining the initial concept for the World Wide Web. This invention would later fundamentally change how information is shared and how humans communicate, making it one of the most important technological breakthroughs of the late 20th century."
+      }
+    },
+    {
+      "id": "63712802-ffdf-4a6e-9479-1c331e757f63",
+      "date": "1989-05-15",
+      "title": {
+        "zhCN": "戈尔巴乔夫访问中国",
+        "enUS": "Gorbachev Visits China"
+      },
+      "description": {
+        "zhCN": "苏联领导人米哈伊尔·戈尔巴乔夫访问中国，与邓小平会晤。这次历史性会晤标志着中苏两国关系正常化，结束了长达三十年的对抗，并为后来的中俄关系发展奠定了基础。",
+        "enUS": "Soviet leader Mikhail Gorbachev visited China and met with Deng Xiaoping. This historic meeting marked the normalization of relations between the two countries, ending three decades of hostility and laying the groundwork for the future development of Sino-Russian relations."
+      }
+    },
+    {
       "id": "ce090b8a-e074-45b1-b0b4-7f08320b3776",
       "date": "1989-11-09",
       "title": {
@@ -6745,6 +7525,18 @@
       }
     },
     {
+      "id": "a64ef5e2-67c9-476e-be1e-1129f299c265",
+      "date": "1989-11-09",
+      "title": {
+        "zhCN": "柏林墙倒塌",
+        "enUS": "Fall of the Berlin Wall"
+      },
+      "description": {
+        "zhCN": "东德政府宣布允许公民自由出入东西柏林，导致柏林墙被民众推倒。这一事件被视为苏联在东欧霸权的终结，象征着冷战的结束。",
+        "enUS": "The East German government announced that citizens would be allowed to travel freely between East and West Berlin, leading to the toppling of the Berlin Wall by the public. This event is widely seen as the end of Soviet hegemony in Eastern Europe and a symbol of the Cold War's conclusion."
+      }
+    },
+    {
       "id": "a3b711d4-6da5-45a0-a4ab-6d7b06094a32",
       "date": "1991-01-17",
       "title": {
@@ -6754,6 +7546,18 @@
       "description": {
         "zhCN": "以美国为首的联军对伊拉克发动代号“沙漠风暴”的军事行动，旨在解放被伊拉克占领的科威特。此次战争展示了美国强大的军事力量，并进一步巩固了其作为世界唯一超级大国的地位。",
         "enUS": "A U.S.-led coalition launched 'Operation Desert Storm' against Iraq to liberate Kuwait, which had been occupied by Iraq. The war showcased America's formidable military power and further solidified its position as the world's sole superpower."
+      }
+    },
+    {
+      "id": "82c26a57-636a-474b-93a8-39dd631c2961",
+      "date": "1991-12-25",
+      "title": {
+        "zhCN": "苏联解体",
+        "enUS": "Dissolution of the Soviet Union"
+      },
+      "description": {
+        "zhCN": "苏联总统戈尔巴乔夫宣布辞职，并交出核武器的控制权，标志着苏维埃社会主义共和国联盟的正式终结。俄罗斯联邦接管了苏联的国际法地位和联合国安理会常任理事国席位。",
+        "enUS": "Soviet President Mikhail Gorbachev announced his resignation and handed over control of nuclear weapons, marking the official end of the Union of Soviet Socialist Republics. The Russian Federation took over the USSR's international legal status and its permanent seat on the UN Security Council. "
       }
     },
     {
@@ -6886,6 +7690,18 @@
       "description": {
         "zhCN": "日本东北地区发生里氏9.0级特大地震，引发巨大海啸，并导致福岛第一核电站发生严重核泄漏事故。这场复合型灾难对日本社会、经济和能源政策产生了深远影响。",
         "enUS": "A massive magnitude 9.0 earthquake struck Japan's Tohoku region, triggering a devastating tsunami and causing a serious nuclear meltdown at the Fukushima Daiichi Nuclear Power Plant. This compound disaster had a profound impact on Japanese society, economy, and energy policy."
+      }
+    },
+    {
+      "id": "b15c4fd2-db5c-4761-ac62-f132d0da5339",
+      "date": "2012-07-04",
+      "title": {
+        "zhCN": "欧洲核子研究中心宣布发现希格斯玻色子",
+        "enUS": "CERN Announces Discovery of the Higgs Boson"
+      },
+      "description": {
+        "zhCN": "欧洲核子研究中心（CERN）的科学家们宣布，利用大型强子对撞机（LHC）发现了希格斯玻色子。这项发现证实了粒子物理学标准模型的最后一个预言，被认为是物理学领域几十年来最重要的突破之一。",
+        "enUS": "Scientists at CERN announced the discovery of the Higgs boson using the Large Hadron Collider (LHC). The discovery confirmed the last predicted particle of the Standard Model of particle physics and is considered one of the most significant breakthroughs in physics in decades."
       }
     },
     {
@@ -7571,7 +8387,8 @@
         "f8a7d5b4-6a45-44dd-9106-c12b718cd9a4",
         "08bff2ca-1e11-4abf-a9b4-e74dfcb3f06d",
         "7b2f7940-100f-4c75-876b-311236581dfe",
-        "b39da528-eda0-4e05-a6fa-ab9d3af30d75"
+        "b39da528-eda0-4e05-a6fa-ab9d3af30d75",
+        "530c2d24-b25f-45e1-a7b6-314857e15b7d"
       ]
     },
     {
@@ -7738,11 +8555,14 @@
         "enUS": "Circa late 15th century (Renaissance) to late 18th century (French Revolution), Europe underwent the Renaissance, Reformation, Age of Discovery, Scientific Revolution, and Enlightenment, with the rise of nation-states laying the groundwork for the modern world."
       },
       "events": [
+        "3a6a6779-b834-4e9b-9fee-ba9af9d8150d",
         "700e0ea8-69e2-4f5c-95dd-ca758d8155c9",
         "808fad3b-58ed-406d-882b-e0a468ac4eeb",
         "e224b180-3815-4928-b708-2d4949c1c21b",
         "d2b9c7eb-af3b-46b5-9646-d96ef5e68bf6",
         "4a070d60-8ad4-4dae-b4d4-958fa8fa8a42",
+        "8395fbb9-a71d-451a-a199-17c06b8c37fa",
+        "e875911c-4a18-441d-be5f-7ef7e981b417",
         "b7443fc8-2a4b-4f12-8787-3246a8b9e53f",
         "e2ae1f69-ba18-4e2c-af20-34b70bcfddc6",
         "d39e631a-b8de-4a29-91e0-d025b3ef1574",
@@ -7752,24 +8572,42 @@
         "6d6d7eec-edfd-496b-a415-916b2a91aa29",
         "288e7a0b-5eb2-4bcf-a7f2-93b5d962e55a",
         "3e6e5fca-4820-4dbb-a1a5-6feb7f35526b",
+        "95a5bb32-2301-4b4c-a491-6f7157d17ce6",
         "480015ab-1b11-43ed-b160-d9c8892e20a7",
         "37f46534-8c44-40b3-bfb1-59957fe233f8",
         "19dc718d-c400-4d04-a3c4-19fd510a833b",
         "f702731a-74e2-4a80-8b7d-f8240c84205a",
+        "dfd53555-bd21-4d54-acec-b802a793b3f3",
+        "8a992ac1-98ea-47d2-9202-2d9f2a6a20d3",
         "bf3dcb4f-98db-4dd0-8090-b6c2be3b7889",
         "2a33fa25-1b6f-4d27-bce6-6758edcd66f2",
+        "55d99876-e4b7-4879-a172-6a1517ee9783",
         "f99cbea0-c0d7-404b-bd75-66f59adcbc32",
+        "b896ea06-5498-4944-9564-b7052b99265f",
+        "50f7cba3-b449-4354-90b6-7e18ef67165f",
+        "00726820-c1b5-48cb-96df-8bc42a7dd2c4",
         "9808beca-9f27-42da-89d9-6ced75a30162",
         "878e292e-599d-466d-9136-cd709b205e09",
         "31bb5be1-4498-45e1-ae3d-8b981e3b75d4",
         "ae20cfa3-6501-4599-90f0-e5e998bf3b0f",
+        "bc6883c3-c94a-4fa7-b5e4-75c89a61f5b4",
         "d0a81817-c4c2-4ffb-932b-a0e970c4c1a4",
         "0c4d25bd-868d-4479-a4ab-0d233023a4dd",
         "27451de1-1798-461f-90e2-f22d7c7284e0",
+        "7005914e-89fe-4a7c-99d3-a8137b85ce0d",
+        "a0800db8-f0ad-47cd-866d-b12182c88d48",
         "17a4aeff-1b2c-4e64-9b16-360bb89590ba",
+        "1b281293-f53a-4ac8-957b-340f6d7a36b1",
         "c9282457-f3af-4676-87b3-225fd34aa97a",
+        "cbc48227-5d6a-447b-babf-ca62d2eb4651",
+        "c43bc0ab-0f35-4b2c-a8c6-e686048f14c1",
+        "11833d5f-62c9-4862-a116-d8badbabb5cb",
+        "55c4af5c-3b84-44f7-955b-a4b041f090dd",
+        "89c30f04-9394-415f-901a-01c6edcbe983",
+        "94d5c5a0-1550-438f-9476-63ecc3b29748",
         "bca8d95c-dd2a-437b-8b3f-dbd17a629a67",
-        "4b9a94e1-4630-450e-afa7-d02e7a986812"
+        "4b9a94e1-4630-450e-afa7-d02e7a986812",
+        "933f04d5-f4b0-4727-b491-e5c0d6ad3928"
       ]
     },
     {
@@ -7784,38 +8622,59 @@
         "enUS": "Circa late 18th century (French Revolution) to present, Europe experienced the Industrial Revolution, rise of nationalism, two World Wars, and post-war integration, forming supranational organizations like the European Union."
       },
       "events": [
-        "933f04d5-f4b0-4727-b491-e5c0d6ad3928",
         "7e4dac7e-d74c-451c-b6fc-be82c702ea1e",
+        "a30e8d42-f7f6-4626-a208-cf1002a077e7",
         "6665491b-8700-4449-95ff-0bb6358226c2",
         "a997dd34-8043-4d66-a10d-4a23762b77a2",
         "218f9205-cc7f-4798-932d-0152ac7019f9",
         "c76f9df6-962f-42f1-9251-a028c6bc5b55",
+        "d1f7c8b1-87b7-4d18-bab6-9cbde4db97f8",
+        "0730c9c1-6cb7-40a4-a6a6-5d35c49f98a0",
         "2026d3b1-824e-450d-833a-bb4670b52c2a",
         "d30f7a53-ab4f-4727-8e0d-5879d396fb1a",
         "46932065-d18d-4887-b48c-49d68ed13e12",
         "544990e5-c8b7-4d50-b388-9508c278a863",
         "541436b5-22cf-446b-8912-3898d9bb1e06",
+        "9a5902b2-1cec-498b-9432-ec07e6bd6059",
         "426bf008-283b-4870-bc06-921e72863e3d",
         "347cd14d-749b-4b16-b973-080af6cea3fe",
+        "7652a6d3-a79a-483c-87b8-1954e9b8517b",
         "cf22709f-c35c-4d04-8099-a48eb39ad0bd",
         "b45ab877-9eb9-4988-b210-98b50615c635",
+        "ea0e0f25-de8c-4a09-a5fa-3aa6ac2a41e2",
         "20e20661-7547-4069-ad69-a98790c515f1",
         "bebc0c5f-bbd3-41cc-bcc4-7e87a97dc696",
+        "bb67724c-e1a1-46d1-ba5b-612c14e02741",
+        "333774d3-e2e0-4417-af9e-0f4489001cab",
         "45fd0679-362f-4f51-be4a-3213b44cdd03",
         "ea411bd7-6b99-4e47-87ac-b9c066f40ab4",
+        "1ab8941b-a70e-41f1-93df-3d53244eb03c",
+        "a4004e8f-5d94-4759-bb50-bd434695e15a",
+        "570234a3-7c74-4e7a-9277-4cd318b2653b",
         "31af3262-832c-4d9b-8dfd-0fb07808e45e",
+        "cdcc828b-8236-492f-aeff-4fd0df78fef0",
         "fcee0841-411d-4aaf-92d0-f4811ed21d08",
         "8f550e86-7f25-48da-9077-09e7f2e588b0",
         "546b06a8-bfb8-4679-8dd0-596aeb890089",
+        "84414327-5f09-4982-98c3-2aca47e07b36",
+        "80c80d3c-b9fe-4c4d-b086-4d8b2ef72667",
         "2d927334-be11-4d01-b8f9-03f17c142ac9",
+        "c62842fd-4703-4dfe-bbd9-e2b05acd76fc",
+        "fbdf3aac-30b2-4989-a771-071ed887120a",
         "14b35ec2-0867-4d6b-9991-e6690d6434bd",
+        "4498c60a-5e12-4fc2-9c02-dcb5915ba0c2",
         "0496712c-7616-4d84-a75b-f05207eae623",
         "3f3217cf-bcc2-47e4-923f-2c9b4675208e",
+        "2599a3e7-05a0-4fab-ae89-cdad1cf034a0",
         "d764cd72-7f65-4e97-ab2e-fc1702ba2b10",
+        "0cda1eab-ad9b-419c-adc1-745d9d45159b",
+        "0a7b8169-32a3-4963-b4c7-7038175a62ba",
+        "350e1133-cedf-4378-a336-7d879775de6e",
         "ce090b8a-e074-45b1-b0b4-7f08320b3776",
         "e0f20178-11ba-4eba-a1a3-175a8ce300d0",
         "331d0835-71b8-4662-a9f1-3655734c3fa2",
         "0e2775ea-fb41-45ce-bbf0-1607309760f2",
+        "b15c4fd2-db5c-4761-ac62-f132d0da5339",
         "a8617506-457b-4203-a20c-65eaea7b6a9c",
         "5a8af578-4738-4469-b653-cae2acd55daa"
       ]
@@ -7906,6 +8765,8 @@
         "3a6a6779-b834-4e9b-9fee-ba9af9d8150d",
         "5961c37c-3c6b-4c7f-ad79-9c21ef4c1303",
         "4a070d60-8ad4-4dae-b4d4-958fa8fa8a42",
+        "8395fbb9-a71d-451a-a199-17c06b8c37fa",
+        "e875911c-4a18-441d-be5f-7ef7e981b417",
         "b7443fc8-2a4b-4f12-8787-3246a8b9e53f",
         "2839c391-d8f4-4f44-9b96-747098cd27bc",
         "d39e631a-b8de-4a29-91e0-d025b3ef1574",
@@ -7913,13 +8774,31 @@
         "a8382078-8018-417a-9b4c-58b9594630a9",
         "3e6e5fca-4820-4dbb-a1a5-6feb7f35526b",
         "774b31e2-b83f-4a07-9a62-bc29f75beb3f",
+        "8a992ac1-98ea-47d2-9202-2d9f2a6a20d3",
+        "55d99876-e4b7-4879-a172-6a1517ee9783",
+        "00726820-c1b5-48cb-96df-8bc42a7dd2c4",
         "878e292e-599d-466d-9136-cd709b205e09",
+        "bc6883c3-c94a-4fa7-b5e4-75c89a61f5b4",
+        "7005914e-89fe-4a7c-99d3-a8137b85ce0d",
+        "a0800db8-f0ad-47cd-866d-b12182c88d48",
+        "1b281293-f53a-4ac8-957b-340f6d7a36b1",
+        "55c4af5c-3b84-44f7-955b-a4b041f090dd",
+        "89c30f04-9394-415f-901a-01c6edcbe983",
+        "a30e8d42-f7f6-4626-a208-cf1002a077e7",
+        "0730c9c1-6cb7-40a4-a6a6-5d35c49f98a0",
+        "bb67724c-e1a1-46d1-ba5b-612c14e02741",
         "b68e0311-b16e-4d14-b1f2-de66b7a10d36",
         "5c224853-89f4-4f14-8fbd-191ee4cc0b44",
+        "570234a3-7c74-4e7a-9277-4cd318b2653b",
         "08bff2ca-1e11-4abf-a9b4-e74dfcb3f06d",
+        "84414327-5f09-4982-98c3-2aca47e07b36",
+        "4a550350-8d51-4c0d-bb2d-8cf4fd78cac9",
         "1a3ae8b8-16a1-4e88-90c7-db91f8257cd0",
+        "83831650-03b9-4f95-8273-8d87d9889945",
         "eef3fde6-6382-4f5c-afb9-c954a6d02249",
+        "2d6c2738-6c98-4484-8179-9b832ceabc59",
         "c2aa9b52-ba0d-4983-a857-ff65fc76c38e",
+        "ce920f7e-372c-487a-b89d-57937136fa4f",
         "1710f64f-760a-43df-b4f9-bae0604628f3",
         "f26c66c4-f77c-4797-8b2c-b3aa51989209",
         "d321b485-2c88-4f43-a155-3c6ff07d1327"
@@ -8280,6 +9159,7 @@
         "5279c60d-3026-4fea-a540-bf676a0be4c5",
         "3e6e5fca-4820-4dbb-a1a5-6feb7f35526b",
         "4e41ea0b-7c2a-4730-9d3a-c58f642af58c",
+        "95a5bb32-2301-4b4c-a491-6f7157d17ce6",
         "8aaac846-dd3d-42b8-9b6b-38e09f716d31",
         "480015ab-1b11-43ed-b160-d9c8892e20a7",
         "37f46534-8c44-40b3-bfb1-59957fe233f8",
@@ -8287,6 +9167,7 @@
         "cc7dc3e8-eb1e-4b20-8839-73497d9a0bbd",
         "f702731a-74e2-4a80-8b7d-f8240c84205a",
         "fbc87880-725c-485a-89bd-28f2a4ab6f00",
+        "dfd53555-bd21-4d54-acec-b802a793b3f3",
         "2ab76e29-7290-409e-8a1e-f8c6557d5cd9",
         "d3258331-de22-43ae-92c4-79e95315173a",
         "bf3dcb4f-98db-4dd0-8090-b6c2be3b7889",
@@ -8296,6 +9177,8 @@
         "f99cbea0-c0d7-404b-bd75-66f59adcbc32",
         "7c886cca-ed7c-4f7f-b719-e87fd9c08a14",
         "b056a720-84e8-4e58-9149-ee96c228e07a",
+        "b896ea06-5498-4944-9564-b7052b99265f",
+        "50f7cba3-b449-4354-90b6-7e18ef67165f",
         "420750e8-8781-478e-b28e-00e40ea3f189",
         "4c1aa6c3-18c0-4579-8d1c-0feadef1fd31",
         "9808beca-9f27-42da-89d9-6ced75a30162",
@@ -8308,10 +9191,15 @@
         "af702b81-bac0-4690-8ebd-289013d10d88",
         "e967c1e2-e6d9-41b1-b957-b0af3022b616",
         "27451de1-1798-461f-90e2-f22d7c7284e0",
+        "a0800db8-f0ad-47cd-866d-b12182c88d48",
         "17a4aeff-1b2c-4e64-9b16-360bb89590ba",
         "d329258f-c55f-4c4e-b9a1-2044bae8eeb5",
         "fbd6b741-9192-47ed-a83e-11c6af99f2ce",
+        "1b281293-f53a-4ac8-957b-340f6d7a36b1",
         "c9282457-f3af-4676-87b3-225fd34aa97a",
+        "cbc48227-5d6a-447b-babf-ca62d2eb4651",
+        "c43bc0ab-0f35-4b2c-a8c6-e686048f14c1",
+        "11833d5f-62c9-4862-a116-d8badbabb5cb",
         "c1494622-a854-4db1-b81d-40dba301b21d",
         "94d5c5a0-1550-438f-9476-63ecc3b29748",
         "37247bd5-e411-4d8a-9000-541da58dcfe1",
@@ -8340,6 +9228,7 @@
         "6fef56cc-e84a-4724-b521-798879aca8b0",
         "544990e5-c8b7-4d50-b388-9508c278a863",
         "541436b5-22cf-446b-8912-3898d9bb1e06",
+        "9a5902b2-1cec-498b-9432-ec07e6bd6059",
         "065243f4-6081-4086-ad42-9100d63c184d",
         "426bf008-283b-4870-bc06-921e72863e3d",
         "347cd14d-749b-4b16-b973-080af6cea3fe",
@@ -8352,6 +9241,7 @@
         "62af453b-4640-463c-bedf-6bb200199920",
         "3468a378-0507-4b60-b8e4-44b7ac6ee7d6",
         "b45ab877-9eb9-4988-b210-98b50615c635",
+        "ea0e0f25-de8c-4a09-a5fa-3aa6ac2a41e2",
         "9b3b5c17-9ecf-4752-866f-21df70dac6da",
         "20e20661-7547-4069-ad69-a98790c515f1",
         "017e8d0a-d72b-43c5-8276-b6c4cbb35719",
@@ -8383,35 +9273,61 @@
         "546b06a8-bfb8-4679-8dd0-596aeb890089",
         "08bff2ca-1e11-4abf-a9b4-e74dfcb3f06d",
         "527e542c-eb59-4bbb-b6aa-d4b76a153838",
+        "868dbf4f-af4b-44a3-9b25-12f90783a54f",
+        "4febf90b-309f-498f-823a-e1dcc13109df",
         "acf71c54-b371-4aec-9655-994995d96204",
+        "710f3f14-1fd7-485f-951c-76792423c83c",
         "2d927334-be11-4d01-b8f9-03f17c142ac9",
         "7b2f7940-100f-4c75-876b-311236581dfe",
+        "15e3ea97-91f0-4522-b20b-f1ae37c747a8",
         "e6b2a2bf-81e1-4c85-88d7-f7e45a39ad30",
+        "50c96dc8-3835-4e69-adec-adec21efe5dd",
         "b39da528-eda0-4e05-a6fa-ab9d3af30d75",
+        "fbdf3aac-30b2-4989-a771-071ed887120a",
         "14b35ec2-0867-4d6b-9991-e6690d6434bd",
+        "4498c60a-5e12-4fc2-9c02-dcb5915ba0c2",
         "0496712c-7616-4d84-a75b-f05207eae623",
+        "8f7b5ef2-b390-4984-ac07-5d60074577ef",
+        "530c2d24-b25f-45e1-a7b6-314857e15b7d",
         "8c75edf9-532e-48ba-ab59-9c28965b8ab9",
         "9dc1a232-91a3-4460-ba12-d0f62c55eba0",
         "a1c842da-691c-4021-bc9b-c67a4af8518d",
         "af7e80ed-604e-4bb8-ab04-d2eb800f1481",
         "b6baad34-f0bd-466f-afac-42c6e7e4af90",
         "3f3217cf-bcc2-47e4-923f-2c9b4675208e",
+        "acd3a399-6510-4378-9b3d-66c368b33999",
+        "661aa111-8ec0-45ba-8367-3229e3c72098",
         "349ecbbd-7b0a-4e98-b39f-fb6507d3d1f9",
         "1f192301-40e4-4f45-a343-46629f595e0f",
+        "e785492c-fc22-4e6e-8c38-76c266d48a46",
         "73811bbd-fb26-4112-81ef-67c7daadc5f8",
+        "a00894a5-db2c-4b0e-8b89-d57b232e6719",
         "d764cd72-7f65-4e97-ab2e-fc1702ba2b10",
+        "737e90d7-329e-4431-ae2d-600ac89f48a7",
         "f66084f5-db1b-4ff9-8602-036200857fc8",
         "1a3ae8b8-16a1-4e88-90c7-db91f8257cd0",
         "24e9b03d-35b7-4253-a415-83d9b5b1ccce",
         "eef3fde6-6382-4f5c-afb9-c954a6d02249",
+        "0cda1eab-ad9b-419c-adc1-745d9d45159b",
+        "aeec2f08-56fe-4f2b-8f4e-e89df7b0b202",
         "672c6b4f-ebd1-4e7d-9ad3-88007df0f93b",
         "486287bf-ca20-4380-9a23-2cbb838dda4f",
+        "f64df8e2-a279-4768-ab03-f8efe674276c",
+        "0a7b8169-32a3-4963-b4c7-7038175a62ba",
         "72bc2d37-1ede-4277-a9ed-91729691972c",
         "a34f0823-5aaf-407b-9aec-76b0a6c889f7",
+        "2e69e7df-09b9-4c8b-b6f5-513c80ea1f68",
         "c2aa9b52-ba0d-4983-a857-ff65fc76c38e",
+        "ce920f7e-372c-487a-b89d-57937136fa4f",
+        "be6d4ac7-c21c-4924-a031-f3ccfff7efb0",
+        "eaa32f4e-455e-4010-81fb-4641555d6d57",
         "01f2dc92-a7bd-4648-90a6-58076d5479a0",
+        "350e1133-cedf-4378-a336-7d879775de6e",
+        "63712802-ffdf-4a6e-9479-1c331e757f63",
         "ce090b8a-e074-45b1-b0b4-7f08320b3776",
+        "a64ef5e2-67c9-476e-be1e-1129f299c265",
         "a3b711d4-6da5-45a0-a4ab-6d7b06094a32",
+        "82c26a57-636a-474b-93a8-39dd631c2961",
         "9901be37-b5f3-445a-aa33-94a3e7655e7b",
         "e0f20178-11ba-4eba-a1a3-175a8ce300d0",
         "480cbfba-0fac-4612-8a3f-4485fb85d374",
@@ -8459,16 +9375,40 @@
         "0ec1e14b-77de-49ef-a16b-a44fc15edd8b",
         "f1146b8f-723c-4d71-9152-b0d439e7f048",
         "d2b9c7eb-af3b-46b5-9646-d96ef5e68bf6",
+        "d39e631a-b8de-4a29-91e0-d025b3ef1574",
+        "cceeaa52-fa71-48fc-9797-584469e1d1bc",
         "25439028-0415-4d03-bb2f-5fc32e4a316a",
         "a9315a83-a8b6-4be8-bebc-daa638624a23",
         "37f46534-8c44-40b3-bfb1-59957fe233f8",
+        "dfd53555-bd21-4d54-acec-b802a793b3f3",
+        "8a992ac1-98ea-47d2-9202-2d9f2a6a20d3",
         "b056a720-84e8-4e58-9149-ee96c228e07a",
         "878e292e-599d-466d-9136-cd709b205e09",
+        "bc6883c3-c94a-4fa7-b5e4-75c89a61f5b4",
+        "7005914e-89fe-4a7c-99d3-a8137b85ce0d",
+        "1b281293-f53a-4ac8-957b-340f6d7a36b1",
+        "55c4af5c-3b84-44f7-955b-a4b041f090dd",
+        "89c30f04-9394-415f-901a-01c6edcbe983",
         "802aaedc-ce9b-4e7f-87c6-50a04850115a",
+        "a30e8d42-f7f6-4626-a208-cf1002a077e7",
+        "d1f7c8b1-87b7-4d18-bab6-9cbde4db97f8",
         "6fef56cc-e84a-4724-b521-798879aca8b0",
+        "9a5902b2-1cec-498b-9432-ec07e6bd6059",
         "28beb860-fda5-4809-8d81-52853091a068",
+        "7652a6d3-a79a-483c-87b8-1954e9b8517b",
+        "333774d3-e2e0-4417-af9e-0f4489001cab",
         "8307f36c-1e81-4013-ac94-913dca2508e5",
-        "5ec9eac4-3346-4edc-90ab-3b60db67c293"
+        "1ab8941b-a70e-41f1-93df-3d53244eb03c",
+        "80c80d3c-b9fe-4c4d-b086-4d8b2ef72667",
+        "c62842fd-4703-4dfe-bbd9-e2b05acd76fc",
+        "2599a3e7-05a0-4fab-ae89-cdad1cf034a0",
+        "bf99dfca-05e1-4805-94b4-78b69f2ae607",
+        "a4dd3a17-e64d-4b8b-9038-649689a83b89",
+        "c2a4b6c2-7f45-49ec-b9e6-9765be06e97c",
+        "5ec9eac4-3346-4edc-90ab-3b60db67c293",
+        "f64df8e2-a279-4768-ab03-f8efe674276c",
+        "0a7b8169-32a3-4963-b4c7-7038175a62ba",
+        "b15c4fd2-db5c-4761-ac62-f132d0da5339"
       ]
     },
     {
@@ -8520,18 +9460,33 @@
         "4a9596a2-f657-451f-834a-dcc550528949",
         "ff0be242-c000-4915-8500-ef1d9095439e",
         "f1fb6eaa-7397-47dc-a088-cc49ac8d64bc",
-        "d39e631a-b8de-4a29-91e0-d025b3ef1574",
-        "cceeaa52-fa71-48fc-9797-584469e1d1bc",
+        "95a5bb32-2301-4b4c-a491-6f7157d17ce6",
         "480015ab-1b11-43ed-b160-d9c8892e20a7",
         "774b31e2-b83f-4a07-9a62-bc29f75beb3f",
-        "878e292e-599d-466d-9136-cd709b205e09",
         "ae20cfa3-6501-4599-90f0-e5e998bf3b0f",
+        "a0800db8-f0ad-47cd-866d-b12182c88d48",
+        "cbc48227-5d6a-447b-babf-ca62d2eb4651",
+        "c43bc0ab-0f35-4b2c-a8c6-e686048f14c1",
+        "d1f7c8b1-87b7-4d18-bab6-9cbde4db97f8",
+        "0730c9c1-6cb7-40a4-a6a6-5d35c49f98a0",
+        "7652a6d3-a79a-483c-87b8-1954e9b8517b",
         "3468a378-0507-4b60-b8e4-44b7ac6ee7d6",
         "cf22709f-c35c-4d04-8099-a48eb39ad0bd",
+        "333774d3-e2e0-4417-af9e-0f4489001cab",
         "8307f36c-1e81-4013-ac94-913dca2508e5",
+        "1ab8941b-a70e-41f1-93df-3d53244eb03c",
         "70fc76e3-f8cb-407f-9962-d04a99fe180f",
         "5d62780d-51ac-4083-adb0-d0e2a6656ef2",
+        "80c80d3c-b9fe-4c4d-b086-4d8b2ef72667",
+        "c62842fd-4703-4dfe-bbd9-e2b05acd76fc",
+        "acd3a399-6510-4378-9b3d-66c368b33999",
+        "bf99dfca-05e1-4805-94b4-78b69f2ae607",
+        "a4dd3a17-e64d-4b8b-9038-649689a83b89",
+        "c2a4b6c2-7f45-49ec-b9e6-9765be06e97c",
         "5ec9eac4-3346-4edc-90ab-3b60db67c293",
+        "f64df8e2-a279-4768-ab03-f8efe674276c",
+        "0a7b8169-32a3-4963-b4c7-7038175a62ba",
+        "350e1133-cedf-4378-a336-7d879775de6e",
         "e0f20178-11ba-4eba-a1a3-175a8ce300d0"
       ]
     },
@@ -8721,6 +9676,8 @@
         "bf3dcb4f-98db-4dd0-8090-b6c2be3b7889",
         "e299dbfd-5e89-4abc-9f79-88ced545404f",
         "675b9ada-98d9-4002-ad25-9bc84c6b9545",
+        "b896ea06-5498-4944-9564-b7052b99265f",
+        "50f7cba3-b449-4354-90b6-7e18ef67165f",
         "420750e8-8781-478e-b28e-00e40ea3f189",
         "9808beca-9f27-42da-89d9-6ced75a30162",
         "d0a81817-c4c2-4ffb-932b-a0e970c4c1a4",
@@ -8744,26 +9701,37 @@
         "541436b5-22cf-446b-8912-3898d9bb1e06",
         "065243f4-6081-4086-ad42-9100d63c184d",
         "b28f0758-97c6-4a87-8779-c6ab119a4e3e",
+        "ea0e0f25-de8c-4a09-a5fa-3aa6ac2a41e2",
         "20e20661-7547-4069-ad69-a98790c515f1",
         "bebc0c5f-bbd3-41cc-bcc4-7e87a97dc696",
         "848a0c2e-f31f-4da7-8410-613f2b9b824b",
         "d8edeaa6-faed-4213-b66c-a90df42bf4eb",
         "45fd0679-362f-4f51-be4a-3213b44cdd03",
         "69272b4b-639d-4461-9004-5c9be2bd563c",
+        "a4004e8f-5d94-4759-bb50-bd434695e15a",
         "31af3262-832c-4d9b-8dfd-0fb07808e45e",
         "99282239-031c-402f-a77f-904c4d66cefa",
         "f8a7d5b4-6a45-44dd-9106-c12b718cd9a4",
+        "cdcc828b-8236-492f-aeff-4fd0df78fef0",
         "42b874da-c5e7-445e-851d-d358dbb2e04b",
         "cb0a1caa-6ee3-427a-830d-e7021f485aaf",
         "2d927334-be11-4d01-b8f9-03f17c142ac9",
         "7b2f7940-100f-4c75-876b-311236581dfe",
+        "15e3ea97-91f0-4522-b20b-f1ae37c747a8",
+        "50c96dc8-3835-4e69-adec-adec21efe5dd",
         "b39da528-eda0-4e05-a6fa-ab9d3af30d75",
         "14b35ec2-0867-4d6b-9991-e6690d6434bd",
+        "4498c60a-5e12-4fc2-9c02-dcb5915ba0c2",
         "fb2394d7-e9a4-4f88-8af3-4479e0ed0ea4",
         "0b6c27e4-5a98-4c3c-a68a-a95ab51e35db",
         "b6baad34-f0bd-466f-afac-42c6e7e4af90",
         "349ecbbd-7b0a-4e98-b39f-fb6507d3d1f9",
+        "0cda1eab-ad9b-419c-adc1-745d9d45159b",
+        "aeec2f08-56fe-4f2b-8f4e-e89df7b0b202",
+        "ff64870d-b5c4-46f0-b76f-8122b1c56eae",
         "672c6b4f-ebd1-4e7d-9ad3-88007df0f93b",
+        "2e69e7df-09b9-4c8b-b6f5-513c80ea1f68",
+        "eaa32f4e-455e-4010-81fb-4641555d6d57",
         "a3b711d4-6da5-45a0-a4ab-6d7b06094a32",
         "87a9a69b-cbe1-458e-ad5d-030814f41c66",
         "9901be37-b5f3-445a-aa33-94a3e7655e7b",
@@ -8777,22 +9745,70 @@
       ]
     },
     {
-      "type": "tag",
-      "color": "#D20003",
+      "id": "c41e60b9-97f9-4d30-893a-67d71c275f5c",
       "name": {
         "zhCN": "现代中国",
         "enUS": "Contemporary China"
       },
+      "color": "#D20003",
       "description": {
         "zhCN": "1949年中华人民共和国成立至今，中国社会在社会主义建设、改革开放中迅速发展，取得显著经济成就并重返国际舞台中心。",
         "enUS": "From 1949 (founding of PRC) to present, Chinese society has rapidly developed through socialist construction and reform and opening-up, achieving significant economic success and re-emerging as a major global power."
       },
-      "id": "c41e60b9-97f9-4d30-893a-67d71c275f5c",
       "events": [
+        "661aa111-8ec0-45ba-8367-3229e3c72098",
         "349ecbbd-7b0a-4e98-b39f-fb6507d3d1f9",
-        "72bc2d37-1ede-4277-a9ed-91729691972c"
+        "737e90d7-329e-4431-ae2d-600ac89f48a7",
+        "ff64870d-b5c4-46f0-b76f-8122b1c56eae",
+        "72bc2d37-1ede-4277-a9ed-91729691972c",
+        "63712802-ffdf-4a6e-9479-1c331e757f63"
+      ]
+    },
+    {
+      "id": "da64bc9b-59a6-4643-8655-f542e7460414",
+      "name": {
+        "zhCN": "苏联",
+        "enUS": "Soviet Union"
+      },
+      "color": "#FF0000",
+      "description": {
+        "zhCN": "1922年至1991年，以俄罗斯为核心，涵盖东欧和中亚的社会主义联邦制国家。在布尔什维克革命后建立，通过计划经济和中央集权实现了快速工业化，成为二战后与美国对峙的超级大国。",
+        "enUS": "1922 to 1991, a socialist federal state centered on Russia, encompassing Eastern Europe and Central Asia. Established after the Bolshevik Revolution, it achieved rapid industrialization through a planned economy and central planning, becoming a superpower that rivaled the United States after WWII."
+      },
+      "events": [
+        "868dbf4f-af4b-44a3-9b25-12f90783a54f",
+        "4febf90b-309f-498f-823a-e1dcc13109df",
+        "710f3f14-1fd7-485f-951c-76792423c83c",
+        "15e3ea97-91f0-4522-b20b-f1ae37c747a8",
+        "50c96dc8-3835-4e69-adec-adec21efe5dd",
+        "fbdf3aac-30b2-4989-a771-071ed887120a",
+        "4498c60a-5e12-4fc2-9c02-dcb5915ba0c2",
+        "8f7b5ef2-b390-4984-ac07-5d60074577ef",
+        "530c2d24-b25f-45e1-a7b6-314857e15b7d",
+        "acd3a399-6510-4378-9b3d-66c368b33999",
+        "661aa111-8ec0-45ba-8367-3229e3c72098",
+        "e785492c-fc22-4e6e-8c38-76c266d48a46",
+        "a00894a5-db2c-4b0e-8b89-d57b232e6719",
+        "bf99dfca-05e1-4805-94b4-78b69f2ae607",
+        "4a550350-8d51-4c0d-bb2d-8cf4fd78cac9",
+        "737e90d7-329e-4431-ae2d-600ac89f48a7",
+        "a4dd3a17-e64d-4b8b-9038-649689a83b89",
+        "f66084f5-db1b-4ff9-8602-036200857fc8",
+        "83831650-03b9-4f95-8273-8d87d9889945",
+        "c2a4b6c2-7f45-49ec-b9e6-9765be06e97c",
+        "2d6c2738-6c98-4484-8179-9b832ceabc59",
+        "aeec2f08-56fe-4f2b-8f4e-e89df7b0b202",
+        "ff64870d-b5c4-46f0-b76f-8122b1c56eae",
+        "f64df8e2-a279-4768-ab03-f8efe674276c",
+        "2e69e7df-09b9-4c8b-b6f5-513c80ea1f68",
+        "ce920f7e-372c-487a-b89d-57937136fa4f",
+        "be6d4ac7-c21c-4924-a031-f3ccfff7efb0",
+        "eaa32f4e-455e-4010-81fb-4641555d6d57",
+        "63712802-ffdf-4a6e-9479-1c331e757f63",
+        "a64ef5e2-67c9-476e-be1e-1129f299c265",
+        "82c26a57-636a-474b-93a8-39dd631c2961"
       ]
     }
   ],
-  "createdAt": 1754314538132
+  "createdAt": 1754366365293
 }
