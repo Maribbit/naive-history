@@ -10793,9 +10793,10 @@
       },
       "color": "#2BFF2B",
       "description": {
-        "zhCN": "指人类对未知地理区域、自然规律、科学原理、宇宙奥秘或自身内在世界的系统性探索和认识过程，通常带来知识的拓展和观念的更新。",
-        "enUS": "Refers to humanity's systematic process of exploring and understanding unknown geographical areas, natural laws, scientific principles, cosmic mysteries, or one's inner world, often leading to the expansion of knowledge and the renewal of concepts."
+        "zhCN": "指人类对自然、社会、制度、哲学等未知领域的系统性探索过程，其核心在于知识的拓宽和观念的更新。包括科学原理、地理疆域的发现，以及法律制度、哲学思想的建立等。",
+        "enUS": "Refers to humanity's systematic process of exploring unknown fields such as nature, society, institutions, and philosophy. Its core lies in the expansion of knowledge and the renewal of concepts, including the discovery of scientific principles, geographical frontiers, and the establishment of legal systems and philosophical thought."
       },
+      "type": "tag",
       "events": [
         "1898406e-e27e-42b9-9d50-d4b831e399db",
         "424f113d-4286-44b8-a41c-899ddb91a340",
@@ -10872,14 +10873,15 @@
     {
       "id": "f1304912-8558-4db1-b949-85a6b5cacc17",
       "name": {
-        "zhCN": "发明创造",
-        "enUS": "Invention & Innovation"
+        "zhCN": "创造与革新",
+        "enUS": "Creation & Innovation"
       },
       "color": "#C3AEFF",
       "description": {
-        "zhCN": "指人类运用智慧和技能，创造出前所未有的工具、技术、方法或产品，以解决问题、提高效率、改善生活或推动社会进步。强调从无到有的突破或现有事物的显著改进。",
-        "enUS": "Refers to humanity's use of intellect and skill to create unprecedented tools, technologies, methods, or products to solve problems, improve efficiency, enhance lives, or drive social progress. It emphasizes breakthroughs from scratch or significant improvements to existing things."
+        "zhCN": "指人类将知识应用于实践，创造出前所未有的工具、技术、产品或系统，以解决实际问题。其成果既包括从无到有的基础性发明，也包括对现有技术的重大改进、工程成就和制度创新。",
+        "enUS": "Refers to humanity's application of knowledge to create unprecedented tools, technologies, products, or systems to solve practical problems. The results include foundational inventions, significant improvements to existing technologies, major engineering achievements, and institutional innovations."
       },
+      "type": "tag",
       "events": [
         "2af2aa86-9599-4390-9695-4666ec57507b",
         "216efa1b-f623-48bc-ae9b-0a298d814117",
@@ -11346,5 +11348,5 @@
       ]
     }
   ],
-  "createdAt": 1754402946401
+  "createdAt": 1754404565025
 }
