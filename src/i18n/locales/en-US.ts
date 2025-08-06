@@ -58,6 +58,9 @@ export default {
   rail: {
     drag_tags_here_to_filter_events: 'Drag tags here to filter events',
   },
+  home: {
+    drag_tags_hint: 'Drag tags to explore history',
+  },
   lang: {
     zh_CN: 'Chinese',
     en_US: 'English',

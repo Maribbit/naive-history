@@ -12,12 +12,12 @@
         <div class="sidebar-utils">
           <n-button
             @click="
-              () => (isPanelMode && panelPage === 'about' ? closePanel() : openTagPanel('about'))
+              () => (isPanelMode && panelPage === 'home' ? closePanel() : openTagPanel('home'))
             "
             text
           >
             <template #icon>
-              <n-icon v-if="isPanelMode && panelPage === 'about'">
+              <n-icon v-if="isPanelMode && panelPage === 'home'">
                 <Home20Filled />
               </n-icon>
               <n-icon v-else>
@@ -27,17 +27,16 @@
           </n-button>
           <n-button
             @click="
-              () =>
-                isPanelMode && panelPage === 'tagPool' ? closePanel() : openTagPanel('tagPool')
+              () => (isPanelMode && panelPage === 'about' ? closePanel() : openTagPanel('about'))
             "
             text
           >
             <template #icon>
-              <n-icon v-if="isPanelMode && panelPage === 'tagPool'">
-                <TagMultiple20Filled />
+              <n-icon v-if="isPanelMode && panelPage === 'about'">
+                <Info20Filled />
               </n-icon>
               <n-icon v-else>
-                <TagMultiple20Regular />
+                <Info20Regular />
               </n-icon>
             </template>
           </n-button>
@@ -162,8 +161,8 @@ import {
   CalendarAdd20Regular,
   Home20Regular,
   Home20Filled,
-  TagMultiple20Filled,
-  TagMultiple20Regular,
+  Info20Regular,
+  Info20Filled,
 } from '@vicons/fluent'
 import { LanguageOutline } from '@vicons/ionicons5'
 import { ref, watch, provide } from 'vue'
@@ -181,11 +180,11 @@ import { useThemeStore } from '@/stores/themeStore'
 const themeStore = useThemeStore()
 
 const themeVars = useThemeVars()
-const isPanelMode = ref(false)
+const isPanelMode = ref(true)
 // 面板尺寸比例，当面板关闭时为0，打开时根据屏幕宽度设置
-const panelSize = ref<number>(0)
+const panelSize = ref<number>(0.2)
 const latestPanelSize = ref<number>(0)
-const panelPage = ref<'tagPool' | 'about' | undefined>('tagPool')
+const panelPage = ref<'home' | 'about' | undefined>('home')
 // 导出模态框显示状态
 const showExportModal = ref(false)
 
@@ -208,7 +207,7 @@ const handleResize = (size: number) => {
 }
 
 // 打开标签面板
-const openTagPanel = (page?: 'tagPool' | 'about') => {
+const openTagPanel = (page?: 'home' | 'about') => {
   isPanelMode.value = true
   panelPage.value = page
 }

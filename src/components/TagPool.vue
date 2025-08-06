@@ -1,17 +1,15 @@
 <template>
-  <n-scrollbar>
-    <n-empty v-if="!hasAnyTags" :description="t('tag.no_tags')" />
-    <div v-else class="tag-grid">
-      <icon-tag v-for="tag in sortedTags" :key="tag.id" :tag="tag" class="tag-item" />
-    </div>
-  </n-scrollbar>
+  <n-empty v-if="!hasAnyTags" :description="t('tag.no_tags')" />
+  <div v-else class="tag-grid">
+    <icon-tag v-for="tag in sortedTags" :key="tag.id" :tag="tag" class="tag-item" />
+  </div>
 </template>
 
 <script setup lang="ts">
 import { computed } from 'vue'
 import { useTagStore } from '@/stores/tagStore'
 import { useEventStore } from '@/stores/eventStore'
-import { NEmpty, NScrollbar } from 'naive-ui'
+import { NEmpty } from 'naive-ui'
 import IconTag from '@/components/IconTag.vue'
 import { useI18n } from 'vue-i18n'
 

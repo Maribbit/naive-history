@@ -1,32 +1,43 @@
 <template>
   <div class="content-container" ref="contentContainer">
-    <template v-if="page === 'tagPool'">
-      <TagPool />
-    </template>
-    <template v-else-if="page === 'about'">
-      <AboutPage />
+    <div class="page"></div>
+    <template v-if="page === 'home'">
+      <HomePage />
     </template>
     <template v-else>
       <AboutPage />
     </template>
-    <footer>Naive History © 2025</footer>
+    <footer :style="{ backgroundColor: themeVars.cardColor, zIndex: 100 }">
+      <span>© 2025 Maribbit</span>
+    </footer>
   </div>
 </template>
 
 <script setup lang="ts">
 import AboutPage from '@/components/AboutPage.vue'
-import TagPool from '@/components/TagPool.vue'
+import HomePage from '@/components/HomePage.vue'
+import { useThemeVars } from 'naive-ui'
 
 defineProps<{
-  page?: 'tagPool' | 'about'
+  page?: 'home' | 'about'
 }>()
+
+const themeVars = useThemeVars()
 </script>
 
 <style scoped>
 .content-container {
-  height: 100%;
   display: flex;
   flex-direction: column;
+  min-width: 100px;
+  height: 100%;
+}
+
+.page {
+  flex: 1; /* 占据剩余空间 */
+  display: flex;
+  flex-direction: column;
+  min-height: 0; /* 允许被压缩 */
 }
 
 footer {

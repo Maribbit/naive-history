@@ -58,6 +58,9 @@ export default {
   rail: {
     drag_tags_here_to_filter_events: '将标签拖到此处以过滤事件',
   },
+  home: {
+    drag_tags_hint: '拖拽标签来探索历史',
+  },
   lang: {
     zh_CN: '中文',
     en_US: '英文',
