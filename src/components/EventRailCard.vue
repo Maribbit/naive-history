@@ -11,7 +11,7 @@
         {{ event.date.toString() }}
         <n-tag v-if="yearDiffText" size="tiny" :color="yearDiffColor">{{ yearDiffText }}</n-tag>
         <n-button
-          v-if="isExpanded && isHovered"
+          v-if="isHovered"
           tertiary
           size="tiny"
           class="synchronize-button"

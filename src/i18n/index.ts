@@ -4,10 +4,28 @@ import zhCN from './locales/zh-CN'
 import enUS from './locales/en-US'
 import type { Language } from '@/types/core'
 
-// 创建一个响应式的当前语言变量
-export const currentLanguage = ref<Language>('zhCN')
+// 根据浏览器语言设置检测默认语言
+function detectBrowserLanguage(): Language {
+  // 获取浏览器语言设置
+  const browserLang = navigator.language || navigator.languages?.[0]
 
-// 从localStorage读取已保存的语言偏好
+  if (browserLang) {
+    // 检查是否为中文相关语言
+    if (browserLang.startsWith('zh')) {
+      return 'zhCN'
+    }
+    // 默认为英文
+    return 'enUS'
+  }
+
+  // 如果无法检测到语言，默认为中文
+  return 'zhCN'
+}
+
+// 创建一个响应式的当前语言变量
+export const currentLanguage = ref<Language>(detectBrowserLanguage())
+
+// 从localStorage读取已保存的语言偏好（覆盖浏览器检测的语言）
 const savedLanguage = localStorage.getItem('language') as Language | null
 if (savedLanguage && (savedLanguage === 'zhCN' || savedLanguage === 'enUS')) {
   currentLanguage.value = savedLanguage
