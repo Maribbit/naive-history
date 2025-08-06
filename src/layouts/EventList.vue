@@ -141,6 +141,11 @@
             <arrow-download20-regular />
           </n-icon>
         </n-button>
+        <n-button text size="large">
+          <n-icon>
+            <videogame-asset-outlined />
+          </n-icon>
+        </n-button>
       </div>
     </div>
   </div>
@@ -167,6 +172,7 @@ import { ArrowDownload20Regular } from '@vicons/fluent'
 import { hasTagById } from '@/utils/tag-util'
 import { getLocalizedText } from '@/utils/localization'
 import type { MonolingualEvent, MonolingualTag } from '@/types/monolingual'
+import { VideogameAssetOutlined } from '@vicons/material'
 
 const { t } = useI18n()
 
@@ -605,6 +611,7 @@ const onExportEvents = () => {
 
 .footer-row {
   padding: 4px;
+  width: 100%;
   display: flex;
   align-items: center;
   justify-content: space-between;
