@@ -141,13 +141,16 @@
             <arrow-download20-regular />
           </n-icon>
         </n-button>
-        <n-button text size="large">
+        <n-button text size="large" @click="openGameModal">
           <n-icon>
             <videogame-asset-outlined />
           </n-icon>
         </n-button>
       </div>
     </div>
+
+    <!-- 游戏模态框 -->
+    <game-modal ref="gameModalRef" />
   </div>
 </template>
 
@@ -173,6 +176,7 @@ import { hasTagById } from '@/utils/tag-util'
 import { getLocalizedText } from '@/utils/localization'
 import type { MonolingualEvent, MonolingualTag } from '@/types/monolingual'
 import { VideogameAssetOutlined } from '@vicons/material'
+import GameModal from '@/components/game/GameModal.vue'
 
 const { t } = useI18n()
 
@@ -195,6 +199,8 @@ const props = withDefaults(defineProps<Props>(), {
 
 // SVG模板引用
 const timelineSvg = ref<SVGElement>()
+// 游戏模态框引用
+const gameModalRef = ref<InstanceType<typeof GameModal>>()
 
 const svgHeight = useElementHeight(timelineSvg)
 
@@ -212,6 +218,11 @@ const handleMouseEnter = () => {
 const handleMouseLeave = () => {
   globalTimelineStore.setHoveredRail(null)
   isHoveringRail.value = false
+}
+
+// 打开游戏模态框
+const openGameModal = () => {
+  gameModalRef.value?.open(props.events)
 }
 
 const eventsDateList = computed(() => {
