@@ -75,7 +75,7 @@
 
       <!-- 主要内容区 -->
       <div class="content-wrapper">
-        <!-- 使用NSplit控制宽度，避免RouterView重新渲染 -->
+        <!-- 使用NSplit控制宽度，确保组件正确渲染 -->
         <n-split
           v-model:size="panelSize"
           direction="horizontal"
@@ -117,7 +117,7 @@
           <template #2>
             <div class="main-content-container">
               <div class="main-content" id="main-content">
-                <RouterView />
+                <EventsView />
               </div>
               <!-- 全局时间轴 -->
               <GlobalTimeline />
@@ -133,7 +133,6 @@
 </template>
 
 <script setup lang="ts">
-import { RouterView } from 'vue-router'
 import { useThemeVars } from 'naive-ui'
 import { NSplit, NButton, NIcon } from 'naive-ui'
 import {
@@ -153,6 +152,7 @@ import { toggleLanguage as toggleI18nLanguage } from '@/i18n'
 import SidePanel from '@/layouts/SidePanel.vue'
 import ResetLocalStorageModal from '@/components/ResetLocalStorageModal.vue'
 import GlobalTimeline from '@/components/GlobalTimeline.vue'
+import EventsView from '@/layouts/EventsView.vue'
 import { useThemeStore } from '@/stores/themeStore'
 import { useDeviceStore } from '@/stores/deviceStore'
 
