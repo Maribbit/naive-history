@@ -2,20 +2,44 @@ import type { RuntimeView } from "@/types/runtime";
 import { defineStore } from "pinia";
 import { ref, watch } from "vue";
 import { v4 } from "uuid";
+import { useTagStore } from "./tagStore";
 
 export type EventRail = RuntimeView & {
   id: string
 }
 
+// 简化的存储格式，只保存 tag ID
+type StoredRail = {
+  id: string;
+  tagIds: string[];
+  tagsRelation: 'disjunctive' | 'conjunctive';
+}
+
 const RAILS_STORAGE_KEY = 'naive-history-rails';
 
-const loadRailsFromStorage = (): EventRail[] => {
+const loadRailsFromStorage = (tagStore?: ReturnType<typeof useTagStore>): EventRail[] => {
   try {
     const stored = localStorage.getItem(RAILS_STORAGE_KEY);
     if (stored) {
       const parsed = JSON.parse(stored);
       if (Array.isArray(parsed) && parsed.length > 0) {
-        return parsed;
+        // 如果没有传入 tagStore 或者 tagStore 还没有数据，返回默认状态
+        if (!tagStore || tagStore.allTags.length === 0) {
+          return [{
+            id: v4(),
+            tags: [],
+            tagsRelation: 'conjunctive',
+          }];
+        }
+
+        // 将简化格式转换回完整格式
+        return parsed.map((storedRail: StoredRail) => ({
+          id: storedRail.id,
+          tags: storedRail.tagIds
+            .map(tagId => tagStore.findTagById(tagId))
+            .filter((tag): tag is NonNullable<typeof tag> => tag !== undefined),
+          tagsRelation: storedRail.tagsRelation,
+        }));
       }
     }
   } catch (error) {
@@ -28,18 +52,36 @@ const loadRailsFromStorage = (): EventRail[] => {
     tags: [],
     tagsRelation: 'conjunctive',
   }];
-};
-
-const saveRailsToStorage = (rails: EventRail[]) => {
+};const saveRailsToStorage = (rails: EventRail[]) => {
   try {
-    localStorage.setItem(RAILS_STORAGE_KEY, JSON.stringify(rails));
+    // 转换为简化格式进行存储
+    const storedRails: StoredRail[] = rails.map(rail => ({
+      id: rail.id,
+      tagIds: rail.tags.map(tag => tag.id),
+      tagsRelation: rail.tagsRelation,
+    }));
+
+    localStorage.setItem(RAILS_STORAGE_KEY, JSON.stringify(storedRails));
   } catch (error) {
     console.error('Failed to save rails to localStorage:', error);
   }
 };
 
 export const useRailStore = defineStore('rail', () => {
-  const rails = ref<EventRail[]>(loadRailsFromStorage());
+  const tagStore = useTagStore();
+  const rails = ref<EventRail[]>(loadRailsFromStorage()); // 初始加载默认状态
+
+  // 当 tagStore 有数据时，重新加载 rails
+  watch(
+    () => tagStore.allTags.length,
+    (newLength, oldLength) => {
+      // 当 tags 从 0 变为有数据时，重新加载 rails
+      if (oldLength === 0 && newLength > 0) {
+        const loadedRails = loadRailsFromStorage(tagStore);
+        rails.value = loadedRails;
+      }
+    }
+  );
 
   // Watch for changes and auto-save to localStorage
   watch(
