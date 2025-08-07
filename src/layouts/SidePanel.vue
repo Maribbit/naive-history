@@ -2,10 +2,10 @@
   <div class="content-container" ref="contentContainer">
     <div class="page"></div>
     <template v-if="page === 'home'">
-      <HomePage />
+      <AboutPage />
     </template>
     <template v-else>
-      <AboutPage />
+      <TagsPage />
     </template>
     <footer :style="{ backgroundColor: themeVars.cardColor, zIndex: 100 }">
       <span>© 2025 Maribbit</span>
@@ -15,7 +15,7 @@
 
 <script setup lang="ts">
 import AboutPage from '@/components/AboutPage.vue'
-import HomePage from '@/components/HomePage.vue'
+import TagsPage from '@/components/TagsPage.vue'
 import { useThemeVars } from 'naive-ui'
 
 defineProps<{
