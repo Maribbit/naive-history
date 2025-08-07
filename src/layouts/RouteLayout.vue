@@ -187,10 +187,14 @@ import ResetLocalStorageModal from '@/components/ResetLocalStorageModal.vue'
 import GlobalTimeline from '@/components/GlobalTimeline.vue'
 import { useDrawerStore } from '@/stores/drawerStore'
 import { useThemeStore } from '@/stores/themeStore'
+import { useDeviceStore } from '@/stores/deviceStore'
 
 const themeStore = useThemeStore()
+const deviceStore = useDeviceStore()
 
 const themeVars = useThemeVars()
+
+// 根据设备类型设置默认值
 const isPanelMode = ref(true)
 // 面板尺寸比例，当面板关闭时为0，打开时根据屏幕宽度设置
 const panelSize = ref<number>(0.2)
@@ -204,11 +208,24 @@ const resetLocalStorageModal = ref(false)
 // 监听面板模式变化，更新面板尺寸
 watch(isPanelMode, (newValue) => {
   if (newValue) {
+    if (deviceStore.isMobile) {
+      panelSize.value = 1
+      return
+    }
     panelSize.value = latestPanelSize.value > 0 ? latestPanelSize.value : 0.2
   } else {
     panelSize.value = 0
   }
 })
+
+watch(
+  () => deviceStore.isMobile,
+  (isMobile) => {
+    if (isMobile) {
+      isPanelMode.value = false
+    }
+  },
+)
 
 const handleResize = (size: number) => {
   // 如果用户手动拖动调整了面板大小，更新panelSize

@@ -71,6 +71,11 @@ export default {
     resetSuccessMessage: '本地数据已成功重置，页面即将刷新',
     resetErrorMessage: '重置数据时发生错误，请重试',
   },
+  mobileWarning: {
+    title: '设备兼容性提示',
+    message: '检测到您正在使用移动设备访问本网站。',
+    recommendation: '本网站的大部分功能是为了桌面端设计的。为了获得最佳体验，建议您使用桌面设备访问。',
+  },
   rail: {
     drag_tags_here_to_filter_events: '将标签拖到此处以过滤事件',
   },

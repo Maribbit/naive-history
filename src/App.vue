@@ -3,13 +3,20 @@ import { darkTheme } from 'naive-ui'
 import { NConfigProvider, NGlobalStyle, NThemeEditor } from 'naive-ui'
 import { onMounted } from 'vue'
 import RouteLayout from './layouts/RouteLayout.vue'
+import MobileWarningModal from './components/MobileWarningModal.vue'
 import { useEventStore } from '@/stores/eventStore'
 import { useThemeStore } from '@/stores/themeStore'
+import { useDeviceStore } from '@/stores/deviceStore'
 
 const eventStore = useEventStore()
 const themeStore = useThemeStore()
+const deviceStore = useDeviceStore()
 
 onMounted(async () => {
+  // 初始化设备检测（只执行一次）
+  deviceStore.initializeDevice()
+
+  // 加载事件数据
   await eventStore.loadEvents()
 })
 const themeOverrides = {
@@ -50,6 +57,7 @@ const themeOverrides = {
     <n-theme-editor>
       <n-global-style />
       <RouteLayout />
+      <MobileWarningModal />
     </n-theme-editor>
   </n-config-provider>
 </template>

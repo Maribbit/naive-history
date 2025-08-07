@@ -71,6 +71,11 @@ export default {
     resetSuccessMessage: 'Local data has been successfully reset, page will refresh shortly',
     resetErrorMessage: 'An error occurred while resetting data, please try again',
   },
+  mobileWarning: {
+    title: 'Device Compatibility Notice',
+    message: 'We detected that you are accessing this website using a mobile device.',
+    recommendation: 'Most features of this website are designed for desktop use. For the best experience, we recommend using a desktop computer.',
+  },
   rail: {
     drag_tags_here_to_filter_events: 'Drag tags here to filter events',
   },
