@@ -128,21 +128,6 @@
         </div>
       </n-scrollbar>
     </div>
-    <div
-      :style="{
-        borderColor: themeVars.borderColor,
-        backgroundColor: themeVars.cardColor,
-      }"
-      class="footer-block"
-    >
-      <div class="footer-row">
-        <n-button text @click="onExportEvents">
-          <n-icon>
-            <arrow-download20-regular />
-          </n-icon>
-        </n-button>
-      </div>
-    </div>
   </div>
 </template>
 
@@ -163,10 +148,7 @@ import { useRailStore } from '@/stores/railStore'
 import { useDragTagStore } from '@/stores/dragTagStore'
 import { useGlobalTimelineStore } from '@/stores/globalTimelineStore'
 import { CloseSharp, DragIndicatorSharp } from '@vicons/material'
-import { ArrowDownload20Regular } from '@vicons/fluent'
 import { hasTagById } from '@/utils/tag-util'
-import { getLocalizedText } from '@/utils/localization'
-import type { MonolingualEvent, MonolingualTag } from '@/types/monolingual'
 
 const { t } = useI18n()
 
@@ -537,45 +519,6 @@ const onDragEnd = (event: DragEvent) => {
   // Remove visual feedback
   const target = event.currentTarget as HTMLElement
   target?.classList.remove('dragging')
-}
-
-// 导出当前rail的事件数据为monolingual格式
-const onExportEvents = () => {
-  // 转换事件为monolingual格式
-  const monolingualEvents: MonolingualEvent[] = props.events.map((event) => ({
-    date: event.date.toString(), // 使用FuzzyDate.toString()方法
-    title: getLocalizedText(event.title, ''),
-    description: getLocalizedText(event.description, ''),
-    tags: event.tags.map((tag) => getLocalizedText(tag.name, '') as MonolingualTag),
-  }))
-
-  // 创建导出数据
-  const exportData = {
-    events: monolingualEvents,
-    railTags: props.railTags.map((tag) => getLocalizedText(tag.name, '') as MonolingualTag),
-    tagsRelation: props.tagsRelation,
-    exportedAt: new Date().toISOString(),
-  }
-
-  // 创建文件名（包含当前日期和时间）
-  const now = new Date()
-  const timestamp = now.toISOString().slice(0, 19).replace(/[:.]/g, '-')
-  const fileName = `rail-${timestamp}.json`
-
-  // 导出为JSON文件
-  const jsonString = JSON.stringify(exportData, null, 2)
-  const blob = new Blob([jsonString], { type: 'application/json' })
-  const downloadLink = document.createElement('a')
-  downloadLink.href = URL.createObjectURL(blob)
-  downloadLink.download = fileName
-
-  // 模拟点击下载
-  document.body.appendChild(downloadLink)
-  downloadLink.click()
-
-  // 清理
-  document.body.removeChild(downloadLink)
-  URL.revokeObjectURL(downloadLink.href)
 }
 </script>
 
