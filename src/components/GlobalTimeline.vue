@@ -33,6 +33,18 @@
           :opacity="1"
           class="rail-rect"
         />
+
+        <!-- 悬浮事件位置指示器 -->
+        <line
+          v-if="hoveringEventPosition !== null"
+          :x1="0"
+          :x2="TIMELINE_WIDTH"
+          :y1="hoveringEventPosition"
+          :y2="hoveringEventPosition"
+          :stroke="themeVars.primaryColor"
+          stroke-width="2"
+          class="hover-event-indicator"
+        />
       </svg>
     </div>
 
@@ -47,11 +59,14 @@
 import { computed, ref } from 'vue'
 import { useThemeVars } from 'naive-ui'
 import { useGlobalTimelineStore } from '@/stores/globalTimelineStore'
+import { useHoverEventStore } from '@/stores/hoverEventStore'
 import { useElementHeight } from '@/composables/useElementSize'
+import { fuzzyDateOptionsToDate } from '@/utils/date-util'
 import type { RailTimeRange } from '@/stores/globalTimelineStore'
 
 const themeVars = useThemeVars()
 const globalTimelineStore = useGlobalTimelineStore()
+const hoverEventStore = useHoverEventStore()
 
 // 常量定义
 const TIMELINE_WIDTH = 24
@@ -65,6 +80,23 @@ const timelineHeight = useElementHeight(timelineContainer)
 const railTimeRanges = computed(() => globalTimelineStore.railTimeRanges)
 const globalTimeRange = computed(() => globalTimelineStore.globalTimeRange)
 const hoveredRailId = computed(() => globalTimelineStore.hoveredRailId)
+const hoveringEvent = computed(() => hoverEventStore.hoveringEvent)
+
+// 计算悬浮事件在全局时间轴上的位置
+const hoveringEventPosition = computed(() => {
+  if (!hoveringEvent.value) return null
+
+  // 获取悬浮事件的时间戳
+  const eventTimestamp = fuzzyDateOptionsToDate(
+    hoveringEvent.value.date.getEarliestPaddingOptions(),
+  ).valueOf()
+
+  // 将时间戳转换为年份
+  const eventYear = new Date(eventTimestamp).getFullYear()
+
+  // 映射到位置
+  return mapYearToPosition(eventYear)
+})
 
 // 将年份映射到SVG位置
 const mapYearToPosition = (year: number) => {
@@ -153,5 +185,10 @@ const getFillColor = (range: RailTimeRange) => {
 
 .rail-rect {
   transition: fill 0.2s ease-in-out;
+}
+
+.hover-event-indicator {
+  transition: all 0.15s ease-in-out;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.1));
 }
 </style>

@@ -81,33 +81,21 @@
         />
 
         <template v-for="(dateInfo, index) in eventsDateList" :key="index">
-          <!-- 最早时间刻度 -->
-          <line
-            :x1="0"
-            :x2="4"
-            :y1="mapDateToPosition(dateInfo.earliestPadding)"
-            :y2="mapDateToPosition(dateInfo.earliestPadding)"
-            :stroke="themeVars.textColor3"
-            stroke-width="1"
-          />
-          <!-- 最晚时间刻度 -->
-          <line
-            :x1="0"
-            :x2="4"
-            :y1="mapDateToPosition(dateInfo.latestPadding)"
-            :y2="mapDateToPosition(dateInfo.latestPadding)"
-            :stroke="themeVars.textColor3"
-            stroke-width="1"
+          <!-- 事件时间范围矩形 -->
+          <rect
+            :x="0"
+            :y="mapDateToPosition(dateInfo.earliestPadding)"
+            :width="isEventHovering(dateInfo.id) ? 10 : 4"
+            :height="
+              Math.max(
+                1,
+                mapDateToPosition(dateInfo.latestPadding) -
+                  mapDateToPosition(dateInfo.earliestPadding),
+              )
+            "
+            :fill="themeVars.primaryColor"
           />
         </template>
-        <!-- 悬停事件指示器 -->
-        <polygon
-          v-if="hoveringEventEarliestPadding !== null"
-          :points="`4,${mapDateToPosition(hoveringEventEarliestPadding)} 10,${mapDateToPosition(hoveringEventEarliestPadding) - 3} 10,${mapDateToPosition(hoveringEventEarliestPadding) + 3}`"
-          :fill="themeVars.primaryColor"
-          :stroke="themeVars.primaryColor"
-          stroke-width="0.5"
-        />
       </svg>
       <n-scrollbar style="height: 100%">
         <div class="event-list-content">
@@ -193,6 +181,7 @@ const handleMouseLeave = () => {
 const eventsDateList = computed(() => {
   return props.events.map((event) => {
     return {
+      id: event.id,
       earliestPadding: fuzzyDateOptionsToDate(event.date.getEarliestPaddingOptions()).valueOf(),
       latestPadding: fuzzyDateOptionsToDate(event.date.getLatestPaddingOptions()).valueOf(),
     }
@@ -328,11 +317,10 @@ const hoverEventStore = useHoverEventStore()
 const { hoveringEvent, isSyncHovering, shouldScrollToEvent, isScrolling } =
   storeToRefs(hoverEventStore)
 
-const hoveringEventEarliestPadding = computed(() => {
-  return !hoveringEvent.value
-    ? null
-    : fuzzyDateOptionsToDate(hoveringEvent.value?.date.getEarliestPaddingOptions()).valueOf()
-})
+// 检查是否是当前悬浮的事件
+const isEventHovering = (eventId: string) => {
+  return hoveringEvent.value?.id === eventId
+}
 
 // 找到hoveringEvent应该插入的位置，并标记最接近的事件为emphasized
 const emphasizedEventIndex = computed(() => {
