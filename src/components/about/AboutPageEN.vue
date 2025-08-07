@@ -1,53 +1,81 @@
 <template>
-  <div class="about-content">
-    <n-p>
-      In this website, I try to make historical events from different civilizations and themes
-      <b>comparable to each other</b>.
-    </n-p>
-    <n-p>
-      You can <b>drag tags to create tracks</b> and click <b>"Sync"</b> to experience their
-      connections.
-    </n-p>
-    <n-p>
-      The core code of this website's date handling module has been open sourced (<a
-        href="https://github.com/Maribbit/fuzzy-date-ts"
-        target="_blank"
-        class="custom-link"
-        >fuzzy-date-ts</a
-      >) and published as an
-      <a href="https://www.npmjs.com/package/fuzzy-date-ts" target="_blank" class="custom-link"
-        >NPM package</a
-      >.
-    </n-p>
-    <n-p>
-      As a history novice, I used large language models to generate this website's
-      <a href="https://github.com/Maribbit/naive-history-data" target="_blank" class="custom-link"
-        >dataset</a
-      >, which has also been open sourced. If you find any data errors, please feel free to submit
-      an issue.
-    </n-p>
-    <n-p>More related links:</n-p>
-    <ul class="links-list">
-      <li>
-        <a href="https://github.com/tusen-ai/naive-ui" target="_blank" class="custom-link"
-          >Naive UI</a
-        >
-        - The UI component library used by this website
-      </li>
-      <li>
-        <a href="https://github.com/Maribbit" target="_blank" class="custom-link">Maribbit</a> -
-        Author's GitHub profile
-      </li>
-    </ul>
-  </div>
+  <article class="about-content" lang="en">
+    <section class="description">
+      <p>
+        In this website, I try to make historical events from different civilizations and themes
+        <strong>comparable to each other</strong>.
+      </p>
+      <p>
+        You can <strong>drag tags to create tracks</strong> and click <strong>"Sync"</strong> to
+        experience their connections.
+      </p>
+    </section>
+
+    <section class="technical-info">
+      <p>
+        The core code of this website's date handling module has been open sourced (<a
+          href="https://github.com/Maribbit/fuzzy-date-ts"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="custom-link"
+          >fuzzy-date-ts</a
+        >) and published as an
+        <a
+          href="https://www.npmjs.com/package/fuzzy-date-ts"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="custom-link"
+          >NPM package</a
+        >.
+      </p>
+      <p>
+        As a history novice, I used large language models to generate this website's
+        <a
+          href="https://github.com/Maribbit/naive-history-data"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="custom-link"
+          >dataset</a
+        >, which has also been open sourced. If you find any data errors, please feel free to submit
+        an issue.
+      </p>
+    </section>
+
+    <section class="related-links">
+      <h3>More related links:</h3>
+      <nav>
+        <ul class="links-list">
+          <li>
+            <a
+              href="https://github.com/tusen-ai/naive-ui"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="custom-link"
+              >Naive UI</a
+            >
+            - The UI component library used by this website
+          </li>
+          <li>
+            <a
+              href="https://github.com/Maribbit"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="custom-link"
+              >Maribbit</a
+            >
+            - Author's GitHub profile
+          </li>
+        </ul>
+      </nav>
+    </section>
+  </article>
 </template>
 
-<script setup lang="ts">
-import { NP } from 'naive-ui'
-</script>
+<script setup lang="ts"></script>
 
 <style scoped>
 .about-content {
+  padding: 8px;
   line-height: 1.6;
 }
 
@@ -65,15 +93,22 @@ import { NP } from 'naive-ui'
   text-decoration: none;
 }
 
-.custom-link:active {
-  color: var(--primary-color-pressed, #0c7a43);
-}
-
 .links-list {
+  list-style-type: disc;
   padding-left: 20px;
 }
 
 .links-list li {
   margin-bottom: 8px;
+}
+
+h3 {
+  color: var(--text-color-1);
+  margin-bottom: 12px;
+  font-size: 1rem;
+}
+
+section {
+  margin-bottom: 1rem;
 }
 </style>

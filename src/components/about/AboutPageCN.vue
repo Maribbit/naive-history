@@ -1,42 +1,67 @@
 <template>
-  <div class="about-content">
-    <p>在这个网站里，我试着让不同文明、不同主题的历史事件能够<b>互相比较</b>。</p>
-    <p>你可以<b>拖拽标签以创建轨道</b>、点击<b>"同步"</b>来体验它们的联系。</p>
-    <p>
-      本网站日期处理模块的核心代码已经开源（<a
-        href="https://github.com/Maribbit/fuzzy-date-ts"
-        target="_blank"
-        class="custom-link"
-        >fuzzy-date-ts</a
-      >），并作为<a
-        href="https://www.npmjs.com/package/fuzzy-date-ts"
-        target="_blank"
-        class="custom-link"
-        >NPM包</a
-      >发布。
-    </p>
-    <p>
-      作为一个历史盲，我使用大语言模型生成了本网站的<a
-        href="https://github.com/Maribbit/naive-history-data"
-        target="_blank"
-        class="custom-link"
-        >数据集</a
-      >，也已开源。如果发现数据有误，欢迎提交issue。
-    </p>
-    <p>更多相关链接：</p>
-    <ul class="links-list">
-      <li>
-        <a href="https://github.com/tusen-ai/naive-ui" target="_blank" class="custom-link"
-          >Naive UI</a
-        >
-        - 本网站使用的UI组件库
-      </li>
-      <li>
-        <a href="https://github.com/Maribbit" target="_blank" class="custom-link">Maribbit</a> -
-        作者的GitHub主页
-      </li>
-    </ul>
-  </div>
+  <article class="about-content" lang="zh-CN">
+    <section class="description">
+      <p>在这个网站里，我试着让不同文明、不同主题的历史事件能够<strong>互相比较</strong>。</p>
+      <p>
+        你可以<strong>拖拽标签以创建轨道</strong>、点击<strong>"同步"</strong>来体验它们的联系。
+      </p>
+    </section>
+
+    <section class="technical-info">
+      <p>
+        本网站日期处理模块的核心代码已经开源（<a
+          href="https://github.com/Maribbit/fuzzy-date-ts"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="custom-link"
+          >fuzzy-date-ts</a
+        >），并作为<a
+          href="https://www.npmjs.com/package/fuzzy-date-ts"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="custom-link"
+          >NPM包</a
+        >发布。
+      </p>
+      <p>
+        作为一个历史盲，我使用大语言模型生成了本网站的<a
+          href="https://github.com/Maribbit/naive-history-data"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="custom-link"
+          >数据集</a
+        >，也已开源。如果发现数据有误，欢迎提交issue。
+      </p>
+    </section>
+
+    <section class="related-links">
+      <h3>更多相关链接：</h3>
+      <nav>
+        <ul class="links-list">
+          <li>
+            <a
+              href="https://github.com/tusen-ai/naive-ui"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="custom-link"
+              >Naive UI</a
+            >
+            - 本网站使用的UI组件库
+          </li>
+          <li>
+            <a
+              href="https://github.com/Maribbit"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="custom-link"
+              >Maribbit</a
+            >
+            - 作者的GitHub主页
+          </li>
+        </ul>
+      </nav>
+    </section>
+  </article>
 </template>
 
 <style scoped>
@@ -59,15 +84,22 @@
   text-decoration: none;
 }
 
-.custom-link:active {
-  color: var(--primary-color-pressed, #0c7a43);
-}
-
 .links-list {
+  list-style-type: disc;
   padding-left: 20px;
 }
 
 .links-list li {
   margin-bottom: 8px;
+}
+
+h3 {
+  color: var(--text-color-1);
+  margin-bottom: 12px;
+  font-size: 1rem;
+}
+
+section {
+  margin-bottom: 1rem;
 }
 </style>
