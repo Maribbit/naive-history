@@ -127,8 +127,6 @@
       </div>
     </div>
 
-    <!-- 导出数据模态框 -->
-    <ExportDataModal v-model:show="showExportModal" />
     <!-- 重置本地存储模态框 -->
     <ResetLocalStorageModal v-model:show="resetLocalStorageModal" />
   </div>
@@ -169,8 +167,6 @@ const isPanelMode = ref(true)
 const panelSize = ref<number>(0.2)
 const latestPanelSize = ref<number>(0)
 const panelPage = ref<'home' | 'about' | undefined>('home')
-// 导出模态框显示状态
-const showExportModal = ref(false)
 // 重置本地存储模态框显示状态
 const resetLocalStorageModal = ref(false)
 
