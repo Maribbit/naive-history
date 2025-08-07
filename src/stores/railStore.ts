@@ -3,6 +3,7 @@ import { defineStore } from "pinia";
 import { ref, watch } from "vue";
 import { v4 } from "uuid";
 import { useTagStore } from "./tagStore";
+import recommendRails from "@/data/recommend-rails.json";
 
 export type EventRail = RuntimeView & {
   id: string
@@ -25,11 +26,7 @@ const loadRailsFromStorage = (tagStore?: ReturnType<typeof useTagStore>): EventR
       if (Array.isArray(parsed) && parsed.length > 0) {
         // 如果没有传入 tagStore 或者 tagStore 还没有数据，返回默认状态
         if (!tagStore || tagStore.allTags.length === 0) {
-          return [{
-            id: v4(),
-            tags: [],
-            tagsRelation: 'conjunctive',
-          }];
+          return getDefaultRails();
         }
 
         // 将简化格式转换回完整格式
@@ -47,12 +44,19 @@ const loadRailsFromStorage = (tagStore?: ReturnType<typeof useTagStore>): EventR
   }
 
   // Return default state if no valid data found
-  return [{
-    id: v4(),
-    tags: [],
-    tagsRelation: 'conjunctive',
-  }];
-};const saveRailsToStorage = (rails: EventRail[]) => {
+  return getDefaultRails();
+};
+
+const getDefaultRails = (): EventRail[] => {
+  // 使用推荐的 rails 配置作为默认状态
+  return (recommendRails as StoredRail[]).map((rail: StoredRail) => ({
+    id: rail.id,
+    tags: [], // 初始时 tags 为空，等 tagStore 加载完成后会重新加载
+    tagsRelation: rail.tagsRelation,
+  }));
+};
+
+const saveRailsToStorage = (rails: EventRail[]) => {
   try {
     // 转换为简化格式进行存储
     const storedRails: StoredRail[] = rails.map(rail => ({
@@ -77,7 +81,33 @@ export const useRailStore = defineStore('rail', () => {
     (newLength, oldLength) => {
       // 当 tags 从 0 变为有数据时，重新加载 rails
       if (oldLength === 0 && newLength > 0) {
-        const loadedRails = loadRailsFromStorage(tagStore);
+        const stored = localStorage.getItem(RAILS_STORAGE_KEY);
+        let railsToLoad: StoredRail[];
+
+        if (stored) {
+          try {
+            const parsed = JSON.parse(stored);
+            if (Array.isArray(parsed) && parsed.length > 0) {
+              railsToLoad = parsed;
+            } else {
+              railsToLoad = recommendRails as StoredRail[];
+            }
+          } catch {
+            railsToLoad = recommendRails as StoredRail[];
+          }
+        } else {
+          railsToLoad = recommendRails as StoredRail[];
+        }
+
+        // 将简化格式转换回完整格式
+        const loadedRails = railsToLoad.map((storedRail: StoredRail) => ({
+          id: storedRail.id,
+          tags: storedRail.tagIds
+            .map(tagId => tagStore.findTagById(tagId))
+            .filter((tag): tag is NonNullable<typeof tag> => tag !== undefined),
+          tagsRelation: storedRail.tagsRelation,
+        }));
+
         rails.value = loadedRails;
       }
     }
@@ -175,12 +205,7 @@ export const useRailStore = defineStore('rail', () => {
   };
 
   const resetRails = () => {
-    rails.value = [{
-      id: v4(),
-      tags: [],
-      tagsRelation: 'conjunctive',
-    }];
-    saveRailsToStorage(rails.value);
+    localStorage.removeItem(RAILS_STORAGE_KEY);
   };
 
   return {

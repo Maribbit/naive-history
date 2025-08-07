@@ -1,0 +1,17 @@
+[
+  {
+    "id": "3c681cc8-f434-43c9-a2c5-911cbfed8d37",
+    "tagIds": ["20e89dd0-aa5d-4dd0-ac85-87cfa95ba411"],
+    "tagsRelation": "disjunctive"
+  },
+  {
+    "id": "45742b9f-e9b1-4a79-b384-2edf6a3942de",
+    "tagIds": [
+      "43cb5812-fe15-41e7-8f7c-f300bb4fa59e",
+      "5c4f795f-cd71-4155-83a5-93ff87171ad8",
+      "3e612af6-74ef-4ca2-87fd-6be51019c1ec",
+      "b2118957-ce60-46ea-9089-c5d3a2ef0974"
+    ],
+    "tagsRelation": "disjunctive"
+  }
+]
