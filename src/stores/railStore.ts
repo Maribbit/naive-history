@@ -132,6 +132,15 @@ export const useRailStore = defineStore('rail', () => {
     rails.value.splice(newTargetIndex, 0, draggedRail);
   };
 
+  const resetRails = () => {
+    rails.value = [{
+      id: v4(),
+      tags: [],
+      tagsRelation: 'conjunctive',
+    }];
+    saveRailsToStorage(rails.value);
+  };
+
   return {
     rails,
     addRailAfter,
@@ -140,5 +149,6 @@ export const useRailStore = defineStore('rail', () => {
     removeRail,
     moveRailAfter,
     moveRailBefore,
+    resetRails,
   };
 })

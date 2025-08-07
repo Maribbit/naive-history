@@ -70,6 +70,13 @@
               </n-icon>
             </template>
           </n-button>
+          <n-button @click="resetLocalStorageModal = true" text>
+            <template #icon>
+              <n-icon>
+                <ArrowReset20Regular />
+              </n-icon>
+            </template>
+          </n-button>
           <n-button @click="toggleLanguage" text>
             <template #icon>
               <n-icon>
@@ -145,6 +152,8 @@
 
     <!-- 导出数据模态框 -->
     <ExportDataModal v-model:show="showExportModal" />
+    <!-- 重置本地存储模态框 -->
+    <ResetLocalStorageModal v-model:show="resetLocalStorageModal" />
   </div>
 </template>
 
@@ -163,6 +172,7 @@ import {
   Home20Filled,
   Info20Regular,
   Info20Filled,
+  ArrowReset20Regular,
 } from '@vicons/fluent'
 import { LanguageOutline } from '@vicons/ionicons5'
 import { ref, watch, provide } from 'vue'
@@ -173,6 +183,7 @@ import EditEventDrawer from '@/drawer/EditEventDrawer.vue'
 // 注册所有可能的面板组件
 import SidePanel from '@/layouts/SidePanel.vue'
 import ExportDataModal from '@/components/ExportDataModal.vue'
+import ResetLocalStorageModal from '@/components/ResetLocalStorageModal.vue'
 import GlobalTimeline from '@/components/GlobalTimeline.vue'
 import { useDrawerStore } from '@/stores/drawerStore'
 import { useThemeStore } from '@/stores/themeStore'
@@ -187,6 +198,8 @@ const latestPanelSize = ref<number>(0)
 const panelPage = ref<'home' | 'about' | undefined>('home')
 // 导出模态框显示状态
 const showExportModal = ref(false)
+// 重置本地存储模态框显示状态
+const resetLocalStorageModal = ref(false)
 
 // 监听面板模式变化，更新面板尺寸
 watch(isPanelMode, (newValue) => {
