@@ -3,7 +3,6 @@ import { ref } from 'vue'
 import { loadHistoricalEvents, convertToRuntimeData } from '@/utils/data-loader'
 import type { RuntimeEvent } from '@/types/runtime'
 import { useTagStore } from './tagStore'
-import { compareFuzzyDate } from '@/utils/date-util'
 
 export const useEventStore = defineStore('events', () => {
   // 获取标签存储
@@ -37,28 +36,9 @@ export const useEventStore = defineStore('events', () => {
     }
   }
 
-  // 添加新事件
-  const addEvent = (event: RuntimeEvent) => {
-    events.value.push(event)
-    events.value.sort((a, b) => compareFuzzyDate('asc', a.date, b.date))
-    return event
-  }
-
-  const updateEvent = (data: Partial<RuntimeEvent> & {id: string}) => {
-    const eventToUpdate = getEventById(data.id)
-    if (eventToUpdate) Object.assign(eventToUpdate, data)
-  }
-
   // 根据ID获取事件
   const getEventById = (id: string) => {
     return events.value.find((event) => event.id === id)
-  }
-
-  const deleteEvent = (id: string) => {
-    const index = events.value.findIndex(event => event.id === id)
-    if (index !== -1) {
-      events.value.splice(index, 1)
-    }
   }
 
   return {
@@ -66,9 +46,6 @@ export const useEventStore = defineStore('events', () => {
     isLoading,
     error,
     loadEvents,
-    addEvent,
-    updateEvent,
     getEventById,
-    deleteEvent,
   }
 })

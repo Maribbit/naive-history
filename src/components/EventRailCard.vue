@@ -33,7 +33,7 @@
         </div>
       </div>
       <div class="button-group">
-        <n-icon class="button" @click="handleEdit"><edit20-regular /></n-icon>
+        <n-icon class="button"><edit20-regular /></n-icon>
       </div>
     </template>
   </n-card>
@@ -47,7 +47,6 @@ import { ref, computed } from 'vue'
 import IconTag from './IconTag.vue'
 import { Edit20Regular } from '@vicons/fluent'
 import { NIcon, useThemeVars, NTag, NButton } from 'naive-ui'
-import { useDrawerStore } from '@/stores/drawerStore'
 import { useHoverEventStore } from '@/stores/hoverEventStore'
 import { useI18n } from 'vue-i18n'
 import { calculateYearOpacity } from '@/utils/color'
@@ -113,12 +112,6 @@ const isExpanded = ref(false)
 
 const toggleExpand = () => {
   isExpanded.value = !isExpanded.value
-}
-
-const drawerStore = useDrawerStore()
-
-const handleEdit = () => {
-  drawerStore.openEventDrawer(event)
 }
 
 const yearDiffNumber = computed(() => {

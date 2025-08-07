@@ -18,23 +18,17 @@
       </n-tag>
     </template>
     {{ getLocalizedText(tag.description) }}
-    <n-button quaternary size="tiny" class="filter-button" @click="drawerStore.openTagDrawer(tag)">
-      <template #icon>
-        <n-icon :component="Edit20Regular" />
-      </template>
-    </n-button>
   </n-popover>
 </template>
 
 <script setup lang="ts">
-import { NTag, NIcon, NPopover, NButton } from 'naive-ui'
+import { NTag, NIcon, NPopover } from 'naive-ui'
 import type { RuntimeTagUnion } from '@/types/runtime'
 import { generateTagColorObject } from '@/utils/color'
 import { getLocalizedText } from '@/utils/localization'
-import { Dismiss12Regular, Edit20Regular } from '@vicons/fluent'
+import { Dismiss12Regular } from '@vicons/fluent'
 import { computed } from 'vue'
 import { useDragTagStore } from '@/stores/dragTagStore'
-import { useDrawerStore } from '@/stores/drawerStore'
 
 interface Props {
   tag: RuntimeTagUnion
@@ -66,8 +60,6 @@ const onDragStart = (event: DragEvent, tag: RuntimeTagUnion) => {
 const onDragEnd = () => {
   dragTagStore.stopDragging()
 }
-
-const drawerStore = useDrawerStore()
 </script>
 
 <style>
