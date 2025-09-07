@@ -1,43 +1,39 @@
 <template>
   <article class="about-content" lang="zh-CN">
     <section class="description">
-      <p>在这个网站里，我试着让不同文明、不同主题的历史事件能够<strong>互相比较</strong>。</p>
+      <p>本数据集旨在让不同文明、不同主题的历史事件能够<strong>互相比较</strong>。</p>
       <p>
-        你可以<strong>拖拽标签以创建轨道</strong>、点击<strong>"同步"</strong>来体验它们的联系。
+        你可以<strong>拖拽标签以创建轨道</strong> 、点击<strong>"同步"</strong>
+        来体验它们的联系。
       </p>
     </section>
 
     <section class="technical-info">
       <p>
-        本网站日期处理模块的核心代码已经开源（<a
-          href="https://github.com/Maribbit/fuzzy-date-ts"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="custom-link"
-          >fuzzy-date-ts</a
-        >），并作为<a
-          href="https://www.npmjs.com/package/fuzzy-date-ts"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="custom-link"
-          >NPM包</a
-        >发布。
-      </p>
-      <p>
-        作为一个历史盲，我使用大语言模型生成了本网站的<a
+        作为一个历史盲，本网站的<a
           href="https://github.com/Maribbit/naive-history-data"
           target="_blank"
           rel="noopener noreferrer"
           class="custom-link"
           >数据集</a
-        >，也已开源。如果发现数据有误，欢迎提交issue。
+        >是我用大语言模型 🤖 生成的。如果发现数据有误，欢迎提交issue。
       </p>
     </section>
 
     <section class="related-links">
-      <h3>更多相关链接：</h3>
+      <h3>更多相关链接 🔗：</h3>
       <nav>
         <ul class="links-list">
+          <li>
+            <a
+              href="https://www.npmjs.com/package/fuzzy-date-ts"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="custom-link"
+              >fuzzy-date-ts</a
+            >
+            📅 - 日期处理模块的核心代码
+          </li>
           <li>
             <a
               href="https://github.com/tusen-ai/naive-ui"
@@ -46,7 +42,7 @@
               class="custom-link"
               >Naive UI</a
             >
-            - 本网站使用的UI组件库
+            🎨 - 本网站使用的UI组件库
           </li>
           <li>
             <a
@@ -56,7 +52,7 @@
               class="custom-link"
               >Maribbit</a
             >
-            - 作者的GitHub主页
+            👨‍💻 - 作者的GitHub主页
           </li>
         </ul>
       </nav>

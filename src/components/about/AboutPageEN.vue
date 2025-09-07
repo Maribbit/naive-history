@@ -2,49 +2,44 @@
   <article class="about-content" lang="en">
     <section class="description">
       <p>
-        In this website, I try to make historical events from different civilizations and themes
-        <strong>comparable to each other</strong>.
+        This dataset aims to make historical events from different civilizations and themes
+        <strong>comparable to each other</strong> .
       </p>
       <p>
-        You can <strong>drag tags to create tracks</strong> and click <strong>"Sync"</strong> to
-        experience their connections.
+        You can <strong>drag tags to create tracks</strong> and click <strong>"Sync"</strong>
+        to experience their connections.
       </p>
     </section>
 
     <section class="technical-info">
       <p>
-        The core code of this website's date handling module has been open sourced (<a
-          href="https://github.com/Maribbit/fuzzy-date-ts"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="custom-link"
-          >fuzzy-date-ts</a
-        >) and published as an
-        <a
-          href="https://www.npmjs.com/package/fuzzy-date-ts"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="custom-link"
-          >NPM package</a
-        >.
-      </p>
-      <p>
-        As a history novice, I used large language models to generate this website's
+        As a history novice, this website's
         <a
           href="https://github.com/Maribbit/naive-history-data"
           target="_blank"
           rel="noopener noreferrer"
           class="custom-link"
           >dataset</a
-        >, which has also been open sourced. If you find any data errors, please feel free to submit
-        an issue.
+        >
+        was generated using large language models 🤖. If you find any data errors, please feel free
+        to submit an issue.
       </p>
     </section>
 
     <section class="related-links">
-      <h3>More related links:</h3>
+      <h3>More related links 🔗:</h3>
       <nav>
         <ul class="links-list">
+          <li>
+            <a
+              href="https://www.npmjs.com/package/fuzzy-date-ts"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="custom-link"
+              >fuzzy-date-ts</a
+            >
+            📅 - Core code for the date handling module
+          </li>
           <li>
             <a
               href="https://github.com/tusen-ai/naive-ui"
@@ -53,7 +48,7 @@
               class="custom-link"
               >Naive UI</a
             >
-            - The UI component library used by this website
+            🎨 - The UI component library used by this website
           </li>
           <li>
             <a
@@ -63,7 +58,7 @@
               class="custom-link"
               >Maribbit</a
             >
-            - Author's GitHub profile
+            👨‍💻 - Author's GitHub profile
           </li>
         </ul>
       </nav>

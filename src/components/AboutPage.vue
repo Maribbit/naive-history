@@ -8,6 +8,9 @@ import AboutPageEN from './about/AboutPageEN.vue'
   <main>
     <header>
       <h1>{{ 'Naive History' }}</h1>
+      <h2>
+        {{ currentLanguage === 'zhCN' ? '天真历史：事件数据集' : 'Historical Events Collection' }}
+      </h2>
     </header>
     <section class="about-section">
       <AboutPageCN v-if="currentLanguage === 'zhCN'" />
@@ -27,6 +30,11 @@ main {
 }
 
 header h1 {
+  color: var(--primary-color, #18a058);
+  margin-bottom: 1rem;
+}
+
+header h2 {
   color: var(--primary-color, #18a058);
   margin-bottom: 1rem;
 }
