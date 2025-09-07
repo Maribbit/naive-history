@@ -19,7 +19,7 @@ import TagsPage from '@/components/TagsPage.vue'
 import { useThemeVars } from 'naive-ui'
 
 defineProps<{
-  page?: 'home' | 'about'
+  page?: 'home' | 'tags'
 }>()
 
 const themeVars = useThemeVars()

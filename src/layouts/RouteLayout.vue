@@ -27,16 +27,16 @@
           </n-button>
           <n-button
             @click="
-              () => (isPanelMode && panelPage === 'about' ? closePanel() : openTagPanel('about'))
+              () => (isPanelMode && panelPage === 'tags' ? closePanel() : openTagPanel('tags'))
             "
             text
           >
             <template #icon>
-              <n-icon v-if="isPanelMode && panelPage === 'about'">
-                <Info20Filled />
+              <n-icon v-if="isPanelMode && panelPage === 'tags'">
+                <TagMultiple20Filled />
               </n-icon>
               <n-icon v-else>
-                <Info20Regular />
+                <TagMultiple20Regular />
               </n-icon>
             </template>
           </n-button>
@@ -141,8 +141,8 @@ import {
   PanelLeftContract20Filled,
   Home20Regular,
   Home20Filled,
-  Info20Regular,
-  Info20Filled,
+  TagMultiple20Regular,
+  TagMultiple20Filled,
   ArrowReset20Regular,
 } from '@vicons/fluent'
 import { LanguageOutline } from '@vicons/ionicons5'
@@ -166,7 +166,7 @@ const isPanelMode = ref(true)
 // 面板尺寸比例，当面板关闭时为0，打开时根据屏幕宽度设置
 const panelSize = ref<number>(0.2)
 const latestPanelSize = ref<number>(0)
-const panelPage = ref<'home' | 'about' | undefined>('home')
+const panelPage = ref<'home' | 'tags' | undefined>('home')
 // 重置本地存储模态框显示状态
 const resetLocalStorageModal = ref(false)
 
@@ -202,7 +202,7 @@ const handleResize = (size: number) => {
 }
 
 // 打开标签面板
-const openTagPanel = (page?: 'home' | 'about') => {
+const openTagPanel = (page?: 'home' | 'tags') => {
   isPanelMode.value = true
   panelPage.value = page
 }
