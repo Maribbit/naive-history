@@ -1,6 +1,19 @@
 <template>
   <div class="container">
     <div class="content">
+      <!-- Drop area when no rails exist -->
+      <div
+        v-if="allRails.length === 0"
+        class="drop-area empty-drop-area"
+        :class="{
+          'drop-area-active-tag': dragTagStore.isDraggingTag,
+        }"
+        @dragover.prevent
+        @drop="(event) => addFirstRail(event)"
+      >
+        <span class="empty-drop-area-text">{{ emptyDropAreaText }}</span>
+      </div>
+
       <template v-for="(rail, index) in allRails" :key="rail.id">
         <div
           class="drop-area"
@@ -42,12 +55,16 @@ import { useRailStore, type EventRail } from '@/stores/railStore'
 import { hasTagById } from '@/utils/tag-util'
 import { computed } from 'vue'
 import { useDragTagStore } from '@/stores'
+import { useI18n } from 'vue-i18n'
 
 const eventStore = useEventStore()
 const { events, isLoading } = storeToRefs(eventStore)
 
 const railStore = useRailStore()
 const allRails = computed(() => railStore.rails)
+
+const { t } = useI18n()
+const emptyDropAreaText = computed(() => t('rail.drag_tags_here_to_create_first_rail'))
 
 const getRailRelatedEvents = (rail: EventRail) => {
   // Return empty array if events are still loading
@@ -115,6 +132,24 @@ const addRailBefore = (railId: string, event: DragEvent) => {
     }
   }
 }
+
+const addFirstRail = (event: DragEvent) => {
+  event.preventDefault()
+
+  const dragData = dragTagStore.getDragData(event.dataTransfer!)
+  if (!dragData) return
+
+  // Only handle tag drops when creating the first rail
+  if (dragData.type === 'tag') {
+    // Create a new rail with a unique ID and add it to the rails array
+    const newRail = {
+      id: crypto.randomUUID(),
+      tags: [dragData.tag],
+      tagsRelation: 'conjunctive' as const,
+    }
+    railStore.rails.push(newRail)
+  }
+}
 </script>
 
 <style scoped>
@@ -141,6 +176,22 @@ const addRailBefore = (railId: string, event: DragEvent) => {
   height: 100%;
   background-color: transparent;
   transition: background-color 0.2s ease;
+}
+
+.empty-drop-area {
+  width: 100%;
+  min-width: 100px;
+  max-width: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 200px;
+}
+
+.empty-drop-area-text {
+  color: #999;
+  font-size: 14px;
+  pointer-events: none;
 }
 
 .drop-area-active-tag {

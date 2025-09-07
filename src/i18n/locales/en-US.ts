@@ -42,7 +42,8 @@ export default {
     create_event: 'Create Event',
     edit_event: 'Edit Event',
     delete_event: 'Delete Event',
-    delete_confirm_message: 'Are you sure you want to delete this event? This action cannot be undone.',
+    delete_confirm_message:
+      'Are you sure you want to delete this event? This action cannot be undone.',
     yearDiff: '{count} year | {count} years',
     synchronize: 'Sync',
   },
@@ -57,7 +58,8 @@ export default {
   },
   resetPanel: {
     title: 'Reset Local Data',
-    warningMessage: 'Warning: This operation will clear all locally stored data, including view settings, theme preferences, and language settings. This action cannot be undone!',
+    warningMessage:
+      'Warning: This operation will clear all locally stored data, including view settings, theme preferences, and language settings. This action cannot be undone!',
     dataToReset: 'Data to be reset',
     railData: 'View Data',
     rails: 'views',
@@ -74,10 +76,12 @@ export default {
   mobileWarning: {
     title: 'Device Compatibility Notice',
     message: 'We detected that you are accessing this website using a mobile device.',
-    recommendation: 'Most features of this website are designed for desktop use. For the best experience, we recommend using a desktop computer.',
+    recommendation:
+      'Most features of this website are designed for desktop use. For the best experience, we recommend using a desktop computer.',
   },
   rail: {
     drag_tags_here_to_filter_events: 'Drag tags here to filter events',
+    drag_tags_here_to_create_first_rail: 'Drag tags here to create the first rail',
   },
   home: {
     drag_tags_hint: 'Drag tags to explore history',
@@ -85,5 +89,5 @@ export default {
   lang: {
     zh_CN: 'Chinese',
     en_US: 'English',
-  }
+  },
 }

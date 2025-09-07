@@ -57,7 +57,8 @@ export default {
   },
   resetPanel: {
     title: '重置本地数据',
-    warningMessage: '警告：此操作将清除所有本地存储的数据，包括视图设置、主题偏好和语言设置。此操作不可撤销！',
+    warningMessage:
+      '警告：此操作将清除所有本地存储的数据，包括视图设置、主题偏好和语言设置。此操作不可撤销！',
     dataToReset: '将要重置的数据',
     railData: '视图数据',
     rails: '个视图',
@@ -74,10 +75,12 @@ export default {
   mobileWarning: {
     title: '设备兼容性提示',
     message: '检测到您正在使用移动设备访问本网站。',
-    recommendation: '本网站的大部分功能是为了桌面端设计的。为了获得最佳体验，建议您使用桌面设备访问。',
+    recommendation:
+      '本网站的大部分功能是为了桌面端设计的。为了获得最佳体验，建议您使用桌面设备访问。',
   },
   rail: {
     drag_tags_here_to_filter_events: '将标签拖到此处以过滤事件',
+    drag_tags_here_to_create_first_rail: '拖拽标签到这里创建第一个轨道',
   },
   home: {
     drag_tags_hint: '拖拽标签来探索历史',
