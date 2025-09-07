@@ -33,7 +33,13 @@
         </div>
       </div>
       <div class="button-group">
-        <n-icon class="button"><edit20-regular /></n-icon>
+        <n-a
+          :href="`https://bing.com/search?q=${encodeURIComponent(getLocalizedText(event.title))}`"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <n-icon class="button"><search-20-regular /></n-icon
+        ></n-a>
       </div>
     </template>
   </n-card>
@@ -45,8 +51,8 @@ import { getLocalizedText } from '@/utils/localization'
 import { NCard, NP, NH5, NH6 } from 'naive-ui'
 import { ref, computed } from 'vue'
 import IconTag from './IconTag.vue'
-import { Edit20Regular } from '@vicons/fluent'
-import { NIcon, useThemeVars, NTag, NButton } from 'naive-ui'
+import { Search20Regular } from '@vicons/fluent'
+import { NIcon, useThemeVars, NTag, NButton, NA } from 'naive-ui'
 import { useHoverEventStore } from '@/stores/hoverEventStore'
 import { useI18n } from 'vue-i18n'
 import { calculateYearOpacity } from '@/utils/color'
