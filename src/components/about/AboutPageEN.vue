@@ -13,6 +13,14 @@
 
     <section class="technical-info">
       <p>
+        When you refresh the webpage, the tracks you created will not be lost because they are saved
+        in the browser's local storage.
+      </p>
+      <p>If you want to clear them 🧹, please click the reset button in the sidebar.</p>
+    </section>
+
+    <section class="technical-info">
+      <p>
         As a history novice, this website's
         <a
           href="https://github.com/Maribbit/naive-history-data"

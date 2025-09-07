@@ -9,6 +9,11 @@
     </section>
 
     <section class="technical-info">
+      <p>刷新网页时，你创建的轨道不会丢失，因为它们被保存在浏览器的本地存储中。</p>
+      <p>如果想要清除它们🧹，请点击侧边栏的重置按钮。</p>
+    </section>
+
+    <section class="technical-info">
       <p>
         作为一个历史盲，本网站的<a
           href="https://github.com/Maribbit/naive-history-data"
