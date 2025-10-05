@@ -118,17 +118,24 @@
       </n-scrollbar>
     </div>
     <div class="bottom-row">
-      <n-icon>
-        <game-controller-sharp />
-      </n-icon>
+      <n-tooltip placement="top">
+        <template #trigger>
+          <n-button quaternary circle size="large" @click="showQuizModal = true">
+            <n-icon><game-controller-sharp /></n-icon>
+          </n-button>
+        </template>
+        {{ t('quiz.openButton') }}
+      </n-tooltip>
     </div>
+    <event-quiz-modal v-model:show="showQuizModal" :rail-id="props.railId" :events="props.events" />
   </div>
 </template>
 
 <script setup lang="ts">
-import { NScrollbar, NSpin, NEmpty, NResult, NIcon, NButton, NSwitch } from 'naive-ui'
+import { NScrollbar, NSpin, NEmpty, NResult, NIcon, NButton, NSwitch, NTooltip } from 'naive-ui'
 import { useThemeVars } from 'naive-ui'
 import EventRailCard from '@/components/EventRailCard.vue'
+import EventQuizModal from '@/components/EventQuizModal.vue'
 import { useHoverEventStore } from '@/stores/hoverEventStore'
 import { storeToRefs } from 'pinia'
 import { computed, ref, onMounted, watch, nextTick } from 'vue'
@@ -163,6 +170,8 @@ const props = withDefaults(defineProps<Props>(), {
   errorTitle: '',
   tagsRelation: 'conjunctive',
 })
+
+const showQuizModal = ref(false)
 
 // SVG模板引用
 const timelineSvg = ref<SVGElement>()
@@ -536,6 +545,7 @@ const onDragEnd = (event: DragEvent) => {
   display: flex;
   align-items: center;
   justify-content: center;
+  gap: 8px;
   padding: 4px;
   box-shadow: 0px -10px 10px rgba(110, 110, 110, 0.2);
   z-index: 10;
