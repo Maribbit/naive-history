@@ -29,6 +29,7 @@
         <n-icon class="drag-handle" draggable="true" @dragstart="onDragStart" @dragend="onDragEnd">
           <drag-indicator-sharp />
         </n-icon>
+
         <div
           class="tag-pool"
           @mouseenter="setHoveringTagPool(true)"
@@ -116,6 +117,11 @@
         </div>
       </n-scrollbar>
     </div>
+    <div class="bottom-row">
+      <n-icon>
+        <game-controller-sharp />
+      </n-icon>
+    </div>
   </div>
 </template>
 
@@ -136,6 +142,7 @@ import { useRailStore } from '@/stores/railStore'
 import { useDragTagStore } from '@/stores/dragTagStore'
 import { useGlobalTimelineStore } from '@/stores/globalTimelineStore'
 import { CloseSharp, DragIndicatorSharp } from '@vicons/material'
+import { GameControllerSharp } from '@vicons/ionicons5'
 import { hasTagById } from '@/utils/tag-util'
 
 const { t } = useI18n()
@@ -523,6 +530,15 @@ const onDragEnd = (event: DragEvent) => {
 .title-row {
   display: flex;
   align-items: center;
+}
+
+.bottom-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  box-shadow: 0px -10px 10px rgba(110, 110, 110, 0.2);
+  z-index: 10;
 }
 
 .footer-block {
