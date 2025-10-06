@@ -11,9 +11,6 @@ export const STORAGE_KEYS = {
   RAILS: 'naive-history-rails',
   THEME: 'naive-history-theme',
   LANGUAGE: 'language',
-  // 添加其他可能的存储键
-  EXPORT_SETTINGS: 'naive-history-export-settings',
-  USER_PREFERENCES: 'naive-history-user-preferences',
 } as const
 
 /**
@@ -27,43 +24,14 @@ export function getAllStorageKeys(): string[] {
  * 检查localStorage中是否存在应用数据
  */
 export function hasStorageData(): boolean {
-  return getAllStorageKeys().some(key => localStorage.getItem(key) !== null)
-}
-
-/**
- * 获取所有localStorage数据的摘要信息
- */
-export function getStorageDataSummary() {
-  const summary = {
-    rails: null as unknown[] | null,
-    theme: null as string | null,
-    language: null as string | null,
-  }
-
-  try {
-    // 获取rails数据
-    const railsData = localStorage.getItem(STORAGE_KEYS.RAILS)
-    if (railsData) {
-      summary.rails = JSON.parse(railsData)
-    }
-
-    // 获取主题设置
-    summary.theme = localStorage.getItem(STORAGE_KEYS.THEME)
-
-    // 获取语言设置
-    summary.language = localStorage.getItem(STORAGE_KEYS.LANGUAGE)
-  } catch (error) {
-    console.warn('Failed to get storage data summary:', error)
-  }
-
-  return summary
+  return getAllStorageKeys().some((key) => localStorage.getItem(key) !== null)
 }
 
 /**
  * 重置指定的localStorage数据
  */
 export function resetSpecificStorageData(keys: string[]): void {
-  keys.forEach(key => {
+  keys.forEach((key) => {
     try {
       localStorage.removeItem(key)
     } catch (error) {
@@ -114,7 +82,7 @@ export function getStorageDataInfo() {
     railsCount,
     hasTheme: localStorage.getItem(STORAGE_KEYS.THEME) !== null,
     hasLanguage: localStorage.getItem(STORAGE_KEYS.LANGUAGE) !== null,
-    totalKeys: getAllStorageKeys().filter(key => localStorage.getItem(key) !== null).length
+    totalKeys: getAllStorageKeys().filter((key) => localStorage.getItem(key) !== null).length,
   }
 }
 
@@ -144,7 +112,7 @@ function detectBrowserLanguage(): Language {
 export function backupStorageData(): Record<string, string | null> {
   const backup: Record<string, string | null> = {}
 
-  getAllStorageKeys().forEach(key => {
+  getAllStorageKeys().forEach((key) => {
     backup[key] = localStorage.getItem(key)
   })
 

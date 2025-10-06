@@ -102,12 +102,11 @@ const confirmReset = async () => {
       message: t('resetPanel.resetSuccessMessage'),
     }
 
-    // 1.5秒后自动关闭模态框并刷新页面
     setTimeout(() => {
       showResetModal.value = false
       // 刷新页面以确保所有状态重置
       window.location.reload()
-    }, 1500)
+    }, 1000)
   } catch (error) {
     console.error('重置本地存储失败:', error)
 
