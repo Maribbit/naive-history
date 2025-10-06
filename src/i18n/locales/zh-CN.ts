@@ -116,6 +116,8 @@ export default {
     feedback: {
       timeout: '时间已到，请重新排序后再试一次。',
       incorrect: '排序仍有错误，请继续调整并再次提交。',
+      correctWithTime: '答对了！本轮用时 {time}，请查看时间顺序后继续。',
+      correctNoTime: '答对了！请查看时间顺序后继续下一轮。',
     },
     completedTitle: '游戏完成',
     finalScore: '最终得分',
@@ -124,5 +126,7 @@ export default {
     timeUsed: '累计用时',
     playAgain: '重新开始',
     untitledEvent: '未命名事件',
+    nextRoundButton: '下一题',
+    viewResultsButton: '查看结果',
   },
 }

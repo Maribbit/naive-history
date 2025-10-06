@@ -92,17 +92,20 @@
               {{ t('quiz.showYearsHint') }}
             </template>
           </n-alert>
+          <n-alert v-else-if="successMessage" type="success" class="quiz-alert">
+            {{ successMessage }}
+          </n-alert>
 
           <div class="round-list">
-            <Draggable
-              v-model="draggableEvents"
-              item-key="id"
-              handle=".quiz-event-index"
-              animation="200"
-            >
+            <Draggable v-model="draggableEvents" item-key="id" handle=".quiz-drag-handle">
               <template #item="{ element, index }">
                 <div class="quiz-event-card">
-                  <div class="quiz-event-index">{{ index + 1 }}</div>
+                  <div class="quiz-event-handle">
+                    <n-icon class="quiz-drag-handle">
+                      <drag-indicator-sharp />
+                    </n-icon>
+                    <span class="quiz-event-order">{{ index + 1 }}</span>
+                  </div>
                   <div class="quiz-event-body">
                     <div class="quiz-event-text">
                       <h4 class="quiz-event-title">{{ getEventTitle(element) }}</h4>
@@ -122,7 +125,10 @@
               <n-button quaternary @click="handleClose">{{ t('quiz.closeButton') }}</n-button>
               <n-button tertiary @click="handleRestart">{{ t('quiz.restartButton') }}</n-button>
             </n-space>
-            <n-button type="primary" :loading="isSubmitting" @click="handleSubmit">
+            <n-button v-if="isRoundPassed" type="primary" @click="handleNext">
+              {{ nextButtonLabel }}
+            </n-button>
+            <n-button v-else type="primary" :loading="isSubmitting" @click="handleSubmit">
               {{ t('quiz.submitAnswer') }}
             </n-button>
           </n-space>
@@ -180,14 +186,17 @@ import {
   NSpace,
   NEmpty,
   NResult,
+  NIcon,
 } from 'naive-ui'
 import Draggable from 'vuedraggable'
 import type { RuntimeEvent } from '@/types/runtime'
 import type { QuizConfig, QuizEventSnapshot } from '@/types/quiz'
+import { FuzzyDate } from 'fuzzy-date-ts'
 import type { FuzzyDateOptions } from 'fuzzy-date-ts'
 import { QUIZ_LIMITS as limits, DEFAULT_QUIZ_CONFIG } from '@/utils/quiz'
 import { getLocalizedText } from '@/utils/localization'
 import { useQuizStore } from '@/stores/quizStore'
+import { DragIndicatorSharp } from '@vicons/material'
 
 interface Props {
   railId: string
@@ -273,6 +282,7 @@ const { failureMessage, formattedTimeRemaining } = (() => {
   })
 
   const failureMessageComputed = computed(() => {
+    if (currentRound.value?.status === 'passed') return null
     const reason = lastFailure.value
     if (!reason) return null
     if (reason === 'timeout') return t('quiz.feedback.timeout')
@@ -299,6 +309,33 @@ const { failureMessage, formattedTimeRemaining } = (() => {
 
   return { failureMessage: failureMessageComputed, formattedTimeRemaining: formattedTime }
 })()
+
+const isRoundPassed = computed(() => currentRound.value?.status === 'passed')
+
+const isLastRound = computed(() => {
+  const currentSession = session.value
+  if (!currentSession || currentSession.rounds.length === 0) return false
+  return currentSession.currentRoundIndex >= currentSession.rounds.length - 1
+})
+
+const lastRoundDuration = computed(() => {
+  const round = currentRound.value
+  if (!round || round.status !== 'passed') return null
+  if (round.startedAt == null || round.completedAt == null) return null
+  return Math.max(0, round.completedAt - round.startedAt)
+})
+
+const successMessage = computed(() => {
+  if (!isRoundPassed.value) return null
+  if (lastRoundDuration.value != null) {
+    return t('quiz.feedback.correctWithTime', { time: formatDuration(lastRoundDuration.value) })
+  }
+  return t('quiz.feedback.correctNoTime')
+})
+
+const nextButtonLabel = computed(() => {
+  return isLastRound.value ? t('quiz.viewResultsButton') : t('quiz.nextRoundButton')
+})
 
 const scorePercent = computed(() => {
   const currentSession = session.value
@@ -361,6 +398,10 @@ const handleClose = () => {
   showModal.value = false
 }
 
+const handleNext = () => {
+  quizStore.advanceRound(props.railId)
+}
+
 const getEventTitle = (event: QuizEventSnapshot) => {
   return getLocalizedText(event.title, t('quiz.untitledEvent'))
 }
@@ -370,25 +411,7 @@ const getEventDescription = (event: QuizEventSnapshot) => {
 }
 
 const formatDateLabel = (date: FuzzyDateOptions) => {
-  const dateParts: string[] = [String(date.year)]
-  if (date.month != null) {
-    dateParts.push(String(date.month).padStart(2, '0'))
-    if (date.day != null) {
-      dateParts.push(String(date.day).padStart(2, '0'))
-    }
-  }
-  let dateText = dateParts.join('-')
-  const timeParts: string[] = []
-  if (date.hour != null) timeParts.push(String(date.hour).padStart(2, '0'))
-  if (date.minute != null) timeParts.push(String(date.minute).padStart(2, '0'))
-  if (date.second != null) timeParts.push(String(date.second).padStart(2, '0'))
-  if (timeParts.length > 0) {
-    dateText += ` ${timeParts.join(':')}`
-  }
-  if (date.millisecond != null) {
-    dateText += `.${String(date.millisecond).padStart(3, '0')}`
-  }
-  return dateText
+  return new FuzzyDate(date).toString()
 }
 
 const formatDuration = (ms: number) => {
@@ -483,18 +506,27 @@ const formatDuration = (ms: number) => {
   margin-bottom: 0;
 }
 
-.quiz-event-index {
-  font-weight: bold;
-  font-size: 16px;
-  width: 24px;
-  height: 24px;
+.quiz-event-handle {
   display: flex;
   align-items: center;
-  justify-content: center;
-  background: var(--n-primary-color-suppl);
-  color: var(--n-primary-color-suppl-text);
-  border-radius: 50%;
+  gap: 6px;
+  min-width: 40px;
+}
+
+.quiz-drag-handle {
   cursor: grab;
+  font-size: 20px;
+  color: var(--n-text-color-2);
+}
+
+.quiz-drag-handle:active {
+  cursor: grabbing;
+}
+
+.quiz-event-order {
+  font-weight: 600;
+  min-width: 16px;
+  text-align: right;
 }
 
 .quiz-event-body {

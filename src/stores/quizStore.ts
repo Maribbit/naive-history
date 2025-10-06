@@ -217,6 +217,15 @@ export const useQuizStore = defineStore('event-quiz', () => {
     session.updatedAt = Date.now()
   }
 
+  const advanceRound = (railId: string) => {
+    const session = sessions.value[railId]
+    if (!session) return
+    if (session.phase !== 'playing') return
+    const round = session.rounds[session.currentRoundIndex]
+    if (!round || round.status !== 'passed') return
+    moveToNextRound(session)
+  }
+
   const startGame = (railId: string) => {
     const session = ensureSession(railId)
     const snapshots = Object.values(session.eventSnapshots)
@@ -269,11 +278,8 @@ export const useQuizStore = defineStore('event-quiz', () => {
       round.deadline = null
       round.showYears = true
       session.metrics.correctRounds += 1
-      if (round.startedAt) {
-        session.metrics.totalTimeMs += round.completedAt - round.startedAt
-      }
+      session.metrics.totalTimeMs = computeTotalTime(session)
       session.updatedAt = Date.now()
-      moveToNextRound(session)
       return
     }
 
@@ -308,6 +314,7 @@ export const useQuizStore = defineStore('event-quiz', () => {
     updateConfig,
     startGame,
     submitRound,
+    advanceRound,
     restartSession,
     getSessionByRail,
     stopTicker,

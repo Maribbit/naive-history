@@ -117,6 +117,8 @@ export default {
     feedback: {
       timeout: 'Time is up. Rearrange the events and try again.',
       incorrect: 'The order is not correct yet. Keep arranging and resubmit.',
+      correctWithTime: 'Correct! You solved it in {time}. Review the timeline, then continue.',
+      correctNoTime: 'Correct! Review the timeline, then continue to the next round.',
     },
     completedTitle: 'Quiz completed',
     finalScore: 'Score',
@@ -125,5 +127,7 @@ export default {
     timeUsed: 'Time used',
     playAgain: 'Play again',
     untitledEvent: 'Untitled event',
+    nextRoundButton: 'Next round',
+    viewResultsButton: 'View results',
   },
 }
