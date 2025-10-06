@@ -5,6 +5,7 @@ import { v4 } from 'uuid'
 import { useTagStore } from './tagStore'
 import { useDeviceStore } from './deviceStore'
 import recommendRails from '@/data/recommend-rails.json'
+import { useQuizStore } from './quizStore'
 
 export type EventRail = RuntimeView & {
   id: string
@@ -37,6 +38,7 @@ const saveRailsToStorage = (rails: EventRail[]) => {
 export const useRailStore = defineStore('rail', () => {
   const tagStore = useTagStore()
   const deviceStore = useDeviceStore()
+  const quizStore = useQuizStore()
   const rails = ref<EventRail[]>([]) // 初始加载默认状态
 
   // 当 tagStore 有数据时，重新加载 rails（手机模式下跳过）
@@ -145,6 +147,7 @@ export const useRailStore = defineStore('rail', () => {
     const index = findRailIndexById(id)
     if (index >= 0 && index < rails.value.length) {
       rails.value.splice(index, 1)
+      quizStore.removeSession(id)
     }
   }
 
@@ -186,6 +189,7 @@ export const useRailStore = defineStore('rail', () => {
 
   const resetRails = () => {
     localStorage.removeItem(RAILS_STORAGE_KEY)
+    quizStore.resetAllSessions()
   }
 
   return {

@@ -13,11 +13,35 @@ export const STORAGE_KEYS = {
   LANGUAGE: 'language',
 } as const
 
+const dynamicStorageKeys = new Set<string>()
+type ResetHandler = () => void | Promise<void>
+const resetHandlers = new Set<ResetHandler>()
+
+export function registerStorageKey(key: string): () => void {
+  dynamicStorageKeys.add(key)
+  return () => {
+    dynamicStorageKeys.delete(key)
+  }
+}
+
+export function registerResetHandler(handler: ResetHandler): () => void {
+  resetHandlers.add(handler)
+  return () => {
+    resetHandlers.delete(handler)
+  }
+}
+
+const runResetHandlers = async () => {
+  for (const handler of resetHandlers) {
+    await handler()
+  }
+}
+
 /**
  * 获取所有使用的localStorage键名
  */
 export function getAllStorageKeys(): string[] {
-  return Object.values(STORAGE_KEYS)
+  return [...Object.values(STORAGE_KEYS), ...dynamicStorageKeys]
 }
 
 /**
@@ -58,6 +82,8 @@ export async function resetLocalStorageData(): Promise<void> {
   try {
     // 清除所有localStorage数据
     resetAllStorageData()
+
+    await runResetHandlers()
 
     // 重置语言设置为浏览器默认语言
     const browserLang = detectBrowserLanguage()

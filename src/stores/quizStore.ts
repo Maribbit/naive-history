@@ -2,6 +2,7 @@ import { defineStore } from 'pinia'
 import { computed, ref, watch } from 'vue'
 import type { RuntimeEvent } from '@/types/runtime'
 import type { QuizConfig, QuizSession, QuizRound, RoundFailureReason } from '@/types/quiz'
+import { registerStorageKey, registerResetHandler } from '@/utils/local-storage-manager'
 import {
   DEFAULT_QUIZ_CONFIG,
   serializeEventSnapshots,
@@ -11,6 +12,8 @@ import {
 
 const QUIZ_STORAGE_KEY = 'naive-history-quiz-sessions'
 const TICK_INTERVAL = 500
+
+registerStorageKey(QUIZ_STORAGE_KEY)
 
 type SessionMap = Record<string, QuizSession>
 
@@ -233,6 +236,21 @@ export const useQuizStore = defineStore('event-quiz', () => {
     moveToNextRound(session)
   }
 
+  const removeSession = (railId: string) => {
+    if (!sessions.value[railId]) return
+    const updatedSessions = { ...sessions.value }
+    delete updatedSessions[railId]
+    sessions.value = updatedSessions
+    if (activeRailId.value === railId) {
+      activeRailId.value = null
+    }
+  }
+
+  const resetAllSessions = () => {
+    sessions.value = {}
+    activeRailId.value = null
+  }
+
   const startGame = (railId: string) => {
     const session = ensureSession(railId)
     const snapshots = Object.values(session.eventSnapshots)
@@ -325,5 +343,12 @@ export const useQuizStore = defineStore('event-quiz', () => {
     restartSession,
     getSessionByRail,
     stopTicker,
+    removeSession,
+    resetAllSessions,
   }
+})
+
+registerResetHandler(() => {
+  const quizStore = useQuizStore()
+  quizStore.resetAllSessions()
 })
