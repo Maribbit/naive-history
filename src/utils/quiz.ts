@@ -104,7 +104,7 @@ export const createRounds = ({ config, snapshots }: CreateRoundsOptions): QuizRo
       startedAt: roundIndex === 0 ? Date.now() : undefined,
       deadline: roundIndex === 0 ? Date.now() + config.timeLimitSeconds * 1000 : undefined,
       completedAt: undefined,
-      showYears: false,
+      revealedEventIds: [],
     })
   }
 

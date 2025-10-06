@@ -79,15 +79,15 @@
               <n-tag v-if="formattedTimeRemaining" type="info" size="small">
                 {{ t('quiz.timeRemaining') }}: {{ formattedTimeRemaining }}
               </n-tag>
-              <n-tag type="success" size="small">
-                {{ t('quiz.correctRounds') }}: {{ session.metrics.correctRounds }}
+              <n-tag type="error" size="small">
+                {{ t('quiz.failedAttempts') }}: {{ session.metrics.failedAttempts }}
               </n-tag>
             </div>
           </div>
 
           <n-alert v-if="failureMessage" type="warning" class="quiz-alert">
             {{ failureMessage }}
-            <template v-if="currentRound.showYears">
+            <template v-if="hasHints">
               <br />
               {{ t('quiz.showYearsHint') }}
             </template>
@@ -111,7 +111,7 @@
                       <h4 class="quiz-event-title">{{ getEventTitle(element) }}</h4>
                       <p class="quiz-event-description">{{ getEventDescription(element) }}</p>
                     </div>
-                    <div v-if="currentRound.showYears" class="quiz-event-date">
+                    <div v-if="shouldShowDate(element.id)" class="quiz-event-date">
                       {{ formatDateLabel(element.date) }}
                     </div>
                   </div>
@@ -140,12 +140,6 @@
               <div class="result-grid">
                 <n-statistic :value="scorePercent" suffix="%">
                   <template #label>{{ t('quiz.finalScore') }}</template>
-                </n-statistic>
-                <n-statistic :value="accuracyPercent" suffix="%">
-                  <template #label>{{ t('quiz.accuracy') }}</template>
-                </n-statistic>
-                <n-statistic :value="session.metrics.correctRounds">
-                  <template #label>{{ t('quiz.correctRounds') }}</template>
                 </n-statistic>
                 <n-statistic :value="session.metrics.failedAttempts">
                   <template #label>{{ t('quiz.failedAttempts') }}</template>
@@ -318,6 +312,13 @@ const isLastRound = computed(() => {
   return currentSession.currentRoundIndex >= currentSession.rounds.length - 1
 })
 
+const hasHints = computed(() => {
+  const round = currentRound.value
+  if (!round) return false
+  if (round.status === 'passed') return false
+  return round.revealedEventIds.length > 0
+})
+
 const lastRoundDuration = computed(() => {
   const round = currentRound.value
   if (!round || round.status !== 'passed') return null
@@ -339,17 +340,9 @@ const nextButtonLabel = computed(() => {
 
 const scorePercent = computed(() => {
   const currentSession = session.value
-  if (!currentSession || currentSession.metrics.totalRounds === 0) return 0
-  return Math.round(
-    (currentSession.metrics.correctRounds / currentSession.metrics.totalRounds) * 100,
-  )
-})
-
-const accuracyPercent = computed(() => {
-  const currentSession = session.value
   if (!currentSession) return 0
   const denominator = currentSession.metrics.correctRounds + currentSession.metrics.failedAttempts
-  if (denominator === 0) return 100
+  if (denominator === 0) return 0
   return Math.round((currentSession.metrics.correctRounds / denominator) * 100)
 })
 
@@ -412,6 +405,13 @@ const getEventDescription = (event: QuizEventSnapshot) => {
 
 const formatDateLabel = (date: FuzzyDateOptions) => {
   return new FuzzyDate(date).toString()
+}
+
+const shouldShowDate = (eventId: string) => {
+  const round = currentRound.value
+  if (!round) return false
+  if (round.status === 'passed') return true
+  return round.revealedEventIds.includes(eventId)
 }
 
 const formatDuration = (ms: number) => {

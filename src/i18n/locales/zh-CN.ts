@@ -111,7 +111,7 @@ export default {
     correctRounds: '答对轮数',
     restartButton: '重新开始',
     submitAnswer: '提交答案',
-    showYearsHint: '现在会显示年份，请根据提示重新排序。',
+    showYearsHint: '已揭示其中一个事件的年份，请记住提示并继续调整顺序。',
     openButton: '开启小游戏',
     feedback: {
       timeout: '时间已到，请重新排序后再试一次。',
@@ -120,7 +120,7 @@ export default {
       correctNoTime: '答对了！请查看时间顺序后继续下一轮。',
     },
     completedTitle: '游戏完成',
-    finalScore: '最终得分',
+    finalScore: '最终正确率',
     accuracy: '答题正确率',
     failedAttempts: '失败次数',
     timeUsed: '累计用时',

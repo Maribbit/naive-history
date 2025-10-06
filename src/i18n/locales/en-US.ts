@@ -112,7 +112,7 @@ export default {
     correctRounds: 'Correct rounds',
     restartButton: 'Restart',
     submitAnswer: 'Submit answer',
-    showYearsHint: 'Years are now visible to help you adjust the order.',
+    showYearsHint: 'One event date has been revealed—remember each hint to refine the order.',
     openButton: 'Play quiz',
     feedback: {
       timeout: 'Time is up. Rearrange the events and try again.',
@@ -121,7 +121,7 @@ export default {
       correctNoTime: 'Correct! Review the timeline, then continue to the next round.',
     },
     completedTitle: 'Quiz completed',
-    finalScore: 'Score',
+    finalScore: 'Final accuracy',
     accuracy: 'Accuracy',
     failedAttempts: 'Failed attempts',
     timeUsed: 'Time used',

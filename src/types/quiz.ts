@@ -31,7 +31,7 @@ export interface QuizRound {
   startedAt?: number
   deadline?: number | null
   completedAt?: number
-  showYears: boolean
+  revealedEventIds: string[]
 }
 
 export interface QuizMetrics {

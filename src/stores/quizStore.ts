@@ -182,13 +182,22 @@ export const useQuizStore = defineStore('event-quiz', () => {
     session.updatedAt = Date.now()
   }
 
+  const revealNextHint = (round: QuizRound) => {
+    const revealedId = round.revealedEventIds[round.revealedEventIds.length - 1]
+    const randomPool = round.correctEventIds.filter((id) => id !== revealedId)
+    const nextId = randomPool[Math.floor(Math.random() * randomPool.length)]
+    if (nextId) {
+      round.revealedEventIds = [nextId]
+    }
+  }
+
   const handleRoundFailure = (
     session: QuizSession,
     round: QuizRound,
     reason: RoundFailureReason,
   ) => {
     round.failures = [...round.failures, reason]
-    round.showYears = true
+    revealNextHint(round)
     round.lastSubmittedOrder = round.lastSubmittedOrder ?? []
     if (reason === 'timeout') {
       round.deadline = null
@@ -212,7 +221,7 @@ export const useQuizStore = defineStore('event-quiz', () => {
     nextRound.status = 'active'
     nextRound.startedAt = Date.now()
     nextRound.deadline = Date.now() + session.config.timeLimitSeconds * 1000
-    nextRound.showYears = false
+    nextRound.revealedEventIds = []
     session.metrics.totalTimeMs = computeTotalTime(session)
     session.updatedAt = Date.now()
   }
@@ -276,7 +285,7 @@ export const useQuizStore = defineStore('event-quiz', () => {
       round.status = 'passed'
       round.completedAt = Date.now()
       round.deadline = null
-      round.showYears = true
+      round.revealedEventIds = [...round.correctEventIds]
       session.metrics.correctRounds += 1
       session.metrics.totalTimeMs = computeTotalTime(session)
       session.updatedAt = Date.now()
