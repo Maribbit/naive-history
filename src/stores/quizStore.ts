@@ -184,11 +184,9 @@ export const useQuizStore = defineStore('event-quiz', () => {
 
   const revealNextHint = (round: QuizRound) => {
     const revealedId = round.revealedEventIds[round.revealedEventIds.length - 1]
-    const randomPool = round.correctEventIds.filter((id) => id !== revealedId)
-    const nextId = randomPool[Math.floor(Math.random() * randomPool.length)]
-    if (nextId) {
-      round.revealedEventIds = [nextId]
-    }
+    const indexOfRevealed = round.shuffledEventIds.indexOf(revealedId)
+    const nextId = round.shuffledEventIds[(indexOfRevealed + 1) % round.shuffledEventIds.length]
+    round.revealedEventIds = [nextId]
   }
 
   const handleRoundFailure = (

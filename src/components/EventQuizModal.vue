@@ -484,7 +484,6 @@ const formatDuration = (ms: number) => {
 }
 
 .round-list {
-  max-height: 420px;
   overflow-y: auto;
   padding: 4px;
   border: 1px dashed var(--n-border-color);

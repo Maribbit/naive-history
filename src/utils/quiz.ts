@@ -12,8 +12,8 @@ export const DEFAULT_QUIZ_CONFIG: QuizConfig = {
 }
 
 export const QUIZ_LIMITS = {
-  minEventsPerRound: 1,
-  maxEventsPerRound: 5,
+  minEventsPerRound: 2,
+  maxEventsPerRound: 10,
   minRounds: 1,
   maxRounds: 10,
   minTimeLimit: 10,
