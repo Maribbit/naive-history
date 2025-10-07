@@ -7,7 +7,8 @@
       </p>
       <p>
         You can <strong>drag tags to create tracks</strong> and click <strong>"Sync"</strong>
-        to experience their connections.
+        to experience their connections. You can also click the game button to challenge your
+        knowledge of historical events.
       </p>
     </section>
 
