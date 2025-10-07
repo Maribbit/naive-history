@@ -1,5 +1,6 @@
 import { defineStore } from 'pinia'
 import { computed, ref, watch } from 'vue'
+import { FuzzyDate } from 'fuzzy-date-ts'
 import type { RuntimeEvent } from '@/types/runtime'
 import type { QuizConfig, QuizSession, QuizRound, RoundFailureReason } from '@/types/quiz'
 import { registerStorageKey, registerResetHandler } from '@/utils/local-storage-manager'
@@ -9,6 +10,7 @@ import {
   createRounds,
   clampConfig,
 } from '@/utils/quiz'
+import { compareFuzzyDate } from '@/utils/date-util'
 
 const QUIZ_STORAGE_KEY = 'naive-history-quiz-sessions'
 const TICK_INTERVAL = 500
@@ -301,9 +303,35 @@ export const useQuizStore = defineStore('event-quiz', () => {
     round.attempts += 1
     round.lastSubmittedOrder = [...orderedIds]
 
-    const isCorrect =
-      orderedIds.length === round.correctEventIds.length &&
-      orderedIds.every((id, index) => id === round.correctEventIds[index])
+    let isCorrect = false
+
+    if (orderedIds.length === round.correctEventIds.length) {
+      const expectedIds = new Set(round.correctEventIds)
+      const submittedIds = new Set(orderedIds)
+      const hasAllExpected = submittedIds.size === expectedIds.size
+      const usesOnlyExpected = orderedIds.every((id) => expectedIds.has(id))
+
+      if (hasAllExpected && usesOnlyExpected) {
+        const dateById = new Map(round.events.map((event) => [event.id, new FuzzyDate(event.date)]))
+        let previousDate: FuzzyDate | null = null
+        let isChronological = true
+
+        for (const id of orderedIds) {
+          const currentDate = dateById.get(id)
+          if (!currentDate) {
+            isChronological = false
+            break
+          }
+          if (previousDate && compareFuzzyDate('asc', previousDate, currentDate) > 0) {
+            isChronological = false
+            break
+          }
+          previousDate = currentDate
+        }
+
+        isCorrect = isChronological
+      }
+    }
 
     if (isCorrect) {
       round.status = 'passed'
