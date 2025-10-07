@@ -6,6 +6,7 @@ import { useTagStore } from './tagStore'
 import { useDeviceStore } from './deviceStore'
 import recommendRails from '@/data/recommend-rails.json'
 import { useQuizStore } from './quizStore'
+import { registerResetHandler, registerStorageKey } from '@/utils/local-storage-manager'
 
 export type EventRail = RuntimeView & {
   id: string
@@ -20,8 +21,17 @@ type StoredRail = {
 
 const RAILS_STORAGE_KEY = 'naive-history-rails'
 
+registerStorageKey(RAILS_STORAGE_KEY)
+
+let resetRegistered = false
+
 const saveRailsToStorage = (rails: EventRail[]) => {
   try {
+    if (rails.length === 0) {
+      localStorage.removeItem(RAILS_STORAGE_KEY)
+      return
+    }
+
     // 转换为简化格式进行存储
     const storedRails: StoredRail[] = rails.map((rail) => ({
       id: rail.id,
@@ -40,6 +50,14 @@ export const useRailStore = defineStore('rail', () => {
   const deviceStore = useDeviceStore()
   const quizStore = useQuizStore()
   const rails = ref<EventRail[]>([]) // 初始加载默认状态
+
+  if (!resetRegistered) {
+    registerResetHandler(() => {
+      const store = useRailStore()
+      store.resetRails()
+    })
+    resetRegistered = true
+  }
 
   // 当 tagStore 有数据时，重新加载 rails（手机模式下跳过）
   watch(
@@ -188,6 +206,7 @@ export const useRailStore = defineStore('rail', () => {
   }
 
   const resetRails = () => {
+    rails.value = []
     localStorage.removeItem(RAILS_STORAGE_KEY)
     quizStore.resetAllSessions()
   }

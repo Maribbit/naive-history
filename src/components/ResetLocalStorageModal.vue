@@ -89,11 +89,6 @@ const confirmReset = async () => {
   try {
     isResetting.value = true
 
-    // 首先重置各个store的状态
-    railStore.resetRails()
-    themeStore.setTheme('light') // 重置为浅色主题
-
-    // 然后执行完整的localStorage清理
     await resetLocalStorageData()
 
     // 显示成功消息
