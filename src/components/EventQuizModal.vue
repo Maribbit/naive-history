@@ -97,13 +97,10 @@
           </n-alert>
 
           <div class="round-list">
-            <Draggable v-model="draggableEvents" item-key="id" handle=".quiz-drag-handle">
+            <Draggable v-model="draggableEvents" item-key="id">
               <template #item="{ element, index }">
                 <div class="quiz-event-card">
                   <div class="quiz-event-handle">
-                    <n-icon class="quiz-drag-handle">
-                      <drag-indicator-sharp />
-                    </n-icon>
                     <span class="quiz-event-order">{{ index + 1 }}</span>
                   </div>
                   <div class="quiz-event-body">
@@ -180,7 +177,6 @@ import {
   NSpace,
   NEmpty,
   NResult,
-  NIcon,
 } from 'naive-ui'
 import Draggable from 'vuedraggable'
 import type { RuntimeEvent } from '@/types/runtime'
@@ -190,7 +186,6 @@ import type { FuzzyDateOptions } from 'fuzzy-date-ts'
 import { QUIZ_LIMITS as limits, DEFAULT_QUIZ_CONFIG } from '@/utils/quiz'
 import { getLocalizedText } from '@/utils/localization'
 import { useQuizStore } from '@/stores/quizStore'
-import { DragIndicatorSharp } from '@vicons/material'
 
 interface Props {
   railId: string
@@ -499,6 +494,7 @@ const formatDuration = (ms: number) => {
   border: 1px solid var(--n-border-color);
   margin-bottom: 8px;
   align-items: flex-start;
+  cursor: grab;
 }
 
 .quiz-event-card:last-child {
