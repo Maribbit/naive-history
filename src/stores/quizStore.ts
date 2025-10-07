@@ -112,6 +112,14 @@ export const useQuizStore = defineStore('event-quiz', () => {
     return sessions.value[railId] ?? null
   }
 
+  const getTimeRemainingForRail = (railId: string) => {
+    const session = sessions.value[railId]
+    if (!session || session.phase !== 'playing') return null
+    const round = session.rounds[session.currentRoundIndex]
+    if (!round || !round.deadline) return null
+    return Math.max(0, round.deadline - now.value)
+  }
+
   const ensureSession = (railId: string) => {
     const existing = sessions.value[railId]
     if (existing) return existing
@@ -342,6 +350,7 @@ export const useQuizStore = defineStore('event-quiz', () => {
     advanceRound,
     restartSession,
     getSessionByRail,
+    getTimeRemainingForRail,
     stopTicker,
     removeSession,
     resetAllSessions,

@@ -129,5 +129,8 @@ export default {
     untitledEvent: 'Untitled event',
     nextRoundButton: 'Next round',
     viewResultsButton: 'View results',
+    inProgressStatus: 'Quiz in progress · {time} left',
+    inProgressTimeout: 'Quiz in progress · time is up',
+    inProgressAwaiting: 'Quiz in progress · continue to next round',
   },
 }

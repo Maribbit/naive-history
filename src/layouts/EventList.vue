@@ -120,19 +120,36 @@
     <div class="bottom-row">
       <n-tooltip placement="top">
         <template #trigger>
-          <n-button quaternary circle size="large" @click="showQuizModal = true">
+          <n-button quaternary circle size="tiny" @click="showQuizModal = true">
             <n-icon><game-controller-sharp /></n-icon>
           </n-button>
         </template>
         {{ t('quiz.openButton') }}
       </n-tooltip>
+      <n-tag
+        v-if="quizStatusLabel"
+        :type="isAwaitingAdvance ? 'success' : hasTimedOut ? 'error' : 'info'"
+        size="small"
+      >
+        {{ quizStatusLabel }}
+      </n-tag>
     </div>
     <event-quiz-modal v-model:show="showQuizModal" :rail-id="props.railId" :events="props.events" />
   </div>
 </template>
 
 <script setup lang="ts">
-import { NScrollbar, NSpin, NEmpty, NResult, NIcon, NButton, NSwitch, NTooltip } from 'naive-ui'
+import {
+  NScrollbar,
+  NSpin,
+  NEmpty,
+  NResult,
+  NIcon,
+  NButton,
+  NSwitch,
+  NTooltip,
+  NTag,
+} from 'naive-ui'
 import { useThemeVars } from 'naive-ui'
 import EventRailCard from '@/components/EventRailCard.vue'
 import EventQuizModal from '@/components/EventQuizModal.vue'
@@ -151,6 +168,7 @@ import { useGlobalTimelineStore } from '@/stores/globalTimelineStore'
 import { CloseSharp, DragIndicatorSharp } from '@vicons/material'
 import { GameControllerSharp } from '@vicons/ionicons5'
 import { hasTagById } from '@/utils/tag-util'
+import { useQuizStore } from '@/stores/quizStore'
 
 const { t } = useI18n()
 
@@ -172,6 +190,8 @@ const props = withDefaults(defineProps<Props>(), {
 })
 
 const showQuizModal = ref(false)
+
+const quizStore = useQuizStore()
 
 // SVG模板引用
 const timelineSvg = ref<SVGElement>()
@@ -524,6 +544,49 @@ const onDragEnd = (event: DragEvent) => {
   const target = event.currentTarget as HTMLElement
   target?.classList.remove('dragging')
 }
+
+const quizSession = computed(() => quizStore.getSessionByRail(props.railId))
+
+const quizTimeRemaining = computed(() => quizStore.getTimeRemainingForRail(props.railId))
+
+const currentQuizRound = computed(() => {
+  const session = quizSession.value
+  if (!session || session.rounds.length === 0) return null
+  return session.rounds[session.currentRoundIndex] ?? null
+})
+
+const formattedQuizTime = computed(() => {
+  const value = quizTimeRemaining.value
+  if (value == null || value <= 0) return null
+  const seconds = Math.max(0, Math.floor(value / 1000))
+  const minutes = Math.floor(seconds / 60)
+  const remainder = seconds % 60
+  return `${minutes}:${remainder.toString().padStart(2, '0')}`
+})
+
+const isSessionActive = computed(() => quizSession.value?.phase === 'playing')
+
+const hasTimedOut = computed(() => {
+  return (
+    !quizTimeRemaining.value || (quizTimeRemaining.value != null && quizTimeRemaining.value <= 0)
+  )
+})
+
+const isAwaitingAdvance = computed(() => currentQuizRound.value?.status === 'passed')
+
+const quizStatusLabel = computed(() => {
+  if (!isSessionActive.value) return null
+  if (isAwaitingAdvance.value) {
+    return t('quiz.inProgressAwaiting')
+  }
+  if (formattedQuizTime.value) {
+    return t('quiz.inProgressStatus', { time: formattedQuizTime.value })
+  }
+  if (hasTimedOut.value) {
+    return t('quiz.inProgressTimeout')
+  }
+  return t('quiz.inProgressStatus', { time: '0:00' })
+})
 </script>
 
 <style scoped>

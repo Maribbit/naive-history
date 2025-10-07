@@ -116,8 +116,8 @@ export default {
     feedback: {
       timeout: '时间已到，请重新排序后再试一次。',
       incorrect: '排序仍有错误，请继续调整并再次提交。',
-      correctWithTime: '答对了！本轮用时 {time}，请查看时间顺序后继续。',
-      correctNoTime: '答对了！请查看时间顺序后继续下一轮。',
+      correctWithTime: '答对了！本轮用时 {time}，请复习后继续下一轮。',
+      correctNoTime: '答对了！请复习后继续下一轮。',
     },
     completedTitle: '游戏完成',
     finalScore: '最终正确率',
@@ -128,5 +128,8 @@ export default {
     untitledEvent: '未命名事件',
     nextRoundButton: '下一题',
     viewResultsButton: '查看结果',
+    inProgressStatus: '进行中 · 剩余 {time}',
+    inProgressTimeout: '进行中 · 时间已到',
+    inProgressAwaiting: '进行中 · 请继续下一轮',
   },
 }
