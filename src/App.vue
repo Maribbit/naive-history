@@ -50,10 +50,7 @@ const themeOverrides = {
 </script>
 
 <template>
-  <n-config-provider
-    :theme="themeStore.isDark ? darkTheme : null"
-    :theme-overrides="themeOverrides"
-  >
+  <n-config-provider :theme="themeStore.isDark ? darkTheme : null" :theme-overrides="themeOverrides">
     <!-- <n-theme-editor> -->
     <n-global-style />
     <RouteLayout />
