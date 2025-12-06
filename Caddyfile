@@ -1,0 +1,22 @@
+# Example Caddyfile for serving a Vite application with Vue Router in History mode
+# Zeabur 的静态文件服务基于 Caddy 2，可参考配置/etc/caddy/Caddyfile
+:80
+
+# 设置根目录为 Vite 打包后的 dist 文件夹
+root * ./dist
+
+# 1. 开启动态压缩 (兜底策略)
+# 如果找不到预压缩文件，Caddy 会实时压缩
+encode gzip
+
+# 2. 处理 Vue Router 的 History 模式
+# 如果请求的文件不存在，重写到 index.html
+try_files {path} {path}/ /index.html
+
+# 3. 静态文件服务 (核心配置)
+file_server {
+    # 启用预压缩支持
+    # Caddy 会自动查找是否存在 .gz 后缀的同名文件
+    # 如果存在 (例如 xxx.js.gz)，直接返回该文件并设置正确的 Content-Encoding
+    precompressed gzip
+}
