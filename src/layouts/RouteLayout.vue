@@ -49,6 +49,27 @@
           </n-button>
         </div>
         <div class="sidebar-nav">
+          <n-button @click="openAddTagDrawer" text>
+            <template #icon>
+              <n-icon>
+                <BookmarkAdd20Regular />
+              </n-icon>
+            </template>
+          </n-button>
+          <n-button @click="openAddEventDrawer" text>
+            <template #icon>
+              <n-icon>
+                <CalendarAdd20Regular />
+              </n-icon>
+            </template>
+          </n-button>
+          <n-button @click="showExportModal = true" text>
+            <template #icon>
+              <n-icon>
+                <ArrowDownload20Regular />
+              </n-icon>
+            </template>
+          </n-button>
           <n-button @click="resetLocalStorageModal = true" text>
             <template #icon>
               <n-icon>
@@ -118,6 +139,9 @@
             <div class="main-content-container">
               <div class="main-content" id="main-content">
                 <EventsView />
+                <RouterView />
+                <EditTagDrawer />
+                <EditEventDrawer />
               </div>
               <!-- 全局时间轴 -->
               <GlobalTimeline />
@@ -139,6 +163,9 @@ import {
   WeatherMoon16Regular,
   WeatherSunny16Regular,
   PanelLeftContract20Filled,
+  ArrowDownload20Regular,
+  BookmarkAdd20Regular,
+  CalendarAdd20Regular,
   Home20Regular,
   Home20Filled,
   TagMultiple20Regular,
@@ -148,11 +175,16 @@ import {
 import { LanguageOutline } from '@vicons/ionicons5'
 import { ref, watch, provide } from 'vue'
 import { toggleLanguage as toggleI18nLanguage } from '@/i18n'
+import EditTagDrawer from '@/drawer/EditTagDrawer.vue'
+import EditEventDrawer from '@/drawer/EditEventDrawer.vue'
+
 // 注册所有可能的面板组件
 import SidePanel from '@/layouts/SidePanel.vue'
+import ExportDataModal from '@/components/ExportDataModal.vue'
 import ResetLocalStorageModal from '@/components/ResetLocalStorageModal.vue'
 import GlobalTimeline from '@/components/GlobalTimeline.vue'
 import EventsView from '@/layouts/EventsView.vue'
+import { useDrawerStore } from '@/stores/drawerStore'
 import { useThemeStore } from '@/stores/themeStore'
 import { useDeviceStore } from '@/stores/deviceStore'
 
@@ -219,6 +251,16 @@ const toggleTheme = () => {
 
 const toggleLanguage = () => {
   toggleI18nLanguage()
+}
+
+const drawerStore = useDrawerStore()
+
+const openAddTagDrawer = () => {
+  drawerStore.openTagDrawer()
+}
+
+const openAddEventDrawer = () => {
+  drawerStore.openEventDrawer()
 }
 
 // 提供面板控制函数给子组件使用
