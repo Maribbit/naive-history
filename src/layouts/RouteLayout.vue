@@ -139,7 +139,6 @@
             <div class="main-content-container">
               <div class="main-content" id="main-content">
                 <EventsView />
-                <RouterView />
                 <EditTagDrawer />
                 <EditEventDrawer />
               </div>
