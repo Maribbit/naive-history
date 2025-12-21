@@ -150,6 +150,8 @@
       </div>
     </div>
 
+    <!-- 导出数据模态框 -->
+    <ExportDataModal v-model:show="showExportModal" />
     <!-- 重置本地存储模态框 -->
     <ResetLocalStorageModal v-model:show="resetLocalStorageModal" />
   </div>
@@ -191,6 +193,8 @@ const themeStore = useThemeStore()
 const deviceStore = useDeviceStore()
 
 const themeVars = useThemeVars()
+
+const showExportModal = ref(false)
 
 // 根据设备类型设置默认值
 const isPanelMode = ref(true)
