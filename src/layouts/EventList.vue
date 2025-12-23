@@ -1,7 +1,6 @@
 <template>
   <div
     class="event-list"
-    :class="{ 'rail-dragging': isDragging }"
     :style="{
       borderColor: themeVars.borderColor,
       backgroundColor: themeVars.cardColor,
@@ -26,7 +25,7 @@
       class="title-block"
     >
       <div class="title-row">
-        <n-icon class="drag-handle" draggable="true" @dragstart="onDragStart" @dragend="onDragEnd">
+        <n-icon class="drag-handle">
           <drag-indicator-sharp />
         </n-icon>
 
@@ -534,34 +533,6 @@ const onTagDroppedHeader = (event: DragEvent) => {
   }
 }
 
-const isDragging = ref(false)
-
-const onDragStart = (event: DragEvent) => {
-  isDragging.value = true
-
-  // Set the drag data using utility method
-  if (event.dataTransfer) {
-    dragTagStore.setDragData(event.dataTransfer, {
-      type: 'rail',
-      railId: props.railId,
-      railTags: props.railTags,
-      tagsRelation: props.tagsRelation,
-    })
-  }
-
-  // Add visual feedback
-  const target = event.currentTarget as HTMLElement
-  target?.classList.add('dragging')
-}
-
-const onDragEnd = (event: DragEvent) => {
-  isDragging.value = false
-  dragTagStore.stopDragging()
-
-  // Remove visual feedback
-  const target = event.currentTarget as HTMLElement
-  target?.classList.remove('dragging')
-}
 
 const quizSession = computed(() => quizStore.getSessionByRail(props.railId))
 
