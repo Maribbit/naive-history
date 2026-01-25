@@ -164,7 +164,7 @@ const themeVars = useThemeVars()
 // 根据设备类型设置默认值
 const isPanelMode = ref(true)
 // 面板尺寸比例，当面板关闭时为0，打开时根据屏幕宽度设置
-const panelSize = ref<number>(0.2)
+const panelSize = ref<number>(0.4)
 const latestPanelSize = ref<number>(0)
 const panelPage = ref<'home' | 'tags' | undefined>('home')
 // 重置本地存储模态框显示状态

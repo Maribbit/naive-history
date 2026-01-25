@@ -8,7 +8,7 @@
       <TagsPage />
     </template>
     <footer :style="{ backgroundColor: themeVars.cardColor, zIndex: 100 }">
-      <span>© 2025 Maribbit</span>
+      <span>© 2026 Maribbit</span>
     </footer>
   </div>
 </template>
