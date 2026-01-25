@@ -37,6 +37,18 @@
       }
     },
     {
+      "id": "2b8fd73f-7fde-4bf4-9169-1d00ffec7b35",
+      "date": "-2334",
+      "title": {
+        "zhCN": "萨尔贡统一两河流域",
+        "enUS": "Sargon Unifies Mesopotamia"
+      },
+      "description": {
+        "zhCN": "萨尔贡击败乌鲁克国王卢加尔扎克西，统一苏美尔与阿卡德，建立了人类历史上第一个帝国——阿卡德帝国。这一事件结束了城邦分治时代，开启了中央集权统治与苏美尔-闪米特文化大融合。",
+        "enUS": "Sargon of Akkad defeated Lugalzagesi of Uruk, unifying Sumer and Akkad to establish the Akkadian Empire, the first known empire in history. This event ended the era of city-states, initiating centralized rule and the fusion of Sumerian and Semitic cultures."
+      }
+    },
+    {
       "id": "ae17b5d5-779b-4ea7-8551-4e393e358fd3",
       "date": "-1332",
       "title": {
@@ -10174,6 +10186,7 @@
       },
       "events": [
         "170fac3e-37b1-485d-9321-f49ebc35d591",
+        "2b8fd73f-7fde-4bf4-9169-1d00ffec7b35",
         "ae17b5d5-779b-4ea7-8551-4e393e358fd3",
         "c5eea825-33b5-4d1b-9065-cfe76e233c2f",
         "d60f4d90-131b-434b-879c-14b0cb53f135",
@@ -11329,7 +11342,23 @@
         "a64ef5e2-67c9-476e-be1e-1129f299c265",
         "82c26a57-636a-474b-93a8-39dd631c2961"
       ]
+    },
+    {
+      "type": "tag",
+      "color": "#C19A6B",
+      "name": {
+        "zhCN": "两河文明",
+        "enUS": "Mesopotamia"
+      },
+      "description": {
+        "zhCN": "约公元前4000年至前539年，位于底格里斯河与幼发拉底河流域（今伊拉克）。作为人类最早的文明诞生地，孕育了苏美尔、巴比伦等城邦与帝国，发明了楔形文字。",
+        "enUS": "Circa 4000 BCE to 539 BCE, located between the Tigris and Euphrates rivers (modern Iraq). As the cradle of civilization, it gave rise to city-states like Sumer and Babylon, and created cuneiform writing."
+      },
+      "id": "ca4d7498-6f1e-4000-8e34-14b674575906",
+      "events": [
+        "2b8fd73f-7fde-4bf4-9169-1d00ffec7b35"
+      ]
     }
   ],
-  "createdAt": 1754492524661
+  "createdAt": 1769336827393
 }
