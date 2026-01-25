@@ -1,48 +1,56 @@
 <template>
   <div class="container">
-    <div class="content">
-      <!-- Drop area when no rails exist -->
+    <draggable
+      v-if="allRails.length > 0"
+      v-model="railsModel"
+      item-key="id"
+      class="content"
+      handle=".drag-handle"
+      :animation="200"
+    >
+      <template #item="{ element }">
+        <div class="rail-wrapper">
+          <div
+            class="drop-area"
+            :class="{
+              'drop-area-active-tag': dragTagStore.isDragging,
+            }"
+            @dragover.prevent
+            @drop="(event) => addRailBefore(element.id, event)"
+          ></div>
+          <event-list
+            :rail-id="element.id"
+            :events="getRailRelatedEvents(element)"
+            :loading="eventStore.isLoading"
+            :error="eventStore.error"
+            :rail-tags="element.tags"
+            :tags-relation="element.tagsRelation"
+          />
+        </div>
+      </template>
+      <template #footer>
+        <div
+          class="drop-area final-drop-area"
+          :class="{
+            'drop-area-active-tag': dragTagStore.isDragging,
+          }"
+          @dragover.prevent
+          @drop="(event) => addRailAfterLast(event)"
+        ></div>
+      </template>
+    </draggable>
+
+    <div v-else class="content">
       <div
-        v-if="allRails.length === 0"
         class="drop-area empty-drop-area"
         :class="{
-          'drop-area-active-tag': dragTagStore.isDraggingTag,
+          'drop-area-active-tag': dragTagStore.isDragging,
         }"
         @dragover.prevent
         @drop="(event) => addFirstRail(event)"
       >
         <span class="empty-drop-area-text">{{ emptyDropAreaText }}</span>
       </div>
-
-      <template v-for="(rail, index) in allRails" :key="rail.id">
-        <div
-          class="drop-area"
-          :class="{
-            'drop-area-active-tag': dragTagStore.isDraggingTag,
-            'drop-area-active-rail': dragTagStore.isDraggingRail,
-          }"
-          v-if="index === 0"
-          @dragover.prevent
-          @drop="(event) => addRailBefore(rail.id, event)"
-        ></div>
-        <event-list
-          :rail-id="rail.id"
-          :events="getRailRelatedEvents(rail)"
-          :loading="eventStore.isLoading"
-          :error="eventStore.error"
-          :rail-tags="rail.tags"
-          :tags-relation="rail.tagsRelation"
-        />
-        <div
-          class="drop-area"
-          :class="{
-            'drop-area-active-tag': dragTagStore.isDraggingTag,
-            'drop-area-active-rail': dragTagStore.isDraggingRail,
-          }"
-          @dragover.prevent
-          @drop="(event) => addRailAfter(rail.id, event)"
-        ></div>
-      </template>
     </div>
   </div>
 </template>
@@ -56,12 +64,20 @@ import { hasTagById } from '@/utils/tag-util'
 import { computed } from 'vue'
 import { useDragTagStore } from '@/stores'
 import { useI18n } from 'vue-i18n'
+import draggable from 'vuedraggable'
 
 const eventStore = useEventStore()
 const { events, isLoading } = storeToRefs(eventStore)
 
 const railStore = useRailStore()
 const allRails = computed(() => railStore.rails)
+
+const railsModel = computed({
+  get: () => railStore.rails,
+  set: (value) => {
+    railStore.rails = value
+  },
+})
 
 const { t } = useI18n()
 const emptyDropAreaText = computed(() => t('rail.drag_tags_here_to_create_first_rail'))
@@ -89,28 +105,6 @@ const getRailRelatedEvents = (rail: EventRail) => {
 
 const dragTagStore = useDragTagStore()
 
-const addRailAfter = (railId: string, event: DragEvent) => {
-  event.preventDefault()
-
-  const dragData = dragTagStore.getDragData(event.dataTransfer!)
-  if (!dragData) return
-
-  // Handle tag drops
-  if (dragData.type === 'tag') {
-    railStore.addRailAfter(railId, {
-      tags: [dragData.tag],
-      tagsRelation: 'conjunctive',
-    })
-  }
-  // Handle rail drops (moving rails)
-  else if (dragData.type === 'rail') {
-    // Prevent dropping rail onto itself
-    if (dragData.railId !== railId) {
-      railStore.moveRailAfter(dragData.railId, railId)
-    }
-  }
-}
-
 const addRailBefore = (railId: string, event: DragEvent) => {
   event.preventDefault()
 
@@ -123,13 +117,6 @@ const addRailBefore = (railId: string, event: DragEvent) => {
       tags: [dragData.tag],
       tagsRelation: 'conjunctive',
     })
-  }
-  // Handle rail drops (moving rails)
-  else if (dragData.type === 'rail') {
-    // Prevent dropping rail onto itself
-    if (dragData.railId !== railId) {
-      railStore.moveRailBefore(dragData.railId, railId)
-    }
   }
 }
 
@@ -150,6 +137,20 @@ const addFirstRail = (event: DragEvent) => {
     railStore.rails.push(newRail)
   }
 }
+
+const addRailAfterLast = (event: DragEvent) => {
+  event.preventDefault()
+  const dragData = dragTagStore.getDragData(event.dataTransfer!)
+  if (!dragData || dragData.type !== 'tag') return
+
+  const lastRail = allRails.value[allRails.value.length - 1]
+  if (lastRail) {
+    railStore.addRailAfter(lastRail.id, {
+      tags: [dragData.tag],
+      tagsRelation: 'conjunctive',
+    })
+  }
+}
 </script>
 
 <style scoped>
@@ -165,17 +166,31 @@ const addFirstRail = (event: DragEvent) => {
   flex: 1 1 auto;
   min-height: 0;
   display: flex;
-  justify-content: center;
+  /* justify-content: center; */
+  align-items: center;
+  overflow-x: auto;
+}
+
+.rail-wrapper {
+  display: flex;
+  height: 100%;
   align-items: center;
 }
 
 .drop-area {
-  width: 2%;
-  min-width: 5px;
-  max-width: 20px;
+  width: 20px;
+  min-width: 20px;
   height: 100%;
   background-color: transparent;
   transition: background-color 0.2s ease;
+  flex-shrink: 0;
+}
+
+.final-drop-area {
+  width: 20px;
+  min-width: 20px;
+  height: 100%;
+  flex-shrink: 0;
 }
 
 .empty-drop-area {
@@ -196,9 +211,5 @@ const addFirstRail = (event: DragEvent) => {
 
 .drop-area-active-tag {
   background-color: rgba(32, 128, 240, 0.2); /* Blue for tag drops */
-}
-
-.drop-area-active-rail {
-  background-color: rgba(208, 48, 80, 0.2); /* Red for rail moves */
 }
 </style>
