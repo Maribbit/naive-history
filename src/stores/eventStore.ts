@@ -1,6 +1,6 @@
 import { defineStore } from 'pinia'
 import { ref } from 'vue'
-import { loadHistoricalEvents, convertToRuntimeData } from '@/utils/data-loader'
+import { loadHistoricalEvents, loadEventColumnLinks, convertToRuntimeData } from '@/utils/data-loader'
 import type { RuntimeEvent } from '@/types/runtime'
 import { useTagStore } from './tagStore'
 
@@ -21,8 +21,12 @@ export const useEventStore = defineStore('events', () => {
     error.value = null
 
     try {
-      const store = await loadHistoricalEvents()
-      const runtimeData = convertToRuntimeData(store)
+      const [store, eventColumnLinksMap] = await Promise.all([
+        loadHistoricalEvents(),
+        loadEventColumnLinks(),
+      ])
+
+      const runtimeData = convertToRuntimeData(store, eventColumnLinksMap)
 
       tagStore.setAllTags([...runtimeData.tags])
 

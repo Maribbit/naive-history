@@ -7,6 +7,7 @@ export type RuntimeTagUnion = RuntimeTag
 
 export interface RuntimeEvent extends Event<FuzzyDate> {
   tags: RuntimeTag[]
+  columnLink?: string
 }
 
 export interface RuntimeView {

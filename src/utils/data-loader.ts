@@ -27,6 +27,8 @@ export interface RuntimeData {
   createdAt: Date
 }
 
+export type EventColumnLinksMap = Record<string, string> // eventId -> link
+
 /**
  * 加载历史事件数据
  */
@@ -44,10 +46,26 @@ export async function loadHistoricalEvents(): Promise<SerializedStore> {
 }
 
 /**
+ * 加载事件与专栏文章链接映射
+ */
+export async function loadEventColumnLinks(): Promise<EventColumnLinksMap> {
+  try {
+    const data = await import('@/data/event-column-links.json')
+    return (data?.default ?? {}) as EventColumnLinksMap
+  } catch (error) {
+    console.error(error)
+    return {}
+  }
+}
+
+/**
  * 将序列化的数据转换为运行时数据
  */
-export function convertToRuntimeData(store: SerializedStore): RuntimeData {
-  const {events, tags} = serializedStoreToRuntime(store)
+export function convertToRuntimeData(
+  store: SerializedStore,
+  eventColumnLinksMap?: EventColumnLinksMap,
+): RuntimeData {
+  const {events, tags} = serializedStoreToRuntime(store, eventColumnLinksMap)
 
   return {
     events,
@@ -58,7 +76,8 @@ export function convertToRuntimeData(store: SerializedStore): RuntimeData {
 
 
 function serializedStoreToRuntime(
-  store: SerializedStore
+  store: SerializedStore,
+  eventColumnLinksMap?: EventColumnLinksMap,
 ): {
   events: RuntimeEvent[];
   tags: RuntimeTag[];
@@ -76,6 +95,7 @@ function serializedStoreToRuntime(
       title: event.title,
       description: event.description,
       tags: eventRelatedTagsMap.get(event.id)?.map((id) => tagsMap.get(id)!) ?? [],
+      columnLink: eventColumnLinksMap?.[event.id],
     }
   })
   return {
